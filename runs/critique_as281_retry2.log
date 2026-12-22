@@ -1,0 +1,24 @@
+{
+  "critique_file": "/home/hatch/workspace/projects/dasch-pilot/candidates/symb_as_281_dossier.critique.md",
+  "model_version": "gemini-helium",
+  "finish_reason": "CONTINUATION",
+  "usage": {
+    "promptTokenCount": 7719,
+    "candidatesTokenCount": 3853,
+    "totalTokenCount": 73258,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7719
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3853
+      }
+    ],
+    "thoughtsTokenCount": 61686,
+    "serviceTier": "standard"
+  }
+}

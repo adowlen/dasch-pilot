@@ -1,0 +1,20 @@
+[00:05:43] her: patch (256.476,31.556): 609 rows, 609 unique so far
+[00:05:47] her: patch (257.000,31.556): 572 rows, 1140 unique so far
+[00:05:52] her: patch (257.524,31.556): 624 rows, 1733 unique so far
+[00:05:57] her: patch (256.476,32.000): 581 rows, 2283 unique so far
+[00:06:02] her: patch (257.000,32.000): 579 rows, 2789 unique so far
+[00:06:06] her: patch (257.524,32.000): 597 rows, 3308 unique so far
+[00:06:11] her: patch (256.476,32.444): 589 rows, 3861 unique so far
+[00:06:16] her: patch (257.000,32.444): 625 rows, 4427 unique so far
+[00:06:21] her: patch (257.524,32.444): 618 rows, 4982 unique so far
+[00:06:21] her: census: 5394 patch rows, 4982 unique
+[00:06:21] her: fetch band 9.9-14.1: 222 sources
+[00:06:59] her: processed 25/222 band sources
+[00:07:38] her: processed 50/222 band sources
+[00:08:15] her: processed 75/222 band sources
+[00:08:51] her: processed 100/222 band sources
+[00:09:29] her: processed 125/222 band sources
+[00:10:07] her: processed 150/222 band sources
+[00:10:48] her: processed 175/222 band sources
+[00:11:27] her: processed 200/222 band sources
+[00:11:56] her: done: 222 band sources, 222 new

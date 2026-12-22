@@ -1,0 +1,781 @@
+{
+  "fields": {
+    "sct": {
+      "n_fetched": 514,
+      "n_screened": 327,
+      "n_ge_min_det": 214,
+      "n_variable_candidates": 9
+    }
+  },
+  "cross_match_route": "VSX via vsx.aavso.org query.votable (verified on R Leo, 2026-12-21); Gaia TAP 503 and CDS/Vizier/SIMBAD 404 from this environment, so novelty rests on VSX alone.",
+  "periodic_candidates": [
+    {
+      "field": "sct",
+      "local_id": 6757,
+      "ref_text": "S3003012552",
+      "ra_deg": 281.17878700000006,
+      "dec_deg": -8.010747999999996,
+      "stdmag": 12.729999542236328,
+      "color": 2.609999895095825,
+      "n_det_post": 293,
+      "mag_median": 14.012203216552734,
+      "robust_sigma": 0.5854919425964356,
+      "excess_scatter": 2.9009313843965967,
+      "chi2_red": 143.32579167496502,
+      "stetson_j": 1.3519168126834984,
+      "ls": {
+        "period_d": 361.8156231662287,
+        "power": 0.3166177687855739,
+        "fap": 4.7710052816704024e-21,
+        "sigma_p_d": 2.9834934622414058
+      },
+      "folded_amplitude_mag": 3.7950801849365234,
+      "alias_of_d": 365.25,
+      "era_split": {
+        "t_split": 1945.4598429424664,
+        "era1": {
+          "period_d": 389.9883551417763,
+          "power": 0.2072053183745023,
+          "fap": 5.9256987634020786e-05,
+          "sigma_p_d": 9.527168826506273,
+          "n": 147,
+          "span_yr": 45.892159260274866
+        },
+        "era2": {
+          "period_d": 359.4244179139457,
+          "power": 0.29876992705202393,
+          "fap": 2.2634122562961375e-08,
+          "sigma_p_d": 4.005862252955943,
+          "n": 146,
+          "span_yr": 44.14676904109592
+        },
+        "delta_p_d": 30.563937227830593,
+        "delta_sigma": 2.957300502800101,
+        "delta_frac": 0.08156769760730521,
+        "both_eras_detected": true,
+        "changer": false,
+        "one_era_only": false
+      },
+      "vsx_status": "VSX (vsx.aavso.org query.votable): no entry within 20 arcsec.",
+      "vsx_entries": [],
+      "classification": "series_artifact_suspect",
+      "period_changer": false,
+      "series_check": {
+        "original_ls": {
+          "period_d": 361.8156231662287,
+          "power": 0.3166177687855739,
+          "fap": 4.7710052816704024e-21,
+          "sigma_p_d": 2.9834934622414058
+        },
+        "original_period_changer": false,
+        "demeaned_ls": {
+          "period_d": 188.20638626524845,
+          "power": 0.06927101701874347,
+          "fap": 0.05285427652094541,
+          "sigma_p_d": 2.2065398163949514
+        },
+        "demeaned_folded_amplitude_mag": 0.47254276275634766,
+        "demeaned_era_split": {
+          "t_split": 1945.4598429424664,
+          "era1": {
+            "period_d": 389.9883551417763,
+            "power": 0.1314329818401782,
+            "fap": 0.03173171772637308,
+            "sigma_p_d": 14.063915886747301,
+            "n": 147,
+            "span_yr": 45.892159260274866
+          },
+          "era2": {
+            "period_d": 93.71377138328342,
+            "power": 0.144192095105935,
+            "fap": 0.021605213238476695,
+            "sigma_p_d": 0.24509259853311022,
+            "n": 146,
+            "span_yr": 44.14676904109592
+          },
+          "delta_p_d": 296.2745837584929,
+          "delta_sigma": 21.063095568425872,
+          "delta_frac": 1.2250290726937436,
+          "both_eras_detected": true,
+          "changer": true,
+          "one_era_only": false
+        },
+        "series_explained": true,
+        "per_series_medians": {
+          "am": {
+            "n": 12,
+            "median_mag": 14.071207046508789
+          },
+          "ax": {
+            "n": 5,
+            "median_mag": 10.589282035827637
+          },
+          "b": {
+            "n": 80,
+            "median_mag": 14.272417068481445
+          },
+          "dnr": {
+            "n": 24,
+            "median_mag": 10.525406837463379
+          },
+          "dsb": {
+            "n": 26,
+            "median_mag": 13.986559391021729
+          },
+          "dsr": {
+            "n": 23,
+            "median_mag": 10.527470588684082
+          },
+          "i": {
+            "n": 6,
+            "median_mag": 13.9909029006958
+          },
+          "md": {
+            "n": 17,
+            "median_mag": 13.931859970092773
+          },
+          "mf": {
+            "n": 50,
+            "median_mag": 14.455973625183105
+          },
+          "rb": {
+            "n": 29,
+            "median_mag": 14.211881637573242
+          },
+          "rl": {
+            "n": 7,
+            "median_mag": 14.100098609924316
+          }
+        }
+      }
+    },
+    {
+      "field": "sct",
+      "local_id": 1920,
+      "ref_text": "S3003012580",
+      "ra_deg": 281.085035,
+      "dec_deg": -8.040781,
+      "stdmag": 13.899999618530273,
+      "color": 2.7200000286102295,
+      "n_det_post": 158,
+      "mag_median": 14.951135635375977,
+      "robust_sigma": 0.39502381753921506,
+      "excess_scatter": 2.008118510851635,
+      "chi2_red": 135.4096672268141,
+      "stetson_j": 3.3924073588933013,
+      "ls": {
+        "period_d": 362.14368302332196,
+        "power": 0.3689434244739613,
+        "fap": 5.416399452557792e-13,
+        "sigma_p_d": 2.810062370848498
+      },
+      "folded_amplitude_mag": 4.001667022705078,
+      "alias_of_d": 365.25,
+      "era_split": {
+        "t_split": 1941.4448614972605,
+        "era1": {
+          "period_d": 98.37808214366592,
+          "power": 0.1590847067100236,
+          "fap": 0.3663462518144558,
+          "sigma_p_d": 0.7916296430309164,
+          "n": 79,
+          "span_yr": 41.84026666849286
+        },
+        "era2": {
+          "period_d": 373.67931866636053,
+          "power": 0.515914911354373,
+          "fap": 1.394196651837036e-09,
+          "sigma_p_d": 4.646195750258147,
+          "n": 79,
+          "span_yr": 41.141526479451386
+        },
+        "delta_p_d": 275.3012365226946,
+        "delta_sigma": 58.41126499366281,
+        "delta_frac": 1.1663888164883833,
+        "both_eras_detected": false,
+        "changer": false,
+        "one_era_only": true
+      },
+      "vsx_status": "VSX (vsx.aavso.org query.votable): no entry within 20 arcsec.",
+      "vsx_entries": [],
+      "classification": "series_artifact_suspect",
+      "period_changer": false,
+      "series_check": {
+        "original_ls": {
+          "period_d": 362.14368302332196,
+          "power": 0.3689434244739613,
+          "fap": 5.416399452557792e-13,
+          "sigma_p_d": 2.810062370848498
+        },
+        "original_period_changer": false,
+        "demeaned_ls": {
+          "period_d": 180.3913813228509,
+          "power": 0.07311978806997908,
+          "fap": 0.8228597367978261,
+          "sigma_p_d": 0.697245467070553
+        },
+        "demeaned_folded_amplitude_mag": 0.43863439559936523,
+        "demeaned_era_split": {
+          "t_split": 1941.4448614972605,
+          "era1": {
+            "period_d": 98.37808214366592,
+            "power": 0.14713139845793524,
+            "fap": 0.5252825472750521,
+            "sigma_p_d": 0.7916296430309164,
+            "n": 79,
+            "span_yr": 41.84026666849286
+          },
+          "era2": {
+            "period_d": 266.84454370941626,
+            "power": 0.11605260505616019,
+            "fap": 0.9855980801649019,
+            "sigma_p_d": 1.65849464056323,
+            "n": 79,
+            "span_yr": 41.141526479451386
+          },
+          "delta_p_d": 168.46646156575034,
+          "delta_sigma": 91.67054086525123,
+          "delta_frac": 0.9225412098839639,
+          "both_eras_detected": false,
+          "changer": false,
+          "one_era_only": false
+        },
+        "series_explained": true,
+        "per_series_medians": {
+          "b": {
+            "n": 74,
+            "median_mag": 15.075687885284424
+          },
+          "dsr": {
+            "n": 15,
+            "median_mag": 11.296980857849121
+          },
+          "mf": {
+            "n": 50,
+            "median_mag": 14.952733516693115
+          },
+          "rb": {
+            "n": 6,
+            "median_mag": 14.77332067489624
+          }
+        }
+      }
+    },
+    {
+      "field": "sct",
+      "local_id": 10398,
+      "ref_text": "S30030131159",
+      "ra_deg": 280.870729,
+      "dec_deg": -7.822671000000001,
+      "stdmag": 14.069999694824219,
+      "color": 3.0399999618530273,
+      "n_det_post": 91,
+      "mag_median": 14.18789005279541,
+      "robust_sigma": 0.3818538825988769,
+      "excess_scatter": 1.8919678166234075,
+      "chi2_red": 67.4696664928705,
+      "stetson_j": 1.7382387323126367,
+      "ls": {
+        "period_d": 360.97403691538483,
+        "power": 0.41146431999362526,
+        "fap": 7.666394138029965e-08,
+        "sigma_p_d": 2.9002246005087216
+      },
+      "folded_amplitude_mag": 3.014256000518799,
+      "alias_of_d": 365.25,
+      "era_split": {
+        "t_split": 1943.4280735890407,
+        "era1": {
+          "period_d": 333.5446519895568,
+          "power": 0.36193938965970057,
+          "fap": 0.018266918671182665,
+          "sigma_p_d": 7.635127322915926,
+          "n": 46,
+          "span_yr": 39.89343705205374
+        },
+        "era2": {
+          "period_d": 359.5054491915624,
+          "power": 0.5162996995346778,
+          "fap": 0.0001605860267625426,
+          "sigma_p_d": 3.0637232747256995,
+          "n": 45,
+          "span_yr": 46.19885222739731
+        },
+        "delta_p_d": 25.96079720200555,
+        "delta_sigma": 3.1556062959348115,
+        "delta_frac": 0.07491751940519824,
+        "both_eras_detected": true,
+        "changer": true,
+        "one_era_only": false
+      },
+      "vsx_status": "VSX (vsx.aavso.org query.votable): no entry within 20 arcsec.",
+      "vsx_entries": [],
+      "classification": "series_artifact_suspect",
+      "period_changer": false,
+      "series_check": {
+        "original_ls": {
+          "period_d": 360.97403691538483,
+          "power": 0.41146431999362526,
+          "fap": 7.666394138029965e-08,
+          "sigma_p_d": 2.9002246005087216
+        },
+        "original_period_changer": true,
+        "demeaned_ls": {
+          "period_d": 360.97403691538483,
+          "power": 0.1695454591407541,
+          "fap": 0.1458062823629611,
+          "sigma_p_d": 2.693065700472382
+        },
+        "demeaned_folded_amplitude_mag": 1.426548719406128,
+        "demeaned_era_split": {
+          "t_split": 1943.4280735890407,
+          "era1": {
+            "period_d": 332.78288301273966,
+            "power": 0.28848368950575204,
+            "fap": 0.1498593580614412,
+            "sigma_p_d": 7.980306640262596,
+            "n": 46,
+            "span_yr": 39.89343705205374
+          },
+          "era2": {
+            "period_d": 415.23989527619705,
+            "power": 0.2231861120207656,
+            "fap": 0.8254333083937534,
+            "sigma_p_d": 4.087301987101903,
+            "n": 45,
+            "span_yr": 46.19885222739731
+          },
+          "delta_p_d": 82.45701226345739,
+          "delta_sigma": 9.196508643906824,
+          "delta_frac": 0.22046658111688397,
+          "both_eras_detected": false,
+          "changer": false,
+          "one_era_only": false
+        },
+        "series_explained": true,
+        "per_series_medians": {
+          "b": {
+            "n": 26,
+            "median_mag": 14.417386054992676
+          },
+          "dnr": {
+            "n": 8,
+            "median_mag": 11.216434478759766
+          },
+          "dsb": {
+            "n": 10,
+            "median_mag": 13.761077404022217
+          },
+          "mf": {
+            "n": 16,
+            "median_mag": 14.349706649780273
+          },
+          "rh": {
+            "n": 5,
+            "median_mag": 14.355630874633789
+          },
+          "rl": {
+            "n": 7,
+            "median_mag": 14.18789005279541
+          }
+        }
+      }
+    },
+    {
+      "field": "sct",
+      "local_id": 13245,
+      "ref_text": "S3003012368",
+      "ra_deg": 281.179444,
+      "dec_deg": -7.824127000000003,
+      "stdmag": 13.4399995803833,
+      "color": 2.9700000286102295,
+      "n_det_post": 156,
+      "mag_median": 13.433207988739014,
+      "robust_sigma": 0.3722208623886108,
+      "excess_scatter": 1.6124028633771006,
+      "chi2_red": 25.029218107582896,
+      "stetson_j": 1.5612283560247495,
+      "ls": {
+        "period_d": 362.1849219999638,
+        "power": 0.24949985933219299,
+        "fap": 4.5571910318246576e-07,
+        "sigma_p_d": 3.475733943022291
+      },
+      "folded_amplitude_mag": 2.442641258239746,
+      "alias_of_d": 365.25,
+      "era_split": {
+        "t_split": 1943.4240224424661,
+        "era1": {
+          "period_d": 918.7484507365092,
+          "power": 0.15271299899615767,
+          "fap": 0.5319830914704093,
+          "sigma_p_d": 27.047970403874032,
+          "n": 78,
+          "span_yr": 46.99276745445832
+        },
+        "era2": {
+          "period_d": 360.5131791056265,
+          "power": 0.27729415575870997,
+          "fap": 0.004803408613421918,
+          "sigma_p_d": 5.028622955975986,
+          "n": 78,
+          "span_yr": 45.995606482192215
+        },
+        "delta_p_d": 558.2352716308827,
+        "delta_sigma": 20.291017714932323,
+        "delta_frac": 0.872746056957513,
+        "both_eras_detected": false,
+        "changer": false,
+        "one_era_only": true
+      },
+      "vsx_status": "VSX (vsx.aavso.org query.votable): no entry within 20 arcsec.",
+      "vsx_entries": [],
+      "classification": "series_artifact_suspect",
+      "period_changer": false,
+      "series_check": {
+        "original_ls": {
+          "period_d": 362.1849219999638,
+          "power": 0.24949985933219299,
+          "fap": 4.5571910318246576e-07,
+          "sigma_p_d": 3.475733943022291
+        },
+        "original_period_changer": false,
+        "demeaned_ls": {
+          "period_d": 101.4291979078411,
+          "power": 0.09241478056428042,
+          "fap": 0.4055065172703004,
+          "sigma_p_d": 0.24230325715943105
+        },
+        "demeaned_folded_amplitude_mag": 0.3725860118865967,
+        "demeaned_era_split": {
+          "t_split": 1943.4240224424661,
+          "era1": {
+            "period_d": 584.1697868159258,
+            "power": 0.12115278343469994,
+            "fap": 0.9270414885589411,
+            "sigma_p_d": 14.911392436357346,
+            "n": 78,
+            "span_yr": 46.99276745445832
+          },
+          "era2": {
+            "period_d": 94.59403277674404,
+            "power": 0.14992536680482826,
+            "fap": 0.7624855608766498,
+            "sigma_p_d": 0.23968089696345612,
+            "n": 78,
+            "span_yr": 45.995606482192215
+          },
+          "delta_p_d": 489.5757540391818,
+          "delta_sigma": 32.828089276872745,
+          "delta_frac": 1.4425511198666396,
+          "both_eras_detected": false,
+          "changer": false,
+          "one_era_only": false
+        },
+        "series_explained": true,
+        "per_series_medians": {
+          "ac": {
+            "n": 14,
+            "median_mag": 13.456294059753418
+          },
+          "am": {
+            "n": 12,
+            "median_mag": 13.403436660766602
+          },
+          "ax": {
+            "n": 7,
+            "median_mag": 13.10037899017334
+          },
+          "b": {
+            "n": 15,
+            "median_mag": 13.738072395324707
+          },
+          "dnb": {
+            "n": 13,
+            "median_mag": 13.229069709777832
+          },
+          "dnr": {
+            "n": 7,
+            "median_mag": 11.258532524108887
+          },
+          "dsb": {
+            "n": 18,
+            "median_mag": 13.48119831085205
+          },
+          "dsr": {
+            "n": 9,
+            "median_mag": 11.31875228881836
+          },
+          "md": {
+            "n": 10,
+            "median_mag": 13.517833709716797
+          },
+          "rb": {
+            "n": 20,
+            "median_mag": 13.752407550811768
+          },
+          "rh": {
+            "n": 9,
+            "median_mag": 13.316299438476562
+          },
+          "rl": {
+            "n": 14,
+            "median_mag": 13.560272216796875
+          }
+        }
+      }
+    },
+    {
+      "field": "sct",
+      "local_id": 8467,
+      "ref_text": "S3003012650",
+      "ra_deg": 280.86332,
+      "dec_deg": -8.145020000000004,
+      "stdmag": 14.539999961853027,
+      "color": 3.380000114440918,
+      "n_det_post": 149,
+      "mag_median": 14.461044311523438,
+      "robust_sigma": 0.31916502056121826,
+      "excess_scatter": 1.581363905439439,
+      "chi2_red": 16.471140577118998,
+      "stetson_j": 0.6415263866502758,
+      "ls": {
+        "period_d": 362.27799112352415,
+        "power": 0.18276085062824313,
+        "fap": 0.00038416500441649154,
+        "sigma_p_d": 2.4816725586001325
+      },
+      "folded_amplitude_mag": 2.1961169242858887,
+      "alias_of_d": 365.25,
+      "era_split": {
+        "t_split": 1941.4189074082199,
+        "era1": {
+          "period_d": 252.9087281208523,
+          "power": 0.17236261243088855,
+          "fap": 0.35570985090383667,
+          "sigma_p_d": 1.7170516767435142,
+          "n": 75,
+          "span_yr": 45.89512512602869
+        },
+        "era2": {
+          "period_d": 374.6692810768707,
+          "power": 0.26439781781377003,
+          "fap": 0.01237241995561592,
+          "sigma_p_d": 3.985350078344782,
+          "n": 74,
+          "span_yr": 48.21803160821878
+        },
+        "delta_p_d": 121.76055295601839,
+        "delta_sigma": 28.058643526928424,
+        "delta_frac": 0.38803320438736677,
+        "both_eras_detected": false,
+        "changer": false,
+        "one_era_only": false
+      },
+      "vsx_status": "VSX (vsx.aavso.org query.votable): no entry within 20 arcsec.",
+      "vsx_entries": [],
+      "classification": "series_artifact_suspect",
+      "period_changer": false,
+      "series_check": {
+        "original_ls": {
+          "period_d": 362.27799112352415,
+          "power": 0.18276085062824313,
+          "fap": 0.00038416500441649154,
+          "sigma_p_d": 2.4816725586001325
+        },
+        "original_period_changer": false,
+        "demeaned_ls": {
+          "period_d": 137.73022446783665,
+          "power": 0.09740016554255829,
+          "fap": 0.31401725936381736,
+          "sigma_p_d": 0.44146443064322
+        },
+        "demeaned_folded_amplitude_mag": 0.3456583023071289,
+        "demeaned_era_split": {
+          "t_split": 1941.4189074082199,
+          "era1": {
+            "period_d": 252.9087281208523,
+            "power": 0.17803169174260236,
+            "fap": 0.2953306619533202,
+            "sigma_p_d": 1.7170516767435142,
+            "n": 75,
+            "span_yr": 45.89512512602869
+          },
+          "era2": {
+            "period_d": 122.213220025288,
+            "power": 0.1554222853663266,
+            "fap": 0.6994213944630663,
+            "sigma_p_d": 0.4240398538463267,
+            "n": 74,
+            "span_yr": 48.21803160821878
+          },
+          "delta_p_d": 130.6955080955643,
+          "delta_sigma": 73.8961811847029,
+          "delta_frac": 0.6968161086892619,
+          "both_eras_detected": false,
+          "changer": false,
+          "one_era_only": false
+        },
+        "series_explained": true,
+        "per_series_medians": {
+          "a": {
+            "n": 9,
+            "median_mag": 14.573312759399414
+          },
+          "b": {
+            "n": 64,
+            "median_mag": 14.558818817138672
+          },
+          "dnr": {
+            "n": 7,
+            "median_mag": 11.197501182556152
+          },
+          "dsb": {
+            "n": 9,
+            "median_mag": 13.778926849365234
+          },
+          "i": {
+            "n": 5,
+            "median_mag": 14.561266899108887
+          },
+          "mc": {
+            "n": 7,
+            "median_mag": 14.700342178344727
+          },
+          "md": {
+            "n": 7,
+            "median_mag": 14.341268539428711
+          },
+          "mf": {
+            "n": 23,
+            "median_mag": 14.478499412536621
+          }
+        }
+      }
+    },
+    {
+      "field": "sct",
+      "local_id": 10374,
+      "ref_text": "S3003012516",
+      "ra_deg": 281.219469,
+      "dec_deg": -7.977282,
+      "stdmag": 13.770000457763672,
+      "color": 2.5199999809265137,
+      "n_det_post": 164,
+      "mag_median": 14.365697860717773,
+      "robust_sigma": 0.23329356651306152,
+      "excess_scatter": 1.155897425119707,
+      "chi2_red": 34.17315879247567,
+      "stetson_j": 1.5255488922341345,
+      "ls": {
+        "period_d": 362.5420579205958,
+        "power": 0.16867945222331232,
+        "fap": 0.00039035295045217644,
+        "sigma_p_d": 3.1916525380639285
+      },
+      "folded_amplitude_mag": 2.9633007049560547,
+      "alias_of_d": 365.25,
+      "era_split": {
+        "t_split": 1940.5801911953554,
+        "era1": {
+          "period_d": 890.3890833111504,
+          "power": 0.13022755366461916,
+          "fap": 0.8545723605978309,
+          "sigma_p_d": 34.57949064299211,
+          "n": 82,
+          "span_yr": 43.938869308742596
+        },
+        "era2": {
+          "period_d": 373.07654311318004,
+          "power": 0.3954389586294807,
+          "fap": 2.2379971810447164e-06,
+          "sigma_p_d": 3.7313543803590936,
+          "n": 82,
+          "span_yr": 45.9570009223371
+        },
+        "delta_p_d": 517.3125401979704,
+        "delta_sigma": 14.873754063294893,
+        "delta_frac": 0.8188786926669153,
+        "both_eras_detected": false,
+        "changer": false,
+        "one_era_only": true
+      },
+      "vsx_status": "VSX (vsx.aavso.org query.votable): no entry within 20 arcsec.",
+      "vsx_entries": [],
+      "classification": "series_artifact_suspect",
+      "period_changer": false,
+      "series_check": {
+        "original_ls": {
+          "period_d": 362.5420579205958,
+          "power": 0.16867945222331232,
+          "fap": 0.00039035295045217644,
+          "sigma_p_d": 3.1916525380639285
+        },
+        "original_period_changer": false,
+        "demeaned_ls": {
+          "period_d": 133.82939835717974,
+          "power": 0.07513488538356825,
+          "fap": 0.7331681331892184,
+          "sigma_p_d": 0.32618435635573717
+        },
+        "demeaned_folded_amplitude_mag": 0.32247066497802734,
+        "demeaned_era_split": {
+          "t_split": 1940.5801911953554,
+          "era1": {
+            "period_d": 953.8963087669722,
+            "power": 0.11531894739684814,
+            "fap": 0.970426946590446,
+            "sigma_p_d": 59.5322825078082,
+            "n": 82,
+            "span_yr": 43.938869308742596
+          },
+          "era2": {
+            "period_d": 557.7992183072973,
+            "power": 0.14201778830137615,
+            "fap": 0.6806181230542769,
+            "sigma_p_d": 7.4143637665471065,
+            "n": 82,
+            "span_yr": 45.9570009223371
+          },
+          "delta_p_d": 396.09709045967486,
+          "delta_sigma": 6.602475221468843,
+          "delta_frac": 0.5240434774934868,
+          "both_eras_detected": false,
+          "changer": false,
+          "one_era_only": false
+        },
+        "series_explained": true,
+        "per_series_medians": {
+          "b": {
+            "n": 78,
+            "median_mag": 14.394593715667725
+          },
+          "dsr": {
+            "n": 10,
+            "median_mag": 11.47185754776001
+          },
+          "i": {
+            "n": 6,
+            "median_mag": 14.266629219055176
+          },
+          "md": {
+            "n": 8,
+            "median_mag": 14.133076190948486
+          },
+          "mf": {
+            "n": 35,
+            "median_mag": 14.454489707946777
+          },
+          "rb": {
+            "n": 6,
+            "median_mag": 14.565574169158936
+          },
+          "rl": {
+            "n": 6,
+            "median_mag": 14.234785556793213
+          }
+        }
+      }
+    }
+  ]
+}

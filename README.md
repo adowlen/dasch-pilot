@@ -93,6 +93,61 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-22 - Nightly screen #2 (Programs A/B/C + pending
+  critiques).** Full report: `runs/2026-12-22-nightly-screen.md`.
+  Pending critiques first: AS 281's blocked Helium critique ran
+  (verdict KILL; text truncated at CONTINUATION, but its load-bearing
+  findings verified exactly against the dossier - the
+  magnitude-matched comparison star brightens mean -1.221 mag,
+  t = -8.65, on the candidate's own plates) and the candidate is
+  adjudicated KILLED and closed. OY Cyg's critique is blocked again
+  (429 before the quota reset, then 503 UNAVAILABLE after it);
+  still unresolved, still first in the queue. Program A batch 2:
+  three new off-plane fields (uma, boo, her; 8,299 census sources,
+  456 fetched, 366 eligible, 270,780 windows) - zero dimming
+  candidates under detector v1 and v2; v2 injection recovery
+  126/160 (79%), 81% in the Liu box; cumulative Program A limit
+  tightens to ~0.48% (779 eligible, 0 events). One watch item:
+  boo N1332233332 (1.13 mag, 16 yr) fails the cover and frac_faint
+  gates. Program C piggyback on the same fields (new runner
+  `code/run_vanished_dimming.py`): 371 screenable-early sources,
+  zero vanished or faded flags. Program B: Scutum LPV field
+  completed (514/514); its 6 significant periodics are all
+  361-362.5 d seasonal-alias family members and all die in the
+  per-series check (changers 1 -> 0); yield zero. Housekeeping:
+  the sct window check clobbered the Dec 21 `window_check.json`;
+  restored from the GitHub copy and verified (13 entries).
+
+- **2026-12-21/22 - Symbiotic-star eruption archaeology screen
+  (candidate 2, Alex's pick).** Full report:
+  `runs/2026-12-21-symbiotic-screen.md`. Target list: NODSV Galactic
+  tiers, 1,035 objects (284 confirmed / 46 likely / 78 possible /
+  627 suspected); 363 screened, 187,191 surviving detections.
+  Two-layer masking (35 hand-built epoch windows on 14 stars masking
+  2,811 points, plus per-candidate literature checks): RS Oph's
+  seven eruptions all masked, zero groups; V840 Cen's published
+  1932/1984 outbursts masked and not re-reported. 73 stars flagged
+  with corroborated post-masking groups (165 groups); 22 dossiers
+  built. Confirmed discoveries: 0. One unresolved candidate: OY Cyg,
+  a ~3.3 mag, 3-year elevated state (1946-49) on a star with a
+  three-way historical identity tangle (adjudication in
+  `candidates/symb_oy_cyg_adjudication.md`). AS 281 weakened by
+  comparison-star brightening on its own plates; V840 Cen's 1916
+  group refuted by the literature (HD 115842 halo / blend family,
+  invisible to AFLAGS - the bflags lesson); RR Tel's group is band
+  mixing on a red Mira symbiotic. Helium critiques: 1 of 3 completed
+  (V840 Cen: NEEDS MORE EVIDENCE, adjudicated refuted); OY Cyg and
+  AS 281 CRITIQUE BLOCKED by the free-tier daily quota (HTTP 429)
+  after service unavailability - held, not cleared. Side errand
+  closed: T139508061's 1932 faint episode is a bright-end
+  plate/calibration artifact, not an eclipse (own aperture
+  photometry: only +0.37/+0.50 mag vs in-frame neighbours).
+  VSX cross-match fixed via vsx.aavso.org (query.votable +
+  detail.top; ElementTree parsing). Code: `code/build_symbiotic_targets.py`,
+  `code/run_symbiotic_screen.py`, `code/build_symbiotic_dossiers.py`,
+  `code/finish_dense_fields.py`; run data in
+  `runs/2026-12-21-symbiotic-screen/`.
+
 - **2026-12-21 - First field screen (RY Cnc field, all 517 refcat
   sources).** Full report:
   `runs/2026-12-21-field-screen.md`. Headlines: 1,858,345 rows,

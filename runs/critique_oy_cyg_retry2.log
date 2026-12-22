@@ -1,0 +1,16 @@
+attempt failed (rc=1): error: HTTP 503 from Gemini API: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+retrying once on the free tier...
+attempt failed (rc=1): error: HTTP 503 from Gemini API: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+CRITIQUE BLOCKED: no complete response after two free attempts; see the raw response file.

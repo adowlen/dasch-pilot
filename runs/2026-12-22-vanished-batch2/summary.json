@@ -1,0 +1,32 @@
+{
+  "uma": {
+    "n_sources": 106,
+    "n_screenable_early": 100,
+    "total_rows": 336381,
+    "status_counts": {
+      "screened_no_flag": 100,
+      "not_screenable": 6
+    },
+    "candidates": []
+  },
+  "boo": {
+    "n_sources": 128,
+    "n_screenable_early": 65,
+    "total_rows": 262456,
+    "status_counts": {
+      "not_screenable": 63,
+      "screened_no_flag": 65
+    },
+    "candidates": []
+  },
+  "her": {
+    "n_sources": 222,
+    "n_screenable_early": 206,
+    "total_rows": 663446,
+    "status_counts": {
+      "screened_no_flag": 206,
+      "not_screenable": 16
+    },
+    "candidates": []
+  }
+}

@@ -47,7 +47,9 @@ import warnings
 warnings.filterwarnings("ignore")
 
 PROJECT = os.path.expanduser("~/workspace/projects/dasch-pilot")
-RUN_DIR = os.path.join(PROJECT, "runs", "2026-12-21-dimming-slice")
+RUN_DIR = os.environ.get(
+    "DASCH_RUN_DIR",
+    os.path.join(PROJECT, "runs", "2026-12-21-dimming-slice"))
 os.makedirs(RUN_DIR, exist_ok=True)
 
 import numpy as np  # noqa: E402
@@ -74,6 +76,10 @@ FIELDS = {
     "coma": (194.9, 28.0, 3),
     "leo": (152.5, 11.9, 3),
     "sgp": (13.4, -27.6, 3),
+    # batch 2 (2026-12-22 nightly): b = +55.2, +69.5, +34.8 deg
+    "uma": (165.0, 55.5, 3),
+    "boo": (215.0, 35.0, 3),
+    "her": (257.0, 32.0, 3),
 }
 
 FETCH_LO, FETCH_HI = 9.9, 14.1

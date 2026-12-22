@@ -12,3 +12,18 @@
 [03:00:15] processed 140/514 eligible sources
 [03:06:29] processed 165/514 eligible sources
 [03:13:02] processed 190/514 eligible sources
+[00:33:45] field sct: refcat 15624, eligible 514, fetch target 514 (capped=False)
+[00:33:45] resuming: 204 sources already processed
+[00:35:51] processed 229/514 eligible sources
+[00:37:53] processed 254/514 eligible sources
+[00:39:58] processed 279/514 eligible sources
+[00:41:59] processed 304/514 eligible sources
+[00:44:04] processed 329/514 eligible sources
+[00:46:03] processed 354/514 eligible sources
+[00:48:03] processed 379/514 eligible sources
+[00:50:06] processed 404/514 eligible sources
+[00:52:08] processed 429/514 eligible sources
+[00:54:08] processed 454/514 eligible sources
+[00:56:12] processed 479/514 eligible sources
+[00:58:11] processed 504/514 eligible sources
+[00:59:00] done: 514 sources total, 310 new this run

@@ -1,0 +1,28 @@
+[00:15:15] uma: census 1600, band 106
+[00:16:36] uma: 50/106
+[00:17:50] uma: 100/106
+[00:18:00] uma: done, 106 sources
+[00:18:00] uma: {"n_sources": 106, "n_screenable_early": 0, "total_rows": 0, "status_counts": {"error": 106}, "candidates": []}
+[00:18:00] boo: census 1717, band 128
+[00:19:01] boo: 50/128
+[00:20:05] boo: 100/128
+[00:20:49] boo: done, 128 sources
+[00:20:49] boo: {"n_sources": 128, "n_screenable_early": 0, "total_rows": 0, "status_counts": {"error": 128}, "candidates": []}
+[00:20:50] her: census 4982, band 222
+[00:22:05] uma: census 1600, band 106
+[00:23:23] uma: 50/106
+[00:24:39] uma: 100/106
+[00:24:47] uma: done, 106 sources
+[00:24:47] uma: {"n_sources": 106, "n_screenable_early": 100, "total_rows": 336381, "status_counts": {"screened_no_flag": 100, "not_screenable": 6}, "candidates": []}
+[00:24:48] boo: census 1717, band 128
+[00:25:52] boo: 50/128
+[00:26:56] boo: 100/128
+[00:27:41] boo: done, 128 sources
+[00:27:41] boo: {"n_sources": 128, "n_screenable_early": 65, "total_rows": 262456, "status_counts": {"not_screenable": 63, "screened_no_flag": 65}, "candidates": []}
+[00:27:42] her: census 4982, band 222
+[00:28:57] her: 50/222
+[00:30:10] her: 100/222
+[00:31:19] her: 150/222
+[00:32:36] her: 200/222
+[00:33:04] her: done, 222 sources
+[00:33:04] her: {"n_sources": 222, "n_screenable_early": 206, "total_rows": 663446, "status_counts": {"screened_no_flag": 206, "not_screenable": 16}, "candidates": []}

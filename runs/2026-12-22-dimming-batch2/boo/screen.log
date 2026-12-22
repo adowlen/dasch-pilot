@@ -1,0 +1,17 @@
+[00:02:08] boo: patch (214.457,34.556): 200 rows, 200 unique so far
+[00:02:12] boo: patch (215.000,34.556): 192 rows, 385 unique so far
+[00:02:16] boo: patch (215.543,34.556): 192 rows, 570 unique so far
+[00:02:20] boo: patch (214.457,35.000): 178 rows, 735 unique so far
+[00:02:24] boo: patch (215.000,35.000): 238 rows, 957 unique so far
+[00:02:29] boo: patch (215.543,35.000): 206 rows, 1146 unique so far
+[00:02:33] boo: patch (214.457,35.444): 216 rows, 1352 unique so far
+[00:02:37] boo: patch (215.000,35.444): 194 rows, 1529 unique so far
+[00:02:41] boo: patch (215.543,35.444): 213 rows, 1717 unique so far
+[00:02:41] boo: census: 1829 patch rows, 1717 unique
+[00:02:41] boo: fetch band 9.9-14.1: 128 sources
+[00:03:13] boo: processed 25/128 band sources
+[00:03:45] boo: processed 50/128 band sources
+[00:04:16] boo: processed 75/128 band sources
+[00:04:50] boo: processed 100/128 band sources
+[00:05:33] boo: processed 125/128 band sources
+[00:05:38] boo: done: 128 band sources, 128 new

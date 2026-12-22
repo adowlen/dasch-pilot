@@ -1,0 +1,8 @@
+sct 6757: P 361.8 power 0.317 -> demeaned P 188.2 power 0.069 FAP 5.29e-02 explained=True changer_now=False
+sct 1920: P 362.1 power 0.369 -> demeaned P 180.4 power 0.073 FAP 8.23e-01 explained=True changer_now=False
+sct 10398: P 361.0 power 0.411 -> demeaned P 361.0 power 0.170 FAP 1.46e-01 explained=True changer_now=False
+sct 13245: P 362.2 power 0.249 -> demeaned P 101.4 power 0.092 FAP 4.06e-01 explained=True changer_now=False
+sct 8467: P 362.3 power 0.183 -> demeaned P 137.7 power 0.097 FAP 3.14e-01 explained=True changer_now=False
+sct 10374: P 362.5 power 0.169 -> demeaned P 133.8 power 0.075 FAP 7.33e-01 explained=True changer_now=False
+Counter({'series_artifact_suspect': 6})
+changers after check: 0

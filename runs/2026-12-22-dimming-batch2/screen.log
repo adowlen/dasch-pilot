@@ -1,0 +1,53 @@
+[23:58:41] uma: patch (164.215,55.056): 217 rows, 217 unique so far
+[23:58:45] uma: patch (165.000,55.056): 210 rows, 416 unique so far
+[23:58:49] uma: patch (165.785,55.056): 196 rows, 595 unique so far
+[23:58:54] uma: patch (164.215,55.500): 197 rows, 774 unique so far
+[23:58:58] uma: patch (165.000,55.500): 193 rows, 943 unique so far
+[23:59:02] uma: patch (165.785,55.500): 197 rows, 1110 unique so far
+[23:59:06] uma: patch (164.215,55.944): 174 rows, 1273 unique so far
+[23:59:11] uma: patch (165.000,55.944): 179 rows, 1431 unique so far
+[23:59:14] uma: patch (165.785,55.944): 192 rows, 1600 unique so far
+[23:59:14] uma: census: 1755 patch rows, 1600 unique
+[23:59:14] uma: fetch band 9.9-14.1: 106 sources
+[23:59:57] uma: processed 25/106 band sources
+[00:00:35] uma: processed 50/106 band sources
+[00:01:17] uma: processed 75/106 band sources
+[00:01:55] uma: processed 100/106 band sources
+[00:02:04] uma: done: 106 band sources, 106 new
+[00:02:08] boo: patch (214.457,34.556): 200 rows, 200 unique so far
+[00:02:12] boo: patch (215.000,34.556): 192 rows, 385 unique so far
+[00:02:16] boo: patch (215.543,34.556): 192 rows, 570 unique so far
+[00:02:20] boo: patch (214.457,35.000): 178 rows, 735 unique so far
+[00:02:24] boo: patch (215.000,35.000): 238 rows, 957 unique so far
+[00:02:29] boo: patch (215.543,35.000): 206 rows, 1146 unique so far
+[00:02:33] boo: patch (214.457,35.444): 216 rows, 1352 unique so far
+[00:02:37] boo: patch (215.000,35.444): 194 rows, 1529 unique so far
+[00:02:41] boo: patch (215.543,35.444): 213 rows, 1717 unique so far
+[00:02:41] boo: census: 1829 patch rows, 1717 unique
+[00:02:41] boo: fetch band 9.9-14.1: 128 sources
+[00:03:13] boo: processed 25/128 band sources
+[00:03:45] boo: processed 50/128 band sources
+[00:04:16] boo: processed 75/128 band sources
+[00:04:50] boo: processed 100/128 band sources
+[00:05:33] boo: processed 125/128 band sources
+[00:05:38] boo: done: 128 band sources, 128 new
+[00:05:43] her: patch (256.476,31.556): 609 rows, 609 unique so far
+[00:05:47] her: patch (257.000,31.556): 572 rows, 1140 unique so far
+[00:05:52] her: patch (257.524,31.556): 624 rows, 1733 unique so far
+[00:05:57] her: patch (256.476,32.000): 581 rows, 2283 unique so far
+[00:06:02] her: patch (257.000,32.000): 579 rows, 2789 unique so far
+[00:06:06] her: patch (257.524,32.000): 597 rows, 3308 unique so far
+[00:06:11] her: patch (256.476,32.444): 589 rows, 3861 unique so far
+[00:06:16] her: patch (257.000,32.444): 625 rows, 4427 unique so far
+[00:06:21] her: patch (257.524,32.444): 618 rows, 4982 unique so far
+[00:06:21] her: census: 5394 patch rows, 4982 unique
+[00:06:21] her: fetch band 9.9-14.1: 222 sources
+[00:06:59] her: processed 25/222 band sources
+[00:07:38] her: processed 50/222 band sources
+[00:08:15] her: processed 75/222 band sources
+[00:08:51] her: processed 100/222 band sources
+[00:09:29] her: processed 125/222 band sources
+[00:10:07] her: processed 150/222 band sources
+[00:10:48] her: processed 175/222 band sources
+[00:11:27] her: processed 200/222 band sources
+[00:11:56] her: done: 222 band sources, 222 new
