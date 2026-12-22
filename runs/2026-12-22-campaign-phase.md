@@ -204,5 +204,10 @@ The dimming serial run was likewise stopped after lib and finished
   `code/campaign_vanished_dossiers.py`; `--workers` + counting in
   `code/run_dimming_screen.py` and `code/run_vanished_dimming.py`;
   lazy-claim fix in `code/build_lpv_dossiers.py`.
-- Push verification: see the git log lines appended below after the
-  campaign pushes land.
+- Push verification: all campaign files pushed to adowlen/dasch-pilot
+  in 9 commits (each <= ~3 MB, all approved): c21bbd0, d79cd8f,
+  c24fc08, d977522, 604693e, fd096dd, 06579bb, 24246c3, 9582528
+  (part 9/9 on top). Verified by read-back: list_commits shows 9582528
+  on top; this report and nightly-queue.md read back from the repo.
+  (Part 6's first attempt died in a service restart; read-back showed
+  it had not landed and the retry landed as fd096dd.)
