@@ -1,0 +1,41 @@
+fixture written to /home/hatch/workspace/projects/dasch-pilot/bulk/fixture (gsc2 bin 110891)
+PASS  GSC level-2 binning totals 164,828 bins
+PASS  GSC level-1 binning totals 41,164 bins
+PASS  refcat yields 3 sources
+PASS  ref 1001: position round-trips
+PASS  ref 1001: phot count/offset round-trip (3, 0)
+PASS  ref 1002: position round-trips
+PASS  ref 1002: phot count/offset round-trip (2, 1008)
+PASS  ref 1003: position round-trips
+PASS  ref 1003: phot count/offset round-trip (None, None)
+PASS  ref 1001: 3 detections (expected 3)
+PASS  ref 1001: 1 upper limits (expected 1)
+PASS  ref 1001: detection jd=2412345.5 values match
+PASS  ref 1001: detection jd=2423456.5 values match
+PASS  ref 1001: detection jd=2434567.5 values match
+PASS  ref 1001: upper limit jd=2440000.5 values match
+PASS  ref 1001: light curve is JD-sorted
+PASS  ref 1002: 2 detections (expected 2)
+PASS  ref 1002: 3 upper limits (expected 3)
+PASS  ref 1002: detection jd=2415000.5 values match
+PASS  ref 1002: detection jd=2425000.5 values match
+PASS  ref 1002: upper limit jd=2412345.5 values match
+PASS  ref 1002: upper limit jd=2423456.5 values match
+PASS  ref 1002: upper limit jd=2440000.5 values match
+PASS  ref 1002: light curve is JD-sorted
+PASS  ref 1003: 0 detections (expected 0)
+PASS  ref 1003: 0 upper limits (expected 0)
+PASS  ref 1003: light curve is JD-sorted
+PASS  MagRecord deep fields (iso_areas/magdep_bin/exposure) parse
+PASS  CLI writes extracted.csv (rc=0)
+PASS  CLI writes extracted.parquet (rc=0)
+PASS  CSV and Parquet agree: 9 rows (expected 9: source 1001 3 det + 1 lim, source 1002 2 det + 3 lim, source 1003 none)
+
+Light curve summary, fixture source 1001 (4 points):
+  JD 2412345.5  det  magcal_magdep=12.34  series=3 plate=111 sol=1
+  JD 2423456.5  det  magcal_magdep=12.87  series=3 plate=222 sol=1
+  JD 2434567.5  det  magcal_magdep=11.98  series=5 plate=333 sol=2
+  JD 2440000.5  lim  lim_mag=16.25  series=7 plate=999 sol=1
+  detections: n=3 mag range 11.98..12.87
+
+ALL CHECKS PASSED

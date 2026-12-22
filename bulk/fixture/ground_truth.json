@@ -1,0 +1,96 @@
+{
+  "gsc2_bin": 110891,
+  "sources": {
+    "1001": {
+      "ra": 150.0,
+      "dec": 20.0,
+      "phot_count": 3,
+      "phot_offset": 0,
+      "detections": [
+        {
+          "jd": 2412345.5,
+          "magcal_magdep": 12.34,
+          "series_id": 3,
+          "plate_number": 111,
+          "solution_number": 1
+        },
+        {
+          "jd": 2423456.5,
+          "magcal_magdep": 12.87,
+          "series_id": 3,
+          "plate_number": 222,
+          "solution_number": 1
+        },
+        {
+          "jd": 2434567.5,
+          "magcal_magdep": 11.98,
+          "series_id": 5,
+          "plate_number": 333,
+          "solution_number": 2
+        }
+      ],
+      "upper_limits": [
+        {
+          "jd": 2440000.5,
+          "lim_mag": 16.25,
+          "series_id": 7,
+          "plate_number": 999,
+          "solution_number": 1
+        }
+      ]
+    },
+    "1002": {
+      "ra": 150.01,
+      "dec": 20.01,
+      "phot_count": 2,
+      "phot_offset": 1008,
+      "detections": [
+        {
+          "jd": 2415000.5,
+          "magcal_magdep": 14.1,
+          "series_id": 3,
+          "plate_number": 444,
+          "solution_number": 1
+        },
+        {
+          "jd": 2425000.5,
+          "magcal_magdep": 14.55,
+          "series_id": 3,
+          "plate_number": 555,
+          "solution_number": 1
+        }
+      ],
+      "upper_limits": [
+        {
+          "jd": 2412345.5,
+          "lim_mag": 15.5,
+          "series_id": 3,
+          "plate_number": 111,
+          "solution_number": 1
+        },
+        {
+          "jd": 2423456.5,
+          "lim_mag": 15.9,
+          "series_id": 3,
+          "plate_number": 222,
+          "solution_number": 1
+        },
+        {
+          "jd": 2440000.5,
+          "lim_mag": 16.25,
+          "series_id": 7,
+          "plate_number": 999,
+          "solution_number": 1
+        }
+      ]
+    },
+    "1003": {
+      "ra": 151.0,
+      "dec": 21.0,
+      "phot_count": null,
+      "phot_offset": null,
+      "detections": [],
+      "upper_limits": []
+    }
+  }
+}
