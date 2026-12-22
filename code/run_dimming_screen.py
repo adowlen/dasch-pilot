@@ -1,0 +1,471 @@
+#!/usr/bin/env python3
+"""Off-plane dimming-search slice (candidate 1, first slice).
+
+Replicates Liu 2026's experiment (arXiv:2612.10405: |b| < 10 deg,
+B 10-13.5, 12-20 yr dimmings) in the gap he left: |b| > 20 deg.
+Screens every eligible source (APASS stdmag 10-14, >= 100 surviving
+detections, >= 50 yr span) for completed, sustained dimmings: a
+sliding-window median >= 1.0 mag fainter than the out-of-window
+baseline, lasting >= 5 yr, corroborated across >= 2 plate series, on
+plates deep enough to detect the star at its dimmed level
+(limiting-mag check). Windows used: durations 5, 8, 12, 16, 20 yr,
+stepped 0.5 yr. (Liu's window was 12-20 yr; the slice widens to
+>= 5 yr and records the windows used - see the run report.)
+
+Fields are daschlab refcat patches (850 arcsec radius, the API's
+session default) tiled 3x3 per field at 1600 arcsec spacing, fetched
+through the DASCH API directly (daschlab's _query_refcat/_query_lc).
+Only sources with stdmag in the fetch band 9.9-14.1 are fetched;
+eligibility (10-14) is applied at the screen stage. The RY Cnc / M44
+field (b = +32.6 deg, the pilot's verified field) is a single patch.
+
+Cuts, in the pilot's order, counted on detections only (the dry-run
+accounting): DASCH standard AFLAGS (bits 7/12/13/14/16, 1-based),
+separation > 15 arcsec, SUSPECTED_DEFECT. The primary detector runs
+on non-meteor-series points (pilot-design cut 3: meteor plates
+manufacture false long-term behavior).
+
+Outputs per field under runs/2026-12-21-dimming-slice/<field>/:
+    stats.jsonl    one JSON record per fetched source
+    census.json    field census (patch counts, unique sources, band)
+    arrays/        survivor arrays (.npz) per screened source,
+                   including limiting-mag arrays for the depth check
+    screen.log
+
+Usage:
+    run_dimming_screen.py FIELD [FIELD ...]
+Fields: rycnc, virgo, coma, leo, sgp. Resumable per field: sources
+already in stats.jsonl are skipped.
+"""
+
+import json
+import os
+import sys
+import time as time_mod
+import warnings
+
+warnings.filterwarnings("ignore")
+
+PROJECT = os.path.expanduser("~/workspace/projects/dasch-pilot")
+RUN_DIR = os.path.join(PROJECT, "runs", "2026-12-21-dimming-slice")
+os.makedirs(RUN_DIR, exist_ok=True)
+
+import numpy as np  # noqa: E402
+
+sys.path.insert(0, os.path.join(PROJECT, "code"))
+import run_field_screen as R  # noqa: E402  (cut constants + col helpers)
+
+from astropy import units as u  # noqa: E402
+from astropy.coordinates import SkyCoord  # noqa: E402
+from daschlab.apiclient import ApiClient  # noqa: E402
+from daschlab.refcat import _query_refcat  # noqa: E402
+from daschlab.lightcurves import _query_lc  # noqa: E402
+from daschlab.series import SERIES, SeriesKind  # noqa: E402
+
+METEOR_SERIES = {k for k, v in SERIES.items() if v.kind == SeriesKind.METEOR}
+
+PATCH_RADIUS = 850.0 * u.arcsec
+SPACING_ARCSEC = 1600.0
+
+# name -> (ra_deg, dec_deg, grid_n) ; grid_n=1 is a single patch
+FIELDS = {
+    "rycnc": (130.05, 19.85, 1),
+    "virgo": (187.0, 12.3, 3),
+    "coma": (194.9, 28.0, 3),
+    "leo": (152.5, 11.9, 3),
+    "sgp": (13.4, -27.6, 3),
+}
+
+FETCH_LO, FETCH_HI = 9.9, 14.1
+STDMAG_LO, STDMAG_HI = 10.0, 14.0
+MIN_DET_ELIGIBLE = 100
+MIN_SPAN_YR = 50.0
+MIN_DET_SAVE = 20
+
+DURATIONS = (5.0, 8.0, 12.0, 16.0, 20.0)
+STEP = 0.5
+MIN_DEPTH = 1.0
+MIN_SIG = 8.0
+MIN_FRAC_FAINT = 0.70
+MIN_COVER = 0.50
+MAX_GAP = 2.5
+MIN_WIN_POINTS = 8
+
+
+def detect_dimming(t, m, ser, lim_t, lim_v, depth_gate="median"):
+    """Sliding-window completed-dimming detector on non-meteor points.
+
+    t, m, ser: surviving detections with meteor-series points already
+    removed, sorted by t. lim_t/lim_v: times and limiting mags of all
+    post-standard-cut rows (detections + non-detections) for the
+    plate-depth check. Returns (events, n_windows_tested); events are
+    merged candidate intervals with their best window's statistics.
+
+    depth_gate="median" is detector v1 (as first run): the median
+    in-window limiting mag must reach the dimmed level. The injection
+    diagnosis showed this gate is mis-designed - the median limit
+    over all plates in a window is dominated by shallow patrol
+    plates (typically ~1.9 mag shallower than the dimmed level) and
+    it was the first failing gate for 117 of 195 unrecovered
+    injections. depth_gate="none" is detector v2: no limiting-mag
+    gate (the detections the window is built from are themselves
+    measurements on plates that reached the dimmed level, and the
+    per-point CLOSE_TO_LIMITING rejection is in the standard cuts);
+    the limiting-mag values are still recorded per event for
+    dossier scrutiny.
+    """
+    n = len(t)
+    if n < MIN_DET_ELIGIBLE:
+        return [], 0
+    raw = []
+    n_tested = 0
+    t0, t1 = float(t[0]), float(t[-1])
+    for L in DURATIONS:
+        start = np.floor(t0 * 2) / 2.0
+        while start + L <= t1 + 1e-9:
+            end = start + L
+            i0 = int(np.searchsorted(t, start))
+            i1 = int(np.searchsorted(t, end))
+            nw = i1 - i0
+            if nw >= MIN_WIN_POINTS and (n - nw) >= 20:
+                n_tested += 1
+                win_t, win_m, win_s = t[i0:i1], m[i0:i1], ser[i0:i1]
+                out_m = np.concatenate([m[:i0], m[i1:]])
+                med_out = float(np.median(out_m))
+                med_win = float(np.median(win_m))
+                depth = med_win - med_out
+                if depth >= MIN_DEPTH:
+                    yrs = np.unique(np.floor(win_t).astype(int))
+                    cover = len(yrs) / L
+                    gaps = np.diff(win_t)
+                    maxgap = float(gaps.max()) if len(gaps) else L
+                    frac_faint = float(np.mean(win_m > med_out + 0.5))
+                    s_out = 1.4826 * float(np.median(np.abs(out_m - med_out)))
+                    s_win = 1.4826 * float(np.median(np.abs(win_m - med_win)))
+                    se = np.sqrt((1.2533 * s_win) ** 2 / nw
+                                 + (1.2533 * s_out) ** 2 / len(out_m))
+                    sig = depth / max(se, 0.02)
+                    series_depths = {}
+                    ok_series = 0
+                    for u_s in np.unique(win_s):
+                        mm = win_m[win_s == u_s]
+                        if len(mm) >= 2:
+                            d_s = float(np.median(mm) - med_out)
+                            series_depths[str(u_s)] = round(d_s, 3)
+                            if d_s >= 0.7:
+                                ok_series += 1
+                    j0 = int(np.searchsorted(lim_t, start))
+                    j1 = int(np.searchsorted(lim_t, end))
+                    med_lim = (float(np.median(lim_v[j0:j1]))
+                               if j1 > j0 else float("nan"))
+                    if depth_gate == "median":
+                        deep_enough = bool(np.isfinite(med_lim)
+                                           and med_lim >= med_win - 0.3)
+                    else:
+                        deep_enough = True
+                    pre_t, pre_m = t[:i0], m[:i0]
+                    post_t, post_m = t[i1:], m[i1:]
+                    completed = False
+                    if (len(pre_m) >= 5 and len(post_m) >= 5
+                            and (start - float(pre_t[0])) >= 2.0
+                            and (float(post_t[-1]) - end) >= 2.0):
+                        completed = bool(
+                            abs(float(np.median(pre_m))
+                                - float(np.median(post_m))) <= 0.35)
+                    if (cover >= MIN_COVER and maxgap <= MAX_GAP
+                            and frac_faint >= MIN_FRAC_FAINT
+                            and sig >= MIN_SIG and ok_series >= 2
+                            and deep_enough):
+                        raw.append({
+                            "start": round(float(start), 2),
+                            "end": round(float(end), 2),
+                            "duration_yr": L,
+                            "depth_mag": round(depth, 3),
+                            "median_in": round(med_win, 3),
+                            "median_out": round(med_out, 3),
+                            "n_in": int(nw),
+                            "sig": round(float(sig), 1),
+                            "cover_frac": round(float(cover), 2),
+                            "max_gap_yr": round(maxgap, 2),
+                            "frac_faint": round(frac_faint, 2),
+                            "series_depths": series_depths,
+                            "median_lim_in": (round(med_lim, 2)
+                                              if np.isfinite(med_lim)
+                                              else None),
+                            "completed": completed,
+                        })
+            start += STEP
+    if not raw:
+        return [], n_tested
+    raw.sort(key=lambda e: (e["start"], e["end"]))
+    merged = []
+    cur = dict(raw[0])
+    cur["windows"] = [raw[0]]
+    for e in raw[1:]:
+        if e["start"] < cur["end"]:
+            cur["end"] = max(cur["end"], e["end"])
+            cur["windows"].append(e)
+            if e["depth_mag"] > cur["depth_mag"]:
+                for k in ("depth_mag", "median_in", "median_out", "n_in",
+                          "sig", "duration_yr", "median_lim_in",
+                          "series_depths", "cover_frac", "frac_faint",
+                          "max_gap_yr"):
+                    cur[k] = e[k]
+                cur["best_window"] = [e["start"], e["end"]]
+            cur["completed"] = cur["completed"] or e["completed"]
+        else:
+            merged.append(cur)
+            cur = dict(e)
+            cur["windows"] = [e]
+    merged.append(cur)
+    for ev in merged:
+        ev["span"] = [ev["windows"][0]["start"], ev["end"]]
+        ev["n_windows"] = len(ev["windows"])
+        ev["window_starts"] = [w["start"] for w in ev.pop("windows")]
+        if "best_window" not in ev:
+            ev["best_window"] = [ev["start"],
+                                 ev["start"] + ev["duration_yr"]]
+    return merged, n_tested
+
+
+def patch_centers(ra, dec, grid_n):
+    if grid_n == 1:
+        return [(ra, dec)]
+    d_deg = SPACING_ARCSEC / 3600.0
+    r_deg = d_deg / max(np.cos(np.radians(dec)), 0.2)
+    offs = [-(grid_n // 2) + i for i in range(grid_n)]
+    return [(ra + i * r_deg, dec + j * d_deg) for j in offs for i in offs]
+
+
+def field_sources(client, ra, dec, grid_n, log):
+    """Collect the deduplicated refcat census for a field's patches."""
+    srcs = {}
+    n_patch_rows = 0
+    for (pra, pdec) in patch_centers(ra, dec, grid_n):
+        center = SkyCoord(pra, pdec, unit=u.deg)
+        rc = _query_refcat(client, "apass", center, PATCH_RADIUS)
+        n_patch_rows += len(rc)
+        for row in rc:
+            rt = str(row["ref_text"])
+            if rt in srcs:
+                continue
+
+            def _f(v):
+                try:
+                    x = float(v)
+                    return x if np.isfinite(x) else None
+                except Exception:
+                    return None
+
+            srcs[rt] = {
+                "ref_text": rt,
+                "ref_number": int(row["ref_number"]),
+                "gsc_bin_index": int(row["gsc_bin_index"]),
+                "stdmag": _f(row["stdmag"]),
+                "color": _f(row["color"]),
+                "ra_deg": float(row["pos"].ra.deg),
+                "dec_deg": float(row["pos"].dec.deg),
+            }
+        log(f"patch ({pra:.3f},{pdec:.3f}): {len(rc)} rows, "
+            f"{len(srcs)} unique so far")
+    return srcs, n_patch_rows
+
+
+def process_source(client, src):
+    lc = _query_lc(client, "apass", src["gsc_bin_index"], src["ref_number"])
+
+    def _f(v):
+        try:
+            x = float(v)
+            return x if np.isfinite(x) else None
+        except Exception:
+            return None
+
+    rec = {
+        "ref_text": src["ref_text"],
+        "ref_number": src["ref_number"],
+        "gsc_bin_index": src["gsc_bin_index"],
+        "stdmag": src["stdmag"],
+        "color": src["color"],
+        "ra_deg": src["ra_deg"],
+        "dec_deg": src["dec_deg"],
+        "n_rows": int(len(lc)),
+    }
+    t_all = np.asarray(lc["time"].decimalyear, dtype=float)
+    mag_all = R.col_as_float(lc, "magcal_magdep")
+    rms_all = R.col_as_float(lc, "magcal_magdep_rms")
+    afl_all = R.col_as_int(lc, "aflags")
+    ser_all = R.col_as_str(lc, "series")
+    plate_all = R.col_as_int(lc, "platenum")
+    lim_all = R.col_as_float(lc, "limiting_mag_local")
+
+    det = np.isfinite(mag_all)
+    n_det = int(det.sum())
+    rec["n_det_raw"] = n_det
+    rec["n_nondet"] = int(len(lc) - n_det)
+    if n_det == 0:
+        rec["status"] = "no_detections"
+        return rec, None
+
+    lim_ok = ((afl_all & R.STANDARD_BAD) == 0) & np.isfinite(lim_all)
+    lim_t = t_all[lim_ok]
+    lim_v = lim_all[lim_ok]
+    o = np.argsort(lim_t)
+    lim_t, lim_v = lim_t[o], lim_v[o]
+
+    d_idx = np.where(det)[0]
+    afl = afl_all[d_idx]
+    cut1 = (afl & R.STANDARD_BAD) != 0
+    surv = d_idx[~cut1]
+    rec["rej_standard_aflags_det"] = int(cut1.sum())
+    rec["rej_standard_aflags_rows"] = int(
+        ((afl_all & R.STANDARD_BAD) != 0).sum())
+    cut2_n = 0
+    if len(surv) > 0:
+        pos = lc["pos"][surv]
+        try:
+            mean_pos = SkyCoord(np.nanmean(pos.ra.deg),
+                                np.nanmean(pos.dec.deg), unit=u.deg)
+            far = np.asarray(mean_pos.separation(pos).arcsec > 15.0)
+            cut2_n = int(far.sum())
+            surv = surv[~far]
+        except Exception as e:  # noqa: BLE001
+            rec["sep_cut_error"] = repr(e)
+    rec["rej_sep15_det"] = cut2_n
+    cut3 = (afl_all[surv] & R.DEFECT) != 0
+    rec["rej_defect_det"] = int(cut3.sum())
+    surv = surv[~cut3]
+
+    n_post = len(surv)
+    rec["n_det_post"] = int(n_post)
+    rec["rej_rate_det"] = float(n_det - n_post) / n_det if n_det else None
+    if n_post < MIN_DET_SAVE:
+        rec["status"] = "below_save_threshold"
+        return rec, None
+
+    t = t_all[surv]
+    m = mag_all[surv]
+    r = rms_all[surv]
+    afl_s = afl_all[surv]
+    ser = ser_all[surv]
+    plate = plate_all[surv]
+    order = np.argsort(t)
+    t, m, r, afl_s, ser, plate = (t[order], m[order], r[order],
+                                  afl_s[order], ser[order], plate[order])
+    is_meteor = np.array([s in METEOR_SERIES for s in ser])
+    rec["n_meteor_post"] = int(is_meteor.sum())
+    rec["t_span"] = [float(t.min()), float(t.max())]
+    rec["mag_median"] = float(np.median(m))
+    rec["mag_mad"] = float(np.median(np.abs(m - rec["mag_median"])))
+
+    sm = rec["stdmag"]
+    rec["eligible"] = bool(
+        sm is not None and STDMAG_LO <= sm <= STDMAG_HI
+        and n_post >= MIN_DET_ELIGIBLE
+        and (t.max() - t.min()) >= MIN_SPAN_YR
+        and int((~is_meteor).sum()) >= MIN_DET_ELIGIBLE)
+    rec["status"] = "screened" if rec["eligible"] else "not_eligible"
+    if rec["eligible"]:
+        keep = ~is_meteor
+        events, n_tested = detect_dimming(t[keep], m[keep], ser[keep],
+                                          lim_t, lim_v)
+        rec["n_windows_tested"] = n_tested
+        rec["dimming_events"] = events
+        rec["n_events"] = len(events)
+        rec["n_events_completed"] = int(sum(1 for e in events
+                                            if e["completed"]))
+
+    arrays = {"t": t, "mag": m, "rms": r, "aflags": afl_s, "series": ser,
+              "platenum": plate, "is_meteor": is_meteor,
+              "lim_t": lim_t, "lim_v": lim_v}
+    return rec, arrays
+
+
+def run_field(field):
+    ra, dec, grid_n = FIELDS[field]
+    out_dir = os.path.join(RUN_DIR, field)
+    arr_dir = os.path.join(out_dir, "arrays")
+    os.makedirs(arr_dir, exist_ok=True)
+    stats_path = os.path.join(out_dir, "stats.jsonl")
+    log_path = os.path.join(out_dir, "screen.log")
+
+    def log(msg):
+        line = f"[{time_mod.strftime('%H:%M:%S')}] {field}: {msg}"
+        print(line, flush=True)
+        with open(log_path, "a") as f:
+            f.write(line + "\n")
+
+    client = ApiClient()
+    census_path = os.path.join(out_dir, "census.json")
+    if os.path.exists(census_path):
+        with open(census_path) as f:
+            census = json.load(f)
+        srcs = census["sources"]
+        log(f"census loaded: {len(srcs)} unique sources")
+    else:
+        src_list, n_patch_rows = field_sources(client, ra, dec, grid_n, log)
+        srcs = {s["ref_text"]: s for s in src_list.values()}
+        census = {"field": field, "center": [ra, dec], "grid_n": grid_n,
+                  "n_patch_rows": n_patch_rows,
+                  "n_unique_sources": len(srcs),
+                  "sources": srcs}
+        with open(census_path, "w") as f:
+            json.dump(census, f)
+        log(f"census: {n_patch_rows} patch rows, {len(srcs)} unique")
+
+    band = [s for s in srcs.values()
+            if s["stdmag"] is not None
+            and FETCH_LO <= s["stdmag"] <= FETCH_HI]
+    band.sort(key=lambda s: s["ref_text"])
+    log(f"fetch band {FETCH_LO}-{FETCH_HI}: {len(band)} sources")
+
+    done = {}
+    if os.path.exists(stats_path):
+        with open(stats_path) as f:
+            for line in f:
+                line = line.strip()
+                if line:
+                    d = json.loads(line)
+                    done[d["ref_text"]] = d
+        log(f"resuming: {len(done)} already done")
+
+    out = open(stats_path, "a")
+    n_new = 0
+    for i, src in enumerate(band):
+        rt = src["ref_text"]
+        if rt in done:
+            continue
+        t0 = time_mod.time()
+        try:
+            rec, arrays = process_source(client, src)
+        except Exception as e:  # noqa: BLE001
+            rec = {"ref_text": rt, "status": "error", "error": repr(e)}
+            arrays = None
+        rec["field"] = field
+        rec["src_index"] = i
+        rec["fetch_proc_s"] = round(time_mod.time() - t0, 2)
+        out.write(json.dumps(rec) + "\n")
+        out.flush()
+        done[rt] = rec
+        n_new += 1
+        if arrays is not None and rec.get("n_det_post", 0) >= MIN_DET_SAVE:
+            np.savez_compressed(
+                os.path.join(arr_dir, f"src_{i:04d}.npz"), **arrays)
+        if n_new % 25 == 0:
+            log(f"processed {len(done)}/{len(band)} band sources")
+    out.close()
+    log(f"done: {len(done)} band sources, {n_new} new")
+
+
+def main():
+    fields = sys.argv[1:]
+    if not fields:
+        print("usage: run_dimming_screen.py FIELD [FIELD ...]")
+        return 2
+    for field in fields:
+        run_field(field)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
