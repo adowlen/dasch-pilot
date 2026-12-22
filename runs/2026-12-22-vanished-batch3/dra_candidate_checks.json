@@ -1,0 +1,41 @@
+{
+  "candidate": "APASS_J171544.5+620038",
+  "neighbor": {
+    "ref_text": "N1121302438",
+    "sep_arcsec": 5.068005108203838,
+    "stdmag": 14.140000343322754,
+    "color": 1.100000023841858
+  },
+  "candidate_eras": {
+    "n_rows": 3129,
+    "n_det_raw": 62,
+    "n_det_good": 25,
+    "t_first": 1895.3952098575344,
+    "t_last": 1940.6561840628415,
+    "n_det_late_raw": 2,
+    "n_det_good_late": 0,
+    "late_good_years": []
+  },
+  "autopsy": {
+    "raw_late_det": 2,
+    "late_after_standard": 1,
+    "late_removed_by_sep": 1,
+    "late_after_all_cuts": 0,
+    "raw_late_det_mag_median": 13.537672996520996,
+    "raw_late_det_years": [
+      1986.252955413699,
+      1988.4348014371578
+    ]
+  },
+  "neighbor_eras": {
+    "n_rows": 3125,
+    "n_det_raw": 9,
+    "n_det_good": 1,
+    "t_first": 1917.567464986302,
+    "t_last": 1917.567464986302,
+    "n_det_late_raw": 2,
+    "n_det_good_late": 0,
+    "late_good_years": []
+  },
+  "vsx_error": "<HTTPError 403: 'Forbidden'>"
+}

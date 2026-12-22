@@ -1,0 +1,56 @@
+[
+  {
+    "local_id": 33,
+    "ref_text": "APASS_J171544.5+620038",
+    "status": "candidate_vanished",
+    "gaia_rows": [
+      {
+        "source_id": "1438563462884405888",
+        "ra": 258.93697375620184,
+        "dec": 62.00928073115583,
+        "phot_g_mean_mag": 13.273538,
+        "phot_bp_mean_mag": 13.534252,
+        "phot_rp_mean_mag": 12.861676,
+        "pmra": 6.1396940528595145,
+        "pmdec": -21.513713273911407,
+        "sep_deg": "0.0015087442087190457",
+        "sep_arcsec": 5.431479151388564
+      },
+      {
+        "source_id": "1438575213914928640",
+        "ra": 258.9326614706773,
+        "dec": 62.01233709613522,
+        "phot_g_mean_mag": 14.094827,
+        "phot_bp_mean_mag": 14.465814,
+        "phot_rp_mean_mag": 13.558723,
+        "pmra": -10.271099703243786,
+        "pmdec": -2.2394307736068044,
+        "sep_deg": "0.0021751025322161686",
+        "sep_arcsec": 7.830369115978207
+      }
+    ],
+    "m_early": 13.756738662719727,
+    "apass_stdmag": 14.029999732971191,
+    "apass_minus_early": 0.273,
+    "gaia_within_5arcsec": 0,
+    "gaia_within_10arcsec": 2,
+    "gaia_nearest": {
+      "source_id": "1438563462884405888",
+      "ra": 258.93697375620184,
+      "dec": 62.00928073115583,
+      "phot_g_mean_mag": 13.273538,
+      "phot_bp_mean_mag": 13.534252,
+      "phot_rp_mean_mag": 12.861676,
+      "pmra": 6.1396940528595145,
+      "pmdec": -21.513713273911407,
+      "sep_deg": "0.0015087442087190457",
+      "sep_arcsec": 5.431479151388564
+    },
+    "crossmatch_verdict": "KILLED",
+    "reason": "APASS stdmag is within 1.0 mag of the early DASCH brightness: the star is at its early brightness in a modern catalog, so the plate-era absence is a plate-data artifact.",
+    "vsx": {
+      "ok": false,
+      "error": "RemoteDisconnected('Remote end closed connection without response')"
+    }
+  }
+]

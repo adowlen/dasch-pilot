@@ -33,7 +33,9 @@ PROJECT = os.path.expanduser("~/workspace/projects/dasch-pilot")
 DIMMING_DIR = os.environ.get(
     "DASCH_RUN_DIR",
     os.path.join(PROJECT, "runs", "2026-12-21-dimming-slice"))
-RUN_DIR = os.path.join(PROJECT, "runs", "2026-12-22-vanished-batch2")
+RUN_DIR = os.environ.get(
+    "DASCH_VANISHED_DIR",
+    os.path.join(PROJECT, "runs", "2026-12-22-vanished-batch2"))
 os.makedirs(RUN_DIR, exist_ok=True)
 
 import numpy as np  # noqa: E402

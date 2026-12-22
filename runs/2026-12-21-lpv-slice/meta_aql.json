@@ -1,0 +1,12 @@
+{
+  "field": "aql",
+  "ra_deg": 287.5,
+  "dec_deg": 6.0,
+  "refcat_sources": 1328,
+  "n_magband": 93,
+  "n_eligible": 61,
+  "n_fetched_target": 61,
+  "capped": false,
+  "cap": 800,
+  "eligibility": "stdmag in [9.5, 15.5] and (color >= 0.9 with |color| < 10, or color sentinel/missing)"
+}

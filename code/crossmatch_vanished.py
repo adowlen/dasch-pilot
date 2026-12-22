@@ -37,7 +37,9 @@ import urllib.parse
 import urllib.request
 
 PROJECT = os.path.expanduser("~/workspace/projects/dasch-pilot")
-RUN_DIR = os.path.join(PROJECT, "runs", "2026-12-21-vanished-screen")
+RUN_DIR = os.environ.get(
+    "DASCH_VANISHED_RUN_DIR",
+    os.path.join(PROJECT, "runs", "2026-12-21-vanished-screen"))
 STATS = os.path.join(RUN_DIR, "stats.jsonl")
 OUT = os.path.join(RUN_DIR, "crossmatch.json")
 TAP = "https://gea.esac.esa.int/tap-server/tap/sync"

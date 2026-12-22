@@ -93,6 +93,27 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-22 - Daytime screen (queue worked early).** Full
+  report: `runs/2026-12-22-daytime-screen.md`. Headline: no
+  surviving candidates, and the pending-critique queue is now
+  empty. OY Cyg's blocked Helium critique landed (verdict KILL) and
+  adjudication killed the candidate: measured magnitude is a step
+  function of plate depth across all 364 survivors (Spearman
+  (mag, lim) = 0.79; same-night deep/shallow split on 1947-07-15) -
+  a plate-family color-term artifact on a very red star; new screen
+  rule: red-source corroboration must include deep plates. Program
+  A batch 3 (dra, lyn, cvn; 7,659 census, 504 fetched, 446
+  eligible, 343,335 windows): zero dimming candidates; v2 injection
+  recovery 139/170 (82%; 86% Liu box); cumulative Program A 1,225
+  eligible, 0 events, 95% upper limit ~0.30%. Program C piggyback:
+  481 screenable-early, 1 vanished flag (APASS_J171544.5+620038) -
+  cross-match KILLED, Helium KILL, adjudicated KILLED: a three-entry
+  refcat clump over two real stars, its flux filed under the
+  brighter neighbor's entry through 1989. Program B: Aquila
+  screened (yield zero; its one periodic is a seasonal alias killed
+  by the per-series check); all six probed LPV fields are now
+  screened.
+
 - **2026-12-22 - Nightly screen #2 (Programs A/B/C + pending
   critiques).** Full report: `runs/2026-12-22-nightly-screen.md`.
   Pending critiques first: AS 281's blocked Helium critique ran

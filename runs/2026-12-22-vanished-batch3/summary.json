@@ -1,0 +1,35 @@
+{
+  "dra": {
+    "n_sources": 220,
+    "n_screenable_early": 205,
+    "total_rows": 721227,
+    "status_counts": {
+      "screened_no_flag": 204,
+      "candidate_vanished": 1,
+      "not_screenable": 15
+    },
+    "candidates": [
+      "APASS_J171544.5+620038"
+    ]
+  },
+  "lyn": {
+    "n_sources": 176,
+    "n_screenable_early": 173,
+    "total_rows": 593813,
+    "status_counts": {
+      "screened_no_flag": 173,
+      "not_screenable": 3
+    },
+    "candidates": []
+  },
+  "cvn": {
+    "n_sources": 108,
+    "n_screenable_early": 103,
+    "total_rows": 311653,
+    "status_counts": {
+      "screened_no_flag": 103,
+      "not_screenable": 5
+    },
+    "candidates": []
+  }
+}
