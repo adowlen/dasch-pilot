@@ -378,32 +378,40 @@ def main():
         es = cand.get("era_split")
         fmeta = summary["fields"][field]
 
-        claim = {
-            "period_changer": (
+        # Build only the claim for the requested kind: the dict-literal
+        # form dereferenced es (None when no era split exists) for the
+        # changer strings even on new_lpv builds - crashed cyg 439 on
+        # 2026-12-22. Lazy construction avoids that.
+        if kind == "period_changer":
+            claim = (
                 f"secular period change: era-split Lomb-Scargle periods "
                 f"{es['era1']['period_d']:.1f} d (era 1) vs "
                 f"{es['era2']['period_d']:.1f} d (era 2), a "
                 f"{es['delta_frac']*100:.1f}% change at "
                 f"{es['delta_sigma']:.1f} sigma (era split on the "
                 f"series-demeaned curve: "
-                f"{'changer verdict survives' if cand.get('period_changer') else 'see series check'})"),
-            "era_disagreement": (
+                f"{'changer verdict survives' if cand.get('period_changer') else 'see series check'})")
+        elif kind == "era_disagreement":
+            claim = (
                 f"era-split period disagreement with both eras detecting "
                 f"a period: {es['era1']['period_d']:.1f} d (era 1) vs "
                 f"{es['era2']['period_d']:.1f} d (era 2), a "
                 f"{es['delta_frac']*100:.1f}% difference; the full-baseline "
                 f"period {ls['period_d']:.1f} d is alias-flagged and the "
-                f"formal changer rule does not fire"),
-            "new_lpv": (
+                f"formal changer rule does not fire")
+        elif kind == "new_lpv":
+            claim = (
                 f"candidate new long-period variable: period "
                 f"{ls['period_d']:.1f} d, folded amplitude "
                 f"{fmt(cand['folded_amplitude_mag'], 2)} mag, no VSX entry "
-                f"within 20 arcsec"),
-            "known_lpv": (
+                f"within 20 arcsec")
+        elif kind == "known_lpv":
+            claim = (
                 f"known LPV whose DASCH century period "
                 f"({ls['period_d']:.1f} d) disagrees with the VSX catalog "
-                f"period by {fmt((cand.get('vsx_period_frac_diff') or 0)*100, 1)}%"),
-        }[kind]
+                f"period by {fmt((cand.get('vsx_period_frac_diff') or 0)*100, 1)}%")
+        else:
+            raise ValueError(f"unknown dossier kind {kind!r}")
 
         lines = []
         lines.append(f"# Candidate Dossier: {rec['ref_text']} "
