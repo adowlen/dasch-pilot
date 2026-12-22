@@ -1,0 +1,19 @@
+[14:47:02] eri: patch (54.510,-25.444): 228 rows, 228 unique so far
+[14:47:07] eri: patch (55.000,-25.444): 239 rows, 455 unique so far
+[14:47:11] eri: patch (55.490,-25.444): 221 rows, 661 unique so far
+[14:47:16] eri: patch (54.510,-25.000): 234 rows, 883 unique so far
+[14:47:21] eri: patch (55.000,-25.000): 238 rows, 1093 unique so far
+[14:47:26] eri: patch (55.490,-25.000): 259 rows, 1332 unique so far
+[14:47:30] eri: patch (54.510,-24.556): 222 rows, 1538 unique so far
+[14:47:35] eri: patch (55.000,-24.556): 221 rows, 1740 unique so far
+[14:47:39] eri: patch (55.490,-24.556): 252 rows, 1961 unique so far
+[14:47:39] eri: census: 2114 patch rows, 1961 unique
+[14:47:39] eri: fetch band 9.9-14.1: 162 sources
+[14:48:16] eri: processed 25/162 band sources
+[14:48:17] eri: processed 50/162 band sources
+[14:48:17] eri: processed 75/162 band sources
+[14:48:17] eri: processed 100/162 band sources
+[14:48:17] eri: processed 125/162 band sources
+[14:48:17] eri: processed 150/162 band sources
+[14:48:17] eri: done: 162 band sources, 162 new
+[14:48:17] eri: API requests this field: {'querycat': 9, 'lightcurve': 162, 'total': 171, 'field': 'eri', 'workers': 24}
