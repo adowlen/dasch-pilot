@@ -1,0 +1,14 @@
+[01:30:25] refcat sources: 517
+[01:30:25] cached light curves: 517
+[01:30:37] processed 50/517
+[01:30:50] processed 100/517
+[01:31:00] processed 150/517
+[01:31:07] processed 200/517
+[01:31:16] processed 250/517
+[01:31:26] processed 300/517
+[01:31:34] processed 350/517
+[01:31:41] processed 400/517
+[01:31:49] processed 450/517
+[01:32:00] processed 500/517
+[01:32:04] done: {"screened_no_flag": 104, "not_screenable": 412, "candidate_vanished_bright_end": 1}
+[01:32:04] vanished candidates: []; bright-end: [251]; faded: []

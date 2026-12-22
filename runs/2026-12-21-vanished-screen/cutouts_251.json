@@ -1,0 +1,55 @@
+{
+  "local_id": 251,
+  "last_detection": {
+    "label": "last_detection",
+    "series": "bi",
+    "platenum": 2521,
+    "year": 1946.2269191397265,
+    "exp_local_id": 10556,
+    "mag": 8.436103820800781,
+    "limiting_mag_local": 10.897115707397461,
+    "aflags": 1572864,
+    "aflags_decoded": "CASE_B_BLEND, UNCERTAIN_CATALOG_MAG",
+    "cutout": "cutouts/10556_bi02521m1s0.fits",
+    "stats": {
+      "shape": [
+        835,
+        835
+      ],
+      "center_median": 3337.0,
+      "border_median": 3462.0,
+      "peak_near_center": 3573.0,
+      "contrast_center_minus_border": -125.0,
+      "centroid_offset_px": [
+        17.83645781943759,
+        9.503206709422791
+      ]
+    }
+  },
+  "first_deep_absence": {
+    "label": "first_deep_absence",
+    "series": "ac",
+    "platenum": 41466,
+    "year": 1950.030862684932,
+    "exp_local_id": 11517,
+    "mag": 9.116942405700684,
+    "limiting_mag_local": 14.802308082580566,
+    "aflags": 647501888,
+    "aflags_decoded": "CASE_B_BLEND, HIGH_BACKGROUND, LARGE_DRAD, LARGE_ISO_RMS, LARGE_LOCAL_SMOOTH_RMS, SUSPECTED_DEFECT, SXT_BLEND, TOO_BRIGHT, UNCERTAIN_CATALOG_MAG",
+    "cutout": "cutouts/11517_ac41466m1s0.fits",
+    "stats": {
+      "shape": [
+        835,
+        835
+      ],
+      "center_median": 5434.0,
+      "border_median": 4876.0,
+      "peak_near_center": 6307.0,
+      "contrast_center_minus_border": 558.0,
+      "centroid_offset_px": [
+        -7.29947858194247,
+        -8.037434822742808
+      ]
+    }
+  }
+}

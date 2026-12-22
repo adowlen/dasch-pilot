@@ -1,0 +1,44 @@
+[
+  {
+    "local_id": 251,
+    "ref_text": "T139529631",
+    "status": "candidate_vanished_bright_end",
+    "gaia_rows": [
+      {
+        "source_id": "661297080936069632",
+        "ra": 130.09185584769432,
+        "dec": 19.669874772273747,
+        "phot_g_mean_mag": 6.176117,
+        "phot_bp_mean_mag": 6.6616106,
+        "phot_rp_mean_mag": 5.5287657,
+        "pmra": -36.23716977115824,
+        "pmdec": -13.881460649047737,
+        "sep_deg": "2.9463534111127807E-4",
+        "sep_arcsec": 1.060687228000601
+      }
+    ],
+    "m_early": 8.155201,
+    "apass_stdmag": 7.699999809265137,
+    "apass_minus_early": -0.455,
+    "gaia_within_5arcsec": 1,
+    "gaia_within_10arcsec": 1,
+    "gaia_nearest": {
+      "source_id": "661297080936069632",
+      "ra": 130.09185584769432,
+      "dec": 19.669874772273747,
+      "phot_g_mean_mag": 6.176117,
+      "phot_bp_mean_mag": 6.6616106,
+      "phot_rp_mean_mag": 5.5287657,
+      "pmra": -36.23716977115824,
+      "pmdec": -13.881460649047737,
+      "sep_deg": "2.9463534111127807E-4",
+      "sep_arcsec": 1.060687228000601
+    },
+    "crossmatch_verdict": "KILLED",
+    "reason": "APASS stdmag is within 1.0 mag of the early DASCH brightness: the star is at its early brightness in a modern catalog, so the plate-era absence is a plate-data artifact.",
+    "vsx": {
+      "ok": false,
+      "error": "<HTTPError 403: 'Forbidden'>"
+    }
+  }
+]

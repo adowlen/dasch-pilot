@@ -115,6 +115,28 @@ item, per the verification rule.
   `code/analyze_screen.py`, `code/build_dossiers.py`; per-source
   stats in `runs/2026-12-21-field-screen/`.
 
+- **2026-12-21 - Vanished-star screen (RY Cnc field, cached data).**
+  Full report: `runs/2026-12-21-vanished-screen.md`. The
+  non-detection analysis the field screen did not run: per-source
+  detection fractions by era against each plate's limiting
+  magnitude, over all 517 sources (1,858,345 rows; 1,726,622
+  non-detection rows, all with finite limits). Only 105 sources
+  (20%) have the strong pre-1936 detections a vanishing claim
+  needs. One flag, in the pre-segregated bright-end regime:
+  T139529631 (id 251), apparently absent from 583 deep late
+  plates - and killed at every stage. It has 514 raw late
+  detections; the cut chain (standard AFLAGS pass rate 6.96%
+  pre-1950 vs 1.56% post-1950, z = 4.72; separation cut on
+  saturated centroids; one defect cut) manufactured the absence.
+  APASS (7.70) and Gaia DR3 (G = 6.18 at 1.06 arcsec) show the
+  star at its early brightness today. Zero survivors, zero
+  faded-class flags. Helium critiqued the one dossier: KILL,
+  substantiated on adjudication, and its arithmetic caught the
+  hidden 1972 survivor (ir 12506, mag 8.97) the dossier's autopsy
+  had left unidentified. Code: `code/run_vanished_screen.py`,
+  `code/crossmatch_vanished.py`, `code/build_vanished_dossiers.py`;
+  per-source stats in `runs/2026-12-21-vanished-screen/`.
+
 ## Access notes
 
 - All reads were public, anonymous API calls through daschlab. No

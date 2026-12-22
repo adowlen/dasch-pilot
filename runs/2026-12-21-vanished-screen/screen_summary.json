@@ -1,0 +1,86 @@
+{
+  "field": "RY Cnc (cached pilot session)",
+  "n_sources": 517,
+  "n_screenable_early": 105,
+  "total_rows": 1858345,
+  "total_det_raw": 131723,
+  "total_nondet_with_lim": 1726622,
+  "status_counts": {
+    "screened_no_flag": 104,
+    "not_screenable": 412,
+    "candidate_vanished_bright_end": 1
+  },
+  "candidates_vanished": [],
+  "candidates_vanished_bright_end": [
+    251
+  ],
+  "candidates_faded": [],
+  "era_table_screenable": {
+    "1880": {
+      "n_rows": 420,
+      "n_det_good": 124,
+      "n_deep_opp": 162,
+      "n_det_on_deep": 93
+    },
+    "1890": {
+      "n_rows": 5130,
+      "n_det_good": 1454,
+      "n_deep_opp": 2064,
+      "n_det_on_deep": 1182
+    },
+    "1900": {
+      "n_rows": 47872,
+      "n_det_good": 7424,
+      "n_deep_opp": 13843,
+      "n_det_on_deep": 6104
+    },
+    "1910": {
+      "n_rows": 66653,
+      "n_det_good": 9557,
+      "n_deep_opp": 17745,
+      "n_det_on_deep": 7741
+    },
+    "1920": {
+      "n_rows": 48917,
+      "n_det_good": 5419,
+      "n_deep_opp": 12352,
+      "n_det_on_deep": 4530
+    },
+    "1930": {
+      "n_rows": 95820,
+      "n_det_good": 14482,
+      "n_deep_opp": 34945,
+      "n_det_on_deep": 12013
+    },
+    "1940": {
+      "n_rows": 73737,
+      "n_det_good": 8116,
+      "n_deep_opp": 24706,
+      "n_det_on_deep": 6867
+    },
+    "1950": {
+      "n_rows": 25831,
+      "n_det_good": 842,
+      "n_deep_opp": 7434,
+      "n_det_on_deep": 688
+    },
+    "1960": {
+      "n_rows": 2583,
+      "n_det_good": 1013,
+      "n_deep_opp": 1343,
+      "n_det_on_deep": 842
+    },
+    "1970": {
+      "n_rows": 11769,
+      "n_det_good": 3824,
+      "n_deep_opp": 5731,
+      "n_det_on_deep": 3163
+    },
+    "1980": {
+      "n_rows": 12369,
+      "n_det_good": 3289,
+      "n_deep_opp": 5480,
+      "n_det_on_deep": 2583
+    }
+  }
+}
