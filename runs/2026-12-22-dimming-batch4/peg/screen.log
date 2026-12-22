@@ -1,0 +1,27 @@
+[14:14:01] peg: patch (329.510,24.556): 1072 rows, 1072 unique so far
+[14:14:06] peg: patch (330.000,24.556): 1018 rows, 2041 unique so far
+[14:14:12] peg: patch (330.490,24.556): 977 rows, 2957 unique so far
+[14:14:17] peg: patch (329.510,25.000): 1103 rows, 3992 unique so far
+[14:14:22] peg: patch (330.000,25.000): 1045 rows, 4921 unique so far
+[14:14:29] peg: patch (330.490,25.000): 1051 rows, 5849 unique so far
+[14:14:34] peg: patch (329.510,25.444): 1114 rows, 6893 unique so far
+[14:14:39] peg: patch (330.000,25.444): 1035 rows, 7820 unique so far
+[14:14:44] peg: patch (330.490,25.444): 1015 rows, 8731 unique so far
+[14:14:44] peg: census: 9430 patch rows, 8731 unique
+[14:14:44] peg: fetch band 9.9-14.1: 379 sources
+[14:15:22] peg: processed 25/379 band sources
+[14:15:58] peg: processed 50/379 band sources
+[14:16:35] peg: processed 75/379 band sources
+[14:17:11] peg: processed 100/379 band sources
+[14:17:46] peg: processed 125/379 band sources
+[14:18:20] peg: processed 150/379 band sources
+[14:18:56] peg: processed 175/379 band sources
+[14:19:32] peg: processed 200/379 band sources
+[14:20:09] peg: processed 225/379 band sources
+[14:20:45] peg: processed 250/379 band sources
+[14:21:20] peg: processed 275/379 band sources
+[14:21:56] peg: processed 300/379 band sources
+[14:22:31] peg: processed 325/379 band sources
+[14:23:07] peg: processed 350/379 band sources
+[14:23:37] peg: processed 375/379 band sources
+[14:23:42] peg: done: 379 band sources, 379 new

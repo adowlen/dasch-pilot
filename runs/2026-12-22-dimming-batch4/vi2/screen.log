@@ -1,0 +1,16 @@
+[14:10:40] vi2: patch (204.551,7.556): 250 rows, 250 unique so far
+[14:10:45] vi2: patch (205.000,7.556): 236 rows, 474 unique so far
+[14:10:49] vi2: patch (205.449,7.556): 245 rows, 706 unique so far
+[14:10:54] vi2: patch (204.551,8.000): 227 rows, 918 unique so far
+[14:10:58] vi2: patch (205.000,8.000): 206 rows, 1101 unique so far
+[14:11:02] vi2: patch (205.449,8.000): 233 rows, 1314 unique so far
+[14:11:06] vi2: patch (204.551,8.444): 245 rows, 1544 unique so far
+[14:11:10] vi2: patch (205.000,8.444): 233 rows, 1751 unique so far
+[14:11:15] vi2: patch (205.449,8.444): 203 rows, 1936 unique so far
+[14:11:15] vi2: census: 2078 patch rows, 1936 unique
+[14:11:15] vi2: fetch band 9.9-14.1: 109 sources
+[14:11:52] vi2: processed 25/109 band sources
+[14:12:30] vi2: processed 50/109 band sources
+[14:13:05] vi2: processed 75/109 band sources
+[14:13:45] vi2: processed 100/109 band sources
+[14:13:56] vi2: done: 109 band sources, 109 new

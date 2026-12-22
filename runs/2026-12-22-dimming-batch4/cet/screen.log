@@ -1,0 +1,19 @@
+[14:45:03] cet: patch (24.546,-12.444): 201 rows, 201 unique so far
+[14:45:07] cet: patch (25.000,-12.444): 216 rows, 399 unique so far
+[14:45:11] cet: patch (25.454,-12.444): 182 rows, 571 unique so far
+[14:45:16] cet: patch (24.546,-12.000): 178 rows, 740 unique so far
+[14:45:20] cet: patch (25.000,-12.000): 243 rows, 956 unique so far
+[14:45:24] cet: patch (25.454,-12.000): 178 rows, 1115 unique so far
+[14:45:29] cet: patch (24.546,-11.556): 160 rows, 1270 unique so far
+[14:45:33] cet: patch (25.000,-11.556): 207 rows, 1454 unique so far
+[14:45:37] cet: patch (25.454,-11.556): 244 rows, 1670 unique so far
+[14:45:37] cet: census: 1809 patch rows, 1670 unique
+[14:45:37] cet: fetch band 9.9-14.1: 101 sources
+[14:46:12] cet: processed 25/101 band sources
+[14:46:37] cet: census loaded: 1670 unique sources
+[14:46:37] cet: fetch band 9.9-14.1: 101 sources
+[14:46:37] cet: resuming: 32 already done
+[14:46:57] cet: processed 57/101 band sources
+[14:46:57] cet: processed 82/101 band sources
+[14:46:57] cet: done: 101 band sources, 69 new
+[14:46:57] cet: API requests this field: {'lightcurve': 69, 'total': 69, 'field': 'cet', 'workers': 24}

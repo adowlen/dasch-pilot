@@ -1,0 +1,18 @@
+[14:40:41] lib: patch (229.540,-15.444): 667 rows, 667 unique so far
+[14:40:47] lib: patch (230.000,-15.444): 641 rows, 1266 unique so far
+[14:40:52] lib: patch (230.460,-15.444): 660 rows, 1888 unique so far
+[14:40:57] lib: patch (229.540,-15.000): 643 rows, 2491 unique so far
+[14:41:03] lib: patch (230.000,-15.000): 648 rows, 3072 unique so far
+[14:41:08] lib: patch (230.460,-15.000): 643 rows, 3650 unique so far
+[14:41:13] lib: patch (229.540,-14.556): 605 rows, 4203 unique so far
+[14:41:19] lib: patch (230.000,-14.556): 620 rows, 4743 unique so far
+[14:41:24] lib: patch (230.460,-14.556): 605 rows, 5283 unique so far
+[14:41:24] lib: census: 5732 patch rows, 5283 unique
+[14:41:24] lib: fetch band 9.9-14.1: 160 sources
+[14:41:59] lib: processed 25/160 band sources
+[14:42:32] lib: processed 50/160 band sources
+[14:43:07] lib: processed 75/160 band sources
+[14:43:39] lib: processed 100/160 band sources
+[14:44:10] lib: processed 125/160 band sources
+[14:44:44] lib: processed 150/160 band sources
+[14:44:59] lib: done: 160 band sources, 160 new

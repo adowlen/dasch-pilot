@@ -1,0 +1,51 @@
+=== critique cyg 181 14:11:07 ===
+attempt failed (rc=1): error: HTTP 503 from Gemini API: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+CRITIQUE BLOCKED: no complete response after two free attempts; see the raw response file.
+--- exit 0
+=== critique cyg 492 14:11:33 ===
+attempt failed (rc=1): error: HTTP 503 from Gemini API: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+CRITIQUE BLOCKED: no complete response after two free attempts; see the raw response file.
+--- exit 0
+=== critique cyg 30 14:12:03 ===
+        "modality": "TEXT",
+        "tokenCount": 8688
+      }
+    ],
+    "thoughtsTokenCount": 56848,
+    "serviceTier": "standard"
+  }
+}
+--- exit 0
+=== critique cyg 167 14:16:15 ===
+attempt failed (rc=1): error: HTTP 503 from Gemini API: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+CRITIQUE BLOCKED: no complete response after two free attempts; see the raw response file.
+--- exit 0
+=== critique cyg 1479 14:16:58 ===
+        "modality": "TEXT",
+        "tokenCount": 8533
+      }
+    ],
+    "thoughtsTokenCount": 53044,
+    "serviceTier": "standard"
+  }
+}
+--- exit 0
+ALL_CRITIQUES_DONE

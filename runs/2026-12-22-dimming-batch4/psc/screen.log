@@ -1,0 +1,16 @@
+[14:23:46] psc: patch (9.540,14.556): 212 rows, 212 unique so far
+[14:23:50] psc: patch (10.000,14.556): 180 rows, 378 unique so far
+[14:23:55] psc: patch (10.460,14.556): 212 rows, 573 unique so far
+[14:23:59] psc: patch (9.540,15.000): 204 rows, 767 unique so far
+[14:24:03] psc: patch (10.000,15.000): 214 rows, 960 unique so far
+[14:24:07] psc: patch (10.460,15.000): 204 rows, 1143 unique so far
+[14:24:12] psc: patch (9.540,15.444): 216 rows, 1345 unique so far
+[14:24:16] psc: patch (10.000,15.444): 198 rows, 1522 unique so far
+[14:24:20] psc: patch (10.460,15.444): 223 rows, 1720 unique so far
+[14:24:20] psc: census: 1863 patch rows, 1720 unique
+[14:24:20] psc: fetch band 9.9-14.1: 124 sources
+[14:24:54] psc: processed 25/124 band sources
+[14:25:40] psc: processed 50/124 band sources
+[14:26:17] psc: processed 75/124 band sources
+[14:27:00] psc: processed 100/124 band sources
+[14:27:34] psc: done: 124 band sources, 124 new

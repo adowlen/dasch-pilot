@@ -1,0 +1,17 @@
+[14:05:51] um3: patch (198.948,64.556): 219 rows, 219 unique so far
+[14:05:55] um3: patch (200.000,64.556): 199 rows, 411 unique so far
+[14:05:59] um3: patch (201.052,64.556): 195 rows, 593 unique so far
+[14:06:03] um3: patch (198.948,65.000): 204 rows, 784 unique so far
+[14:06:08] um3: patch (200.000,65.000): 224 rows, 975 unique so far
+[14:06:12] um3: patch (201.052,65.000): 201 rows, 1156 unique so far
+[14:06:16] um3: patch (198.948,65.444): 223 rows, 1372 unique so far
+[14:06:20] um3: patch (200.000,65.444): 195 rows, 1536 unique so far
+[14:06:26] um3: patch (201.052,65.444): 202 rows, 1707 unique so far
+[14:06:26] um3: census: 1862 patch rows, 1707 unique
+[14:06:26] um3: fetch band 9.9-14.1: 147 sources
+[14:07:13] um3: processed 25/147 band sources
+[14:07:56] um3: processed 50/147 band sources
+[14:08:47] um3: processed 75/147 band sources
+[14:09:26] um3: processed 100/147 band sources
+[14:10:05] um3: processed 125/147 band sources
+[14:10:36] um3: done: 147 band sources, 147 new
