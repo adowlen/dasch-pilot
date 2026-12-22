@@ -1,0 +1,16 @@
+[13:29:21] cvn: patch (196.371,44.556): 160 rows, 160 unique so far
+[13:29:26] cvn: patch (197.000,44.556): 161 rows, 313 unique so far
+[13:29:30] cvn: patch (197.629,44.556): 182 rows, 482 unique so far
+[13:29:35] cvn: patch (196.371,45.000): 164 rows, 643 unique so far
+[13:29:40] cvn: patch (197.000,45.000): 187 rows, 803 unique so far
+[13:29:44] cvn: patch (197.629,45.000): 172 rows, 961 unique so far
+[13:29:49] cvn: patch (196.371,45.444): 216 rows, 1166 unique so far
+[13:29:53] cvn: patch (197.000,45.444): 204 rows, 1348 unique so far
+[13:29:58] cvn: patch (197.629,45.444): 193 rows, 1518 unique so far
+[13:29:58] cvn: census: 1639 patch rows, 1518 unique
+[13:29:58] cvn: fetch band 9.9-14.1: 108 sources
+[13:30:33] cvn: processed 25/108 band sources
+[13:31:11] cvn: processed 50/108 band sources
+[13:31:48] cvn: processed 75/108 band sources
+[13:32:26] cvn: processed 100/108 band sources
+[13:32:35] cvn: done: 108 band sources, 108 new

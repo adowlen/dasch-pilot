@@ -1,0 +1,19 @@
+[13:24:04] lyn: patch (124.336,47.556): 313 rows, 313 unique so far
+[13:24:09] lyn: patch (125.000,47.556): 366 rows, 666 unique so far
+[13:24:13] lyn: patch (125.664,47.556): 337 rows, 975 unique so far
+[13:24:18] lyn: patch (124.336,48.000): 309 rows, 1268 unique so far
+[13:24:23] lyn: patch (125.000,48.000): 321 rows, 1548 unique so far
+[13:24:27] lyn: patch (125.664,48.000): 274 rows, 1789 unique so far
+[13:24:31] lyn: patch (124.336,48.444): 335 rows, 2116 unique so far
+[13:24:36] lyn: patch (125.000,48.444): 328 rows, 2397 unique so far
+[13:24:40] lyn: patch (125.664,48.444): 295 rows, 2667 unique so far
+[13:24:40] lyn: census: 2878 patch rows, 2667 unique
+[13:24:40] lyn: fetch band 9.9-14.1: 176 sources
+[13:25:20] lyn: processed 25/176 band sources
+[13:26:00] lyn: processed 50/176 band sources
+[13:26:41] lyn: processed 75/176 band sources
+[13:27:22] lyn: processed 100/176 band sources
+[13:28:01] lyn: processed 125/176 band sources
+[13:28:36] lyn: processed 150/176 band sources
+[13:29:15] lyn: processed 175/176 band sources
+[13:29:17] lyn: done: 176 band sources, 176 new
