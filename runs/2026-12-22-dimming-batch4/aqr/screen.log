@@ -1,0 +1,23 @@
+[14:27:41] aqr: patch (314.554,-5.444): 896 rows, 896 unique so far
+[14:27:48] aqr: patch (315.000,-5.444): 849 rows, 1693 unique so far
+[14:27:53] aqr: patch (315.446,-5.444): 804 rows, 2452 unique so far
+[14:27:59] aqr: patch (314.554,-5.000): 859 rows, 3264 unique so far
+[14:28:05] aqr: patch (315.000,-5.000): 840 rows, 4011 unique so far
+[14:28:11] aqr: patch (315.446,-5.000): 810 rows, 4741 unique so far
+[14:28:16] aqr: patch (314.554,-4.556): 919 rows, 5604 unique so far
+[14:28:21] aqr: patch (315.000,-4.556): 920 rows, 6410 unique so far
+[14:28:26] aqr: patch (315.446,-4.556): 835 rows, 7151 unique so far
+[14:28:26] aqr: census: 7732 patch rows, 7151 unique
+[14:28:26] aqr: fetch band 9.9-14.1: 276 sources
+[14:29:08] aqr: processed 25/276 band sources
+[14:29:46] aqr: processed 50/276 band sources
+[14:30:23] aqr: processed 75/276 band sources
+[14:30:58] aqr: processed 100/276 band sources
+[14:31:35] aqr: processed 125/276 band sources
+[14:32:11] aqr: processed 150/276 band sources
+[14:32:48] aqr: processed 175/276 band sources
+[14:33:23] aqr: processed 200/276 band sources
+[14:34:09] aqr: processed 225/276 band sources
+[14:34:46] aqr: processed 250/276 band sources
+[14:35:22] aqr: processed 275/276 band sources
+[14:35:23] aqr: done: 276 band sources, 276 new
