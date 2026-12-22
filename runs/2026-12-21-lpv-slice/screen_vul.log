@@ -1,0 +1,8 @@
+[01:37:29] field vul: refcat 2031, eligible 131, fetch target 131 (capped=False)
+[01:44:02] field vul: refcat 2031, eligible 131, fetch target 131 (capped=False)
+[01:44:02] resuming: 13 sources already processed
+[01:52:48] processed 38/131 eligible sources
+[02:00:13] processed 63/131 eligible sources
+[02:07:57] processed 88/131 eligible sources
+[02:14:49] processed 113/131 eligible sources
+[02:20:11] done: 131 sources total, 118 new this run

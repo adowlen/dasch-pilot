@@ -1,0 +1,12 @@
+{
+  "field": "sct",
+  "ra_deg": 281.0,
+  "dec_deg": -8.0,
+  "refcat_sources": 15624,
+  "n_magband": 708,
+  "n_eligible": 514,
+  "n_fetched_target": 514,
+  "capped": false,
+  "cap": 800,
+  "eligibility": "stdmag in [9.5, 15.5] and (color >= 0.9 with |color| < 10, or color sentinel/missing)"
+}

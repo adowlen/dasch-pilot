@@ -1,0 +1,6 @@
+[01:37:31] field cyg: refcat 2700, eligible 79, fetch target 79 (capped=False)
+[01:44:01] field cyg: refcat 2700, eligible 79, fetch target 79 (capped=False)
+[01:44:01] resuming: 5 sources already processed
+[02:01:43] processed 30/79 eligible sources
+[02:16:43] processed 55/79 eligible sources
+[02:29:25] done: 79 sources total, 74 new this run

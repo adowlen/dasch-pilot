@@ -1,0 +1,14 @@
+[01:37:27] field sct: refcat 15624, eligible 514, fetch target 514 (capped=False)
+[01:41:53] field sct: refcat 15624, eligible 514, fetch target 514 (capped=False)
+[01:41:53] resuming: 2 sources already processed
+[01:44:03] field sct: refcat 15624, eligible 514, fetch target 514 (capped=False)
+[01:44:03] resuming: 3 sources already processed
+[02:22:02] field sct: refcat 15624, eligible 514, fetch target 514 (capped=False)
+[02:22:02] resuming: 15 sources already processed
+[02:31:46] processed 40/514 eligible sources
+[02:40:14] processed 65/514 eligible sources
+[02:47:04] processed 90/514 eligible sources
+[02:53:25] processed 115/514 eligible sources
+[03:00:15] processed 140/514 eligible sources
+[03:06:29] processed 165/514 eligible sources
+[03:13:02] processed 190/514 eligible sources

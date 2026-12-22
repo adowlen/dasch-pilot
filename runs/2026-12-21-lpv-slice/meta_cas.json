@@ -1,0 +1,12 @@
+{
+  "field": "cas",
+  "ra_deg": 20.0,
+  "dec_deg": 59.0,
+  "refcat_sources": 3360,
+  "n_magband": 250,
+  "n_eligible": 94,
+  "n_fetched_target": 94,
+  "capped": false,
+  "cap": 800,
+  "eligibility": "stdmag in [9.5, 15.5] and (color >= 0.9 with |color| < 10, or color sentinel/missing)"
+}

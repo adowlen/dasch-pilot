@@ -1,0 +1,6 @@
+[01:37:26] field per: refcat 1457, eligible 59, fetch target 59 (capped=False)
+[01:44:00] field per: refcat 1457, eligible 59, fetch target 59 (capped=False)
+[01:44:00] resuming: 7 sources already processed
+[02:00:54] processed 32/59 eligible sources
+[02:15:10] processed 57/59 eligible sources
+[02:16:04] done: 59 sources total, 52 new this run

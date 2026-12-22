@@ -1,0 +1,12 @@
+{
+  "field": "per",
+  "ra_deg": 56.0,
+  "dec_deg": 49.0,
+  "refcat_sources": 1457,
+  "n_magband": 125,
+  "n_eligible": 59,
+  "n_fetched_target": 59,
+  "capped": false,
+  "cap": 800,
+  "eligibility": "stdmag in [9.5, 15.5] and (color >= 0.9 with |color| < 10, or color sentinel/missing)"
+}

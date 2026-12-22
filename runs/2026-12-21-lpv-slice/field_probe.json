@@ -1,0 +1,74 @@
+[
+  {
+    "field": "cyg",
+    "ra_deg": 305.0,
+    "dec_deg": 40.0,
+    "gal_lat_deg": 2.1,
+    "gal_lon_deg": 77.7,
+    "refcat_sources": 2700,
+    "n_eligible_red": 79,
+    "n_magband": 155,
+    "n_red_any_mag": 741,
+    "n_exposures": 18949
+  },
+  {
+    "field": "cas",
+    "ra_deg": 20.0,
+    "dec_deg": 59.0,
+    "gal_lat_deg": -3.7,
+    "gal_lon_deg": 126.6,
+    "refcat_sources": 3360,
+    "n_eligible_red": 94,
+    "n_magband": 250,
+    "n_red_any_mag": 2776,
+    "n_exposures": 24525
+  },
+  {
+    "field": "per",
+    "ra_deg": 56.0,
+    "dec_deg": 49.0,
+    "gal_lat_deg": -4.7,
+    "gal_lon_deg": 149.7,
+    "refcat_sources": 1457,
+    "n_eligible_red": 58,
+    "n_magband": 125,
+    "n_red_any_mag": 1214,
+    "n_exposures": 18719
+  },
+  {
+    "field": "aql",
+    "ra_deg": 287.5,
+    "dec_deg": 6.0,
+    "gal_lat_deg": -1.4,
+    "gal_lon_deg": 40.4,
+    "refcat_sources": 1328,
+    "n_eligible_red": 61,
+    "n_magband": 93,
+    "n_red_any_mag": 892,
+    "n_exposures": 14271
+  },
+  {
+    "field": "sct",
+    "ra_deg": 281.0,
+    "dec_deg": -8.0,
+    "gal_lat_deg": -2.0,
+    "gal_lon_deg": 25.0,
+    "refcat_sources": 15624,
+    "n_eligible_red": 514,
+    "n_magband": 708,
+    "n_red_any_mag": 8949,
+    "n_exposures": 12507
+  },
+  {
+    "field": "vul",
+    "ra_deg": 297.5,
+    "dec_deg": 24.5,
+    "gal_lat_deg": -0.9,
+    "gal_lon_deg": 61.2,
+    "refcat_sources": 2031,
+    "n_eligible_red": 131,
+    "n_magband": 142,
+    "n_red_any_mag": 1358,
+    "n_exposures": 18093
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "fields": {
+    "sct": {
+      "n_fetched": 204,
+      "n_screened": 144,
+      "n_ge_min_det": 91,
+      "n_variable_candidates": 2
+    }
+  },
+  "cross_match_route": "VSX via vsx.aavso.org query.votable (verified on R Leo, 2026-12-21); Gaia TAP 503 and CDS/Vizier/SIMBAD 404 from this environment, so novelty rests on VSX alone.",
+  "periodic_candidates": [
+    {
+      "field": "sct",
+      "local_id": 1920,
+      "ref_text": "S3003012580",
+      "ra_deg": 281.085035,
+      "dec_deg": -8.040781,
+      "stdmag": 13.899999618530273,
+      "color": 2.7200000286102295,
+      "n_det_post": 158,
+      "mag_median": 14.951135635375977,
+      "robust_sigma": 0.39502381753921506,
+      "excess_scatter": 1.8008208622114936,
+      "chi2_red": 135.4096672268141,
+      "stetson_j": 3.3924073588933013,
+      "ls": {
+        "period_d": 362.14368302332196,
+        "power": 0.3689434244739613,
+        "fap": 5.416399452557792e-13,
+        "sigma_p_d": 2.810062370848498
+      },
+      "folded_amplitude_mag": 4.001667022705078,
+      "alias_of_d": 365.25,
+      "era_split": {
+        "t_split": 1941.4448614972605,
+        "era1": {
+          "period_d": 98.37808214366592,
+          "power": 0.1590847067100236,
+          "fap": 0.3663462518144558,
+          "sigma_p_d": 0.7916296430309164,
+          "n": 79,
+          "span_yr": 41.84026666849286
+        },
+        "era2": {
+          "period_d": 373.67931866636053,
+          "power": 0.515914911354373,
+          "fap": 1.394196651837036e-09,
+          "sigma_p_d": 4.646195750258147,
+          "n": 79,
+          "span_yr": 41.141526479451386
+        },
+        "delta_p_d": 275.3012365226946,
+        "delta_sigma": 58.41126499366281,
+        "delta_frac": 1.1663888164883833,
+        "both_eras_detected": false,
+        "changer": false,
+        "one_era_only": true
+      },
+      "vsx_status": "VSX (vsx.aavso.org query.votable): no entry within 20 arcsec.",
+      "vsx_entries": [],
+      "classification": "unclassified",
+      "period_changer": false
+    }
+  ]
+}

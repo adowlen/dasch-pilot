@@ -1,0 +1,145 @@
+[
+  {
+    "field": "cyg",
+    "local_id": 172,
+    "period_d": 1269.3386669737265,
+    "real_power": 0.13513134681869898,
+    "real_power_near_p0": 0.13513134681869898,
+    "shuffle_best_power_mean": 0.044092396174990396,
+    "shuffle_best_power_max": 0.06753556316907734,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.9166666666666666
+  },
+  {
+    "field": "cyg",
+    "local_id": 1420,
+    "period_d": 1235.1009569801865,
+    "real_power": 0.1100717513161583,
+    "real_power_near_p0": 0.1100717513161583,
+    "shuffle_best_power_mean": 0.05122448834972171,
+    "shuffle_best_power_max": 0.08151568587462182,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.8333333333333333
+  },
+  {
+    "field": "cyg",
+    "local_id": 242,
+    "period_d": 1233.902604143469,
+    "real_power": 0.09499629899358882,
+    "real_power_near_p0": 0.09499629899358882,
+    "shuffle_best_power_mean": 0.04059105551465256,
+    "shuffle_best_power_max": 0.05428474712476078,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.6666666666666666
+  },
+  {
+    "field": "cyg",
+    "local_id": 1068,
+    "period_d": 131.19585348751687,
+    "real_power": 0.13179789503246842,
+    "real_power_near_p0": 0.13179789503246842,
+    "shuffle_best_power_mean": 0.07130314572426923,
+    "shuffle_best_power_max": 0.1314255458614129,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.5833333333333333
+  },
+  {
+    "field": "cyg",
+    "local_id": 80,
+    "period_d": 176.91375670829095,
+    "real_power": 0.13737022266361473,
+    "real_power_near_p0": 0.13737022266361473,
+    "shuffle_best_power_mean": 0.06207262187170028,
+    "shuffle_best_power_max": 0.10016683489525563,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.0
+  },
+  {
+    "field": "cyg",
+    "local_id": 2137,
+    "period_d": 176.66473712912563,
+    "real_power": 0.21359737316007663,
+    "real_power_near_p0": 0.21359737316007663,
+    "shuffle_best_power_mean": 0.09405881645546701,
+    "shuffle_best_power_max": 0.12955585477315254,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.5833333333333333
+  },
+  {
+    "field": "cyg",
+    "local_id": 2101,
+    "period_d": 138.60213320573564,
+    "real_power": 0.17896866002558764,
+    "real_power_near_p0": 0.17896866002558764,
+    "shuffle_best_power_mean": 0.10121479753058833,
+    "shuffle_best_power_max": 0.1463564221768667,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.3333333333333333
+  },
+  {
+    "field": "cyg",
+    "local_id": 412,
+    "period_d": 131.17586681216318,
+    "real_power": 0.10966048985517331,
+    "real_power_near_p0": 0.10966048985517331,
+    "shuffle_best_power_mean": 0.05860609967640427,
+    "shuffle_best_power_max": 0.09926992482874997,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.41666666666666663
+  },
+  {
+    "field": "cyg",
+    "local_id": 1981,
+    "period_d": 138.64923777978984,
+    "real_power": 0.17890337769697806,
+    "real_power_near_p0": 0.17890337769697806,
+    "shuffle_best_power_mean": 0.08030805613524629,
+    "shuffle_best_power_max": 0.11271421310708311,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.3333333333333333
+  },
+  {
+    "field": "cyg",
+    "local_id": 922,
+    "period_d": 1230.0537098306925,
+    "real_power": 0.10186985023354977,
+    "real_power_near_p0": 0.10186985023354977,
+    "shuffle_best_power_mean": 0.038658381026534835,
+    "shuffle_best_power_max": 0.05858037744780787,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.16666666666666666
+  },
+  {
+    "field": "cyg",
+    "local_id": 492,
+    "period_d": 130.87331779730746,
+    "real_power": 0.1692359406957747,
+    "real_power_near_p0": 0.1692359406957747,
+    "shuffle_best_power_mean": 0.07898616999149297,
+    "shuffle_best_power_max": 0.16173733980573843,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.6666666666666666
+  },
+  {
+    "field": "cyg",
+    "local_id": 2329,
+    "period_d": 131.191139634269,
+    "real_power": 0.11839150417570384,
+    "real_power_near_p0": 0.11839150417570384,
+    "shuffle_best_power_mean": 0.06087588309978696,
+    "shuffle_best_power_max": 0.09487378754336175,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.41666666666666663
+  },
+  {
+    "field": "cyg",
+    "local_id": 1479,
+    "period_d": 131.0995955459708,
+    "real_power": 0.1927806423718832,
+    "real_power_near_p0": 0.1927806423718832,
+    "shuffle_best_power_mean": 0.11971323362732667,
+    "shuffle_best_power_max": 0.18141498882047585,
+    "shuffles_with_near_peak_ge_80pct": 0,
+    "phase_of_max_at_p0": 0.16666666666666666
+  }
+]

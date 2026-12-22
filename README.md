@@ -137,6 +137,33 @@ item, per the verification rule.
   `code/crossmatch_vanished.py`, `code/build_vanished_dossiers.py`;
   per-source stats in `runs/2026-12-21-vanished-screen/`.
 
+- **2026-12-21 - LPV census, first slice outside M44 (Candidate 5).**
+  Full report: `runs/2026-12-21-lpv-slice.md`. Five rich plane fields
+  probed and screened for long-period variables (Cygnus, Cassiopeia,
+  Perseus, Vulpecula complete; Scutum partial at 204/514 eligible
+  sources): 567 eligible red sources fetched (APASS stdmag 9.5-15.5,
+  color >= 0.9), 404 screened, 38 variable candidates, 30 with
+  significant Lomb-Scargle periods (80-2000 d) after a per-series
+  offset check and a shuffle/window check. Yield by class: known LPVs
+  recovered 0 (no periodic candidate has a VSX entry within 20
+  arcsec; VSX via vsx.aavso.org query.votable is the only working
+  catalog route - Gaia TAP 503, CDS 404 - so novelty rests on VSX
+  alone); confirmed period changers 0 (the era-split rule fired 8
+  times, the top two were dossiered and Helium-critiqued: KILL on
+  both, both substantiated and withdrawn, and the kills retire the
+  changer statistic itself - formal HWHM errors exclude the dominant
+  systematics); candidate new LPVs 18, all in Cygnus and all
+  unverified, under a field-level caveat (the Cygnus noise floor is
+  inflated ~4x over its comparison stars, and its variable fraction
+  is 42% vs 2-4% in the other fields). Most interesting object:
+  cyg 181 (N03311001107), P = 112.9 d, amplitude 1.53 mag, the one
+  candidate that survives every internal check. Five dossiers in
+  `candidates/lpv_*`, two with critiques and adjudications. Code:
+  `code/probe_lpv_fields.py`, `code/run_lpv_screen.py`,
+  `code/analyze_lpv.py`, `code/analyze_lpv_series_check.py`,
+  `code/analyze_lpv_window_check.py`, `code/build_lpv_dossiers.py`;
+  run data in `runs/2026-12-21-lpv-slice/`.
+
 ## Access notes
 
 - All reads were public, anonymous API calls through daschlab. No

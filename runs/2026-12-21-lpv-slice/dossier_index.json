@@ -1,0 +1,32 @@
+[
+  {
+    "field": "cyg",
+    "local_id": 1714,
+    "kind": "period_changer",
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_1714_period_changer_dossier.md"
+  },
+  {
+    "field": "cyg",
+    "local_id": 2137,
+    "kind": "period_changer",
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_2137_period_changer_dossier.md"
+  },
+  {
+    "field": "cyg",
+    "local_id": 23,
+    "kind": "era_disagreement",
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_023_era_disagreement_dossier.md"
+  },
+  {
+    "field": "cyg",
+    "local_id": 181,
+    "kind": "new_lpv",
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_181_new_lpv_dossier.md"
+  },
+  {
+    "field": "cas",
+    "local_id": 1739,
+    "kind": "era_disagreement",
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cas_1739_era_disagreement_dossier.md"
+  }
+]
