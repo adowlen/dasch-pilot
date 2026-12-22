@@ -1,0 +1,677 @@
+{
+  "n_sources_total": 517,
+  "n_errors": 0,
+  "n_no_detections": 3,
+  "n_below_threshold": 395,
+  "n_screened": 119,
+  "n_eligible_ge100": 75,
+  "total_rows": 1858345,
+  "total_det_raw": 131723,
+  "total_det_post": 55950,
+  "noise_model": {
+    "9.5": 0.109,
+    "11.5": 0.105,
+    "12.5": 0.113,
+    "13.0": 0.12,
+    "13.5": 0.117,
+    "14.0": 0.114,
+    "14.5": 0.116,
+    "15.0": 0.118,
+    "15.5": 0.096,
+    "16.0": 0.116
+  },
+  "candidates": {
+    "scatter": [
+      {
+        "local_id": 274,
+        "ref_text": "T139800271",
+        "stdmag": 7.619999885559082,
+        "mag_median": 8.507,
+        "n_det_post": 330,
+        "robust_sigma": 0.224,
+        "excess_scatter": 2.05,
+        "chi2_red": 3.1,
+        "stetson_j": 0.04,
+        "eruption": null,
+        "faint_episode": null,
+        "trend_nometeor": {
+          "slope_mag_per_yr": -0.002073536471810628,
+          "ci_lo": -0.004053278287306704,
+          "ci_hi": -0.0002550738497051959,
+          "n": 169
+        },
+        "trend_all": {
+          "slope_mag_per_yr": 0.001015256993906305,
+          "ci_lo": -0.0007835143951218624,
+          "ci_hi": 0.002987047216533602,
+          "n": 330
+        },
+        "brightest_point": {
+          "t": 1930.8942756849315,
+          "mag": 7.799357891082764,
+          "dev_mag": 0.7075977325439453,
+          "series": "ai",
+          "platenum": 28696,
+          "aflags": 524288
+        }
+      }
+    ],
+    "eruption": [
+      {
+        "local_id": 52,
+        "ref_text": "APASS_J084013.4+194644",
+        "stdmag": 14.319999694824219,
+        "mag_median": 14.315,
+        "n_det_post": 271,
+        "robust_sigma": 0.109,
+        "excess_scatter": 0.95,
+        "chi2_red": 1.6,
+        "stetson_j": 0.06,
+        "eruption": {
+          "n_points": 2,
+          "n_plates": 2,
+          "max_dev_mag": 3.850640296936035,
+          "t_start": 1934.0473472986307,
+          "t_end": 1934.3317140109596,
+          "corroborated": true,
+          "points_idx": [
+            92,
+            100
+          ]
+        },
+        "faint_episode": null,
+        "trend_nometeor": {
+          "slope_mag_per_yr": -0.00014421243324010176,
+          "ci_lo": -0.0008810246055096717,
+          "ci_hi": 0.0005403122420254541,
+          "n": 271
+        },
+        "trend_all": {
+          "slope_mag_per_yr": -0.00014421243324010176,
+          "ci_lo": -0.0008810246055096717,
+          "ci_hi": 0.0005403122420254541,
+          "n": 271
+        },
+        "brightest_point": {
+          "t": 1914.2141316739728,
+          "mag": 9.454240798950195,
+          "dev_mag": 4.8609466552734375,
+          "series": "mc",
+          "platenum": 5077,
+          "aflags": 8388736
+        }
+      },
+      {
+        "local_id": 252,
+        "ref_text": "APASS_J083911.3+194443",
+        "stdmag": 14.880000114440918,
+        "mag_median": 14.862,
+        "n_det_post": 162,
+        "robust_sigma": 0.109,
+        "excess_scatter": 0.94,
+        "chi2_red": 17.8,
+        "stetson_j": -0.29,
+        "eruption": {
+          "n_points": 2,
+          "n_plates": 2,
+          "max_dev_mag": 3.413435935974121,
+          "t_start": 1934.180833830137,
+          "t_end": 1934.1826223890412,
+          "corroborated": true,
+          "points_idx": [
+            50,
+            52
+          ]
+        },
+        "faint_episode": null,
+        "trend_nometeor": {
+          "slope_mag_per_yr": 0.0004640387224900848,
+          "ci_lo": -0.000544629257707773,
+          "ci_hi": 0.0015506242439605933,
+          "n": 162
+        },
+        "trend_all": {
+          "slope_mag_per_yr": 0.0004640387224900848,
+          "ci_lo": -0.000544629257707773,
+          "ci_hi": 0.0015506242439605933,
+          "n": 162
+        },
+        "brightest_point": {
+          "t": 1934.1826223890412,
+          "mag": 11.448694229125977,
+          "dev_mag": 3.413435935974121,
+          "series": "i",
+          "platenum": 52706,
+          "aflags": 8389248
+        }
+      },
+      {
+        "local_id": 461,
+        "ref_text": "APASS_J083920.2+193552",
+        "stdmag": 15.100000381469727,
+        "mag_median": 15.097,
+        "n_det_post": 123,
+        "robust_sigma": 0.106,
+        "excess_scatter": 0.9,
+        "chi2_red": 50.3,
+        "stetson_j": 0.31,
+        "eruption": {
+          "n_points": 2,
+          "n_plates": 2,
+          "max_dev_mag": 2.8619203567504883,
+          "t_start": 1934.0308072301368,
+          "t_end": 1934.0583569013704,
+          "corroborated": true,
+          "points_idx": [
+            32,
+            34
+          ]
+        },
+        "faint_episode": null,
+        "trend_nometeor": {
+          "slope_mag_per_yr": 0.0013488411766987235,
+          "ci_lo": 4.9991421261271386e-05,
+          "ci_hi": 0.003040379802986347,
+          "n": 123
+        },
+        "trend_all": {
+          "slope_mag_per_yr": 0.0013488411766987235,
+          "ci_lo": 4.9991421261271386e-05,
+          "ci_hi": 0.003040379802986347,
+          "n": 123
+        },
+        "brightest_point": {
+          "t": 1934.0583569013704,
+          "mag": 12.235272407531738,
+          "dev_mag": 2.8619203567504883,
+          "series": "i",
+          "platenum": 52654,
+          "aflags": 8388736
+        }
+      },
+      {
+        "local_id": 472,
+        "ref_text": "APASS_J083919.7+200311",
+        "stdmag": 10.149999618530273,
+        "mag_median": 10.243,
+        "n_det_post": 2200,
+        "robust_sigma": 0.145,
+        "excess_scatter": 1.33,
+        "chi2_red": 1.9,
+        "stetson_j": 0.31,
+        "eruption": {
+          "n_points": 6,
+          "n_plates": 6,
+          "max_dev_mag": 1.2324614524841309,
+          "t_start": 1970.9979723123286,
+          "t_end": 1972.1859975163939,
+          "corroborated": true,
+          "points_idx": [
+            1990,
+            1995,
+            1997,
+            2005,
+            2009,
+            2015
+          ]
+        },
+        "faint_episode": null,
+        "trend_nometeor": {
+          "slope_mag_per_yr": -0.0012351169162494425,
+          "ci_lo": -0.0015641863649675175,
+          "ci_hi": -0.0009024276887709538,
+          "n": 1748
+        },
+        "trend_all": {
+          "slope_mag_per_yr": -0.0013990147430369855,
+          "ci_lo": -0.0017203416708178895,
+          "ci_hi": -0.0010767425343151046,
+          "n": 2200
+        },
+        "brightest_point": {
+          "t": 1969.932408843835,
+          "mag": 8.977556228637695,
+          "dev_mag": 1.2657856941223145,
+          "series": "dnr",
+          "platenum": 211,
+          "aflags": 524416
+        }
+      }
+    ],
+    "trend": [],
+    "faint_episode": [
+      {
+        "local_id": 184,
+        "ref_text": "T139508061",
+        "stdmag": 6.610000133514404,
+        "mag_median": 8.117,
+        "n_det_post": 103,
+        "robust_sigma": 0.264,
+        "excess_scatter": 2.41,
+        "chi2_red": 1.5,
+        "stetson_j": 1.58,
+        "eruption": null,
+        "faint_episode": {
+          "n_points": 2,
+          "n_plates": 2,
+          "max_dev_mag": 1.8771944046020508,
+          "t_start": 1932.916279986339,
+          "t_end": 1932.916338650273,
+          "corroborated": true,
+          "points_idx": [
+            70,
+            71
+          ]
+        },
+        "trend_nometeor": {
+          "slope_mag_per_yr": -0.002952165096022342,
+          "ci_lo": -0.005630267048072426,
+          "ci_hi": 0.00026804185417885244,
+          "n": 54
+        },
+        "trend_all": {
+          "slope_mag_per_yr": -0.0008257146048395266,
+          "ci_lo": -0.00350879245908568,
+          "ci_hi": 0.0023514488716871403,
+          "n": 103
+        },
+        "brightest_point": {
+          "t": 1944.987360849727,
+          "mag": 7.545722961425781,
+          "dev_mag": 0.5712547302246094,
+          "series": "fa",
+          "platenum": 8725,
+          "aflags": 524288
+        }
+      }
+    ]
+  },
+  "top_scatter_all": [
+    {
+      "local_id": 184,
+      "ref_text": "T139508061",
+      "stdmag": 6.610000133514404,
+      "mag_median": 8.117,
+      "n_det_post": 103,
+      "robust_sigma": 0.264,
+      "excess_scatter": 2.41,
+      "chi2_red": 1.5,
+      "stetson_j": 1.58,
+      "eruption": null,
+      "faint_episode": {
+        "n_points": 2,
+        "n_plates": 2,
+        "max_dev_mag": 1.8771944046020508,
+        "t_start": 1932.916279986339,
+        "t_end": 1932.916338650273,
+        "corroborated": true,
+        "points_idx": [
+          70,
+          71
+        ]
+      },
+      "trend_nometeor": {
+        "slope_mag_per_yr": -0.002952165096022342,
+        "ci_lo": -0.005630267048072426,
+        "ci_hi": 0.00026804185417885244,
+        "n": 54
+      },
+      "trend_all": {
+        "slope_mag_per_yr": -0.0008257146048395266,
+        "ci_lo": -0.00350879245908568,
+        "ci_hi": 0.0023514488716871403,
+        "n": 103
+      },
+      "brightest_point": {
+        "t": 1944.987360849727,
+        "mag": 7.545722961425781,
+        "dev_mag": 0.5712547302246094,
+        "series": "fa",
+        "platenum": 8725,
+        "aflags": 524288
+      }
+    },
+    {
+      "local_id": 274,
+      "ref_text": "T139800271",
+      "stdmag": 7.619999885559082,
+      "mag_median": 8.507,
+      "n_det_post": 330,
+      "robust_sigma": 0.224,
+      "excess_scatter": 2.05,
+      "chi2_red": 3.1,
+      "stetson_j": 0.04,
+      "eruption": null,
+      "faint_episode": null,
+      "trend_nometeor": {
+        "slope_mag_per_yr": -0.002073536471810628,
+        "ci_lo": -0.004053278287306704,
+        "ci_hi": -0.0002550738497051959,
+        "n": 169
+      },
+      "trend_all": {
+        "slope_mag_per_yr": 0.001015256993906305,
+        "ci_lo": -0.0007835143951218624,
+        "ci_hi": 0.002987047216533602,
+        "n": 330
+      },
+      "brightest_point": {
+        "t": 1930.8942756849315,
+        "mag": 7.799357891082764,
+        "dev_mag": 0.7075977325439453,
+        "series": "ai",
+        "platenum": 28696,
+        "aflags": 524288
+      }
+    },
+    {
+      "local_id": 33,
+      "ref_text": "T139525441",
+      "stdmag": 6.929999828338623,
+      "mag_median": 8.351,
+      "n_det_post": 302,
+      "robust_sigma": 0.216,
+      "excess_scatter": 1.97,
+      "chi2_red": 2.5,
+      "stetson_j": 0.11,
+      "eruption": null,
+      "faint_episode": null,
+      "trend_nometeor": {
+        "slope_mag_per_yr": -0.0024417097930131077,
+        "ci_lo": -0.005008106913269985,
+        "ci_hi": 0.0004715378920368237,
+        "n": 89
+      },
+      "trend_all": {
+        "slope_mag_per_yr": -0.0012255771410007437,
+        "ci_lo": -0.0028433845251357058,
+        "ci_hi": 0.0004410659928649313,
+        "n": 302
+      },
+      "brightest_point": {
+        "t": 1950.7876576657534,
+        "mag": 7.355587959289551,
+        "dev_mag": 0.9954133033752441,
+        "series": "ai",
+        "platenum": 42915,
+        "aflags": 524288
+      }
+    },
+    {
+      "local_id": 353,
+      "ref_text": "T139526051",
+      "stdmag": 7.059999942779541,
+      "mag_median": 8.424,
+      "n_det_post": 344,
+      "robust_sigma": 0.215,
+      "excess_scatter": 1.97,
+      "chi2_red": 2.5,
+      "stetson_j": -0.02,
+      "eruption": null,
+      "faint_episode": null,
+      "trend_nometeor": {
+        "slope_mag_per_yr": -0.0007011390452384811,
+        "ci_lo": -0.0032979727370942248,
+        "ci_hi": 0.001482747496375074,
+        "n": 108
+      },
+      "trend_all": {
+        "slope_mag_per_yr": -3.352637775565237e-05,
+        "ci_lo": -0.0015527273047780297,
+        "ci_hi": 0.0014395731720024019,
+        "n": 344
+      },
+      "brightest_point": {
+        "t": 1950.7876575999994,
+        "mag": 7.497260093688965,
+        "dev_mag": 0.9263715744018555,
+        "series": "ai",
+        "platenum": 42915,
+        "aflags": 524288
+      }
+    },
+    {
+      "local_id": 132,
+      "ref_text": "APASS_J083918.9+194803",
+      "stdmag": 14.270000457763672,
+      "mag_median": 13.99,
+      "n_det_post": 428,
+      "robust_sigma": 0.218,
+      "excess_scatter": 1.86,
+      "chi2_red": 3.6,
+      "stetson_j": 0.26,
+      "eruption": null,
+      "faint_episode": null,
+      "trend_nometeor": {
+        "slope_mag_per_yr": -0.0027280571509239624,
+        "ci_lo": -0.003524374639051771,
+        "ci_hi": -0.0019293183819355467,
+        "n": 428
+      },
+      "trend_all": {
+        "slope_mag_per_yr": -0.0027280571509239624,
+        "ci_lo": -0.003524374639051771,
+        "ci_hi": -0.0019293183819355467,
+        "n": 428
+      },
+      "brightest_point": {
+        "t": 1938.9103897013701,
+        "mag": 13.251373291015625,
+        "dev_mag": 0.7386355400085449,
+        "series": "ac",
+        "platenum": 34601,
+        "aflags": 1048576
+      }
+    },
+    {
+      "local_id": 25,
+      "ref_text": "APASS_J084004.2+194704",
+      "stdmag": 12.899999618530273,
+      "mag_median": 12.864,
+      "n_det_post": 546,
+      "robust_sigma": 0.205,
+      "excess_scatter": 1.8,
+      "chi2_red": 3.5,
+      "stetson_j": 0.21,
+      "eruption": {
+        "n_points": 1,
+        "n_plates": 1,
+        "max_dev_mag": 2.492865562438965,
+        "t_start": 1935.2351480136983,
+        "t_end": 1935.2351480136983,
+        "corroborated": false,
+        "points_idx": [
+          339
+        ]
+      },
+      "faint_episode": null,
+      "trend_nometeor": {
+        "slope_mag_per_yr": 0.00016901245529525277,
+        "ci_lo": -0.0006352251431939838,
+        "ci_hi": 0.0009971418287068375,
+        "n": 546
+      },
+      "trend_all": {
+        "slope_mag_per_yr": 0.00016901245529525277,
+        "ci_lo": -0.0006352251431939838,
+        "ci_hi": 0.0009971418287068375,
+        "n": 546
+      },
+      "brightest_point": {
+        "t": 1935.2351480136983,
+        "mag": 10.371235847473145,
+        "dev_mag": 2.492865562438965,
+        "series": "rb",
+        "platenum": 6002,
+        "aflags": 8388736
+      }
+    },
+    {
+      "local_id": 423,
+      "ref_text": "APASS_J083906.1+194037",
+      "stdmag": 8.90999984741211,
+      "mag_median": 8.552,
+      "n_det_post": 461,
+      "robust_sigma": 0.195,
+      "excess_scatter": 1.78,
+      "chi2_red": 2.2,
+      "stetson_j": -0.06,
+      "eruption": null,
+      "faint_episode": null,
+      "trend_nometeor": {
+        "slope_mag_per_yr": -0.0038144728288583697,
+        "ci_lo": -0.007470179680271848,
+        "ci_hi": 0.0008899663278326759,
+        "n": 87
+      },
+      "trend_all": {
+        "slope_mag_per_yr": -0.0023207490146686795,
+        "ci_lo": -0.0037424193199089044,
+        "ci_hi": -0.0009531805299873348,
+        "n": 461
+      },
+      "brightest_point": {
+        "t": 1933.205826865753,
+        "mag": 7.5960469245910645,
+        "dev_mag": 0.9564061164855957,
+        "series": "ai",
+        "platenum": 30771,
+        "aflags": 68157440
+      }
+    },
+    {
+      "local_id": 0,
+      "ref_text": "APASS_J083954.6+194919",
+      "stdmag": 14.079999923706055,
+      "mag_median": 13.301,
+      "n_det_post": 596,
+      "robust_sigma": 0.175,
+      "excess_scatter": 1.46,
+      "chi2_red": 4.7,
+      "stetson_j": 0.26,
+      "eruption": null,
+      "faint_episode": {
+        "n_points": 1,
+        "n_plates": 1,
+        "max_dev_mag": 2.0465521812438965,
+        "t_start": 1909.2194090301375,
+        "t_end": 1909.2194090301375,
+        "corroborated": false,
+        "points_idx": [
+          85
+        ]
+      },
+      "trend_nometeor": {
+        "slope_mag_per_yr": 0.0018532385980501095,
+        "ci_lo": 0.001282449267863211,
+        "ci_hi": 0.002425402365509118,
+        "n": 596
+      },
+      "trend_all": {
+        "slope_mag_per_yr": 0.0018532385980501095,
+        "ci_lo": 0.001282449267863211,
+        "ci_hi": 0.002425402365509118,
+        "n": 596
+      },
+      "brightest_point": {
+        "t": 1935.1839415068496,
+        "mag": 12.63714599609375,
+        "dev_mag": 0.6643214225769043,
+        "series": "i",
+        "platenum": 53275,
+        "aflags": 524416
+      }
+    },
+    {
+      "local_id": 472,
+      "ref_text": "APASS_J083919.7+200311",
+      "stdmag": 10.149999618530273,
+      "mag_median": 10.243,
+      "n_det_post": 2200,
+      "robust_sigma": 0.145,
+      "excess_scatter": 1.33,
+      "chi2_red": 1.9,
+      "stetson_j": 0.31,
+      "eruption": {
+        "n_points": 6,
+        "n_plates": 6,
+        "max_dev_mag": 1.2324614524841309,
+        "t_start": 1970.9979723123286,
+        "t_end": 1972.1859975163939,
+        "corroborated": true,
+        "points_idx": [
+          1990,
+          1995,
+          1997,
+          2005,
+          2009,
+          2015
+        ]
+      },
+      "faint_episode": null,
+      "trend_nometeor": {
+        "slope_mag_per_yr": -0.0012351169162494425,
+        "ci_lo": -0.0015641863649675175,
+        "ci_hi": -0.0009024276887709538,
+        "n": 1748
+      },
+      "trend_all": {
+        "slope_mag_per_yr": -0.0013990147430369855,
+        "ci_lo": -0.0017203416708178895,
+        "ci_hi": -0.0010767425343151046,
+        "n": 2200
+      },
+      "brightest_point": {
+        "t": 1969.932408843835,
+        "mag": 8.977556228637695,
+        "dev_mag": 1.2657856941223145,
+        "series": "dnr",
+        "platenum": 211,
+        "aflags": 524416
+      }
+    },
+    {
+      "local_id": 5,
+      "ref_text": "APASS_J084000.6+194824",
+      "stdmag": 10.819999694824219,
+      "mag_median": 10.715,
+      "n_det_post": 1385,
+      "robust_sigma": 0.137,
+      "excess_scatter": 1.26,
+      "chi2_red": 2.2,
+      "stetson_j": 0.02,
+      "eruption": null,
+      "faint_episode": {
+        "n_points": 1,
+        "n_plates": 1,
+        "max_dev_mag": 1.726515769958496,
+        "t_start": 1988.2843424316936,
+        "t_end": 1988.2843424316936,
+        "corroborated": false,
+        "points_idx": [
+          1376
+        ]
+      },
+      "trend_nometeor": {
+        "slope_mag_per_yr": 0.0007910349299794375,
+        "ci_lo": 0.00042707792935995655,
+        "ci_hi": 0.001154109367645113,
+        "n": 1214
+      },
+      "trend_all": {
+        "slope_mag_per_yr": 0.0009017923308767549,
+        "ci_lo": 0.0005188996143139446,
+        "ci_hi": 0.0012835971522336855,
+        "n": 1385
+      },
+      "brightest_point": {
+        "t": 1943.012034219178,
+        "mag": 9.918461799621582,
+        "dev_mag": 0.7965087890625,
+        "series": "fa",
+        "platenum": 7307,
+        "aflags": 1048576
+      }
+    }
+  ]
+}

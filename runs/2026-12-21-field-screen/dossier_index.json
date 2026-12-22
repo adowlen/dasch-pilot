@@ -1,0 +1,37 @@
+[
+  {
+    "local_id": 472,
+    "kinds": [
+      "eruption"
+    ],
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/src_472_eruption_dossier.md"
+  },
+  {
+    "local_id": 52,
+    "kinds": [
+      "eruption"
+    ],
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/src_052_eruption_dossier.md"
+  },
+  {
+    "local_id": 461,
+    "kinds": [
+      "eruption"
+    ],
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/src_461_eruption_dossier.md"
+  },
+  {
+    "local_id": 274,
+    "kinds": [
+      "scatter"
+    ],
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/src_274_scatter_dossier.md"
+  },
+  {
+    "local_id": 184,
+    "kinds": [
+      "faint_episode"
+    ],
+    "dossier": "/home/hatch/workspace/projects/dasch-pilot/candidates/src_184_faint_episode_dossier.md"
+  }
+]

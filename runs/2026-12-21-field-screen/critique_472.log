@@ -1,0 +1,24 @@
+{
+  "critique_file": "/home/hatch/workspace/projects/dasch-pilot/candidates/src_472_eruption_dossier.critique.md",
+  "model_version": "gemini-helium",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 4129,
+    "candidatesTokenCount": 8041,
+    "totalTokenCount": 50558,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4129
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 8041
+      }
+    ],
+    "thoughtsTokenCount": 38388,
+    "serviceTier": "standard"
+  }
+}

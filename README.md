@@ -1,0 +1,124 @@
+# DASCH Pilot
+
+A proof-of-pipeline pilot for mining DASCH (Digital Access to a Sky Century
+at Harvard) DR7 light curves for variable and eruptive stars, built for Alex
+Dowlen. The pilot's job is to prove the end-to-end path - API access, data
+retrieval, DASCH's own quality rejections, and a first anomaly screen design -
+on one small slice of sky. It is not a full analysis.
+
+## Data source
+
+DASCH DR7 (released Dec 29, 2024; https://dasch.cfa.harvard.edu/dr7/):
+
+- 429,274 scanned Harvard College Observatory glass plates, ~1880-1990
+- Primary product: light curves referenced to APASS DR8 with
+  23,574,404,199 measurements of 252,458,490 sources
+- Full archive inventory: 33,791,530 files, ~678 TiB (mostly plate scans;
+  the light-curve work here needs only the tabular database)
+- Recommended access: the `daschlab` Python package; no account, API key,
+  or registration was required for any read performed in this pilot
+- Bulk data access is arranged via the DASCH Astrophysics email list
+  (per the DR7 Data Access page); not needed at pilot scale
+
+## What was verified (Dec 21, 2026)
+
+Environment: Python 3.12.3 venv in this folder, `daschlab` 1.1.2 installed
+from PyPI (with astropy 8.0.3). Reproduce with:
+
+```
+~/workspace/projects/dasch-pilot/venv/bin/python \
+  ~/workspace/projects/dasch-pilot/code/fetch_ry_cnc.py
+```
+
+Verification query: light curve for **V* RY Cnc** (RY Cancri), the target
+used in DASCH's own daschlab tutorial, APASS reference catalog, fetched via
+`daschlab.open_session()` -> `select_target("V* RY Cnc")` ->
+`select_refcat("apass")` -> `lightcurve(0)`.
+
+Results (full record in `data/ry_cnc_query_summary.json`):
+
+- Reference catalog extract near the target: 517 sources
+- Light curve returned: **3,653 rows x 64 columns**
+- Time span covered: **1886.06 to 1989.92** (~104 years of plates)
+- Calibrated magnitude column `magcal_magdep`: range 8.07-16.27,
+  median 13.30 (raw values, before any rejection)
+- DASCH's own `apply_standard_rejections()` kept 3,228 points and
+  rejected 425 (11.6%), confirming the rejection machinery works on
+  data fetched from this machine
+- Session cache on disk (refcat + exposures + light curve): ~3.5 MB
+
+## Files
+
+- `code/fetch_ry_cnc.py` - the verification query script (rerunnable;
+  daschlab caches into `session/`, delete that folder for a cold fetch)
+- `data/ry_cnc_lightcurve_raw.ecsv` / `.csv` - the raw light curve exactly
+  as returned by the API (3,653 rows)
+- `data/ry_cnc_lightcurve_standard_rejections.ecsv` - same table after
+  DASCH's standard rejections, with the `reject` bit-flag column set
+- `data/ry_cnc_query_summary.json` - machine-readable record of the query
+  and its results
+- `pilot-design.md` - design note for the first anomaly screen, pilot
+  resource needs, and the scale-up path
+- `critique-stage.md` - Stage 4 design: the Gemini Helium adversarial
+  critique of candidate dossiers (checklist, blind protocol,
+  adjudication and verification rules, dry-run result)
+- `prompts/critique_prompt.md` - the critic's standing instructions
+  (system file for the critique call)
+- `code/critique_candidate.py` - runs one dossier through the critique
+  stage on the free Gemini tier (Helium, xhigh) and saves the critique
+  next to the dossier
+- `candidates/` - dossiers, their assembled prompts, raw Gemini
+  responses, and critiques; currently holds the RY Cnc dry run
+- `session/` - daschlab session cache (safe to delete)
+
+## Critique stage (added Dec 21, 2026)
+
+Candidates that survive triage go to Gemini Helium for a blind
+adversarial critique before any claim is made from them - the same
+critic-of-record pattern as Alex's fanfiction pipeline, free tier only,
+model pinned to `gemini-helium` at xhigh thinking. The critique is an
+input to Davey's adjudication, never a verdict; every factual claim in
+it is verified against the data before being acted on. Design:
+`critique-stage.md`.
+
+Dry run completed Dec 21, 2026 on the RY Cnc data (format test only;
+RY Cnc is a known variable and no discovery is claimed): the sample
+dossier in `candidates/` drew a real Helium critique (verdict: KILL),
+which failed the dossier on its audit gaps and caught a real reporting
+flaw - the "11.6% rejected" headline is a share of all rows, while
+39.8% of measured detections were in fact rejected. One of the
+critique's headline claims (an AFLAGS bit collision on the test point)
+is verified only in its raw facts and stands as an open adjudication
+item, per the verification rule.
+
+## Run log
+
+- **2026-12-21 - First field screen (RY Cnc field, all 517 refcat
+  sources).** Full report:
+  `runs/2026-12-21-field-screen.md`. Headlines: 1,858,345 rows,
+  131,723 detections, 75 candidate-eligible sources (>= 100 surviving
+  detections), median detection rejection rate 55.5%. Six candidate
+  flags (4 eruption, 1 scatter, 1 faint episode, 0 trend); five
+  dossiers built (`candidates/src_472_`, `src_052_`, `src_461_`,
+  `src_274_scatter_`, `src_184_faint_episode_dossier.md`). All four
+  eruption candidates were single-series artifacts: three share an
+  AFLAGS signature (LARGE_DRAD + BAD_PLATE_QUALITY, bits outside
+  DASCH's standard set) on series-i plates in 1934, and the fourth
+  (source 472) is a permanent Damon North Red vs Blue band offset for
+  a red star, refuted by same-night cross-series plates inside its own
+  dossier. Helium critiqued the top two dossiers (472, 52): KILL on
+  both, both substantiated on adjudication, and the 52 critique caught
+  a real screen defect (best-group-only reporting had hidden a
+  +4.87 mag outlier). One candidate left unresolved: T139508061
+  (id 184), a same-night two-plate dip in 1932 on a saturated-regime
+  bright star. Code: `code/run_field_screen.py`,
+  `code/analyze_screen.py`, `code/build_dossiers.py`; per-source
+  stats in `runs/2026-12-21-field-screen/`.
+
+## Access notes
+
+- All reads were public, anonymous API calls through daschlab. No
+  registration, login, or API key was encountered.
+- No rate limiting was observed on this single-target workload; daschlab
+  caches every fetch on disk, so repeat work does not re-hit the API.
+- Nothing was submitted or uploaded anywhere.

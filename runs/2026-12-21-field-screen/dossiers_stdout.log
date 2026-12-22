@@ -1,0 +1,22 @@
+dossiers for: [(472, ['eruption']), (52, ['eruption']), (461, ['eruption']), (274, ['scatter']), (184, ['faint_episode'])]
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/session`
+- Query target: `V* RY Cnc`
+- Refcat: 517 sources from `apass`
+- Exposures: 13431 relevant exposures
+- Querying API ...
+- Fetched 1399680 bytes in 7 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/session/cutouts/13060_dnr00263m0s0.fits`
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/session/cutouts/13069_dnr00306m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/src_472_eruption_dossier.md
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/session/cutouts/07025_i52616m0s0.fits`
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/session/cutouts/07234_i52738m1s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/src_052_eruption_dossier.md
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/src_461_eruption_dossier.md
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/src_274_scatter_dossier.md
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/src_184_faint_episode_dossier.md
