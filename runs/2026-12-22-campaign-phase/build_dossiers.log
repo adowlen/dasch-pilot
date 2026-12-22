@@ -1,0 +1,52 @@
+=== building cyg 1714 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/18273_j04558m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_1714_new_lpv_dossier.md
+=== building cyg 172 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/04907_ac21628m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_172_new_lpv_dossier.md
+=== building cyg 492 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/06089_i43614m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_492_new_lpv_dossier.md
+=== building cyg 1068 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/08741_ac31401m1s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_1068_new_lpv_dossier.md
+=== building cyg 2137 ===
+- Exposures: 18949 relevant exposures
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_2137_new_lpv_dossier.md
+=== building cyg 1981 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/18177_j04373m1s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_1981_new_lpv_dossier.md
+=== building cyg 2101 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/18223_j04410m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_2101_new_lpv_dossier.md
+=== building cyg 30 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/03302_ai12024m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_030_new_lpv_dossier.md
+=== building cyg 1420 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/14941_mc34672m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_1420_new_lpv_dossier.md
+=== building cyg 167 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/18266_j04519m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_167_new_lpv_dossier.md
+=== building cyg 439 ===
+       ~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+=== building cyg 80 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/13512_rh12505m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_080_new_lpv_dossier.md
+=== building cyg 985 ===
+- Exposures: 18949 relevant exposures
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_985_new_lpv_dossier.md
+=== building cyg 1479 ===
+- Exposures: 18949 relevant exposures
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_1479_new_lpv_dossier.md
+=== building cyg 1499 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/17747_rh15722m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_1499_new_lpv_dossier.md
+=== building cyg 185 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/18228_j04419m0s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_185_new_lpv_dossier.md
+=== building cyg 242 ===
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg/cutouts/09492_ac33212m1s0.fits`
+wrote /home/hatch/workspace/projects/dasch-pilot/candidates/lpv_cyg_242_new_lpv_dossier.md
+ALL_DONE

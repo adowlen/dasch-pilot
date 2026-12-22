@@ -1,0 +1,53 @@
+[15:08:37] DASCH API key active: False; workers=24
+[15:08:37] um2: census 1739, band 147
+[15:08:37] um2: resuming, 147 done
+[15:08:37] um2: 147/147
+[15:08:37] um2: done, 147 sources
+[15:08:37] um2: API requests this field: {'total': 0, 'field': 'um2', 'workers': 24}
+[15:08:37] um2: {"n_sources": 147, "n_screenable_early": 145, "total_rows": 485827, "status_counts": {"screened_no_flag": 145, "not_screenable": 2}, "candidates": []}
+[15:08:37] um3: census 1707, band 147
+[15:08:37] um3: resuming, 57 done
+[15:09:00] um3: 147/147
+[15:09:00] um3: done, 147 sources
+[15:09:00] um3: API requests this field: {'lightcurve': 90, 'total': 90, 'field': 'um3', 'workers': 24}
+[15:09:00] um3: {"n_sources": 147, "n_screenable_early": 143, "total_rows": 434586, "status_counts": {"screened_no_flag": 143, "not_screenable": 4}, "candidates": []}
+[15:09:00] vi2: census 1936, band 109
+[15:09:27] vi2: 109/109
+[15:09:27] vi2: done, 109 sources
+[15:09:27] vi2: API requests this field: {'lightcurve': 109, 'total': 109, 'field': 'vi2', 'workers': 24}
+[15:09:27] vi2: {"n_sources": 109, "n_screenable_early": 103, "total_rows": 322365, "status_counts": {"screened_no_flag": 102, "not_screenable": 6, "candidate_vanished": 1}, "candidates": ["T089305111"]}
+[15:09:29] peg: census 8731, band 379
+[15:10:54] peg: 379/379
+[15:10:54] peg: done, 379 sources
+[15:10:54] peg: API requests this field: {'lightcurve': 379, 'total': 379, 'field': 'peg', 'workers': 24}
+[15:10:54] peg: {"n_sources": 379, "n_screenable_early": 361, "total_rows": 1358441, "status_counts": {"screened_no_flag": 358, "candidate_vanished": 3, "not_screenable": 18}, "candidates": ["APASS_J220036.5+245104", "N0330002573", "N0330031725"]}
+[15:10:54] psc: census 1720, band 124
+[15:11:21] psc: 124/124
+[15:11:21] psc: done, 124 sources
+[15:11:21] psc: API requests this field: {'lightcurve': 124, 'total': 124, 'field': 'psc', 'workers': 24}
+[15:11:21] psc: {"n_sources": 124, "n_screenable_early": 115, "total_rows": 393055, "status_counts": {"screened_no_flag": 115, "not_screenable": 9}, "candidates": []}
+[15:11:23] aqr: census 7151, band 276
+[15:12:25] aqr: 276/276
+[15:12:25] aqr: done, 276 sources
+[15:12:25] aqr: API requests this field: {'lightcurve': 276, 'total': 276, 'field': 'aqr', 'workers': 24}
+[15:12:25] aqr: {"n_sources": 276, "n_screenable_early": 272, "total_rows": 937099, "status_counts": {"screened_no_flag": 271, "not_screenable": 4, "candidate_vanished": 1}, "candidates": ["S3310033779"]}
+[15:12:26] hya: census 3718, band 203
+[15:13:08] hya: 203/203
+[15:13:08] hya: done, 203 sources
+[15:13:08] hya: API requests this field: {'lightcurve': 203, 'total': 203, 'field': 'hya', 'workers': 24}
+[15:13:08] hya: {"n_sources": 203, "n_screenable_early": 198, "total_rows": 568909, "status_counts": {"screened_no_flag": 193, "candidate_vanished": 5, "not_screenable": 5}, "candidates": ["APASS_J093932.1-092146", "APASS_J093958.0-100117", "APASS_J094112.4-093512", "APASS_J094153.2-092840", "S121320232"]}
+[15:13:09] lib: census 5283, band 160
+[15:13:42] lib: 160/160
+[15:13:42] lib: done, 160 sources
+[15:13:42] lib: API requests this field: {'lightcurve': 160, 'total': 160, 'field': 'lib', 'workers': 24}
+[15:13:42] lib: {"n_sources": 160, "n_screenable_early": 158, "total_rows": 428366, "status_counts": {"screened_no_flag": 157, "not_screenable": 2, "candidate_vanished": 1}, "candidates": ["APASS_J152100.8-153213"]}
+[15:13:42] cet: census 1670, band 101
+[15:14:04] cet: 101/101
+[15:14:04] cet: done, 101 sources
+[15:14:04] cet: API requests this field: {'lightcurve': 101, 'total': 101, 'field': 'cet', 'workers': 24}
+[15:14:04] cet: {"n_sources": 101, "n_screenable_early": 85, "total_rows": 286974, "status_counts": {"screened_no_flag": 85, "not_screenable": 16}, "candidates": []}
+[15:14:04] eri: census 1961, band 162
+[15:14:30] eri: 162/162
+[15:14:30] eri: done, 162 sources
+[15:14:30] eri: API requests this field: {'lightcurve': 162, 'total': 162, 'field': 'eri', 'workers': 24}
+[15:14:30] eri: {"n_sources": 162, "n_screenable_early": 147, "total_rows": 252448, "status_counts": {"screened_no_flag": 145, "not_screenable": 15, "candidate_vanished": 2}, "candidates": ["S0332010107", "S033201024"]}

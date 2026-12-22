@@ -93,6 +93,30 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-22 - Coordinated campaign phase (Workstreams 1 + 2).**
+  Full report: `runs/2026-12-22-campaign-phase.md`; the queue file
+  now runs in campaign mode. Workstream 1 finished the 18 Cygnus
+  candidate new LPVs: 17 KILLED (4 with Helium concurrence - cyg 181,
+  492, 30, 1479 - and 13 on the campaign's own data checks), 1
+  critique-blocked (cyg 167). Every candidate fails the new finalist
+  rule (period must survive the BAD_PLATE_QUALITY + LARGE_DRAD cut);
+  the 1953 j-series bad-plate family and depth censoring at the plate
+  threshold manufactured the slice's candidate list. Workstream 2,
+  dimming batch 4: 10 new off-plane fields, 1,808 fetched, 1,594
+  eligible, zero events; injection recovery 80.3% (Liu box 79.0%);
+  cumulative Program A 2,819 eligible, 0 events, 95% upper limit
+  ~0.13%. Program C piggyback: 13 vanished flags - 2 killed (one
+  high-proper-motion star, one weak-statistics flag) and 11
+  UNRESOLVED live candidates whose stars are present in Gaia today
+  but absent from DASCH plates after 1938-1949; plate cutouts are
+  their next gate (dossiers in `candidates/van_*`). Infrastructure:
+  Peter Williams (DASCH) replied to the rate-limit request - the
+  fetch layer is now parallel (`--workers`, ~6x measured speedup)
+  with live API-request counting (December total ~7,925 of the
+  100,000 monthly quota); the API key itself awaits Alex creating a
+  Starglass account (pipeline is wired for it); bulk downloads are
+  the maintainer-endorsed scale route.
+
 - **2026-12-22 - Daytime screen (queue worked early).** Full
   report: `runs/2026-12-22-daytime-screen.md`. Headline: no
   surviving candidates, and the pending-critique queue is now
@@ -242,8 +266,21 @@ item, per the verification rule.
 
 ## Access notes
 
-- All reads were public, anonymous API calls through daschlab. No
-  registration, login, or API key was encountered.
-- No rate limiting was observed on this single-target workload; daschlab
-  caches every fetch on disk, so repeat work does not re-hit the API.
-- Nothing was submitted or uploaded anywhere.
+- Reads are public API calls through daschlab / the DASCH web API.
+  Session-based work caches fetches on disk; the dimming and vanished
+  runners fetch through the API client directly and count every
+  request (per-field api_requests.json; monthly ledger in
+  runs/api-usage-YYYY-MM.json).
+- API key (updated 2026-12-22): Peter Williams (DASCH) advises always
+  using one. Keys come from a Starglass account (sign in at
+  starglass.cfa.harvard.edu; the head-and-shoulders menu shows the
+  key). No key obtained yet - account creation is Alex's action; the
+  pipeline loads a key automatically when present
+  (code/dasch_fetch.py). Registered limits: 100 requests/second, 200
+  concurrent, 100,000 requests/month quota. December 2026 usage:
+  ~7,925 requests.
+- Fetching is parallel by default (--workers 24; ramp until the limit
+  bites, then back off, per the maintainer's guidance).
+- Bulk downloads are the maintainer-endorsed route for archive-scale
+  work; see bulk-access.md and bulk/.
+- Nothing was submitted or uploaded anywhere except this repository.

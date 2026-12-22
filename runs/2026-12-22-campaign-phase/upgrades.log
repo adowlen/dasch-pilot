@@ -1,0 +1,41 @@
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-21-lpv-slice/sessions/cyg`
+- Query target: `20:20:00.0 +40:00:00
+- Refcat: 2700 sources from `apass`
+- Exposures: 18949 relevant exposures
+=== cyg 181 N03311001107 ===
+  surv 117 (recorded 117, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 1714 N033300071466 ===
+  surv 81 (recorded 81, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 172 N03311001106 ===
+  surv 330 (recorded 330, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 492 N0331100515 ===
+  surv 178 (recorded 178, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 1068 N033300071230 ===
+  surv 194 (recorded 194, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 2137 N03330001153 ===
+  surv 135 (recorded 135, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 1981 N033300068566 ===
+  surv 166 (recorded 166, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 2101 N033300068752 ===
+  surv 117 (recorded 117, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 30 N03311007179 ===
+  surv 158 (recorded 158, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 1420 N033110015017 ===
+  surv 279 (recorded 279, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 167 N0331100524 ===
+  surv 196 (recorded 196, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 439 N03311001122 ===
+  surv 139 (recorded 139, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 80 N03311007380 ===
+  surv 213 (recorded 213, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 985 N033300071482 ===
+  surv 148 (recorded 148, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 1479 N033110015104 ===
+  surv 110 (recorded 110, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 1499 N0331100417 ===
+  surv 161 (recorded 161, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 185 N0331100486 ===
+  surv 315 (recorded 315, match=True); bit8/24 persists=False; gaia ok=True
+=== cyg 242 N0331100528 ===
+  surv 392 (recorded 392, match=True); bit8/24 persists=False; gaia ok=True
+done

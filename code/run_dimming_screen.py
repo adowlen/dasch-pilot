@@ -41,8 +41,10 @@ already in stats.jsonl are skipped.
 import json
 import os
 import sys
+import threading
 import time as time_mod
 import warnings
+from concurrent.futures import ThreadPoolExecutor
 
 warnings.filterwarnings("ignore")
 
@@ -56,6 +58,7 @@ import numpy as np  # noqa: E402
 
 sys.path.insert(0, os.path.join(PROJECT, "code"))
 import run_field_screen as R  # noqa: E402  (cut constants + col helpers)
+import dasch_fetch  # noqa: E402  (API key loading, request counting, backoff)
 
 from astropy import units as u  # noqa: E402
 from astropy.coordinates import SkyCoord  # noqa: E402
@@ -65,6 +68,19 @@ from daschlab.lightcurves import _query_lc  # noqa: E402
 from daschlab.series import SERIES, SeriesKind  # noqa: E402
 
 METEOR_SERIES = {k for k, v in SERIES.items() if v.kind == SeriesKind.METEOR}
+
+# API request counting + thread-local clients for the parallel fetch mode
+# (added 2026-12-22, campaign phase; see code/dasch_fetch.py).
+COUNTER = dasch_fetch.RequestCounter()
+_tls = threading.local()
+
+
+def get_client():
+    c = getattr(_tls, "client", None)
+    if c is None:
+        c = ApiClient()
+        _tls.client = c
+    return c
 
 PATCH_RADIUS = 850.0 * u.arcsec
 SPACING_ARCSEC = 1600.0
@@ -84,6 +100,18 @@ FIELDS = {
     "dra": (260.0, 62.0, 3),
     "lyn": (125.0, 48.0, 3),
     "cvn": (197.0, 45.0, 3),
+    # batch 4 (2026-12-22 campaign phase): b = -23.5, -47.8, -71.1,
+    # -52.3, +30.6, +34.6, -30.8, +50.5, +51.9, +67.7 deg
+    "peg": (330.0, 25.0, 3),
+    "psc": (10.0, 15.0, 3),
+    "cet": (25.0, -12.0, 3),
+    "eri": (55.0, -25.0, 3),
+    "hya": (145.0, -10.0, 3),
+    "lib": (230.0, -15.0, 3),
+    "aqr": (315.0, -5.0, 3),
+    "um2": (175.0, 65.0, 3),
+    "um3": (200.0, 65.0, 3),
+    "vi2": (205.0, 8.0, 3),
 }
 
 FETCH_LO, FETCH_HI = 9.9, 14.1
@@ -253,7 +281,9 @@ def field_sources(client, ra, dec, grid_n, log):
     n_patch_rows = 0
     for (pra, pdec) in patch_centers(ra, dec, grid_n):
         center = SkyCoord(pra, pdec, unit=u.deg)
-        rc = _query_refcat(client, "apass", center, PATCH_RADIUS)
+        rc = dasch_fetch.call_with_backoff(
+            lambda: _query_refcat(client, "apass", center, PATCH_RADIUS),
+            COUNTER, "querycat")
         n_patch_rows += len(rc)
         for row in rc:
             rt = str(row["ref_text"])
@@ -282,7 +312,10 @@ def field_sources(client, ra, dec, grid_n, log):
 
 
 def process_source(client, src):
-    lc = _query_lc(client, "apass", src["gsc_bin_index"], src["ref_number"])
+    lc = dasch_fetch.call_with_backoff(
+        lambda: _query_lc(client, "apass", src["gsc_bin_index"],
+                          src["ref_number"]),
+        COUNTER, "lightcurve")
 
     def _f(v):
         try:
@@ -391,7 +424,8 @@ def process_source(client, src):
     return rec, arrays
 
 
-def run_field(field):
+def run_field(field, workers=1):
+    req_start = COUNTER.snapshot()
     ra, dec, grid_n = FIELDS[field]
     out_dir = os.path.join(RUN_DIR, field)
     arr_dir = os.path.join(out_dir, "arrays")
@@ -439,41 +473,74 @@ def run_field(field):
                     done[d["ref_text"]] = d
         log(f"resuming: {len(done)} already done")
 
-    out = open(stats_path, "a")
-    n_new = 0
-    for i, src in enumerate(band):
-        rt = src["ref_text"]
-        if rt in done:
-            continue
+    todo = [(i, src) for i, src in enumerate(band)
+            if src["ref_text"] not in done]
+
+    def _work(item):
+        i, src = item
         t0 = time_mod.time()
         try:
-            rec, arrays = process_source(client, src)
+            rec, arrays = process_source(
+                get_client() if workers > 1 else client, src)
         except Exception as e:  # noqa: BLE001
-            rec = {"ref_text": rt, "status": "error", "error": repr(e)}
+            rec = {"ref_text": src["ref_text"], "status": "error",
+                   "error": repr(e)}
             arrays = None
         rec["field"] = field
         rec["src_index"] = i
         rec["fetch_proc_s"] = round(time_mod.time() - t0, 2)
+        return rec, arrays
+
+    out = open(stats_path, "a")
+    n_new = 0
+    if workers > 1 and len(todo) > 1:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            results = list(pool.map(_work, todo))
+    else:
+        results = [_work(item) for item in todo]
+    for rec, arrays in results:
+        rt = rec["ref_text"]
         out.write(json.dumps(rec) + "\n")
         out.flush()
         done[rt] = rec
         n_new += 1
         if arrays is not None and rec.get("n_det_post", 0) >= MIN_DET_SAVE:
             np.savez_compressed(
-                os.path.join(arr_dir, f"src_{i:04d}.npz"), **arrays)
+                os.path.join(arr_dir, f"src_{rec['src_index']:04d}.npz"),
+                **arrays)
         if n_new % 25 == 0:
             log(f"processed {len(done)}/{len(band)} band sources")
     out.close()
     log(f"done: {len(done)} band sources, {n_new} new")
+    req_end = COUNTER.snapshot()
+    field_reqs = {k: req_end.get(k, 0) - req_start.get(k, 0)
+                  for k in set(req_start) | set(req_end) if k != "total"}
+    field_reqs["total"] = sum(field_reqs.values())
+    field_reqs["field"] = field
+    field_reqs["workers"] = workers
+    with open(os.path.join(out_dir, "api_requests.json"), "w") as f:
+        json.dump(field_reqs, f, indent=1)
+    log(f"API requests this field: {field_reqs}")
 
 
 def main():
-    fields = sys.argv[1:]
+    args = sys.argv[1:]
+    workers = 1
+    if "--workers" in args:
+        k = args.index("--workers")
+        workers = int(args[k + 1])
+        del args[k:k + 2]
+    fields = args
     if not fields:
-        print("usage: run_dimming_screen.py FIELD [FIELD ...]")
+        print("usage: run_dimming_screen.py FIELD [FIELD ...] [--workers N]")
         return 2
+    key = dasch_fetch.ensure_api_key()
+    print(f"DASCH API key active: {key} "
+          f"({'full' if key else 'public'} API); workers={workers}",
+          flush=True)
     for field in fields:
-        run_field(field)
+        run_field(field, workers=workers)
+    print(f"API requests this run: {COUNTER.snapshot()}", flush=True)
     return 0
 
 

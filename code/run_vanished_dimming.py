@@ -24,8 +24,10 @@ Outputs: runs/2026-12-22-vanished-batch2/<field>/stats.jsonl and
 import json
 import os
 import sys
+import threading
 import time as time_mod
 import warnings
+from concurrent.futures import ThreadPoolExecutor
 
 warnings.filterwarnings("ignore")
 
@@ -44,9 +46,22 @@ import pandas as pd  # noqa: E402
 sys.path.insert(0, os.path.join(PROJECT, "code"))
 import run_field_screen as R  # noqa: E402
 import run_vanished_screen as V  # noqa: E402
+import dasch_fetch  # noqa: E402  (API key, request counting, backoff)
 
 from daschlab.apiclient import ApiClient  # noqa: E402
 from daschlab.lightcurves import _query_lc  # noqa: E402
+
+# Parallel fetch support (added 2026-12-22, campaign phase).
+COUNTER = dasch_fetch.RequestCounter()
+_tls = threading.local()
+
+
+def get_client():
+    c = getattr(_tls, "client", None)
+    if c is None:
+        c = ApiClient()
+        _tls.client = c
+    return c
 
 FETCH_LO, FETCH_HI = 9.9, 14.1
 
@@ -59,8 +74,10 @@ def log(msg):
 
 
 def fetch_df(client, src):
-    lc = _query_lc(client, "apass", src["gsc_bin_index"],
-                   src["ref_number"])
+    lc = dasch_fetch.call_with_backoff(
+        lambda: _query_lc(client, "apass", src["gsc_bin_index"],
+                          src["ref_number"]),
+        COUNTER, "lightcurve")
     pos = lc["pos"]
     df = pd.DataFrame({
         "time": np.asarray(lc["time"].jd, dtype=float),
@@ -78,7 +95,8 @@ def fetch_df(client, src):
     return df
 
 
-def run_field(client, field):
+def run_field(client, field, workers=1):
+    req_start = COUNTER.snapshot()
     with open(os.path.join(DIMMING_DIR, field, "census.json")) as f:
         census = json.load(f)
     srcs = census["sources"]
@@ -112,7 +130,7 @@ def run_field(client, field):
                     done[d["ref_text"]] = d
         log(f"{field}: resuming, {len(done)} done")
 
-    out = open(stats_path, "a")
+    todo = []
     for i, src in enumerate(band):
         rt = src["ref_text"]
         if rt in done:
@@ -128,30 +146,60 @@ def run_field(client, field):
             "nn_arcsec": nn[rt][0],
             "nn_ref_text": nn[rt][1],
         }
+        todo.append((src, meta))
+
+    def _work(item):
+        src, meta = item
+        rt = src["ref_text"]
         try:
-            df = fetch_df(client, src)
+            df = fetch_df(get_client() if workers > 1 else client, src)
             rec = V.process_source(rt, meta, df)
         except Exception as e:  # noqa: BLE001
             rec = dict(meta, ref_text=rt, status="error", error=repr(e))
+        return rec
+
+    out = open(stats_path, "a")
+    if workers > 1 and len(todo) > 1:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            results = list(pool.map(_work, todo))
+    else:
+        results = [_work(item) for item in todo]
+    for rec in results:
         out.write(json.dumps(rec) + "\n")
         out.flush()
-        done[rt] = rec
-        if (i + 1) % 50 == 0:
-            log(f"{field}: {len(done)}/{len(band)}")
+        done[rec["ref_text"]] = rec
+    log(f"{field}: {len(done)}/{len(band)}")
     out.close()
     log(f"{field}: done, {len(done)} sources")
+    req_end = COUNTER.snapshot()
+    field_reqs = {k: req_end.get(k, 0) - req_start.get(k, 0)
+                  for k in set(req_start) | set(req_end) if k != "total"}
+    field_reqs["total"] = sum(field_reqs.values())
+    field_reqs["field"] = field
+    field_reqs["workers"] = workers
+    with open(os.path.join(out_dir, "api_requests.json"), "w") as f:
+        json.dump(field_reqs, f, indent=1)
+    log(f"{field}: API requests this field: {field_reqs}")
     return list(done.values())
 
 
 def main():
-    fields = sys.argv[1:]
+    args = sys.argv[1:]
+    workers = 1
+    if "--workers" in args:
+        k = args.index("--workers")
+        workers = int(args[k + 1])
+        del args[k:k + 2]
+    fields = args
     if not fields:
-        print("usage: run_vanished_dimming.py FIELD [FIELD ...]")
+        print("usage: run_vanished_dimming.py FIELD [FIELD ...] [--workers N]")
         return 2
+    key = dasch_fetch.ensure_api_key()
+    log(f"DASCH API key active: {key}; workers={workers}")
     client = ApiClient()
     summary = {}
     for field in fields:
-        recs = run_field(client, field)
+        recs = run_field(client, field, workers=workers)
         counts = {}
         for r in recs:
             counts[r.get("status", "?")] = counts.get(r.get("status", "?"), 0) + 1
