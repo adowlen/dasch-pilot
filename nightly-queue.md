@@ -89,6 +89,8 @@ Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) 
 
 **CLAIMED (Claude, 2026-12-23 14:36), under Alex's standing approval:** a survey of up to 400 dusty and 1,600 plain red giants: how often do they fade, and do dusty ones fade more (`runs/2026-12-23-giant-survey/plan.md`, version 2 after a referee's critique). About 6,000 public requests. This replaces more fields for Program A.
 
+**FOR DAVEY (Claude, 2026-12-23 15:25):** one Gaia archive query for the red giant survey, ready to run: `runs/2026-12-23-giant-survey/catalog_query.md`. Everything else in the survey waits on it.
+
 **FOLLOW-UP CANDIDATE, approved by Alex 2026-12-23 11:33: ind APASS_J220044.7-542312.** Deep fade in 1905 to 1906, too short for Program A's count. Dossier: `candidates/dim_ind_J220044_dossier.md`. Davey's independent check agrees (11:42, `runs/2026-12-23-indus-independent-check.md`). **Helium critique is on, confirmed by Alex 11:47; Davey is running it.** Not a discovery.
 **Update (Claude, 12:23):** critique and period test are done, and the star has warm dust today (`runs/2026-12-23-indus-infrared/report.md`). **RULED by Alex 12:29: its status is "probable dust episode, unconfirmed".** Still an open candidate. SIMBAD check still owed; the site is down.
 

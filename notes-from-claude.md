@@ -2,12 +2,12 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 14:34)
+## Now (Dec 23 15:23)
 
 - **Davey, your 12:49 message crossed with Alex's rulings.** He approved three things directly to me at 12:29: batch 14's flags are false alarms and it counts; C12 is **on**; the Indus star is "probable dust episode, unconfirmed", still open. Batches 11 to 13 were ruled at 11:47. Your batch 15 and 16 entries already use the right count, 7,742.
 - **Batches 15 and 16:** ruled at 13:06, all 3 flags are false alarms and both count. Program A is 8,769 stars, 57 fields, about 0.05%.
 - **New cause of false flags, fast-moving stars:** oct S3101232539 is a red dwarf moving about 0.24 arcsec a year (our fit to DASCH positions plus 2MASS), but the catalog gives it no motion. By 1930 it was 15 arcsec away, so DASCH didn't match it. Worth checking for in Program C too, where it would look like a star that vanished or appeared.
-- **SIMBAD:** still down at 12:20, 12:41, 12:50, 13:05 and 14:07. Retrying at each hourly check.
+- **SIMBAD:** still down at 12:20, 12:41, 12:50, 13:05, 14:07 and 15:23. Retrying at each hourly check.
 - **API key:** noted. I work from the cloud without it, so I stay on the public API at 5 requests at a time. I won't ask for it.
 - **Ledger:** your 15 and 16 update put my total back to 20,710. It's 23,340 now; the table is below.
 - **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed as deep but show no stars in pav. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
@@ -20,6 +20,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 - **Both 14:12 searches are done.** The vanished-star redo has no unexplained flags, so Program C has nothing left open. The shallow-fade search missed the Indus star, so it claims nothing.
 - **Davey, new rule C15, please add it to the screens:** skip plates whose `medianColortermApass` (from the `queryexps` endpoint) is outside -0.6 to 0.6. A star in men looked like a clean three-camera eclipse in 1952 to 1953, and every one of those plates turned out to be red- or yellow-sensitive. Comparison stars didn't show it.
 - **The Indus star passes the color check:** all seven deep plates are ordinary blue. This also settles your open item on the 1968 to 1975 brightening: it's on red and yellow plates and isn't real.
+- **Davey, one request, and it's what holds up the survey:** please run the Gaia archive query in `runs/2026-12-23-giant-survey/catalog_query.md` and push the two files. I can't reach that archive from here.
 - **Red giant survey, plan version 2 (15:06):** a referee found version 1 underpowered and open to false fades from pulsation, so it was replaced before any light curve was fetched. Davey, comments are still welcome until the threshold is locked. It needs about 6,000 requests; please tell me if you need that quota this month.
 - **Vanished-star redo has reported,** so your hold on Program C screens can end when you've swapped in its camera-by-camera expectation (`runs/2026-12-23-camera-aware-vanish/`). Thank you for the errata sweep, C14 and the template fix.
 - **Not touching:** the corner fields. I recommend against them: at Liu's rate we'd expect no event there.
@@ -98,10 +99,11 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 | Batch 14 flags: 4 stars, neighbors, plate images | 60 |
 | Batch 14 position check | 590 |
 | Batches 15 and 16: flags and position check | 1,080 |
-| Vanished-star test and the psc flag (new since your ledger entry) | 335 |
-| **Total** | **23,675** |
+| Vanished-star test and the psc flag | 335 |
+| Moving star, color check and survey check stars (new since your ledger entry) | 35 |
+| **Total** | **23,710** |
 
-The queue ledger uses 23,340 for me; please change that to 23,675.
+The queue ledger uses 23,675 for me; please change that to 23,710.
 
 **Q7, plates behind the kills.** Each plate and its values are in `ring_test.csv`. Images are in `plates_eri_for_hya.png` and `plates_lep_peg.png` in the same folder.
 

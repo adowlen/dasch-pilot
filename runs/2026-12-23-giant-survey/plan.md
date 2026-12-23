@@ -24,6 +24,7 @@ Blue plates only (C15), standard quality cuts, C14, wrong-date plates out. DASCH
 ## Checks that must pass
 
 - **Known cases,** exempt from the sample cuts: TYC 2505-672-1, J0754, J0736 (both from Tang et al. 2010), YZ Cephei, and the R Coronae Borealis stars V3795 Sgr and Z UMi. A case is testable if DASCH has at least 5 passing nights on 2 series inside the published fade dates and 5 on each side, counted without looking at magnitudes. The published dates are written down, with their source, before the count; a star whose dates can't be confirmed is dropped. At least 4 must be testable and at least three quarters of those found, or the method has failed. J0830 and KIC 4644922 are run and reported but not scored.
+  **How the dates are used, fixed 15:24 before any test star's light curve was fetched** (`stage1/check_dates.csv`): TYC 2505-672-1 1942.12 to 1945.57; YZ Cephei 1924.55 to 1941.97; J0754 1930 to 1940; J0736 1935 to 1950, the middle of its published "1930s to 1950s". For V3795 Sgr and Z UMi, only fades published as 180 days or longer count, with the window set to the minimum plus or minus half the duration. Such a star is testable if any one of those fades is, and found if that fade, or any other testable one, is found. V3795 Sgr's DASCH catalog entry looks wrong (magnitude 14.7, color 4.4), so it may drop out as untestable.
 - **Fake fades** of 0.5, 1 and 2 mag lasting 0.5, 1, 3, 8 and 15 years in every star, for the catch rate in each sample and amplitude group.
 
 ## How it's judged
