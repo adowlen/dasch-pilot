@@ -1,0 +1,25 @@
+[12:03:25] vol: patch (100.207,-74.244): 842 rows, 842 unique so far
+[12:03:31] vol: patch (101.800,-74.244): 830 rows, 1599 unique so far
+[12:03:37] vol: patch (103.393,-74.244): 813 rows, 2346 unique so far
+[12:03:42] vol: patch (100.207,-73.800): 740 rows, 3056 unique so far
+[12:03:48] vol: patch (101.800,-73.800): 752 rows, 3730 unique so far
+[12:03:54] vol: patch (103.393,-73.800): 826 rows, 4472 unique so far
+[12:03:59] vol: patch (100.207,-73.356): 838 rows, 5259 unique so far
+[12:04:06] vol: patch (101.800,-73.356): 809 rows, 5996 unique so far
+[12:04:12] vol: patch (103.393,-73.356): 803 rows, 6723 unique so far
+[12:04:12] vol: census: 7253 patch rows, 6723 unique
+[12:04:12] vol: fetch band 9.9-14.1: 305 sources
+[12:07:26] vol: processed 25/305 band sources
+[12:07:26] vol: processed 50/305 band sources
+[12:07:27] vol: processed 75/305 band sources
+[12:07:27] vol: processed 100/305 band sources
+[12:07:27] vol: processed 125/305 band sources
+[12:07:28] vol: processed 150/305 band sources
+[12:07:28] vol: processed 175/305 band sources
+[12:07:28] vol: processed 200/305 band sources
+[12:07:28] vol: processed 225/305 band sources
+[12:07:29] vol: processed 250/305 band sources
+[12:07:29] vol: processed 275/305 band sources
+[12:07:29] vol: processed 300/305 band sources
+[12:07:29] vol: done: 305 band sources, 305 new
+[12:07:29] vol: API requests this field: {'lightcurve': 369, 'querycat': 9, 'total': 378, 'field': 'vol', 'workers': 24}

@@ -1,0 +1,20 @@
+[11:58:49] oct: patch (351.394,-77.644): 502 rows, 502 unique so far
+[11:58:54] oct: patch (353.400,-77.644): 480 rows, 933 unique so far
+[11:58:59] oct: patch (355.406,-77.644): 528 rows, 1411 unique so far
+[11:59:05] oct: patch (351.394,-77.200): 450 rows, 1827 unique so far
+[11:59:09] oct: patch (353.400,-77.200): 487 rows, 2273 unique so far
+[11:59:14] oct: patch (355.406,-77.200): 513 rows, 2732 unique so far
+[11:59:19] oct: patch (351.394,-76.756): 465 rows, 3163 unique so far
+[11:59:24] oct: patch (353.400,-76.756): 469 rows, 3590 unique so far
+[11:59:29] oct: patch (355.406,-76.756): 521 rows, 4060 unique so far
+[11:59:29] oct: census: 4415 patch rows, 4060 unique
+[11:59:29] oct: fetch band 9.9-14.1: 188 sources
+[12:00:48] oct: processed 25/188 band sources
+[12:00:48] oct: processed 50/188 band sources
+[12:00:48] oct: processed 75/188 band sources
+[12:00:49] oct: processed 100/188 band sources
+[12:00:49] oct: processed 125/188 band sources
+[12:00:50] oct: processed 150/188 band sources
+[12:00:50] oct: processed 175/188 band sources
+[12:00:50] oct: done: 188 band sources, 188 new
+[12:00:50] oct: API requests this field: {'querycat': 9, 'lightcurve': 253, 'total': 262, 'field': 'oct', 'workers': 24}

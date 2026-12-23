@@ -1,0 +1,21 @@
+[12:00:55] men: patch (54.497,-78.244): 614 rows, 614 unique so far
+[12:01:00] men: patch (56.600,-78.244): 542 rows, 1098 unique so far
+[12:01:05] men: patch (58.703,-78.244): 556 rows, 1604 unique so far
+[12:01:11] men: patch (54.497,-77.800): 558 rows, 2131 unique so far
+[12:01:16] men: patch (56.600,-77.800): 551 rows, 2633 unique so far
+[12:01:22] men: patch (58.703,-77.800): 575 rows, 3148 unique so far
+[12:01:27] men: patch (54.497,-77.356): 539 rows, 3647 unique so far
+[12:01:33] men: patch (56.600,-77.356): 515 rows, 4121 unique so far
+[12:01:39] men: patch (58.703,-77.356): 538 rows, 4622 unique so far
+[12:01:39] men: census: 4988 patch rows, 4622 unique
+[12:01:39] men: fetch band 9.9-14.1: 219 sources
+[12:03:17] men: processed 25/219 band sources
+[12:03:17] men: processed 50/219 band sources
+[12:03:18] men: processed 75/219 band sources
+[12:03:18] men: processed 100/219 band sources
+[12:03:18] men: processed 125/219 band sources
+[12:03:19] men: processed 150/219 band sources
+[12:03:19] men: processed 175/219 band sources
+[12:03:19] men: processed 200/219 band sources
+[12:03:19] men: done: 219 band sources, 219 new
+[12:03:19] men: API requests this field: {'lightcurve': 251, 'querycat': 9, 'total': 260, 'field': 'men', 'workers': 24}
