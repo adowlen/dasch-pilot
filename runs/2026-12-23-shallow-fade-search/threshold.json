@@ -1,0 +1,51 @@
+{
+ "score_cut": 5.652513455654275,
+ "rule": "event score must be greater than score_cut",
+ "locked_at": "2026-12-23T21:18:31+00:00",
+ "stars": 5776,
+ "fields": 38,
+ "shuffles_per_star": 20,
+ "brightenings_above_cut": 0,
+ "shuffled_events_above_cut_per_run": 0.25,
+ "expected_false_events_total": 0.25,
+ "top_brightening_scores": [
+  5.653,
+  5.45,
+  5.409,
+  5.248,
+  5.138,
+  5.002,
+  4.923,
+  4.173,
+  4.073,
+  3.931
+ ],
+ "top_shuffled_scores": [
+  8.244,
+  6.332,
+  6.039,
+  5.864,
+  5.758,
+  5.397,
+  5.193,
+  5.16,
+  5.085,
+  4.833
+ ],
+ "one_camera_brightenings_above_cut": 4,
+ "fades_in_real_curves_looked_at_before_lock": false,
+ "code_sha256": {
+  "search.c": "18576de74db5468e4e7605b9dbfafae7d644111b8d8015109f3cd2440a7ec4eb",
+  "common.py": "eaa2c36f433ea1fe82a734f81dfb32e6a05355ca0367fed8c18314c3f15192ed",
+  "s1_load.py": "73da157d27bc0431819a02f895c8b612664594107e97d6a7280178bb121013b4",
+  "s2_diff.py": "a7dfcb733f1ada94bec4d4c27cd26636b98202a40d73d416dafbce97420a8143",
+  "s3_threshold.py": "8e3e2df3c4c6ee8ecb1be04067e42d06684ca6d4d83162f321e9c97014b20a20"
+ },
+ "definitions": {
+  "window": "first and last night more than 0.15 mag off; 0.5 to 10 years between them; median at least 0.3 mag over at least 5 nights",
+  "normal": "median of the nearest 5 to 10 nights within 10 years on each side is within 0.15 mag",
+  "cameras_agree": "at least 2 series, each with at least 2 nights in the window and own median at least max(0.15, half the event depth)",
+  "score": "(depth - larger faint offset of the two sides, if any) / sqrt(1.571*mean night variance/nights + (year-to-year wander)^2/years); wander floor 0.03 mag",
+  "night": "JD floor (noon UT)"
+ }
+}

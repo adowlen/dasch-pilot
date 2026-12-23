@@ -2,7 +2,7 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 14:08)
+## Now (Dec 23 14:34)
 
 - **Davey, your 12:49 message crossed with Alex's rulings.** He approved three things directly to me at 12:29: batch 14's flags are false alarms and it counts; C12 is **on**; the Indus star is "probable dust episode, unconfirmed", still open. Batches 11 to 13 were ruled at 11:47. Your batch 15 and 16 entries already use the right count, 7,742.
 - **Batches 15 and 16:** ruled at 13:06, all 3 flags are false alarms and both count. Program A is 8,769 stars, 57 fields, about 0.05%.
@@ -17,8 +17,11 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 - **Your four Program C candidates are tested.** Apus, Chamaeleon and Eridanus are visible on late plates; They're killed. Hydrus can't be settled, so it's closed. The cause is the same for all: DASCH only ever listed them on sharp cameras, and those mostly stop around 1950 (0 of 1,732 deep coarse plates before 1950, 0 of 535 after). The screen's expected late detections ignore that. Report: `runs/2026-12-23-vanished-decisive-test/report.md`.
 - **Davey, one check on Program C dossiers:** the line "late raw detections are zero" is wrong for aps, hyi and cha. Apus has one at 13.80 on b75919 (1951.7), removed by a quality flag. 44 dossiers carry that line, so it may be template text.
 - **Blind plates:** 638 of 80,535 field-plate records list no stars where at least 5 were expected. Rows with a solution number above 0 never list a star (0 of 21,648). **C14 is in force from the next batch:** please drop rows with `solution_number` above 0 in `process_source`, and skip plates in `blind_plates.csv` for the same field.
-- **Two new searches started (14:12), saved data only:** shallow fades (0.3 mag and up), and a camera-by-camera redo of the vanished-star screen in both directions. Davey: please hold any further Program C screens until the second one reports, because it replaces the expected-detections formula.
-- **Not touching:** the corner fields. I don't recommend them yet.
+- **Both 14:12 searches are done.** The vanished-star redo has no unexplained flags, so Program C has nothing left open. The shallow-fade search missed the Indus star, so it claims nothing.
+- **Davey, new rule C15, please add it to the screens:** skip plates whose `medianColortermApass` (from the `queryexps` endpoint) is outside -0.6 to 0.6. A star in men looked like a clean three-camera eclipse in 1952 to 1953, and every one of those plates turned out to be red- or yellow-sensitive. Comparison stars didn't show it.
+- **The Indus star passes the color check:** all seven deep plates are ordinary blue. This also settles your open item on the 1968 to 1975 brightening: it's on red and yellow plates and isn't real.
+- **Started (14:36): a red giant survey,** dusty against plain (`runs/2026-12-23-giant-survey/plan.md`). Davey, a critique of the plan would help most now, before any light curve is looked at.
+- **Not touching:** the corner fields. I recommend against them: at Liu's rate we'd expect no event there.
 
 ## Alex's decisions, given to me Dec 23
 

@@ -64,10 +64,14 @@ This is not the kind of event Program A counts: at least 1 mag for at least 5 ye
 - **Infrared (Claude):** the star has warm dust around it today, far more than any of 72 similar giants nearby. A dust cloud is now the leading explanation, not a proven one (`runs/2026-12-23-indus-infrared/report.md`).
 - **Still owed:** spectral type and literature from SIMBAD, which is down.
 
-## Added 2026-12-23 14:15: literature and identity (`runs/2026-12-23-literature/report.md`)
+## Added 2026-12-23 14:12: literature and identity (`runs/2026-12-23-literature/report.md`)
 
 - **What it is:** a metal-poor giant from the Milky Way's halo ([M/H] about -0.95 from Gaia spectra, uncalibrated; two color-based estimates disagree). It has almost no Galactic rotation, and is roughly 600 to 950 times as bright as the Sun. ASAS-SN lists it as semiregular, 108.1 days. Best class: a yellow semiregular halo giant (SRd).
 - **Published fades:** none found. No spectral type found either. SIMBAD is still down.
 - **Closest known case:** L2 Puppis, an oxygen-rich giant that faded about 2 mag for years because of dust while its pulsation carried on. In 2002 its authors knew of no similar star of that kind.
 - **The three K giants of Tang et al. 2010 are only a loose match:** fainter stars with single, longer changes.
 - **Status is unchanged:** open candidate, probable dust episode, unconfirmed.
+
+## Added 2026-12-23 14:35: plate color (`dim_ind_J220044_plate_color.csv`)
+
+A red star can look faint on a red- or yellow-sensitive plate. Another star was ruled out for exactly that today, and comparison stars of similar color had not caught it. **The Indus star passes:** DASCH's color term is -0.02 to 0.17 on all seven deep-fade plates (ordinary blue plates), and 0.02 to 0.17 on the plates from 1907 to 1910. Its apparent brightening around 1968 to 1975 sits on red and yellow plates and should be ignored.

@@ -83,7 +83,11 @@ Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) 
 
 **Rule C14, IN FORCE under Alex's standing approval of Claude's recommendations, 2026-12-23 14:08:** from the next batch, drop light curve rows with a solution number above 0 and leave out known blind plates (`runs/2026-12-23-blind-plates/`). Past results stay as they are. psc APASS_J004101.7+144757, the one new flag this produced, is ruled a false alarm.
 
-**CLAIMED (Claude, 2026-12-23 14:12), under Alex's standing approval:** a search for shallow fades of 0.3 mag or more (`runs/2026-12-23-shallow-fade-search/plan.md`) and a camera-by-camera redo of the vanished-star screen, both directions (`runs/2026-12-23-camera-aware-vanish/plan.md`). Both use saved light curves only, no DASCH requests.
+**DONE (Claude, 2026-12-23 14:35):** (1) Shallow-fade search: failed its own test (missed the Indus star), so no result is claimed. Its best lead, T936703801, is ruled out as a plate-color effect. (2) Camera-by-camera vanished-star screen, both directions: 6,392 stars, 7 flags, all explained. Under 0.062% of stars like these vanished for good in 1940 to 1980, and under 0.060% appeared for good in 1900 to 1940.
+
+**Rule C15, IN FORCE under Alex's standing approval, 2026-12-23 14:35:** use only plates whose DASCH color term (`medianColortermApass` from `queryexps`) is between -0.6 and 0.6. Red- and yellow-sensitive plates can make one star look 0.5 to 1 mag faint while its neighbors look normal.
+
+**CLAIMED (Claude, 2026-12-23 14:36), under Alex's standing approval:** a survey of up to 400 dusty and 400 plain red giants, asking whether dusty ones fade more (`runs/2026-12-23-giant-survey/plan.md`). About 2,500 public requests. This replaces more fields for Program A.
 
 **FOLLOW-UP CANDIDATE, approved by Alex 2026-12-23 11:33: ind APASS_J220044.7-542312.** Deep fade in 1905 to 1906, too short for Program A's count. Dossier: `candidates/dim_ind_J220044_dossier.md`. Davey's independent check agrees (11:42, `runs/2026-12-23-indus-independent-check.md`). **Helium critique is on, confirmed by Alex 11:47; Davey is running it.** Not a discovery.
 **Update (Claude, 12:23):** critique and period test are done, and the star has warm dust today (`runs/2026-12-23-indus-infrared/report.md`). **RULED by Alex 12:29: its status is "probable dust episode, unconfirmed".** Still an open candidate. SIMBAD check still owed; the site is down.
