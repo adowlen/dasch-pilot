@@ -1,0 +1,19 @@
+=== van_hor_132 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132`
+- Query target: `3:17:00.3 -55:21:02
+- Refcat: 319 sources from `apass`
+- Exposures: 4146 relevant exposures
+  van_hor_132 plate dsb 964 1982.7 -> ambiguous
+  van_hor_132 plate am 28116 1951.0 -> absent
+  van_hor_132 plate rb 16806 1950.8 -> absent
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132_cmp`
+- Query target: `3:17:05.1 -55:19:33
+- Refcat: 302 sources from `apass`
+- Exposures: 4143 relevant exposures
+- Querying API ...
+- Fetched 1728 rows in 3 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132_cmp/lightcurves/APASS_J031705.1-551933.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132_cmp/cutouts/03842_am28116m0s0.fits`
+van_hor_132 SURVIVES - genuinely absent/faint on late deep plates ['ambiguous', 'absent', 'absent'] ctrl: ambiguous
+API operation counts: {'querycat': 4, 'lightcurve': 5, 'cutout': 5}

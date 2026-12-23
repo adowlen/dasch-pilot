@@ -1,0 +1,76 @@
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132`
+- Query target: `3:17:00.3 -55:21:02
+- Refcat: 319 sources from `apass`
+- Exposures: 4146 relevant exposures
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132/cutouts/03986_ax04827m0s0.fits`
+  van_hor_132 r2 plate ax 4827 1954.0 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132/cutouts/03825_am28087m0s0.fits`
+  van_hor_132 r2 plate am 28087 1950.8 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132/cutouts/03809_rb16774m2s0.fits`
+  van_hor_132 r2 plate rb 16774 1950.7 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132/cutouts/03987_ax04828m0s0.fits`
+  van_hor_132 r2 plate ax 4828 1954.0 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132/cutouts/03834_am28102m0s0.fits`
+  van_hor_132 r2 plate am 28102 1950.9 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132/cutouts/03832_rb16820m1s0.fits`
+  van_hor_132 r2 plate rb 16820 1950.9 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_hor_132/cutouts/03877_am28232m0s0.fits`
+  van_hor_132 r2 plate am 28232 1951.9 -> absent
+van_hor_132 combined: {'present': 0, 'absent': 9, 'n_plates': 10} SURVIVES - genuinely absent/faint on late deep plates
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_119`
+- Query target: `5:40:29.0 -44:28:51
+- Refcat: 580 sources from `apass`
+- Exposures: 3992 relevant exposures
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_119/cutouts/03680_am28230m0s0.fits`
+  van_pic_119 r2 plate am 28230 1951.9 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_119/cutouts/03776_ax04829m0s0.fits`
+  van_pic_119 r2 plate ax 4829 1954.0 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_119/cutouts/03553_rb16775m0s0.fits`
+  van_pic_119 r2 plate rb 16775 1950.7 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_119/cutouts/03766_am28478m0s0.fits`
+  van_pic_119 r2 plate am 28478 1953.2 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_119/cutouts/03764_am28471m0s0.fits`
+  van_pic_119 r2 plate am 28471 1953.2 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_119/cutouts/03748_am28413m0s0.fits`
+  van_pic_119 r2 plate am 28413 1953.0 -> absent
+van_pic_119 combined: {'present': 0, 'absent': 8, 'n_plates': 8} SURVIVES - genuinely absent/faint on late deep plates
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_236`
+- Query target: `5:41:33.0 -44:44:38
+- Refcat: 564 sources from `apass`
+- Exposures: 3969 relevant exposures
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_236/cutouts/03643_rb16863m1s0.fits`
+  van_pic_236 r2 plate rb 16863 1951.2 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch7/sessions/van_pic_236/cutouts/03531_rb16775m0s0.fits`
+  van_pic_236 r2 plate rb 16775 1950.7 -> absent
+van_pic_236 combined: {'present': 0, 'absent': 4, 'n_plates': 4} SURVIVES - genuinely absent/faint on late deep plates
+API operation counts (round2): {'querycat': 0, 'lightcurve': 0, 'cutout': 15}

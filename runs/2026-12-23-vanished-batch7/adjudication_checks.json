@@ -1,0 +1,68 @@
+{
+ "hor:S0111003211": {
+  "expected_late_det": 14.61,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.3,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.006944444444444444,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "S0111003209",
+    "sep_arcsec": 10.5,
+    "stdmag": 14.729999542236328
+   }
+  ],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "gru:APASS_J224035.2-503735": {
+  "expected_late_det": 18.72,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 2.0,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.0064516129032258064,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "pic:APASS_J053847.5-444109": {
+  "expected_late_det": 20.08,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 1.6,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.011406844106463879,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "pic:APASS_J054029.0-442851": {
+  "expected_late_det": 38.24,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.3,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.011406844106463879,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "pic:S0300032808": {
+  "expected_late_det": 5.35,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.5,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.011406844106463879,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ }
+}

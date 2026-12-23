@@ -1,0 +1,43 @@
+{
+  "hor": {
+    "n_sources": 163,
+    "n_screenable_early": 144,
+    "total_rows": 279557,
+    "status_counts": {
+      "screened_no_flag": 143,
+      "not_screenable": 19,
+      "candidate_vanished": 1
+    },
+    "candidates": [
+      "S0111003211"
+    ]
+  },
+  "gru": {
+    "n_sources": 165,
+    "n_screenable_early": 155,
+    "total_rows": 396835,
+    "status_counts": {
+      "screened_no_flag": 154,
+      "candidate_vanished": 1,
+      "not_screenable": 10
+    },
+    "candidates": [
+      "APASS_J224035.2-503735"
+    ]
+  },
+  "pic": {
+    "n_sources": 290,
+    "n_screenable_early": 263,
+    "total_rows": 415182,
+    "status_counts": {
+      "screened_no_flag": 260,
+      "candidate_vanished": 3,
+      "not_screenable": 27
+    },
+    "candidates": [
+      "APASS_J053847.5-444109",
+      "APASS_J054029.0-442851",
+      "S0300032808"
+    ]
+  }
+}

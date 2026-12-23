@@ -103,6 +103,24 @@ item, per the verification rule.
   ~0.10%. Report: `runs/2026-12-23-pair-light-search/report.md`. Also
   added `code/run_missing_plate_batch.py`, which runs the missing-plate
   search on a nightly batch without downloads.
+- **2026-12-23 - Nightly screen: dimming batch 7 + Program C
+  piggyback.** Full report: `runs/2026-12-23-nightly-batch7.md`.
+  Three new off-plane fields (hor, gru, pic): 618 fetched, 521
+  eligible, zero dimming events under detector v1 and v2;
+  injection recovery 77.9% (Liu box 77.8%). Missing-plate batch
+  search on the new fields: 0 stars flagged, combined catch rate
+  63.4% on 1,042 injections; the 521 eligible stay out of the
+  cumulative behind the ~0.10% limit until the flags are viewed
+  and ruled (standing rule). Program C piggyback: 5 vanished
+  flags, all KILLED on the project's own data checks - two at
+  the cutout gate (present on late plates) and three on the
+  pair-light test (merged light unchanged after the claimed
+  vanishing; the gate's peak classifier cannot separate a star
+  from a brighter neighbor inside ~30 arcsec, so pair-light was
+  decisive). Cumulative Program C: 26 flags, 23 killed, 3
+  closed, 0 unresolved. December API total ~13,320 of 100,000
+  (Davey pipeline; ~34,030 combined with Claude).
+
 - **2026-12-23 - Missing-plate search of all Program A stars (Claude).**
   Full report: `runs/2026-12-23-missing-plate-search/report.md`. 28 of
   4,334 stars flagged, no candidates; ruled by Alex as 27 false
@@ -377,7 +395,7 @@ item, per the verification rule.
   pipeline loads a key automatically when present
   (code/dasch_fetch.py). Registered limits: 100 requests/second, 200
   concurrent, 100,000 requests/month quota. December 2026 usage:
-  11,696 requests.
+  ~13,320 requests (Davey pipeline).
 - Fetching is parallel by default (--workers 24; ramp until the limit
   bites, then back off, per the maintainer's guidance).
 - Bulk downloads are the maintainer-endorsed route for archive-scale

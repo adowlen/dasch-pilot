@@ -125,6 +125,11 @@ FIELDS = {
     "sex": (155.0, 0.0, 3),
     "for": (40.0, -30.0, 3),
     "ari": (45.0, 12.0, 3),
+    # batch 7 (2026-12-23, Davey): b = -51.3, -56.1, -31.0 deg; all
+    # >= 22 deg from any screened field center
+    "hor": (50.0, -55.0, 3),
+    "gru": (340.0, -50.0, 3),
+    "pic": (85.0, -45.0, 3),
 }
 
 FETCH_LO, FETCH_HI = 9.9, 14.1

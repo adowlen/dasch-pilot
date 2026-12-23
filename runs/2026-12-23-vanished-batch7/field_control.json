@@ -1,0 +1,17 @@
+{
+ "hor": {
+  "n_screenable_early": 144,
+  "frac_last_det_before_1950": 0.006944444444444444,
+  "median_last_det": 1989.6676629931508
+ },
+ "gru": {
+  "n_screenable_early": 155,
+  "frac_last_det_before_1950": 0.0064516129032258064,
+  "median_last_det": 1989.667304490411
+ },
+ "pic": {
+  "n_screenable_early": 263,
+  "frac_last_det_before_1950": 0.011406844106463879,
+  "median_last_det": 1989.247553024658
+ }
+}
