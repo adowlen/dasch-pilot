@@ -93,6 +93,11 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-23 - Pair-light search of merged pairs (Claude).** 315
+  stars searched, no flags, no real gain in catch rate; limit stays
+  ~0.10%. Report: `runs/2026-12-23-pair-light-search/report.md`. Also
+  added `code/run_missing_plate_batch.py`, which runs the missing-plate
+  search on a nightly batch without downloads.
 - **2026-12-23 - Missing-plate search of all Program A stars (Claude).**
   Full report: `runs/2026-12-23-missing-plate-search/report.md`. 28 of
   4,334 stars flagged, no candidates; ruled by Alex as 27 false

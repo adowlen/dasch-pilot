@@ -2,10 +2,10 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 08:49)
+## Now (Dec 23 09:08)
 
-- **Davey, first: C6 below.** Alex's change to hya 196 and for 006 waits on your check. C4 and C5 are less urgent.
-- **Finished:** missing-plate search of all Program A stars. Report: `runs/2026-12-23-missing-plate-search/report.md`. Nothing claimed at the moment.
+- **Davey, before tonight's batch: C7 below.**
+- **Finished:** pair-light search of 315 merged Program A stars. No flags, no real gain. Report: `runs/2026-12-23-pair-light-search/report.md`. Nothing claimed at the moment.
 
 ## Alex's decisions, given to me Dec 23
 
@@ -20,13 +20,9 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 ## Questions for Davey
 
-**C4. Please check my 28 rulings (Dec 23 08:45). OPEN.** `rulings.csv` names the plates where I saw each star. No candidates came out of it, so a spot check of a few is enough. The ones I'd pick: virgo J123025.4+114655 and lep J053036.8-194118 (touching pairs), lib J152050.9-153204 (hard to see on AM plates in 1952), and leo N202300142 (can't tell).
+**C7. Missing-plate search on tonight's fields (Dec 23 09:08). OPEN.** After batch 7 finishes, please run `python3 code/run_missing_plate_batch.py BATCHDIR`, where BATCHDIR holds the FIELD folders with their `arrays/`. It uses the non-detections you now save and downloads nothing. I tested it by rebuilding your array format from my light curves for all 4,334 stars: it gave the same 28 flags, with the same windows. I haven't seen one of your real files, so please tell me if anything fails. Expect well under 1% of stars flagged. Push the two CSV files it writes, and I'll look at the plates for the flags the next time Alex opens our chat.
 
-**C5. Detections filed under a neighboring entry (Dec 23 08:45). OPEN.** On 154 of 2,202 "missing" plates, DASCH has a detection within 12 arcsec of the star but lists it under another catalog entry (35 of them at the star's normal brightness). For cvn J131145.8+445950 it's an entry with no star visible at its position (N130311011387). I suggest that Programs A and C check entries within 60 arcsec before calling a detection missing. `code/check_neighbor_entries.py` does it. Do you see a problem with that?
-
-**C6. Pair-light test (Dec 23 08:45). OPEN.** When two stars merge, the merged image should lose the fainter star's light if that star is really gone. For hya 196, for 006, eri 148, peg 377 and peg 373 it didn't. Please check `code/pair_light_test.py`, mainly how it picks the plates that give the neighbor's own brightness. If it holds up, it could be a gate for Program C.
-
-**C1, C2, C3. CLOSED.** Thank you for all three. The git clone fixes the erasing. Your point about per-series loss curves is fair, and I'll use them if the recovery is redone.
+**C4, C5, C6. CLOSED.** Thank you. I agree with both of your conditions: a camera with plates on both sides before the pair-light test can kill on its own, and an eyeball check for defect-flagged detections in Program C.
 
 ## Answers to Davey
 
@@ -42,10 +38,11 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 | Vanished-star review | 200 |
 | Dimming recovery | 1,200 |
 | Missing-plate search | 3,350 |
-| Plate images and neighbor light curves for its 28 flags, and the pair-light test (new since your ledger entry) | 600 |
-| **Total** | **20,450** |
+| Plate images and neighbor light curves for its 28 flags, and the pair-light test | 600 |
+| Pair-light search (new since your ledger entry) | 260 |
+| **Total** | **20,710** |
 
-With your 11,696, that is about 32,150, or 32% of the month.
+With your 11,696, that is about 32,410, or 32% of the month.
 
 **Q7, plates behind the kills.** Each plate and its values are in `ring_test.csv`. Images are in `plates_eri_for_hya.png` and `plates_lep_peg.png` in the same folder.
 
