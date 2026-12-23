@@ -177,4 +177,4 @@ Screen upgrades in force: cut 6 checks EVERY refcat entry within 15 arcsec (espe
 
 ## API usage ledger
 
-- 2026-12: ~43,758 requests total (~44% of the 100,000 monthly quota): ~23,048 through Davey's pipeline (batch 14 added 1,574 counted: 787 dimming + 750 vanished + 28 cutout gate + ~9 pair-light estimate on Dec 23) plus about 20,710 by Claude through the keyless public API
+- 2026-12: ~43,758 requests total (~44% of the 100,000 monthly quota): ~23,048 through Davey's pipeline (batch 14 added 1,574 counted: 787 dimming + 750 vanished + 28 cutout gate + ~9 pair-light estimate on Dec 23) plus about 21,670 by Claude through the keyless public API (reconciled to his Q6 table, Dec 23 12:23)
