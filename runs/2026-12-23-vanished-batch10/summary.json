@@ -1,0 +1,39 @@
+{
+  "crv": {
+    "n_sources": 147,
+    "n_screenable_early": 133,
+    "total_rows": 393046,
+    "status_counts": {
+      "screened_no_flag": 133,
+      "not_screenable": 14
+    },
+    "candidates": []
+  },
+  "dor": {
+    "n_sources": 152,
+    "n_screenable_early": 142,
+    "total_rows": 302500,
+    "status_counts": {
+      "screened_no_flag": 141,
+      "candidate_vanished": 1,
+      "not_screenable": 10
+    },
+    "candidates": [
+      "APASS_J040645.5-515702"
+    ]
+  },
+  "cae": {
+    "n_sources": 190,
+    "n_screenable_early": 184,
+    "total_rows": 321453,
+    "status_counts": {
+      "screened_no_flag": 183,
+      "error": 1,
+      "not_screenable": 5,
+      "candidate_vanished": 1
+    },
+    "candidates": [
+      "S0303122242"
+    ]
+  }
+}

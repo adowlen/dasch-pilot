@@ -1,0 +1,16 @@
+[10:37:25] DASCH API key active: False; workers=24
+[10:37:25] crv: census 3329, band 147
+[10:38:00] crv: 147/147
+[10:38:00] crv: done, 147 sources
+[10:38:00] crv: API requests this field: {'lightcurve': 183, 'total': 183, 'field': 'crv', 'workers': 24}
+[10:38:00] crv: {"n_sources": 147, "n_screenable_early": 133, "total_rows": 393046, "status_counts": {"screened_no_flag": 133, "not_screenable": 14}, "candidates": []}
+[10:38:00] dor: census 2688, band 152
+[10:38:35] dor: 152/152
+[10:38:35] dor: done, 152 sources
+[10:38:35] dor: API requests this field: {'lightcurve': 218, 'total': 218, 'field': 'dor', 'workers': 24}
+[10:38:35] dor: {"n_sources": 152, "n_screenable_early": 142, "total_rows": 302500, "status_counts": {"screened_no_flag": 141, "candidate_vanished": 1, "not_screenable": 10}, "candidates": ["APASS_J040645.5-515702"]}
+[10:38:35] cae: census 2864, band 190
+[10:39:13] cae: 190/190
+[10:39:13] cae: done, 190 sources
+[10:39:13] cae: API requests this field: {'lightcurve': 275, 'total': 275, 'field': 'cae', 'workers': 24}
+[10:39:13] cae: {"n_sources": 190, "n_screenable_early": 184, "total_rows": 321453, "status_counts": {"screened_no_flag": 183, "error": 1, "not_screenable": 5, "candidate_vanished": 1}, "candidates": ["S0303122242"]}

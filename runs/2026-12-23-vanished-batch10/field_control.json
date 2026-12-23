@@ -1,0 +1,17 @@
+{
+ "crv": {
+  "n_screenable_early": 133,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.4940987315067
+ },
+ "dor": {
+  "n_screenable_early": 142,
+  "frac_last_det_before_1950": 0.007042253521126761,
+  "median_last_det": 1989.667661138356
+ },
+ "cae": {
+  "n_screenable_early": 184,
+  "frac_last_det_before_1950": 0.005434782608695652,
+  "median_last_det": 1989.4240257945205
+ }
+}

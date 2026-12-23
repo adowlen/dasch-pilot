@@ -1,0 +1,18 @@
+[10:31:04] crv: patch (192.440,-15.244): 382 rows, 382 unique so far
+[10:31:08] crv: patch (192.900,-15.244): 442 rows, 788 unique so far
+[10:31:13] crv: patch (193.360,-15.244): 457 rows, 1226 unique so far
+[10:31:17] crv: patch (192.440,-14.800): 394 rows, 1599 unique so far
+[10:31:21] crv: patch (192.900,-14.800): 395 rows, 1958 unique so far
+[10:31:26] crv: patch (193.360,-14.800): 415 rows, 2322 unique so far
+[10:31:30] crv: patch (192.440,-14.356): 364 rows, 2665 unique so far
+[10:31:35] crv: patch (192.900,-14.356): 372 rows, 3001 unique so far
+[10:31:40] crv: patch (193.360,-14.356): 367 rows, 3329 unique so far
+[10:31:40] crv: census: 3588 patch rows, 3329 unique
+[10:31:40] crv: fetch band 9.9-14.1: 147 sources
+[10:32:40] crv: processed 25/147 band sources
+[10:32:41] crv: processed 50/147 band sources
+[10:32:41] crv: processed 75/147 band sources
+[10:32:41] crv: processed 100/147 band sources
+[10:32:41] crv: processed 125/147 band sources
+[10:32:42] crv: done: 147 band sources, 147 new
+[10:32:42] crv: API requests this field: {'querycat': 9, 'lightcurve': 227, 'total': 236, 'field': 'crv', 'workers': 24}

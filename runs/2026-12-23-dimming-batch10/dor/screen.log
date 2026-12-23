@@ -1,0 +1,19 @@
+[10:32:47] dor: patch (61.375,-52.644): 352 rows, 352 unique so far
+[10:32:51] dor: patch (62.100,-52.644): 339 rows, 666 unique so far
+[10:32:56] dor: patch (62.825,-52.644): 303 rows, 942 unique so far
+[10:33:00] dor: patch (61.375,-52.200): 352 rows, 1274 unique so far
+[10:33:04] dor: patch (62.100,-52.200): 292 rows, 1522 unique so far
+[10:33:10] dor: patch (62.825,-52.200): 345 rows, 1821 unique so far
+[10:33:14] dor: patch (61.375,-51.756): 324 rows, 2116 unique so far
+[10:33:19] dor: patch (62.100,-51.756): 352 rows, 2431 unique so far
+[10:33:23] dor: patch (62.825,-51.756): 289 rows, 2688 unique so far
+[10:33:23] dor: census: 2948 patch rows, 2688 unique
+[10:33:23] dor: fetch band 9.9-14.1: 152 sources
+[10:34:10] dor: processed 25/152 band sources
+[10:34:10] dor: processed 50/152 band sources
+[10:34:10] dor: processed 75/152 band sources
+[10:34:10] dor: processed 100/152 band sources
+[10:34:10] dor: processed 125/152 band sources
+[10:34:10] dor: processed 150/152 band sources
+[10:34:10] dor: done: 152 band sources, 152 new
+[10:34:10] dor: API requests this field: {'querycat': 9, 'lightcurve': 195, 'total': 204, 'field': 'dor', 'workers': 24}

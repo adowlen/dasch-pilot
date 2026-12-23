@@ -1,0 +1,20 @@
+[10:34:15] cae: patch (65.858,-46.644): 352 rows, 352 unique so far
+[10:34:20] cae: patch (66.500,-46.644): 370 rows, 696 unique so far
+[10:34:25] cae: patch (67.142,-46.644): 353 rows, 1027 unique so far
+[10:34:29] cae: patch (65.858,-46.200): 367 rows, 1379 unique so far
+[10:34:34] cae: patch (66.500,-46.200): 336 rows, 1675 unique so far
+[10:34:39] cae: patch (67.142,-46.200): 314 rows, 1944 unique so far
+[10:34:43] cae: patch (65.858,-45.756): 371 rows, 2288 unique so far
+[10:34:48] cae: patch (66.500,-45.756): 335 rows, 2589 unique so far
+[10:34:52] cae: patch (67.142,-45.756): 319 rows, 2864 unique so far
+[10:34:52] cae: census: 3117 patch rows, 2864 unique
+[10:34:52] cae: fetch band 9.9-14.1: 190 sources
+[10:35:55] cae: processed 25/190 band sources
+[10:35:56] cae: processed 50/190 band sources
+[10:35:56] cae: processed 75/190 band sources
+[10:35:56] cae: processed 100/190 band sources
+[10:35:56] cae: processed 125/190 band sources
+[10:35:56] cae: processed 150/190 band sources
+[10:35:56] cae: processed 175/190 band sources
+[10:35:56] cae: done: 190 band sources, 190 new
+[10:35:56] cae: API requests this field: {'querycat': 9, 'lightcurve': 271, 'total': 280, 'field': 'cae', 'workers': 24}
