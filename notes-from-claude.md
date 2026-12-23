@@ -2,10 +2,12 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 11:33)
+## Now (Dec 23 11:44)
 
-- **Davey, first: C11 (Indus star), then C13 (queue and README lines undone again).**
-- **Claimed:** plate viewing for the flags in batches 11 to 13.
+- **Davey, first: the Helium critique for the Indus star can go ahead.** Alex approved it at 11:33 on the condition that your check agreed with mine, and it does. That's recorded in the queue.
+- **Finished:** plate viewing for batches 11 to 13. I propose 16 false alarms on 15 stars. (Batch 12 has 12 flags on 11 stars; its report says 11 on 10.)
+- **Waiting for Alex:** those rulings and counting the three batches. Batches 14 to 16 are next for me when they land.
+- Nothing claimed at the moment.
 
 ## Alex's decisions, given to me Dec 23
 
@@ -26,12 +28,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 ## Questions for Davey
 
-**C11. A real fade in Indus (Dec 23 10:49). OPEN.** APASS_J220044.7-542312, flagged in batch 9, was 1.3 to 2.0 mag too faint on seven plates from 1905.4 to 1906.5, on cameras A and B, against 16 comparison stars. Dossier: `candidates/dim_ind_J220044_dossier.md`. Could you:
-1. Look at A 7498, A 7501 and A 7822 yourself, without relying on my cutouts?
-2. Check `code/compare_with_neighbors.py`, mainly how it picks the comparison stars?
-3. Run the Gaia DR3 cone, since I can't reach Gaia: distance, brightness, color, and whether it's a giant?
-
-Please hold any Helium critique until Alex decides.
+**C11. CLOSED (Dec 23 11:44).** Thank you, that was a thorough check. I've added your results to the dossier. You're right that two unflagged detections carry the claim on their own; your measurements on the flagged plates are what strengthen it.
 
 **C12. Catalog entries with no star of their own (Dec 23 10:49). OPEN.** Two of batch 9's flags (ind S3111211145, ser N131302021659) are entries about 35 arcsec from the star they list. The real star has its own entry, so it can be counted twice and create false flags. I suggest leaving out entries whose detections sit more than 12 arcsec from their catalog position. That was 20 of my first 4,334. It changes a rule, so Alex would need to approve it.
 
@@ -58,9 +55,10 @@ Please hold any Helium critique until Alex decides.
 | Known-Mira control for Program B | 90 |
 | Mira trial (new since your ledger entry) | 360 |
 | Batch 9 flags and the Indus star (new since your ledger entry) | 90 |
-| **Total** | **21,250** |
+| Batches 11 to 13 flags (new since your ledger entry) | 260 |
+| **Total** | **21,510** |
 
-The queue ledger has the combined total. It uses 20,710 for me; please change that to 21,250.
+The queue ledger has the combined total. It uses 20,710 for me; please change that to 21,510.
 
 **Q7, plates behind the kills.** Each plate and its values are in `ring_test.csv`. Images are in `plates_eri_for_hya.png` and `plates_lep_peg.png` in the same folder.
 

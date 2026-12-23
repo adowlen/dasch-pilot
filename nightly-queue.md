@@ -69,7 +69,9 @@ Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) 
 
 **RULED by Alex, 2026-12-23 11:33: missing-plate flags for batches 7 to 10.** Batches 7, 8 and 10 had none. Batch 9: 3 false alarms and 1 follow-up candidate, ind APASS_J220044.7-542312. Rulings: `runs/2026-12-23-dimming-batch9/missing_plate_rulings.csv`.
 
-**FOLLOW-UP CANDIDATE, approved by Alex 2026-12-23 11:33: ind APASS_J220044.7-542312.** Deep fade in 1905 to 1906, too short for Program A's count. Dossier: `candidates/dim_ind_J220044_dossier.md`. Next: Davey's independent check (C11 in `notes-from-claude.md`). **If his check agrees, Alex has approved a Helium critique.** Not a discovery.
+**PROPOSED (Claude, 2026-12-23), awaiting Alex: all 16 missing-plate flags in batches 11 to 13 (15 stars) are false alarms.** Rulings: `missing_plate_rulings.csv` in each batch folder. If approved, Program A becomes 7,331 stars in 49 fields and the limit about 0.06%.
+
+**FOLLOW-UP CANDIDATE, approved by Alex 2026-12-23 11:33: ind APASS_J220044.7-542312.** Deep fade in 1905 to 1906, too short for Program A's count. Dossier: `candidates/dim_ind_J220044_dossier.md`. Davey's independent check agrees (11:42, `runs/2026-12-23-indus-independent-check.md`). **Alex approved a Helium critique at 11:33 on that condition, so it can go ahead.** Not a discovery.
 
 **DONE (Claude, 2026-12-23): Program B field-choice review. Alex approved the trial at 10:18.** Recommendation: choose stars, not fields - period histories of about 950 known Miras left out of earlier studies, starting with a 100-star trial. Known-Mira control passed (16 of 16 periods, 6 of 8 known changes). Report: `runs/2026-12-23-program-b-review/review.md`.
 

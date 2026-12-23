@@ -1,0 +1,13 @@
+field,star,window,proposed_ruling,star_seen_on,note
+cam,APASS_J121245.1+773516,1934-1959,False alarm,i52717 ir6857 ir7022 ir2100,"In the glare of a very bright star; plain to see on ir2154 and md28091, where it is not listed"
+cam,N11012031667,1944-1962,False alarm,ac38909 ac40819,Catalog entry 17 arcsec from the star it lists. 112 of 129 missing plates have the star at normal brightness under another entry
+equ,APASS_J211302.8+030909,1963-1984,False alarm,dny72 dnb2369 dnb1817,Close pair
+equ,APASS_J211415.9+041116,1960-1982,False alarm,dny72 dnb490 dnb1532,Middle star of three
+equ,APASS_J211447.9+032755,1961-1982,False alarm,dsb781 dsb787,"Beside a much brighter star; also visible on dsb103, dnb1452 and dnb824, where it is not listed"
+equ,APASS_J211611.7+042750,1957-1978,False alarm,dnb1789 dnb1532,"Beside a much brighter star; also visible on dsb100, dsb103 and dsb121, where it is not listed"
+equ,APASS_J211624.2+030956,1911-1928,False alarm,mc6414 mc13833 i42467 b42591,Normal on all four; missing only on coarse AX plates near a bright star
+tel,APASS_J200759.5-554422,1947-1960,False alarm,a26017 b74740 b74320,153 of 163 missing plates have it at normal brightness under S3122323461
+tel,APASS_J200855.1-554053,1950-1958,False alarm,b75069 am28342,"Plain to see on mf38572 and mf38624, where it is filed under S3122323426"
+tel,APASS_J201306.1-554257,1949-1958,False alarm,mf38624 mf38542 am27379,Merges with a brighter star on the other plates
+tel,S3122323426,1905-1922,False alarm,b44692 b45015,"Catalog entry 15 arcsec from the star it lists, which is APASS_J200855.1-554053. Both windows"
+tel,S3122323426,1929-1934,False alarm,b44692 b45015,"Catalog entry 15 arcsec from the star it lists, which is APASS_J200855.1-554053. Both windows"

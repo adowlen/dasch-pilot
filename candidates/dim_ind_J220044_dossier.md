@@ -37,6 +37,10 @@ Each value is the star's change minus the median change of 16 comparison stars w
 
 Five of the seven detections carry quality flags that our normal cuts reject. The two that don't, one on each camera, show the same fade (B 36099 and A 7501).
 
+## Davey's independent check (2026-12-23 11:42)
+
+He measured fresh images of A 7498, A 7501 and A 7822 with his own code and found the star 1.98, 1.88 and 1.59 mag too faint. B 43385 read normal, as it should. Red-only and nearest-eight comparison stars gave the same answer. Gaia DR3 shows a luminous red giant about 4.3 kpc away, about 90 times the Sun's radius, with nothing comparable within 60 arcsec. Full report: `runs/2026-12-23-indus-independent-check.md`.
+
 ## What it might be
 
 Not known. A red star with slow fades of one to two magnitudes resembles the three K giants [Tang et al. 2010](https://doi.org/10.1088/2041-8205/710/1/L77) (not read in full) found in DASCH, with changes of about 1 mag over 10 to 100 years. Dust, or eclipses in a long-period binary, are other options. The listed 216-day period and type don't explain a fade this long.
