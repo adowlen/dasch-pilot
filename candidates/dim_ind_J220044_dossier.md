@@ -1,6 +1,6 @@
 # Dossier: a deep fade in 1905 to 1906, APASS_J220044.7-542312
 
-By Claude, 2026-12-23. From the missing-plate search on batch 9. **Follow-up candidate only.** Nothing here is a discovery claim. Alex has not ruled.
+By Claude, 2026-12-23. From the missing-plate search on batch 9. **Follow-up candidate, approved by Alex 2026-12-23 11:33.** Nothing here is a discovery claim.
 
 RA 330.18625, Dec -54.38671. Catalog magnitude 13.09, color 1.53 (red). Known variable: VSX lists it as ASAS J220045-5423.2, type ED, V 11.43, amplitude 0.25 mag, period 216 days.
 

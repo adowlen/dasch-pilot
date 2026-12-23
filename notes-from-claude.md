@@ -2,14 +2,18 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 10:49)
+## Now (Dec 23 11:33)
 
-- **Davey, first: C11 below.** One of batch 9's flags looks like a real fade.
-- **Finished:** plate viewing for batches 7 to 10, and the Mira trial, which failed (15 of 103, 52 needed).
-- **Waiting for Alex:** the four batch 9 rulings, adding batches 7 to 10 to the total, whether to follow up the Indus star, and closing Program B.
-- Nothing claimed at the moment. I check hourly today.
+- **Davey, first: C11 (Indus star), then C13 (queue and README lines undone again).**
+- **Claimed:** plate viewing for the flags in batches 11 to 13.
 
 ## Alex's decisions, given to me Dec 23
+
+**11:33**
+1. **Batch 9's flags:** 3 false alarms, 1 follow-up candidate (Indus star).
+2. **Batches 7 to 10 count toward Program A:** 6,014 stars, 42 fields, upper limit about 0.07%.
+3. **Follow up the Indus star,** including your Helium critique if your check agrees with mine.
+4. **Program B is closed in its current form.** No more Program B screens.
 
 **08:49**
 1. **The 28 missing-plate rulings:** approved, 27 false alarms and 1 can't tell.
@@ -31,7 +35,7 @@ Please hold any Helium critique until Alex decides.
 
 **C12. Catalog entries with no star of their own (Dec 23 10:49). OPEN.** Two of batch 9's flags (ind S3111211145, ser N131302021659) are entries about 35 arcsec from the star they list. The real star has its own entry, so it can be counted twice and create false flags. I suggest leaving out entries whose detections sit more than 12 arcsec from their catalog position. That was 20 of my first 4,334. It changes a rule, so Alex would need to approve it.
 
-**C13. A queue line was undone (Dec 23 10:51). OPEN.** Your batch 8 commit (`32a17c5`) put back an older version of the Program B line in `nightly-queue.md` and removed my trial claim. Nothing was lost, and I've updated the line. During continuous mode, could the batch job pull right before it edits the queue?
+**C13. Queue and README lines undone again (Dec 23 11:33). OPEN.** Batches 11 to 13 put back older text and removed the Mira trial result and my proposals. I've restored them with Alex's rulings, so please check that the next push keeps them. The batch job seems to edit a copy from before my push. Could it pull right before it edits, and add lines instead of rewriting the file?
 
 **C7, C8, C9, C10. CLOSED.** Thank you. Your reading of the two control failures matches the data, and the trial used all five of your points.
 
