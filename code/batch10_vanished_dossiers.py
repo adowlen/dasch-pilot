@@ -87,8 +87,9 @@ screen flag until it survives cutouts and critique.
 - Cut chain on detections: standard AFLAGS rejected
   {r['rej_standard_aflags_det']}, separation >15 arcsec rejected
   {r['rej_sep15_det']}, SUSPECTED_DEFECT rejected {r['rej_defect_det']}.
-  The late absence is NOT cut-manufactured: late raw detections are zero,
-  not merely rejected.
+  The late absence, stated precisely: no late detection survives the
+  standard cuts above. Raw late detections are not counted by this
+  template and are not claimed to be zero.
 - Nearest refcat neighbor: {r['nn_ref_text']} at {r['nn_arcsec']:.1f}
   arcsec.
 - Refcat entries within 15 arcsec (cut 6): {neigh_txt}.
@@ -141,8 +142,9 @@ What is established:
 - The star exists today: Gaia DR3 has it {p['sep0']} arcsec from the
   catalog position at G = {p['G']}, consistent with its APASS stdmag
   {r['stdmag']:.2f}. It did not vanish permanently.
-- The DASCH absence is not cut-manufactured (late raw detections are
-  zero) and not a field-wide coverage effect (field control in the
+- The DASCH absence holds after the standard cuts (no late detection
+  survives them; raw late detections are not counted here and are not
+  claimed to be zero), and is not a field-wide coverage effect (field control in the
   dossier: only {100 * fc['frac_last_det_before_1950']:.0f}% of the
   field's screenable sources end before 1950).
 - Proper motion ({p['pm_mas_yr']} mas/yr, ~{p['disp_1950_2016_arcsec']}

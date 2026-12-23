@@ -215,8 +215,9 @@ What is established:
 - The star exists today: Gaia DR3 has it 0.65 arcsec from the
   catalog position at G = 9.90886, consistent with its APASS stdmag
   10.70. It did not vanish permanently.
-- The DASCH absence is not cut-manufactured (late raw detections are
-  zero) and not a field-wide coverage effect (field control in the
+- The DASCH absence holds after the standard cuts (no late detection
+  survives them; raw late detections are not counted here and are not
+  claimed to be zero), and is not a field-wide coverage effect (field control in the
   dossier: only 1% of the field's screenable sources end before 1950).
 - Proper motion (40.3 mas/yr, ~2.7 arcsec since 1950) is too small
   to walk it out of the extraction window.

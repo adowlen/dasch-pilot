@@ -38,6 +38,7 @@ Fields: rycnc, virgo, coma, leo, sgp. Resumable per field: sources
 already in stats.jsonl are skipped.
 """
 
+import csv
 import json
 import os
 import sys
@@ -59,6 +60,25 @@ import numpy as np  # noqa: E402
 sys.path.insert(0, os.path.join(PROJECT, "code"))
 import run_field_screen as R  # noqa: E402  (cut constants + col helpers)
 import dasch_fetch  # noqa: E402  (API key loading, request counting, backoff)
+
+
+def _load_blind_plates():
+    """C14 (Claude's blind-plate census, in force 2026-12-23): plates that
+    list no stars where at least 5 were expected, keyed by field.
+    data/blind_plates.csv comes from runs/2026-12-23-blind-plates/."""
+    path = os.path.join(PROJECT, "data", "blind_plates.csv")
+    out = {}
+    try:
+        with open(path, newline="") as f:
+            for row in csv.DictReader(f):
+                out.setdefault(row["field"], set()).add(
+                    (row["series"], int(row["plate"])))
+    except OSError:
+        pass
+    return out
+
+
+BLIND_PLATES = _load_blind_plates()
 
 from astropy import units as u  # noqa: E402
 from astropy.coordinates import SkyCoord  # noqa: E402
@@ -356,11 +376,31 @@ def field_sources(client, ra, dec, grid_n, log):
     return srcs, n_patch_rows
 
 
-def process_source(client, src):
+def process_source(client, src, blind_plates=None):
     lc = dasch_fetch.call_with_backoff(
         lambda: _query_lc(client, "apass", src["gsc_bin_index"],
                           src["ref_number"]),
         COUNTER, "lightcurve")
+    n_rows_fetched = int(len(lc))
+    # C14 (in force 2026-12-23, Alex via Claude): drop alternate-solution
+    # rows (solnum > 0 never list a star: 0 of 21,648 in the census) and
+    # rows on this field's blind plates, before any accounting. n_rows in
+    # the record stays the fetched count; the drops are tallied alongside.
+    rej_solnum = 0
+    if "solnum" in lc.colnames:
+        sol = np.asarray(lc["solnum"], dtype=int)
+        rej_solnum = int((sol > 0).sum())
+        if rej_solnum:
+            lc = lc[sol <= 0]
+    rej_blind = 0
+    if blind_plates:
+        ser_c = np.asarray(lc["series"])
+        plate_c = np.asarray(lc["platenum"], dtype=int)
+        blind_mask = np.array([(s, p) in blind_plates
+                               for s, p in zip(ser_c, plate_c)])
+        rej_blind = int(blind_mask.sum())
+        if rej_blind:
+            lc = lc[~blind_mask]
 
     def _f(v):
         try:
@@ -377,7 +417,10 @@ def process_source(client, src):
         "color": src["color"],
         "ra_deg": src["ra_deg"],
         "dec_deg": src["dec_deg"],
-        "n_rows": int(len(lc)),
+        "n_rows": n_rows_fetched,
+        "n_rows_post_c14": int(len(lc)),
+        "rej_solnum_rows": rej_solnum,
+        "rej_blindplate_rows": rej_blind,
     }
     t_all = np.asarray(lc["time"].decimalyear, dtype=float)
     mag_all = R.col_as_float(lc, "magcal_magdep")
@@ -570,7 +613,8 @@ def run_field(field, workers=1):
         t0 = time_mod.time()
         try:
             rec, arrays = process_source(
-                get_client() if workers > 1 else client, src)
+                get_client() if workers > 1 else client, src,
+                blind_plates=BLIND_PLATES.get(field))
         except Exception as e:  # noqa: BLE001
             rec = {"ref_text": src["ref_text"], "status": "error",
                    "error": repr(e)}
