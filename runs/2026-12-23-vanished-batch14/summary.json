@@ -1,0 +1,40 @@
+{
+  "tuc": {
+    "n_sources": 137,
+    "n_screenable_early": 120,
+    "total_rows": 377716,
+    "status_counts": {
+      "not_screenable": 17,
+      "screened_no_flag": 120
+    },
+    "candidates": []
+  },
+  "hyi": {
+    "n_sources": 160,
+    "n_screenable_early": 146,
+    "total_rows": 411523,
+    "status_counts": {
+      "screened_no_flag": 145,
+      "not_screenable": 14,
+      "candidate_vanished": 1
+    },
+    "candidates": [
+      "S012301255"
+    ]
+  },
+  "pav": {
+    "n_sources": 253,
+    "n_screenable_early": 210,
+    "total_rows": 657021,
+    "status_counts": {
+      "screened_no_flag": 208,
+      "error": 1,
+      "not_screenable": 42,
+      "candidate_vanished": 2
+    },
+    "candidates": [
+      "S3130330135",
+      "S31303308"
+    ]
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "stem": "van_pav_170",
+  "ref_text": "S3130330135",
+  "ra": 314.49825,
+  "dec": -59.94056,
+  "stdmag": 13.149999618530273,
+  "color": 0.7300000190734863,
+  "refcat_within_15arcsec": [],
+  "nearest_neighbor": {
+    "ref_text": "S3130330136",
+    "sep_arcsec": 22.56702998144026,
+    "stdmag": 13.0600004196167
+  },
+  "m_early_recomputed": 13.387804985046387,
+  "t_last_recomputed": 1949.4276161534253,
+  "n_det_good": 62,
+  "comparisons": [
+    {
+      "ref_text": "S313033028943",
+      "stdmag": NaN,
+      "sep_arcsec": 208.6937276888215,
+      "ra": 314.419931,
+      "dec": -59.983265,
+      "own_good_median": null,
+      "points_on_late_plates": [
+        {
+          "series": "am",
+          "platenum": 28013,
+          "mag": null,
+          "dev_from_own_good_median": null,
+          "good": false
+        },
+        {
+          "series": "b",
+          "platenum": 75580,
+          "mag": null,
+          "dev_from_own_good_median": null,
+          "good": false
+        },
+        {
+          "series": "dsb",
+          "platenum": 955,
+          "mag": null,
+          "dev_from_own_good_median": null,
+          "good": false
+        }
+      ]
+    },
+    {
+      "ref_text": "S3130330147",
+      "stdmag": 14.119999885559082,
+      "sep_arcsec": 260.0687711260296,
+      "ra": 314.35538,
+      "dec": -59.95050400000001,
+      "own_good_median": 14.506696224212646,
+      "points_on_late_plates": [
+        {
+          "series": "am",
+          "platenum": 28013,
+          "mag": 14.349493980407715,
+          "dev_from_own_good_median": -0.15720224380493164,
+          "good": true
+        },
+        {
+          "series": "b",
+          "platenum": 75580,
+          "mag": 15.157027244567871,
+          "dev_from_own_good_median": 0.6503310203552246,
+          "good": false
+        },
+        {
+          "series": "dsb",
+          "platenum": 955,
+          "mag": 14.4823637008667,
+          "dev_from_own_good_median": -0.024332523345947266,
+          "good": true
+        }
+      ]
+    },
+    {
+      "ref_text": "S3130330169",
+      "stdmag": 12.4399995803833,
+      "sep_arcsec": 296.93782782631956,
+      "ra": 314.548397,
+      "dec": -60.019138,
+      "own_good_median": null,
+      "points_on_late_plates": [
+        {
+          "series": "am",
+          "platenum": 28013,
+          "mag": null,
+          "dev_from_own_good_median": null,
+          "good": false
+        },
+        {
+          "series": "b",
+          "platenum": 75580,
+          "mag": null,
+          "dev_from_own_good_median": null,
+          "good": false
+        },
+        {
+          "series": "dsb",
+          "platenum": 955,
+          "mag": null,
+          "dev_from_own_good_median": null,
+          "good": false
+        }
+      ]
+    }
+  ],
+  "comparisons_detected_on_late": true,
+  "late_plates": [
+    {
+      "label": "late_deep",
+      "series": "b",
+      "platenum": 75580,
+      "year": 1950.7557989947995,
+      "lim": 15.75719928741455,
+      "lc_mag": null,
+      "exp_local_id": 5564,
+      "cutout": "cutouts/05564_b75580m0s0.fits",
+      "analysis": {
+        "border_median": 3565.0,
+        "noise_mad_sigma": 323.2068,
+        "naive_center": {
+          "center_median": 7496.0,
+          "peak_near_center": 7655.0,
+          "peak_sig": 12.654436725959973,
+          "core_sig": 12.162491630745393
+        },
+        "n_peaks": 2,
+        "target": {
+          "pred_px": [
+            416.99624326410327,
+            416.99249999994123
+          ],
+          "local_peak": 7655.0,
+          "local_peak_sig": 12.654436725959973,
+          "peak": null,
+          "aperture": 7601.0,
+          "aperture_sig": 24.900720503964713,
+          "blank_median": 3558.5,
+          "blank_aperture_sigma": 162.3447,
+          "witness_median_ap_sig": 19.510954161115208,
+          "sensitivity_witnesses": [
+            {
+              "ref_text": "S3130330141",
+              "stdmag": 13.579999923706055,
+              "ap_sig": 18.494598222177874
+            },
+            {
+              "ref_text": "S3130330110",
+              "stdmag": 13.270000457763672,
+              "ap_sig": 16.116941298360835
+            },
+            {
+              "ref_text": "S313033094",
+              "stdmag": 12.989999771118164,
+              "ap_sig": 22.615459574596525
+            },
+            {
+              "ref_text": "S313033079",
+              "stdmag": 13.260000228881836,
+              "ap_sig": 19.775822678535242
+            },
+            {
+              "ref_text": "S3130330196",
+              "stdmag": 13.550000190734863,
+              "ap_sig": 20.687463157097216
+            },
+            {
+              "ref_text": "S313033068",
+              "stdmag": 13.710000038146973,
+              "ap_sig": 17.989500119190833
+            },
+            {
+              "ref_text": "S313033076",
+              "stdmag": 13.359999656677246,
+              "ap_sig": 18.10037531252945
+            },
+            {
+              "ref_text": "S3130330151",
+              "stdmag": 13.180000305175781,
+              "ap_sig": 19.510954161115208
+            },
+            {
+              "ref_text": "S313033081",
+              "stdmag": 12.859999656677246,
+              "ap_sig": 23.72421150798271
+            },
+            {
+              "ref_text": "S3130330203",
+              "stdmag": 13.619999885559082,
+              "ap_sig": 19.825100542241294
+            },
+            {
+              "ref_text": "S3130322376",
+              "stdmag": 13.199999809265137,
+              "ap_sig": 18.62395261440626
+            }
+          ],
+          "mirror_test": {
+            "interferer": "S3130330136",
+            "interferer_stdmag": 13.0600004196167,
+            "interferer_dist_px": 15.671548660687687,
+            "target_ap": 7601.0,
+            "halo_ref_ap": 7148.0,
+            "ref_median_ap": 3796.0,
+            "excess": 453.0,
+            "excess_sig": 0.513314447592068,
+            "opposite_ap": 5622.0,
+            "excess_vs_opposite": 1979.0
+          },
+          "covered_by": [],
+          "status": "absent"
+        }
+      },
+      "status": "absent"
+    },
+    {
+      "label": "late_deep",
+      "series": "dsb",
+      "platenum": 955,
+      "year": 1982.7080136986297,
+      "lim": 15.729777336120605,
+      "lc_mag": null,
+      "exp_local_id": 5792,
+      "cutout": "cutouts/05792_dsb00955m0s0.fits",
+      "analysis": {
+        "border_median": 3589.0,
+        "noise_mad_sigma": 167.53379999999999,
+        "naive_center": {
+          "center_median": 5919.0,
+          "peak_near_center": 6234.0,
+          "peak_sig": 15.787858927571632,
+          "core_sig": 13.907641323720945
+        },
+        "n_peaks": 23,
+        "target": {
+          "pred_px": [
+            416.99624326410327,
+            416.99249999994123
+          ],
+          "local_peak": 6234.0,
+          "local_peak_sig": 15.787858927571632,
+          "peak": null,
+          "aperture": 5944.0,
+          "aperture_sig": 18.246543627003476,
+          "blank_median": 3617.5,
+          "blank_aperture_sigma": 127.50359999999999,
+          "witness_median_ap_sig": 12.936889625077253,
+          "sensitivity_witnesses": [
+            {
+              "ref_text": "S3130330141",
+              "stdmag": 13.579999923706055,
+              "ap_sig": 11.454578537390317
+            },
+            {
+              "ref_text": "S3130330110",
+              "stdmag": 13.270000457763672,
+              "ap_sig": 12.003582643941035
+            },
+            {
+              "ref_text": "S313033094",
+              "stdmag": 12.989999771118164,
+              "ap_sig": 17.462252046216737
+            },
+            {
+              "ref_text": "S313033079",
+              "stdmag": 13.260000228881836,
+              "ap_sig": 14.717231513463151
+            },
+            {
+              "ref_text": "S3130330196",
+              "stdmag": 13.550000190734863,
+              "ap_sig": 12.536900918876016
+            },
+            {
+              "ref_text": "S313033068",
+              "stdmag": 13.710000038146973,
+              "ap_sig": 11.11733315765202
+            },
+            {
+              "ref_text": "S313033076",
+              "stdmag": 13.359999656677246,
+              "ap_sig": 14.199599070143902
+            },
+            {
+              "ref_text": "S3130330151",
+              "stdmag": 13.180000305175781,
+              "ap_sig": 14.176070322720301
+            },
+            {
+              "ref_text": "S313033081",
+              "stdmag": 12.859999656677246,
+              "ap_sig": 21.140579560106538
+            },
+            {
+              "ref_text": "S3130330203",
+              "stdmag": 13.619999885559082,
+              "ap_sig": 12.717287982456966
+            },
+            {
+              "ref_text": "S3130322376",
+              "stdmag": 13.199999809265137,
+              "ap_sig": 12.936889625077253
+            }
+          ],
+          "mirror_test": {
+            "interferer": "S3130330136",
+            "interferer_stdmag": 13.0600004196167,
+            "interferer_dist_px": 15.671548660687687,
+            "target_ap": 5944.0,
+            "halo_ref_ap": 5044.0,
+            "ref_median_ap": 3819.5,
+            "excess": 900.0,
+            "excess_sig": 7.058624227080648,
+            "opposite_ap": 3696.0,
+            "excess_vs_opposite": 2248.0
+          },
+          "covered_by": [],
+          "status": "present"
+        }
+      },
+      "status": "present"
+    },
+    {
+      "label": "late_deep",
+      "series": "am",
+      "platenum": 28013,
+      "year": 1950.6048927162608,
+      "lim": 15.552225112915039,
+      "lc_mag": null,
+      "exp_local_id": 5530,
+      "cutout": "cutouts/05530_am28013m0s0.fits",
+      "analysis": {
+        "border_median": 3751.0,
+        "noise_mad_sigma": 252.04199999999997,
+        "naive_center": {
+          "center_median": 5868.0,
+          "peak_near_center": 6862.0,
+          "peak_sig": 12.343180898421693,
+          "core_sig": 8.399393751835012
+        },
+        "n_peaks": 13,
+        "target": {
+          "pred_px": [
+            416.99624326410327,
+            416.99249999994123
+          ],
+          "local_peak": 6720.0,
+          "local_peak_sig": 11.779782734623597,
+          "peak": null,
+          "aperture": 5890.0,
+          "aperture_sig": 8.206633903426374,
+          "blank_median": 3815.5,
+          "blank_aperture_sigma": 252.7833,
+          "witness_median_ap_sig": 6.782489191335029,
+          "sensitivity_witnesses": [
+            {
+              "ref_text": "S3130330110",
+              "stdmag": 13.270000457763672,
+              "ap_sig": 6.426453013312193
+            },
+            {
+              "ref_text": "S313033094",
+              "stdmag": 12.989999771118164,
+              "ap_sig": 8.14333858288898
+            },
+            {
+              "ref_text": "S313033079",
+              "stdmag": 13.260000228881836,
+              "ap_sig": 7.304675585768522
+            },
+            {
+              "ref_text": "S313033076",
+              "stdmag": 13.359999656677246,
+              "ap_sig": 6.782489191335029
+            },
+            {
+              "ref_text": "S3130330151",
+              "stdmag": 13.180000305175781,
+              "ap_sig": 6.7468855735327455
+            },
+            {
+              "ref_text": "S313033081",
+              "stdmag": 12.859999656677246,
+              "ap_sig": 10.663283531783943
+            },
+            {
+              "ref_text": "S3130322376",
+              "stdmag": 13.199999809265137,
+              "ap_sig": 6.687546210528939
+            }
+          ],
+          "mirror_test": {
+            "interferer": "S3130330136",
+            "interferer_stdmag": 13.0600004196167,
+            "interferer_dist_px": 15.671548660687687,
+            "target_ap": 5890.0,
+            "halo_ref_ap": 6525.0,
+            "ref_median_ap": 4898.5,
+            "excess": -635.0,
+            "excess_sig": -0.8592692828146143,
+            "opposite_ap": 4590.0,
+            "excess_vs_opposite": 1300.0
+          },
+          "covered_by": [
+            {
+              "centroid_dist_px": 10.591923103353025,
+              "r_eq": 18.115669809738975,
+              "peak": 6862.0,
+              "star": "S3130330136"
+            }
+          ],
+          "status": "absent"
+        }
+      },
+      "status": "absent"
+    }
+  ],
+  "control_plate": {
+    "label": "early_control",
+    "series": "b",
+    "platenum": 6257,
+    "year": 1891.441965287671,
+    "lim": 14.013858795166016,
+    "lc_mag": 13.387804985046387,
+    "exp_local_id": 49,
+    "cutout": "cutouts/00049_b06257m0s0.fits",
+    "analysis": {
+      "border_median": 4094.0,
+      "noise_mad_sigma": 385.476,
+      "naive_center": {
+        "center_median": 4693.0,
+        "peak_near_center": 5227.0,
+        "peak_sig": 2.9392231941807014,
+        "core_sig": 1.553922942024925
+      },
+      "n_peaks": 1,
+      "target": {
+        "pred_px": [
+          416.99624326410327,
+          416.99249999994123
+        ],
+        "local_peak": 5227.0,
+        "local_peak_sig": 2.9392231941807014,
+        "peak": null,
+        "aperture": 4908.0,
+        "aperture_sig": 4.632613487927726,
+        "blank_median": 4073.5,
+        "blank_aperture_sigma": 180.1359,
+        "witness_median_ap_sig": 6.633880309255401,
+        "sensitivity_witnesses": [
+          {
+            "ref_text": "S313033094",
+            "stdmag": 12.989999771118164,
+            "ap_sig": 6.292471406310458
+          },
+          {
+            "ref_text": "S313033081",
+            "stdmag": 12.859999656677246,
+            "ap_sig": 6.9752892122003445
+          }
+        ],
+        "mirror_test": {
+          "interferer": "S3130330136",
+          "interferer_stdmag": 13.0600004196167,
+          "interferer_dist_px": 15.671548660687687,
+          "target_ap": 4908.0,
+          "halo_ref_ap": 4477.0,
+          "ref_median_ap": 4027.5,
+          "excess": 431.0,
+          "excess_sig": 2.0475059382422804,
+          "opposite_ap": 3732.0,
+          "excess_vs_opposite": 1176.0
+        },
+        "covered_by": [],
+        "status": "ambiguous"
+      }
+    },
+    "status": "ambiguous"
+  },
+  "n_present": 1,
+  "n_absent": 2,
+  "gate_verdict": "INCONCLUSIVE"
+}

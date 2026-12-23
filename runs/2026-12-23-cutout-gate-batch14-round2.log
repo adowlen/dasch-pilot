@@ -1,0 +1,34 @@
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149`
+- Query target: `1:34:01.2 -59:18:30
+- Refcat: 266 sources from `apass`
+- Exposures: 4935 relevant exposures
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/04727_mf37867m0s0.fits`
+  van_hyi_149 r2 plate mf 37867 1952.2 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/04596_rb16573m0s0.fits`
+  van_hyi_149 r2 plate rb 16573 1950.0 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/04792_ax04827m0s0.fits`
+  van_hyi_149 r2 plate ax 4827 1954.0 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/04672_b75669m0s0.fits`
+  van_hyi_149 r2 plate b 75669 1951.0 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/04613_am27993m0s0.fits`
+  van_hyi_149 r2 plate am 27993 1950.6 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/04685_rb16912m0s0.fits`
+  van_hyi_149 r2 plate rb 16912 1951.5 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/04658_b75634m0s0.fits`
+  van_hyi_149 r2 plate b 75634 1950.8 -> absent
+van_hyi_149 combined: {'present': 0, 'absent': 7, 'n_plates': 9} SURVIVES - genuinely absent/faint on late deep plates
+API operation counts (round2): {'querycat': 0, 'lightcurve': 0, 'cutout': 7}

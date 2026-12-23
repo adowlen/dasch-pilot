@@ -1,0 +1,32 @@
+attempt failed (rc=1): error: HTTP 503 from Gemini API: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+retrying once on the free tier...
+{
+  "critique_file": "/home/hatch/workspace/projects/dasch-pilot/candidates/src_033_vanished_dossier.critique.md",
+  "model_version": "gemini-helium",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 3977,
+    "candidatesTokenCount": 9103,
+    "totalTokenCount": 61439,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3977
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9103
+      }
+    ],
+    "thoughtsTokenCount": 48359,
+    "serviceTier": "standard"
+  }
+}

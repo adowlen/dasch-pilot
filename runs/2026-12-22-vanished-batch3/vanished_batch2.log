@@ -1,0 +1,22 @@
+[13:27:48] dra: census 3474, band 220
+[13:29:09] dra: 50/220
+[13:30:20] lyn: census 2667, band 176
+[13:30:23] dra: 100/220
+[13:31:36] dra: 150/220
+[13:31:40] lyn: 50/176
+[13:32:53] dra: 200/220
+[13:33:01] lyn: 100/176
+[13:34:03] dra: census 3474, band 220
+[13:34:03] dra: resuming, 218 done
+[13:34:06] dra: done, 220 sources
+[13:34:06] dra: {"n_sources": 220, "n_screenable_early": 205, "total_rows": 721227, "status_counts": {"screened_no_flag": 204, "candidate_vanished": 1, "not_screenable": 15}, "candidates": ["APASS_J171544.5+620038"]}
+[13:34:06] lyn: census 2667, band 176
+[13:34:06] lyn: resuming, 109 done
+[13:35:04] lyn: 150/176
+[13:35:38] lyn: done, 176 sources
+[13:35:38] lyn: {"n_sources": 176, "n_screenable_early": 173, "total_rows": 593813, "status_counts": {"screened_no_flag": 173, "not_screenable": 3}, "candidates": []}
+[13:35:38] cvn: census 1518, band 108
+[13:36:44] cvn: 50/108
+[13:37:54] cvn: 100/108
+[13:38:03] cvn: done, 108 sources
+[13:38:03] cvn: {"n_sources": 108, "n_screenable_early": 103, "total_rows": 311653, "status_counts": {"screened_no_flag": 103, "not_screenable": 5}, "candidates": []}

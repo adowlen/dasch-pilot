@@ -1,0 +1,17 @@
+{
+ "tuc": {
+  "n_screenable_early": 120,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.6675455643833
+ },
+ "hyi": {
+  "n_screenable_early": 146,
+  "frac_last_det_before_1950": 0.00684931506849315,
+  "median_last_det": 1989.675184643835
+ },
+ "pav": {
+  "n_screenable_early": 210,
+  "frac_last_det_before_1950": 0.009523809523809525,
+  "median_last_det": 1989.6673626219178
+ }
+}

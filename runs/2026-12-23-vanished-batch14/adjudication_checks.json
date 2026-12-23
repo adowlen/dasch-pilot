@@ -1,0 +1,38 @@
+{
+ "hyi:S012301255": {
+  "expected_late_det": 4.58,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 1.3,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.00684931506849315,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "pav:S3130330135": {
+  "expected_late_det": 20.99,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.6,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.009523809523809525,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "pav:S31303308": {
+  "expected_late_det": 30.53,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 1.2,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.009523809523809525,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ }
+}

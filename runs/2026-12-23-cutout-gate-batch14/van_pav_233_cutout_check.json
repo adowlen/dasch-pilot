@@ -1,0 +1,4 @@
+{
+  "stem": "van_pav_233",
+  "error": "InteractiveError(\"lightcurve API request failed: {'message': 'Too Many Requests'}\")"
+}

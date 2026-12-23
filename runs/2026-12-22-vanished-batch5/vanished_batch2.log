@@ -1,0 +1,31 @@
+[00:28:34] DASCH API key active: False; workers=24
+[00:28:35] tri: census 3906, band 242
+[00:29:28] tri: 242/242
+[00:29:28] tri: done, 242 sources
+[00:29:28] tri: API requests this field: {'lightcurve': 242, 'total': 242, 'field': 'tri', 'workers': 24}
+[00:29:28] tri: {"n_sources": 242, "n_screenable_early": 222, "total_rows": 734589, "status_counts": {"screened_no_flag": 222, "not_screenable": 20}, "candidates": []}
+[00:29:29] phe: census 2119, band 117
+[00:29:56] phe: 117/117
+[00:29:56] phe: done, 117 sources
+[00:29:56] phe: API requests this field: {'lightcurve': 117, 'total': 117, 'field': 'phe', 'workers': 24}
+[00:29:56] phe: {"n_sources": 117, "n_screenable_early": 111, "total_rows": 234328, "status_counts": {"screened_no_flag": 111, "not_screenable": 6}, "candidates": []}
+[00:29:57] cnc: census 4193, band 265
+[00:30:59] cnc: 265/265
+[00:30:59] cnc: done, 265 sources
+[00:30:59] cnc: API requests this field: {'lightcurve': 265, 'total': 265, 'field': 'cnc', 'workers': 24}
+[00:30:59] cnc: {"n_sources": 265, "n_screenable_early": 260, "total_rows": 943409, "status_counts": {"screened_no_flag": 260, "not_screenable": 5}, "candidates": []}
+[00:30:59] crt: census 2745, band 188
+[00:31:46] crt: 188/188
+[00:31:46] crt: done, 188 sources
+[00:31:46] crt: API requests this field: {'lightcurve': 188, 'total': 188, 'field': 'crt', 'workers': 24}
+[00:31:46] crt: {"n_sources": 188, "n_screenable_early": 178, "total_rows": 459143, "status_counts": {"screened_no_flag": 178, "not_screenable": 10}, "candidates": []}
+[00:31:48] cap: census 8054, band 309
+[00:32:49] cap: 309/309
+[00:32:49] cap: done, 309 sources
+[00:32:49] cap: API requests this field: {'lightcurve': 309, 'total': 309, 'field': 'cap', 'workers': 24}
+[00:32:49] cap: {"n_sources": 309, "n_screenable_early": 284, "total_rows": 738910, "status_counts": {"screened_no_flag": 284, "not_screenable": 25}, "candidates": []}
+[00:32:50] lep: census 4561, band 267
+[00:33:37] lep: 267/267
+[00:33:37] lep: done, 267 sources
+[00:33:37] lep: API requests this field: {'lightcurve': 267, 'total': 267, 'field': 'lep', 'workers': 24}
+[00:33:37] lep: {"n_sources": 267, "n_screenable_early": 250, "total_rows": 489964, "status_counts": {"screened_no_flag": 246, "not_screenable": 17, "candidate_vanished": 4}, "candidates": ["APASS_J052647.1-192334", "APASS_J052817.8-193143", "APASS_J053031.8-193953", "APASS_J053046.9-192500"]}

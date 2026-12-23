@@ -1,0 +1,90 @@
+=== van_hyi_149 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 1:34:01.2 -59:18:30
+- Querying API ...
+- Retrieved 266 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 4935 relevant exposures in 10 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 2413 rows in 4 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/lightcurves/S012301255.ecsv`
+- Querying API ...
+- Fetched 2394 rows in 4 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/lightcurves/S01230128188.ecsv`
+- Querying API ...
+- Fetched 2388 rows in 4 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/lightcurves/S01230128208.ecsv`
+- Querying API ...
+- Fetched 2336 rows in 4 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/lightcurves/S01230124072.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/04642_b75594m0s0.fits`
+  van_hyi_149 plate b 75594 1950.8 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/04623_am28042m0s0.fits`
+  van_hyi_149 plate am 28042 1950.7 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_hyi_149/cutouts/01371_b52034m0s0.fits`
+van_hyi_149 SURVIVES - genuinely absent/faint on late deep plates ['absent', 'absent'] ctrl: present
+=== van_pav_170 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_170`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 20:57:59.6 -59:56:26
+- Querying API ...
+- Retrieved 667 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 5917 relevant exposures in 12 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 2432 rows in 4 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_170/lightcurves/S3130330135.ecsv`
+- Querying API ...
+- Fetched 2386 rows in 4 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_170/lightcurves/S313033028943.ecsv`
+- Querying API ...
+- Fetched 2414 rows in 4 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_170/lightcurves/S3130330147.ecsv`
+- Querying API ...
+- Fetched 2173 rows in 3 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_170/lightcurves/S3130330169.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_170/cutouts/05564_b75580m0s0.fits`
+  van_pav_170 plate b 75580 1950.8 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_170/cutouts/05792_dsb00955m0s0.fits`
+  van_pav_170 plate dsb 955 1982.7 -> present
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_170/cutouts/05530_am28013m0s0.fits`
+  van_pav_170 plate am 28013 1950.6 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_170/cutouts/00049_b06257m0s0.fits`
+van_pav_170 INCONCLUSIVE ['absent', 'present', 'absent'] ctrl: ambiguous
+=== van_pav_233 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch14/sessions/van_pav_233`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 21:00:30.9 -59:30:29
+- Querying API ...
+- Retrieved 624 sources from reference catalog "apass" in 5 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 5813 relevant exposures in 12 seconds and saved as `exposures.ecsv`
+- Querying API ...
+Traceback (most recent call last):
+  File "/home/hatch/workspace/projects/dasch-pilot/code/check_vanished_cutouts_batch14.py", line 628, in main
+    res = run_candidate(stem)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projects/dasch-pilot/code/check_vanished_cutouts_batch14.py", line 460, in run_candidate
+    lc = sess.lightcurve(0)
+         ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projects/dasch-pilot/venv/lib/python3.12/site-packages/daschlab/__init__.py", line 751, in lightcurve
+    lc = _query_lc(
+         ^^^^^^^^^^
+  File "/home/hatch/workspace/projects/dasch-pilot/venv/lib/python3.12/site-packages/daschlab/lightcurves.py", line 393, in _query_lc
+    raise InteractiveError(f"lightcurve API request failed: {data!r}")
+daschlab.InteractiveError: lightcurve API request failed: {'message': 'Too Many Requests'}
+van_pav_233 None [] ctrl: None
+API operation counts: {'querycat': 6, 'lightcurve': 8, 'cutout': 7}

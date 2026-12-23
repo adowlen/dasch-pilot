@@ -1,0 +1,23 @@
+{
+ "hyi:S012301255": {
+  "sep0": 0.31,
+  "G": 11.684781,
+  "pm_mas_yr": 18.8,
+  "disp_1950_2016_arcsec": 1.2,
+  "disp_lastdet_2016_arcsec": 1.3
+ },
+ "pav:S3130330135": {
+  "sep0": 0.14,
+  "G": 12.665212,
+  "pm_mas_yr": 8.3,
+  "disp_1950_2016_arcsec": 0.5,
+  "disp_lastdet_2016_arcsec": 0.6
+ },
+ "pav:S31303308": {
+  "sep0": 0.29,
+  "G": 13.217655,
+  "pm_mas_yr": 18.5,
+  "disp_1950_2016_arcsec": 1.2,
+  "disp_lastdet_2016_arcsec": 1.2
+ }
+}

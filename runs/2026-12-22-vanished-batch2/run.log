@@ -1,0 +1,11 @@
+[00:15:15] uma: census 1600, band 106
+[00:16:36] uma: 50/106
+[00:17:50] uma: 100/106
+[00:18:00] uma: done, 106 sources
+[00:18:00] uma: {"n_sources": 106, "n_screenable_early": 0, "total_rows": 0, "status_counts": {"error": 106}, "candidates": []}
+[00:18:00] boo: census 1717, band 128
+[00:19:01] boo: 50/128
+[00:20:05] boo: 100/128
+[00:20:49] boo: done, 128 sources
+[00:20:49] boo: {"n_sources": 128, "n_screenable_early": 0, "total_rows": 0, "status_counts": {"error": 128}, "candidates": []}
+[00:20:50] her: census 4982, band 222

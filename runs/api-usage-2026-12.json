@@ -347,8 +347,16 @@
    "total": 9,
    "measured_subset": 0,
    "basis": "ESTIMATE: 6 light curves + 3 querycat cones via the public API curl route in pair_light_batch13.py"
+  },
+  {
+   "run": "2026-12-23-dimming-batch14 + vanished-batch14 + cutout-gate-batch14",
+   "lightcurve": 1545,
+   "querycat": 33,
+   "cutout": 28,
+   "total": 1574,
+   "basis": "counted: dimming 787 (per-field api_requests.json), vanished 750 (per-field), gate 21 + round2 7 cutout; pair-light ~9 estimated in the total"
   }
  ],
- "month_total_requests": 21474,
- "quota_fraction": 0.2147
+ "month_total_requests": 23048,
+ "quota_fraction": 0.2305
 }
