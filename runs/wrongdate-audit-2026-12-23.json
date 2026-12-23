@@ -1,7 +1,7 @@
 {
  "wrong_plates": 313,
- "fields_scanned": 37,
- "sources_scanned": 5646,
+ "fields_scanned": 40,
+ "sources_scanned": 6066,
  "findings": [
   {
    "run": "2026-12-21-dimming-slice",
@@ -45973,6 +45973,54 @@
    "t_archive": 1957.0040623561645,
    "mag": 11.430925369262695,
    "proposed_utc": "1952-01-02 11:30",
+   "pattern": "year climbs by one per plate"
+  },
+  {
+   "run": "2026-12-23-dimming-batch9",
+   "field": "crb",
+   "ref_text": "APASS_J152127.8+265837",
+   "src_index": 35,
+   "series": "ai",
+   "plate": 14843,
+   "t_archive": 1919.3539692520546,
+   "mag": 10.347949028015137,
+   "proposed_utc": "1916-05-10 04:40",
+   "pattern": "year climbs by one per plate"
+  },
+  {
+   "run": "2026-12-23-dimming-batch9",
+   "field": "crb",
+   "ref_text": "APASS_J152545.3+270126",
+   "src_index": 98,
+   "series": "ai",
+   "plate": 14843,
+   "t_archive": 1919.3539692273976,
+   "mag": 10.088935852050781,
+   "proposed_utc": "1916-05-10 04:40",
+   "pattern": "year climbs by one per plate"
+  },
+  {
+   "run": "2026-12-23-dimming-batch9",
+   "field": "crb",
+   "ref_text": "T202809751",
+   "src_index": 108,
+   "series": "ai",
+   "plate": 14843,
+   "t_archive": 1919.353969243836,
+   "mag": 10.358152389526367,
+   "proposed_utc": "1916-05-10 04:40",
+   "pattern": "year climbs by one per plate"
+  },
+  {
+   "run": "2026-12-23-dimming-batch9",
+   "field": "ser",
+   "ref_text": "T148902921",
+   "src_index": 138,
+   "series": "ai",
+   "plate": 14843,
+   "t_archive": 1919.3539706849315,
+   "mag": 10.138484001159668,
+   "proposed_utc": "1916-05-10 04:40",
    "pattern": "year climbs by one per plate"
   }
  ]

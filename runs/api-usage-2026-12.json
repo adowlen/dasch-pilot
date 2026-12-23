@@ -199,8 +199,24 @@
    "total": 12,
    "measured_subset": 0,
    "basis": "ESTIMATE: 8 light curves + 4 querycat cones fetched via the public API curl route in pair_light_batch8.py"
+  },
+  {
+   "run": "2026-12-23-dimming-batch9",
+   "lightcurve": 654,
+   "querycat": 28,
+   "total": 682,
+   "measured_subset": 682,
+   "basis": "measured live by the instrumented parallel fetcher (per-field api_requests.json)"
+  },
+  {
+   "run": "2026-12-23-vanished-batch9 (Program C piggyback, parallel)",
+   "lightcurve": 596,
+   "querycat": 0,
+   "total": 596,
+   "measured_subset": 596,
+   "basis": "measured live by the instrumented parallel fetcher (per-field api_requests.json)"
   }
  ],
- "month_total_requests": 14554,
- "quota_fraction": 0.1455
+ "month_total_requests": 15832,
+ "quota_fraction": 0.1583
 }
