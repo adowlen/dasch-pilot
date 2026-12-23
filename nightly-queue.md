@@ -78,6 +78,8 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 
 - Batch 6 (2026-12-22 nightly; runs/2026-12-22-nightly-batch6.md): sex (112), for (101), ari (90) eligible; 342 fetched; zero events v1+v2; recovery 133/163 = 81.6% (Liu box 82/104 = 78.8%). Deepest near-miss 0.404 mag (for APASS_J024219.1-292921) - watch item only.
 
+**CLAIMED (Claude, 2026-12-23): neighbor-blending check of the 4,334 Program A sources** - how many have a bright neighbor close enough to merge with them on blurry plates, and what that does to the event search and the upper limit.
+
 **Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.07%.**
 
 Next: 2-3 new unscreened off-plane fields per night with the parallel fetcher (`code/run_dimming_screen.py FIELD... --workers 24`), then rescreen v2 + injections + near-miss + the Program C piggyback on the same fields. Record each field's center and counts here as screened.
