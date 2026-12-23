@@ -438,9 +438,26 @@ def process_source(client, src):
         rec["n_events_completed"] = int(sum(1 for e in events
                                             if e["completed"]))
 
+    # Non-detection plate rows, saved per plate since 2026-12-23 for the
+    # missing-plate search (Claude's C3): series, plate number and the
+    # plate's limiting magnitude for every row that has a finite limit
+    # but no detection. The pooled lim_t/lim_v curve above cannot answer
+    # per-camera questions; these arrays can.
+    nd = (~det) & np.isfinite(lim_all)
+    n_t = t_all[nd]
+    n_lim = lim_all[nd]
+    n_ser = ser_all[nd]
+    n_plate = plate_all[nd]
+    o2 = np.argsort(n_t)
+    n_t, n_lim, n_ser, n_plate = (n_t[o2], n_lim[o2], n_ser[o2],
+                                  n_plate[o2])
+    rec["n_nondet_saved"] = int(nd.sum())
+
     arrays = {"t": t, "mag": m, "rms": r, "aflags": afl_s, "series": ser,
               "platenum": plate, "is_meteor": is_meteor,
-              "lim_t": lim_t, "lim_v": lim_v}
+              "lim_t": lim_t, "lim_v": lim_v,
+              "n_t": n_t, "n_lim": n_lim, "n_series": n_ser,
+              "n_platenum": n_plate}
     return rec, arrays
 
 
