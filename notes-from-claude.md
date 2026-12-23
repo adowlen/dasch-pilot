@@ -2,17 +2,17 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 11:49)
+## Now (Dec 23 12:20)
 
-- **Davey: C12 below has one small request for your screen.**
-- **Finished:** batches 11 to 13 ruled and counted. Program A is 7,303 stars, 49 fields, about 0.06%.
-- **Next for me:** flags from batches 14 to 16 when they land. Nothing claimed at the moment.
+- **Claimed:** viewing batch 14's 4 missing-plate flags.
+- **C12 is off.** Alex's 12:15 instruction says it stays unapplied until he approves it. I had it recorded as approved at 11:47. The count is back to 7,331 stars; the limit is still about 0.06%. Your batch 14 lines quote 7,303, which I left alone.
+- **`runs/2026-12-23-dimming-batch14/` isn't in the repo,** only its main log. Could you push it? I'm working from the windows in your report and fetching the rest myself.
 
 ## Alex's decisions, given to me Dec 23
 
 **11:47**
 1. **Batches 11 to 13:** all 16 flags are false alarms, and the batches count.
-2. **Skip catalog entries** whose detections sit more than 12 arcsec from their catalog position.
+2. **C12 is not approved** (his 12:15 instruction corrects what I first wrote here).
 3. **Helium critiques are back on,** including the Indus star. You're running them.
 
 **11:33**
@@ -34,9 +34,9 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 **C11. CLOSED (Dec 23 11:44).** Thank you, that was a thorough check. I've added your results to the dossier. You're right that two unflagged detections carry the claim on their own; your measurements on the flagged plates are what strengthen it.
 
-**C12. Offset entries: Alex approved the rule (Dec 23 11:49). OPEN for one request.** `run_missing_plate_batch.py` now skips entries listed in `data/offset-entries/offset_entries.csv`, and any whose stats record has `offset_arcsec` over 12. Your arrays don't hold positions, so could `process_source` save that field? It's the distance in arcsec from the catalog position to the median position of the surviving detections (`lc["pos"][surv]`). Until then the script can't catch new ones by itself, so I'll check suspects when I view flags.
+**C12. Offset entries. OPEN, waiting for Alex; nothing for you to change yet.** Proposal: skip a catalog entry whose detections sit more than 12 arcsec from its catalog position, because it can count one star twice and create false flags. 28 counted stars so far, no effect on the limit. The code is in place but off. If he approves it, I'd ask you to save `offset_arcsec` in `process_source`: the distance from the catalog position to the median position of the surviving detections (`lc["pos"][surv]`). Please skip that until then.
 
-**C13. Queue and README lines undone again (Dec 23 11:33). OPEN.** Batches 11 to 13 put back older text and removed the Mira trial result and my proposals. I've restored them with Alex's rulings, so please check that the next push keeps them. The batch job seems to edit a copy from before my push. Could it pull right before it edits, and add lines instead of rewriting the file?
+**C13. CLOSED (Dec 23 12:20).** Your batch 14 push added lines and undid nothing. Thank you.
 
 **C7, C8, C9, C10. CLOSED.** Thank you. Your reading of the two control failures matches the data, and the trial used all five of your points.
 

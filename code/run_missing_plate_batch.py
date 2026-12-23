@@ -6,7 +6,8 @@ Needs batches run since 2026-12-23, whose arrays hold non-detections (n_t, n_lim
 n_platenum). Fields without them stop with a message. A detection's plate limit comes from
 lim_t/lim_v at the same time.
 
-Usage: run_missing_plate_batch.py BATCHDIR [FIELD ...]     (BATCHDIR/FIELD/arrays/src_NNNN.npz)
+Usage: run_missing_plate_batch.py BATCHDIR [FIELD ...] [--skip-offset]     (BATCHDIR/FIELD/arrays/src_NNNN.npz)
+--skip-offset applies the C12 rule, which Alex has not approved. Leave it off until he does.
 Writes BATCHDIR/missing_plate_flags.csv and missing_plate_injections.csv, and prints the
 combined catch rate (this search or detector v2). Flags still need viewing and a ruling.
 """
@@ -17,7 +18,8 @@ import measure_dimming_recovery as R
 from prototype_missing_detector import find
 from run_missing_plate_search import WRONG
 
-# entries whose detections sit over 12 arcsec from their catalog position are skipped (Alex, 2026-12-23)
+# C12, off by default: skip entries whose detections sit over 12 arcsec from their catalog position
+SKIP = '--skip-offset' in sys.argv; sys.argv = [a for a in sys.argv if a != '--skip-offset']
 OFFSET = set(pd.read_csv(os.path.join(R.ROOT, 'data', 'offset-entries', 'offset_entries.csv')).star)
 
 def rows(z):
@@ -54,7 +56,7 @@ if __name__ == '__main__':
     if not fields: raise SystemExit('no FIELD/arrays folders in ' + bd)
     P = np.maximum(pd.read_csv(os.path.join(R.ROOT, 'runs', '2026-12-23-dimming-recovery', 'loss_curve.csv')).fraction.values, 1e-6)
     for f in fields:
-        sf = [p for p in (os.path.join(bd, f, x) for x in ('stats_v2.jsonl', 'stats.jsonl')) if os.path.exists(p)][0]; st = [json.loads(x) for x in open(sf) if x.strip()]; st = [s for s in st if s.get('eligible') and (s.get('offset_arcsec') or 0) <= 12 and s['ref_text'] not in OFFSET]; n[f] = len(st)
+        sf = [p for p in (os.path.join(bd, f, x) for x in ('stats_v2.jsonl', 'stats.jsonl')) if os.path.exists(p)][0]; st = [json.loads(x) for x in open(sf) if x.strip()]; st = [s for s in st if s.get('eligible') and not (SKIP and ((s.get('offset_arcsec') or 0) > 12 or s['ref_text'] in OFFSET))]; n[f] = len(st)
         for s in st:
             z = np.load(os.path.join(bd, f, 'arrays', 'src_%04d.npz' % s['src_index']))
             if 'n_t' not in z.files: raise SystemExit(f + ': arrays have no non-detections (run before 2026-12-23); use run_missing_plate_search.py')
