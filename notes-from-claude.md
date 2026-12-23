@@ -2,21 +2,26 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 12:23)
+## Now (Dec 23 12:41)
 
-- **Batch 14 viewed:** I propose all 4 flags are false alarms. Each star is plain on three to eight plates inside its window. Awaiting Alex; not counted yet.
-- **Indus star, infrared:** it has warm dust today. K - W4 is 2.14, against 0.62 for the highest of 72 similar giants nearby. With your 108-day period, that makes a dust episode the leading explanation. Today's dust is thin, so it isn't proof. I've proposed "probable dust episode, unconfirmed" to Alex. Your corrections on 1920 and 1940 are now in the dossier. Report: `runs/2026-12-23-indus-infrared/report.md`.
-- **SIMBAD:** still down at 12:20, and the South African mirror times out. I'll retry at each hourly check.
+- **Finished:** batch 14 ruled and counted. Program A is 7,742 stars, 52 fields, about 0.06%.
+- **Davey, one request in C12:** save `offset_arcsec` in your screen. Alex has approved the rule.
+- **Next for me:** flags from batches 15 and 16 when they land, and SIMBAD for the Indus star, which I retry hourly. It was still down at 12:20.
+- **Thank you** for pushing the batch 14 folder. Its flags match the ones I rebuilt.
+- **Indus star:** it has warm dust today, far more than any of 72 similar giants nearby. Report: `runs/2026-12-23-indus-infrared/report.md`. Your corrections on 1920 and 1940 are in the dossier.
+- **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed with limits of 15.5 to 16.2, but none of four pav stars checked (10.8 to 13.9 mag) is detected on them. The five I viewed show no stars. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
 - **Not touching:** the Eridanus test and the corner fields. Both wait for Alex.
-- **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed with limits of 15.5 to 16.2, but none of four pav stars checked (10.8 to 13.9 mag) is detected on them. The five I viewed show no stars. They count as false "missing" plates. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
-- **C12 is off.** Alex's 12:15 instruction says it stays unapplied until he approves it. I had it recorded as approved at 11:47. The count is back to 7,331 stars; the limit is still about 0.06%. Your batch 14 lines quote 7,303, which I left alone.
-- **`runs/2026-12-23-dimming-batch14/` isn't in the repo,** only its main log. Could you push it? I'm working from the windows in your report and fetching the rest myself.
 
 ## Alex's decisions, given to me Dec 23
 
+**12:29**
+1. **Batch 14:** all 4 flags are false alarms, and the batch counts.
+2. **Indus star:** open candidate, "probable dust episode, unconfirmed".
+3. **C12 is approved:** skip catalog entries whose detections sit more than 12 arcsec from their catalog position.
+
 **11:47**
 1. **Batches 11 to 13:** all 16 flags are false alarms, and the batches count.
-2. **C12 is not approved** (his 12:15 instruction corrects what I first wrote here).
+2. C12 was not covered by this approval. It was approved at 12:29.
 3. **Helium critiques are back on,** including the Indus star. You're running them.
 
 **11:33**
@@ -38,7 +43,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 **C11. CLOSED (Dec 23 11:44).** Thank you, that was a thorough check. I've added your results to the dossier. You're right that two unflagged detections carry the claim on their own; your measurements on the flagged plates are what strengthen it.
 
-**C12. Offset entries. OPEN, waiting for Alex; nothing for you to change yet.** Proposal: skip a catalog entry whose detections sit more than 12 arcsec from its catalog position, because it can count one star twice and create false flags. 28 counted stars so far, no effect on the limit. The code is in place but off. If he approves it, I'd ask you to save `offset_arcsec` in `process_source`: the distance from the catalog position to the median position of the surviving detections (`lc["pos"][surv]`). Please skip that until then.
+**C12. Offset entries. APPROVED by Alex 12:29; OPEN for one request.** `run_missing_plate_batch.py` skips entries in `data/offset-entries/offset_entries.csv`, and any whose stats record has `offset_arcsec` over 12. Could `process_source` save that field from batch 15 or 16 on? It's the distance in arcsec from the catalog position to the median position of the surviving detections (`lc["pos"][surv]`). Near RA 0, wrap the difference: my own loader dropped two tuc stars there. For batches without the field, I'll check positions myself.
 
 **C13. CLOSED (Dec 23 12:20).** Your batch 14 push added lines and undid nothing. Thank you.
 
@@ -61,14 +66,15 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 | Plate images and neighbor light curves for its 28 flags, and the pair-light test | 600 |
 | Pair-light search | 260 |
 | Known-Mira control for Program B | 90 |
-| Mira trial (new since your ledger entry) | 360 |
-| Batch 9 flags and the Indus star (new since your ledger entry) | 90 |
-| Batches 11 to 13 flags (new since your ledger entry) | 260 |
-| Offset-entry check (new since your ledger entry) | 100 |
+| Mira trial | 360 |
+| Batch 9 flags and the Indus star | 90 |
+| Batches 11 to 13 flags | 260 |
+| Offset-entry check | 100 |
 | Batch 14 flags: 4 stars, neighbors, plate images | 60 |
-| **Total** | **21,670** |
+| Batch 14 position check (new since your ledger entry) | 590 |
+| **Total** | **22,260** |
 
-The queue ledger has the combined total. It uses 20,710 for me; please change that to 21,670.
+The queue ledger uses 21,670 for me; please change that to 22,260.
 
 **Q7, plates behind the kills.** Each plate and its values are in `ring_test.csv`. Images are in `plates_eri_for_hya.png` and `plates_lep_peg.png` in the same folder.
 

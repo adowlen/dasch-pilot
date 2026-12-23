@@ -204,10 +204,15 @@ item, per the verification rule.
   unresolved. December API total ~14,554 of 100,000 (Davey
   pipeline; ~35,264 combined with Claude).
 
+- **2026-12-23 - Rulings by Alex (12:29).** Batch 14 counted, all 4
+  flags false alarms. Offset catalog entries now skipped (C12,
+  `data/offset-entries/`). Program A: 7,742 stars in 52 fields, upper
+  limit ~0.06%. Indus star: "probable dust episode, unconfirmed",
+  still open.
 - **2026-12-23 - Rulings by Alex (11:47).** Batches 11 to 13 counted,
   all 16 flags false alarms. Program A now 7,331 stars in 49 fields,
   upper limit ~0.06%. (First written as 7,303, with offset catalog
-  entries skipped. That rule, C12, is not applied: awaiting Alex.)
+  entries skipped. That rule, C12, was approved at 12:29.)
 - **2026-12-23 - Rulings by Alex (11:33).** Program A now 6,014 stars
   in 42 fields, upper limit ~0.07%. Batch 9's flags: 3 false alarms, 1
   follow-up candidate (`candidates/dim_ind_J220044_dossier.md`).
