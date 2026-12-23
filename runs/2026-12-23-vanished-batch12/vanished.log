@@ -1,0 +1,16 @@
+[10:59:58] DASCH API key active: False; workers=24
+[10:59:58] cam: census 2141, band 161
+[11:00:47] cam: 161/161
+[11:00:47] cam: done, 161 sources
+[11:00:47] cam: API requests this field: {'lightcurve': 166, 'total': 166, 'field': 'cam', 'workers': 24}
+[11:00:47] cam: {"n_sources": 161, "n_screenable_early": 155, "total_rows": 771569, "status_counts": {"screened_no_flag": 154, "not_screenable": 6, "candidate_vanished": 1}, "candidates": ["APASS_J121136.7+772536"]}
+[11:00:48] tel: census 7851, band 337
+[11:02:08] tel: 337/337
+[11:02:08] tel: done, 337 sources
+[11:02:08] tel: API requests this field: {'lightcurve': 463, 'total': 463, 'field': 'tel', 'workers': 24}
+[11:02:08] tel: {"n_sources": 337, "n_screenable_early": 300, "total_rows": 956139, "status_counts": {"screened_no_flag": 291, "not_screenable": 37, "candidate_vanished": 9}, "candidates": ["APASS_J201013.7-544311", "APASS_J201147.0-543942", "APASS_J201349.1-545823", "APASS_J201459.7-554345", "S3122010579", "S3122011129", "S3122320134", "S3122320144", "S3122323231"]}
+[11:02:10] equ: census 7371, band 308
+[11:03:34] equ: 308/308
+[11:03:34] equ: done, 308 sources
+[11:03:34] equ: API requests this field: {'lightcurve': 425, 'total': 425, 'field': 'equ', 'workers': 24}
+[11:03:34] equ: {"n_sources": 308, "n_screenable_early": 293, "total_rows": 1074995, "status_counts": {"screened_no_flag": 292, "error": 2, "not_screenable": 13, "candidate_vanished": 1}, "candidates": ["N0020021159"]}

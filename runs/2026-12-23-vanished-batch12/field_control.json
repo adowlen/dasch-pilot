@@ -1,0 +1,17 @@
+{
+ "cam": {
+  "n_screenable_early": 155,
+  "frac_last_det_before_1950": 0.0064516129032258064,
+  "median_last_det": 1989.4936918986298
+ },
+ "tel": {
+  "n_screenable_early": 300,
+  "frac_last_det_before_1950": 0.03333333333333333,
+  "median_last_det": 1989.6671797863016
+ },
+ "equ": {
+  "n_screenable_early": 293,
+  "frac_last_det_before_1950": 0.0034129692832764505,
+  "median_last_det": 1989.731725876712
+ }
+}

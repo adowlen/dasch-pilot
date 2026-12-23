@@ -1,0 +1,179 @@
+{
+ "cam:APASS_J121136.7+772536": {
+  "expected_late_det": 15.14,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 2.3,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.0064516129032258064,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "tel:APASS_J201013.7-544311": {
+  "expected_late_det": 26.79,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.9,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.03333333333333333,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "tel:APASS_J201147.0-543942": {
+  "expected_late_det": 28.42,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.2,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.03333333333333333,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "S31220102553",
+    "sep_arcsec": 13.8,
+    "stdmag": 18.389999389648438
+   },
+   {
+    "ref_text": "S312201012904",
+    "sep_arcsec": 8.1,
+    "stdmag": 17.940000534057617
+   }
+  ],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "tel:APASS_J201349.1-545823": {
+  "expected_late_det": 23.21,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 2.4,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.03333333333333333,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "tel:APASS_J201459.7-554345": {
+  "expected_late_det": 25.74,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.2,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.03333333333333333,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "tel:S3122010579": {
+  "expected_late_det": 2.9,
+  "weak_statistics": true,
+  "pm_disp_since_lastdet_arcsec": 0.6,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.03333333333333333,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "APASS_J201505.4-550010",
+    "sep_arcsec": 7.9,
+    "stdmag": 13.359999656677246
+   },
+   {
+    "ref_text": "S3122010577",
+    "sep_arcsec": 10.3,
+    "stdmag": 13.020000457763672
+   }
+  ],
+  "cut6_fail": "brighter neighbor S3122010577 at 10.3 arcsec (stdmag 13.02 vs 14.02) detected until 1989.7, after the flag's last detection 1942.4: src_033 flux-filing configuration",
+  "verdict": "KILLED - weak statistics"
+ },
+ "tel:S3122011129": {
+  "expected_late_det": 3.67,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 2.0,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.03333333333333333,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "S3122011131",
+    "sep_arcsec": 11.4,
+    "stdmag": 13.199999809265137
+   },
+   {
+    "ref_text": "APASS_J201428.3-553631",
+    "sep_arcsec": 5.1,
+    "stdmag": 13.390000343322754
+   }
+  ],
+  "cut6_fail": "brighter neighbor S3122011131 at 11.4 arcsec (stdmag 13.20 vs 13.87) detected until 1989.7, after the flag's last detection 1945.6: src_033 flux-filing configuration",
+  "verdict": "HELD - cut 6 neighbor configuration"
+ },
+ "tel:S3122320134": {
+  "expected_late_det": 2.72,
+  "weak_statistics": true,
+  "pm_disp_since_lastdet_arcsec": 0.8,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.03333333333333333,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "APASS_J200741.3-543142",
+    "sep_arcsec": 9.0,
+    "stdmag": 13.170000076293945
+   }
+  ],
+  "cut6_fail": "brighter neighbor APASS_J200741.3-543142 at 9.0 arcsec (stdmag 13.17 vs 13.73) detected until 1989.7, after the flag's last detection 1942.4: src_033 flux-filing configuration",
+  "verdict": "KILLED - weak statistics"
+ },
+ "tel:S3122320144": {
+  "expected_late_det": 8.36,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.3,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.03333333333333333,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "tel:S3122323231": {
+  "expected_late_det": 4.23,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 5.7,
+  "pm_kill": false,
+  "pm_partial": true,
+  "field_frac_end_before_1950": 0.03333333333333333,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "equ:N0020021159": {
+  "expected_late_det": 9.68,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 1.0,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.0034129692832764505,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "N002002136362",
+    "sep_arcsec": 14.5,
+    "stdmag": 12.789999961853027
+   }
+  ],
+  "cut6_fail": "brighter neighbor N002002136362 at 14.5 arcsec (stdmag 12.79 vs 13.33) detected until 1950.8, after the flag's last detection 1940.5: src_033 flux-filing configuration",
+  "verdict": "HELD - cut 6 neighbor configuration"
+ }
+}
