@@ -93,6 +93,21 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-23 - Nightly screen: dimming batch 11 + Program C
+  piggyback (continuous mode).** Full report:
+  `runs/2026-12-23-nightly-batch11.md`. Three new Tier 1 fields
+  (tau, mic, and): 562 fetched, 477 eligible, zero dimming events
+  under v1 and v2; injection recovery 80.6%. Missing-plate batch
+  search: 3 stars flagged, combined catch rate 72.7% on 954
+  injections; the flags are pending Claude's plate viewing and
+  Alex's ruling, and the 477 eligible stay out of the cumulative
+  behind the ~0.10% limit. Program C piggyback: 2 vanished flags,
+  both KILLED on the project's own data checks (mic by pair-light;
+  and on cut 6's flux-filing configuration). Cumulative Program
+  C: 34 flags, 30 killed, 3 closed, 1 unresolved. December API
+  total ~18,781 of 100,000 (Davey pipeline; ~39,491 combined
+  with Claude).
+
 - **2026-12-23 - Nightly screen: dimming batch 10 + Program C
   piggyback (continuous mode).** Full report:
   `runs/2026-12-23-nightly-batch10.md`. Three new Tier 1 fields
@@ -138,9 +153,6 @@ item, per the verification rule.
   unresolved. December API total ~14,554 of 100,000 (Davey
   pipeline; ~35,264 combined with Claude).
 
-- **2026-12-23 - Program B trial of 103 fainter Miras (Claude).**
-  Failed: 15 succeeded, 52 needed, because of too few plates after
-  1968. Report: `runs/2026-12-23-mira-trial/report.md`.
 - **2026-12-23 - Program B review (Claude).** DASCH alone recovers the
   period of 16 of 16 known Miras and the direction of 6 of 8 known
   period changes. Recommends moving Program B from blind fields to
@@ -443,7 +455,7 @@ item, per the verification rule.
   pipeline loads a key automatically when present
   (code/dasch_fetch.py). Registered limits: 100 requests/second, 200
   concurrent, 100,000 requests/month quota. December 2026 usage:
-  ~17,244 requests (Davey pipeline).
+  ~18,781 requests (Davey pipeline).
 - Fetching is parallel by default (--workers 24; ramp until the limit
   bites, then back off, per the maintainer's guidance).
 - Bulk downloads are the maintainer-endorsed route for archive-scale
