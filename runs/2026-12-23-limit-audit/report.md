@@ -1,6 +1,6 @@
 # Referee report: Program A's "no fades" claim
 
-Written by a separate Claude agent asked to break the result. **Input, not a verdict.** The current limit stands until Alex rules.
+Written by a separate Claude agent asked to break the result. Alex approved its wording, slightly edited, on 2026-12-23 at 13:43.
 
 Claude's check of the Indus point: on plates that pass the standard cuts, the star was 0.3 mag or more faint on all 15 from 1904.4 to 1909.5; with the looser cut, on 25 of 27. The report's 19 of 20 uses another plate selection. The conclusion is the same.
 

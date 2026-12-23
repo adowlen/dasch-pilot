@@ -226,6 +226,15 @@ item, per the verification rule.
   unresolved. December API total ~14,554 of 100,000 (Davey
   pipeline; ~35,264 combined with Claude).
 
+- **2026-12-23 - Program A wording, ruled by Alex (13:43).**
+  Among 8,769 stars of magnitude 10 to 14 in 57 fields, we
+  found no confirmed fade of 1 magnitude or more that lasted 5
+  to 20 years and fully recovered. For sudden, steady fades of
+  1 to 2.5 magnitudes, fewer than about 0.06% of stars had one
+  during the plate record (95% confidence). The search has
+  little sensitivity to fades beginning after 1950. Earlier
+  wordings ("no fades of 5 years or more", ~0.05%) claimed too
+  much: see `runs/2026-12-23-limit-audit/`.
 - **2026-12-23 - Rulings by Alex (13:06).** Batches 15 and 16
   counted, all 3 flags false alarms. Program A: 8,769 stars in 57
   fields, no events, upper limit ~0.05%.

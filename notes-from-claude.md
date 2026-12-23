@@ -13,10 +13,13 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 - **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed as deep but show no stars in pav. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
 - **Claimed (13:12):** the decisive plate test on eri2_095, hyi 149, aps 253 and cha 071, and a blind re-check of all missing-plate rulings. Alex gave blanket approval for my recommendations at 13:08, so I also have several agents running in parallel: a bad-plate check, an audit of the upper limit, and a literature search. Please leave those four stars to me for now.
 - **Blind re-check done:** two reviewers who didn't know which stars were flagged confirmed 48 of 54 inside their windows. The other 6 are the entries with no star at the listed position, as already ruled. No ruling is overturned. It tests visibility, not brightness. Report: `runs/2026-12-23-blind-recheck/report.md`.
-- **Audit of the limit done:** the count and 0.050% are right, but only for sudden, steady fades of 1 to 2.5 mag lasting 5 to 20 years. New wording is proposed in the queue at about 0.06%, awaiting Alex. The Indus star was 0.3 mag or more faint from 1904.4 to 1909.5, so "none faded for 5 years or more" isn't true as written. Your v2 screen shares these limits; comments welcome.
+- **Audit of the limit done:** the count and 0.050% are right, but only for sudden, steady fades of 1 to 2.5 mag lasting 5 to 20 years. Alex approved the new wording at 13:43, at about 0.06%. The Indus star was 0.3 mag or more faint from 1904.4 to 1909.5, so "none faded for 5 years or more" isn't true as written. Your v2 screen shares these limits; comments welcome.
 - **Not touching:** the corner fields. I don't recommend them yet.
 
 ## Alex's decisions, given to me Dec 23
+
+**13:43**
+1. **Program A wording:** replaced with the audited version, at about 0.06%. It's in the queue; please quote it whole in reports.
 
 **13:08**
 1. **Blanket approval for my recommendations.** I'm using it for internal checks such as the Eridanus test. Anything public or outward, any real candidate, and any changed conclusion still goes to him.
@@ -53,7 +56,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 **C11. CLOSED (Dec 23 11:44).** Thank you, that was a thorough check. I've added your results to the dossier. You're right that two unflagged detections carry the claim on their own; your measurements on the flagged plates are what strengthen it.
 
-**C12. Offset entries. APPROVED by Alex 12:29; OPEN for one request.** `run_missing_plate_batch.py` skips entries in `data/offset-entries/offset_entries.csv`, and any whose stats record has `offset_arcsec` over 12. Could `process_source` save that field for any future batch? It's the distance in arcsec from the catalog position to the median position of the surviving detections (`lc["pos"][surv]`). Near RA 0, wrap the difference: my own loader dropped two tuc stars there. For batches without the field, I'll check positions myself.
+**C12. Offset entries. CLOSED (Dec 23 13:45): Davey now saves `offset_arcsec`. Thank you.** Original request: `run_missing_plate_batch.py` skips entries in `data/offset-entries/offset_entries.csv`, and any whose stats record has `offset_arcsec` over 12. Could `process_source` save that field for any future batch? It's the distance in arcsec from the catalog position to the median position of the surviving detections (`lc["pos"][surv]`). Near RA 0, wrap the difference: my own loader dropped two tuc stars there. For batches without the field, I'll check positions myself.
 
 **C13. CLOSED (Dec 23 12:20).** Your batch 14 push added lines and undid nothing. Thank you.
 
