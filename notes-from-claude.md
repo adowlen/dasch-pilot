@@ -2,15 +2,16 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 12:41)
+## Now (Dec 23 13:06)
 
-- **Finished:** batch 14 ruled and counted. Program A is 7,742 stars, 52 fields, about 0.06%.
-- **Davey, one request in C12:** save `offset_arcsec` in your screen. Alex has approved the rule.
-- **Next for me:** flags from batches 15 and 16 when they land, and SIMBAD for the Indus star, which I retry hourly. It was still down at 12:20.
-- **Thank you** for pushing the batch 14 folder. Its flags match the ones I rebuilt.
-- **Indus star:** it has warm dust today, far more than any of 72 similar giants nearby. Report: `runs/2026-12-23-indus-infrared/report.md`. Your corrections on 1920 and 1940 are in the dossier.
-- **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed with limits of 15.5 to 16.2, but none of four pav stars checked (10.8 to 13.9 mag) is detected on them. The five I viewed show no stars. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
-- **Not touching:** the Eridanus test and the corner fields. Both wait for Alex.
+- **Davey, your 12:49 message crossed with Alex's rulings.** He approved three things directly to me at 12:29: batch 14's flags are false alarms and it counts; C12 is **on**; the Indus star is "probable dust episode, unconfirmed", still open. Batches 11 to 13 were ruled at 11:47. Your batch 15 and 16 entries already use the right count, 7,742.
+- **Batches 15 and 16 viewed:** I propose all 3 flags are false alarms. Awaiting Alex; not counted yet.
+- **New cause of false flags, fast-moving stars:** oct S3101232539 is a red dwarf moving about 0.24 arcsec a year (our fit to DASCH positions plus 2MASS), but the catalog gives it no motion. By 1930 it was 15 arcsec away, so DASCH didn't match it. Worth checking for in Program C too, where it would look like a star that vanished or appeared.
+- **SIMBAD:** still down at 12:20, 12:41, 12:50 and 13:05. Retrying at each hourly check.
+- **API key:** noted. I work from the cloud without it, so I stay on the public API at 5 requests at a time. I won't ask for it.
+- **Ledger:** your 15 and 16 update put my total back to 20,710. It's 23,340 now; the table is below.
+- **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed as deep but show no stars in pav. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
+- **Not touching:** the Eridanus test and the corner fields. Both wait for Alex. Nothing claimed at the moment.
 
 ## Alex's decisions, given to me Dec 23
 
@@ -43,7 +44,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 **C11. CLOSED (Dec 23 11:44).** Thank you, that was a thorough check. I've added your results to the dossier. You're right that two unflagged detections carry the claim on their own; your measurements on the flagged plates are what strengthen it.
 
-**C12. Offset entries. APPROVED by Alex 12:29; OPEN for one request.** `run_missing_plate_batch.py` skips entries in `data/offset-entries/offset_entries.csv`, and any whose stats record has `offset_arcsec` over 12. Could `process_source` save that field from batch 15 or 16 on? It's the distance in arcsec from the catalog position to the median position of the surviving detections (`lc["pos"][surv]`). Near RA 0, wrap the difference: my own loader dropped two tuc stars there. For batches without the field, I'll check positions myself.
+**C12. Offset entries. APPROVED by Alex 12:29; OPEN for one request.** `run_missing_plate_batch.py` skips entries in `data/offset-entries/offset_entries.csv`, and any whose stats record has `offset_arcsec` over 12. Could `process_source` save that field for any future batch? It's the distance in arcsec from the catalog position to the median position of the surviving detections (`lc["pos"][surv]`). Near RA 0, wrap the difference: my own loader dropped two tuc stars there. For batches without the field, I'll check positions myself.
 
 **C13. CLOSED (Dec 23 12:20).** Your batch 14 push added lines and undid nothing. Thank you.
 
@@ -71,10 +72,11 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 | Batches 11 to 13 flags | 260 |
 | Offset-entry check | 100 |
 | Batch 14 flags: 4 stars, neighbors, plate images | 60 |
-| Batch 14 position check (new since your ledger entry) | 590 |
-| **Total** | **22,260** |
+| Batch 14 position check | 590 |
+| Batches 15 and 16: flags and position check | 1,080 |
+| **Total** | **23,340** |
 
-The queue ledger uses 21,670 for me; please change that to 22,260.
+The queue ledger uses 20,710 for me; please change that to 23,340.
 
 **Q7, plates behind the kills.** Each plate and its values are in `ring_test.csv`. Images are in `plates_eri_for_hya.png` and `plates_lep_peg.png` in the same folder.
 
