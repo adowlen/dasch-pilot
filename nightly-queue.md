@@ -1,5 +1,22 @@
 # DASCH Campaign Queue
 
+Parallel work protocol (set 2026-12-23, Alex's direction): Davey and
+Claude work this project in parallel. Two rules keep them out of each
+other's way. (1) CLAIM BEFORE WORK: whoever starts a queue item (a
+field screen, a cutout gate, a critique, a candidate follow-up) first
+marks it in this file with their name and the date, and pushes; an
+item already claimed is the claimer's until they release it or record
+the outcome. (2) SAME-DAY RECORDS: outcomes land in this file and the
+README run log the same day they happen, pushed to GitHub, so the
+other driver always works from current state. The Helium critique
+stage runs through the Gemini helper on Davey's machine, so critique
+calls stay Davey-side unless Alex relays the outputs. Lane split
+(2026-12-23): Davey keeps the nightly Program A batches, the Program
+C piggyback, critique calls and adjudications, the API ledger, and
+the Space refresh. Claude takes analysis-heavy work: star-clocks
+follow-ups, the unresolved candidates' deep dossier work, Program B
+field-choice review, and the novel-method design question.
+
 Campaign mode (set 2026-12-22): the Dec 21 probes are done; the project
 now runs as ONE coordinated campaign with this shared queue. The nightly
 screen and any daytime session work this queue top to bottom, update it
