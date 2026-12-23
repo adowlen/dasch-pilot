@@ -1,0 +1,16 @@
+{
+ "mic:T797807951": {
+  "sep0": 0.58,
+  "G": 12.031074,
+  "pm_mas_yr": 36.4,
+  "disp_1950_2016_arcsec": 2.4,
+  "disp_lastdet_2016_arcsec": 2.6
+ },
+ "and:APASS_J001842.3+221603": {
+  "sep0": 5.44,
+  "G": 12.115125,
+  "pm_mas_yr": 24.5,
+  "disp_1950_2016_arcsec": 1.6,
+  "disp_lastdet_2016_arcsec": 1.8
+ }
+}

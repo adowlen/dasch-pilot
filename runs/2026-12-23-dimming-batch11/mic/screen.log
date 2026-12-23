@@ -1,0 +1,22 @@
+[10:42:54] mic: patch (317.784,-44.244): 630 rows, 630 unique so far
+[10:42:59] mic: patch (318.400,-44.244): 610 rows, 1209 unique so far
+[10:43:03] mic: patch (319.016,-44.244): 548 rows, 1718 unique so far
+[10:43:08] mic: patch (317.784,-43.800): 584 rows, 2275 unique so far
+[10:43:13] mic: patch (318.400,-43.800): 582 rows, 2799 unique so far
+[10:43:18] mic: patch (319.016,-43.800): 574 rows, 3309 unique so far
+[10:43:23] mic: patch (317.784,-43.356): 574 rows, 3865 unique so far
+[10:43:28] mic: patch (318.400,-43.356): 560 rows, 4371 unique so far
+[10:43:32] mic: patch (319.016,-43.356): 604 rows, 4910 unique so far
+[10:43:32] mic: census: 5266 patch rows, 4910 unique
+[10:43:32] mic: fetch band 9.9-14.1: 225 sources
+[10:44:43] mic: processed 25/225 band sources
+[10:44:43] mic: processed 50/225 band sources
+[10:44:44] mic: processed 75/225 band sources
+[10:44:44] mic: processed 100/225 band sources
+[10:44:44] mic: processed 125/225 band sources
+[10:44:44] mic: processed 150/225 band sources
+[10:44:45] mic: processed 175/225 band sources
+[10:44:45] mic: processed 200/225 band sources
+[10:44:45] mic: processed 225/225 band sources
+[10:44:45] mic: done: 225 band sources, 225 new
+[10:44:45] mic: API requests this field: {'querycat': 9, 'lightcurve': 344, 'total': 353, 'field': 'mic', 'workers': 24}

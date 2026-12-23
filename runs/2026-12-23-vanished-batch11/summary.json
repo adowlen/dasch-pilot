@@ -1,0 +1,38 @@
+{
+  "tau": {
+    "n_sources": 163,
+    "n_screenable_early": 154,
+    "total_rows": 500430,
+    "status_counts": {
+      "screened_no_flag": 154,
+      "not_screenable": 9
+    },
+    "candidates": []
+  },
+  "mic": {
+    "n_sources": 225,
+    "n_screenable_early": 206,
+    "total_rows": 561090,
+    "status_counts": {
+      "screened_no_flag": 205,
+      "not_screenable": 19,
+      "candidate_vanished": 1
+    },
+    "candidates": [
+      "T797807951"
+    ]
+  },
+  "and": {
+    "n_sources": 174,
+    "n_screenable_early": 159,
+    "total_rows": 458622,
+    "status_counts": {
+      "screened_no_flag": 158,
+      "candidate_vanished": 1,
+      "not_screenable": 15
+    },
+    "candidates": [
+      "APASS_J001842.3+221603"
+    ]
+  }
+}

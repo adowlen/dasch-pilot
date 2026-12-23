@@ -1,0 +1,37 @@
+{
+ "mic:T797807951": {
+  "expected_late_det": 29.2,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 2.6,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.0048543689320388345,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "and:APASS_J001842.3+221603": {
+  "expected_late_det": 15.29,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 1.8,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.006289308176100629,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "N323102167",
+    "sep_arcsec": 5.5,
+    "stdmag": 13.0
+   },
+   {
+    "ref_text": "T118520091",
+    "sep_arcsec": 9.7,
+    "stdmag": 12.520000457763672
+   }
+  ],
+  "cut6_fail": "brighter neighbor T118520091 at 9.7 arcsec (stdmag 12.52 vs 12.89) detected until 1989.8, after the flag's last detection 1943.8: src_033 flux-filing configuration",
+  "verdict": "HELD - cut 6 neighbor configuration"
+ }
+}

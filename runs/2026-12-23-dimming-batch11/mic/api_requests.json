@@ -1,0 +1,7 @@
+{
+ "querycat": 9,
+ "lightcurve": 344,
+ "total": 353,
+ "field": "mic",
+ "workers": 24
+}

@@ -1,0 +1,17 @@
+{
+ "tau": {
+  "n_screenable_early": 154,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.81720040137
+ },
+ "mic": {
+  "n_screenable_early": 206,
+  "frac_last_det_before_1950": 0.0048543689320388345,
+  "median_last_det": 1989.6671829465752
+ },
+ "and": {
+  "n_screenable_early": 159,
+  "frac_last_det_before_1950": 0.006289308176100629,
+  "median_last_det": 1989.8114735013703
+ }
+}

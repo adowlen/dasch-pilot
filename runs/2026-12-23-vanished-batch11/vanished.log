@@ -1,0 +1,16 @@
+[10:48:08] DASCH API key active: False; workers=24
+[10:48:08] tau: census 2029, band 163
+[10:48:51] tau: 163/163
+[10:48:51] tau: done, 163 sources
+[10:48:51] tau: API requests this field: {'lightcurve': 194, 'total': 194, 'field': 'tau', 'workers': 24}
+[10:48:51] tau: {"n_sources": 163, "n_screenable_early": 154, "total_rows": 500430, "status_counts": {"screened_no_flag": 154, "not_screenable": 9}, "candidates": []}
+[10:48:52] mic: census 4910, band 225
+[10:49:39] mic: 225/225
+[10:49:39] mic: done, 225 sources
+[10:49:39] mic: API requests this field: {'lightcurve': 281, 'total': 281, 'field': 'mic', 'workers': 24}
+[10:49:39] mic: {"n_sources": 225, "n_screenable_early": 206, "total_rows": 561090, "status_counts": {"screened_no_flag": 205, "not_screenable": 19, "candidate_vanished": 1}, "candidates": ["T797807951"]}
+[10:49:39] and: census 2652, band 174
+[10:50:19] and: 174/174
+[10:50:19] and: done, 174 sources
+[10:50:19] and: API requests this field: {'lightcurve': 205, 'total': 205, 'field': 'and', 'workers': 24}
+[10:50:19] and: {"n_sources": 174, "n_screenable_early": 159, "total_rows": 458622, "status_counts": {"screened_no_flag": 158, "candidate_vanished": 1, "not_screenable": 15}, "candidates": ["APASS_J001842.3+221603"]}

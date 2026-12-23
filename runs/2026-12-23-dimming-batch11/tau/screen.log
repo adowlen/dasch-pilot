@@ -1,0 +1,19 @@
+[10:41:14] tau: patch (51.556,-0.644): 240 rows, 240 unique so far
+[10:41:19] tau: patch (52.000,-0.644): 248 rows, 472 unique so far
+[10:41:23] tau: patch (52.444,-0.644): 303 rows, 760 unique so far
+[10:41:28] tau: patch (51.556,-0.200): 244 rows, 989 unique so far
+[10:41:32] tau: patch (52.000,-0.200): 224 rows, 1175 unique so far
+[10:41:36] tau: patch (52.444,-0.200): 257 rows, 1392 unique so far
+[10:41:40] tau: patch (51.556,0.244): 216 rows, 1596 unique so far
+[10:41:44] tau: patch (52.000,0.244): 226 rows, 1793 unique so far
+[10:41:49] tau: patch (52.444,0.244): 267 rows, 2029 unique so far
+[10:41:49] tau: census: 2225 patch rows, 2029 unique
+[10:41:49] tau: fetch band 9.9-14.1: 163 sources
+[10:42:48] tau: processed 25/163 band sources
+[10:42:48] tau: processed 50/163 band sources
+[10:42:48] tau: processed 75/163 band sources
+[10:42:49] tau: processed 100/163 band sources
+[10:42:49] tau: processed 125/163 band sources
+[10:42:49] tau: processed 150/163 band sources
+[10:42:50] tau: done: 163 band sources, 163 new
+[10:42:50] tau: API requests this field: {'querycat': 9, 'lightcurve': 239, 'total': 248, 'field': 'tau', 'workers': 24}
