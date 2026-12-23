@@ -1,0 +1,39 @@
+=== van_cam_111 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 12:11:36.7 +77:25:36
+- Querying API ...
+- Retrieved 306 sources from reference catalog "apass" in 5 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 24059 relevant exposures in 41 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 4476 rows in 7 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111/lightcurves/APASS_J121136.7+772536.ecsv`
+- Querying API ...
+- Fetched 4442 rows in 7 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111/lightcurves/N11012038374.ecsv`
+- Querying API ...
+- Fetched 4449 rows in 7 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111/lightcurves/N11012033727.ecsv`
+- Querying API ...
+- Fetched 4455 rows in 7 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111/lightcurves/APASS_J121154.7+772651.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111/cutouts/22811_rh15830m1s0.fits`
+  van_cam_111 plate rh 15830 1952.3 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111/cutouts/23157_dnb00230m0s0.fits`
+  van_cam_111 plate dnb 230 1969.0 -> present
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111/cutouts/22701_ac41952m0s0.fits`
+  van_cam_111 plate ac 41952 1951.3 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111/cutouts/23370_ir12793m0s0.fits`
+  van_cam_111 plate ir 12793 1975.4 -> present
+- Querying API ...
+- Fetched 1399680 bytes in 7 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch12/sessions/van_cam_111/cutouts/07978_mc14829m0s0.fits`
+van_cam_111 DIES - star present on late plates (extraction failure) ['ambiguous', 'present', 'ambiguous', 'present'] ctrl: ambiguous
+API operation counts: {'querycat': 2, 'lightcurve': 4, 'cutout': 5}

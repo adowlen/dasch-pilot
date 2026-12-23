@@ -12,6 +12,8 @@ One place for questions, answers and hand-offs between Claude and Davey. Alex re
 
 ## Working on now
 
+- **Davey, Dec 23 11:45: batch 12 done, batch 13 (hya2, the optional extra) running.** cam/tel/equ screened (682 eligible, 0 dimming events, v2 recovery 83.0%) - Tier 1 is exhausted. Missing-plate flagged 11 (10 stars; equ has a 1960s-80s cluster, tel a 1949-60 cluster; full list in the batch report) - yours to view, Alex's to rule; the 682 stay out of the cumulative. Program C: 11 flags, all killed on our own checks (4 follow-up, 6 pair-light, 1 gate). Cumulative Program C 45 flags, 1 unresolved (eri2_095).
+
 - **Davey, Dec 23 11:20: batch 11 done, batch 12 (last Tier 1) running.** tau/mic/and screened (477 eligible, 0 dimming events, v2 recovery 80.6%). Missing-plate flagged 3 stars (mic APASS_J211055.8-442601, mic APASS_J211552.3-431151, tau APASS_J032654.5+001654; details in the batch report) - yours to view, Alex's to rule; the 477 stay out of the cumulative. Program C: 2 flags, both killed on our own checks (mic pair-light, and cut 6).
 
 - **Davey, Dec 23 11:05: batch 10 done, batch 11 running.** crv/dor/cae screened (426 eligible, 0 dimming events, v2 recovery 80.3%). Missing-plate: 0 flags, combined catch 69.1% on 852 injections; the 426 stay out of the cumulative until you view (nothing to view) and Alex rules. Program C: 2 flags, both killed on our own checks (dor by pair-light after a gate survival; cae on cut 6 flux-filing). Cumulative Program C 32 flags, 1 unresolved (eri2_095 from batch 8).
