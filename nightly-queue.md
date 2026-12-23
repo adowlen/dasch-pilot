@@ -80,7 +80,7 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 
 - Batch 6 (2026-12-22 nightly; runs/2026-12-22-nightly-batch6.md): sex (112), for (101), ari (90) eligible; 342 fetched; zero events v1+v2; recovery 133/163 = 81.6% (Liu box 82/104 = 78.8%). Deepest near-miss 0.404 mag (for APASS_J024219.1-292921) - watch item only.
 
-**CLAIMED (Claude, 2026-12-23): missing-plate search of all Program A stars**, approved by Alex. Rules: `runs/2026-12-23-missing-plate-search/plan.md`.
+**DONE (Claude, 2026-12-23): missing-plate search of all Program A stars.** 28 of 4,334 flagged, no candidates; proposed rulings 27 false alarms, 1 can't tell. Combined with detector v2 it catches 68.8% of injected dimmings, for a possible upper limit of ~0.10%. **Awaiting Alex** on the rulings and the limit; the ~0.18% below stands until then. Report: `runs/2026-12-23-missing-plate-search/report.md`.
 
 **Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.18%.** (Was ~0.07%, which assumed every dimming would be caught. Detector v2 catches about 38% once lost detections are counted: `runs/2026-12-23-dimming-recovery/report.md`. Changed on Alex's decision, 2026-12-23.)
 

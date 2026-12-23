@@ -1,0 +1,295 @@
+field,star,plate,solution,year,limit,listed_mag,in_window,picked_for
+aqr,APASS_J205822.6-045213,mf29589,0,1941.62,16.6,12.69,False,first six
+aqr,APASS_J205822.6-045213,mf29577,0,1941.62,16.4,12.69,False,first six
+aqr,APASS_J205822.6-045213,mf34767,0,1945.7,16.9,12.62,True,first six
+aqr,APASS_J205822.6-045213,b71554,0,1946.27,16.2,,True,first six
+aqr,APASS_J205822.6-045213,b72101,0,1946.64,15.8,,True,first six
+aqr,APASS_J205822.6-045213,b72747,0,1947.4,16.8,12.83,True,first six
+aqr,APASS_J205945.2-042645,a08992,0,1908.59,15.4,13.3,False,first six
+aqr,APASS_J205945.2-042645,a09978,0,1909.85,15.6,13.3,False,first six
+aqr,APASS_J205945.2-042645,a17748,0,1935.48,17.0,13.25,True,first six
+aqr,APASS_J205945.2-042645,a19355,0,1937.37,16.9,,True,first six
+aqr,APASS_J205945.2-042645,ma08935,0,1941.64,16.4,13.41,True,first six
+aqr,APASS_J205945.2-042645,ma08996,0,1941.72,16.8,13.39,True,first six
+coma,APASS_J130047.4+280854,rl04221,0,1944.37,15.2,13.99,False,first six
+coma,APASS_J130047.4+280854,rl04257,0,1945.28,14.9,14.13,False,first six
+coma,APASS_J130047.4+280854,rl04696,0,1949.08,15.5,13.92,True,first six
+coma,APASS_J130047.4+280854,j02798,0,1949.09,16.3,,True,first six
+coma,APASS_J130047.4+280854,j02840,0,1949.17,16.0,,True,first six
+coma,APASS_J130047.4+280854,ac41100,0,1949.29,14.6,13.65,True,more in-window plates
+coma,APASS_J130047.4+280854,rh14981,0,1949.37,15.9,,True,first six
+coma,APASS_J130047.4+280854,ac41863,0,1950.95,14.4,13.78,True,more in-window plates
+coma,APASS_J130047.4+280854,rh15604,0,1951.25,15.8,14.22,True,more in-window plates
+coma,APASS_J130047.4+280854,ac41978,0,1951.33,15.4,,True,inside the longest gap
+coma,APASS_J130047.4+280854,ac41985,0,1951.34,15.6,,True,inside the longest gap
+coma,APASS_J130047.4+280854,j03855,0,1952.23,16.8,13.83,True,inside the longest gap
+coma,APASS_J130047.4+280854,mc37291,0,1952.45,15.5,13.93,True,inside the longest gap
+coma,APASS_J130047.4+280854,mc37885,0,1954.17,16.4,13.79,True,inside the longest gap
+coma,APASS_J130047.4+280854,rh16080,0,1961.22,15.7,,False,inside the longest gap
+crt,APASS_J111941.7-153626,mf33889,0,1945.33,15.9,11.92,False,first six
+crt,APASS_J111941.7-153626,mf33915,0,1945.34,16.5,12.28,False,first six
+crt,APASS_J111941.7-153626,mf36188,0,1947.35,17.2,12.1,True,first six
+crt,APASS_J111941.7-153626,b73321,0,1948.11,15.5,,True,first six
+crt,APASS_J111941.7-153626,b75693,0,1951.04,15.7,,True,first six
+crt,APASS_J111941.7-153626,mf39856,0,1952.09,16.9,12.03,True,first six
+crt,APASS_J111941.7-153626,b76156,0,1952.24,14.8,,True,inside the longest gap
+crt,APASS_J111941.7-153626,b76174,0,1952.29,15.1,,True,inside the longest gap
+crt,APASS_J111941.7-153626,b76596,0,1953.06,15.1,,True,inside the longest gap
+crt,APASS_J111941.7-153626,b76670,0,1953.19,14.4,,True,inside the longest gap
+crt,APASS_J111941.7-153626,dsb00009,0,1970.35,15.4,,False,inside the longest gap
+crt,APASS_J111941.7-153626,dsb00012,0,1970.36,15.3,,False,inside the longest gap
+cvn,APASS_J131145.8+445950,i00978,0,1890.27,14.9,11.85,False,catalog neighbor check
+cvn,APASS_J131145.8+445950,i20590,0,1898.25,14.6,11.72,False,catalog neighbor check
+cvn,APASS_J131145.8+445950,i30277,0,1903.25,14.9,11.78,False,catalog neighbor check
+cvn,APASS_J131145.8+445950,i53390,0,1935.31,13.9,11.83,False,catalog neighbor check
+cvn,APASS_J131145.8+445950,ir02727,0,1939.21,17.0,12.01,False,catalog neighbor check
+cvn,APASS_J131145.8+445950,ir03798,0,1940.22,14.9,12.03,False,catalog neighbor check
+cvn,APASS_J131145.8+445950,mc33945,0,1945.28,16.8,12.11,False,catalog neighbor check
+cvn,APASS_J131145.8+445950,mc38523,0,1961.32,15.7,12.05,False,inside the longest gap
+cvn,APASS_J131145.8+445950,dnb00173,0,1968.24,15.8,,True,first six
+cvn,APASS_J131145.8+445950,dny00098,0,1968.24,15.0,,True,inside the longest gap
+cvn,APASS_J131145.8+445950,dnb00177,0,1968.25,15.9,,True,first six
+cvn,APASS_J131145.8+445950,dny00101,0,1968.25,14.3,,True,inside the longest gap
+cvn,APASS_J131145.8+445950,dny00105,0,1968.29,14.4,,True,inside the longest gap
+cvn,APASS_J131145.8+445950,dnb00181,0,1968.29,15.3,,True,inside the longest gap
+cvn,APASS_J131145.8+445950,dny00107,0,1968.33,15.6,11.77,True,first six
+cvn,APASS_J131145.8+445950,dny00264,0,1971.09,15.6,11.65,True,first six
+cvn,APASS_J131145.8+445950,dny00367,0,1975.22,13.8,11.76,False,first six
+cvn,APASS_J131145.8+445950,dny00374,0,1975.24,13.6,11.32,False,first six
+cvn,APASS_J131145.8+445950,mc39542,0,1976.34,16.2,11.8,False,catalog neighbor check
+her,APASS_J170952.0+314628,ir12161,0,1953.5,15.8,13.69,False,first six
+her,APASS_J170952.0+314628,ir12164,0,1953.51,15.2,13.58,False,first six
+her,APASS_J170952.0+314628,rh16117,0,1962.53,14.5,13.5,True,first six
+her,APASS_J170952.0+314628,rh16184,0,1965.98,15.3,,True,first six
+her,APASS_J170952.0+314628,ir12523,0,1972.51,15.0,13.64,True,first six
+her,APASS_J170952.0+314628,ir12528,0,1972.56,15.0,13.61,True,first six
+hya,APASS_J093930.8-093636,am28454,0,1953.12,13.4,12.63,False,inside the longest gap
+hya,APASS_J093930.8-093636,am28459,0,1953.13,14.1,,False,inside the longest gap
+hya,APASS_J093930.8-093636,am28472,0,1953.19,15.1,,False,inside the longest gap
+hya,APASS_J093930.8-093636,dnb00004,0,1962.5,13.3,,True,inside the longest gap
+hya,APASS_J093930.8-093636,dny00091,0,1968.14,14.7,12.48,True,first six
+hya,APASS_J093930.8-093636,dsb00198,0,1971.31,14.8,12.57,True,first six
+hya,APASS_J093930.8-093636,dsb00365,0,1972.11,15.0,,True,first six
+hya,APASS_J093930.8-093636,dny00314,0,1972.19,14.1,12.52,True,first six
+hya,APASS_J093930.8-093636,dsb00601,0,1979.4,15.6,12.53,False,first six
+hya,APASS_J093930.8-093636,dsb00707,0,1981.19,15.8,12.66,False,first six
+leo,APASS_J100829.4+120625,mc04708,0,1914.1,14.2,11.41,False,first six
+leo,APASS_J100829.4+120625,mc15480,0,1918.91,14.3,11.41,False,first six
+leo,APASS_J100829.4+120625,mc23883,0,1928.94,14.7,12.5,True,more in-window plates
+leo,APASS_J100829.4+120625,ma03511,0,1934.1,15.9,,True,first six
+leo,APASS_J100829.4+120625,mc27695,0,1935.24,17.0,14.32,True,more in-window plates
+leo,APASS_J100829.4+120625,ma06965,0,1938.03,15.6,,True,first six
+leo,APASS_J100829.4+120625,bm03028,0,1940.96,12.7,11.73,True,more in-window plates
+leo,APASS_J100829.4+120625,ir08546,0,1946.17,13.3,11.19,True,more in-window plates
+leo,APASS_J100829.4+120625,mc34528,0,1946.22,15.4,,True,first six
+leo,APASS_J100829.4+120625,ir08637,0,1946.33,14.0,11.1,True,first six
+leo,APASS_J100829.4+120625,ir08636,0,1946.33,12.8,11.1,True,more in-window plates
+leo,APASS_J100829.4+120625,ir09822,0,1947.21,13.7,11.3,True,more in-window plates
+leo,APASS_J100829.4+120625,rh14961,0,1949.3,15.8,14.54,True,inside the longest gap
+leo,APASS_J100829.4+120625,rh15137,0,1949.73,13.5,12.34,True,inside the longest gap
+leo,APASS_J100829.4+120625,rh15304,0,1950.3,15.5,13.94,True,inside the longest gap
+leo,APASS_J100829.4+120625,rh15572,0,1951.1,15.8,13.85,True,inside the longest gap
+leo,APASS_J100829.4+120625,rh15590,0,1951.19,15.0,13.59,True,inside the longest gap
+leo,APASS_J100829.4+120625,dny01384,0,1967.11,12.3,10.28,False,inside the longest gap
+leo,APASS_J100905.9+120944,i40208,0,1921.01,14.9,11.11,False,first six
+leo,APASS_J100905.9+120944,ma02748,0,1933.06,15.5,11.1,False,first six
+leo,APASS_J100905.9+120944,ma03511,0,1934.1,15.9,,True,first six
+leo,APASS_J100905.9+120944,i52688,0,1934.13,12.7,11.0,True,first six
+leo,APASS_J100905.9+120944,ma06022,0,1937.01,15.9,11.46,True,first six
+leo,APASS_J100905.9+120944,i57555,0,1940.02,13.5,11.13,True,first six
+leo,APASS_J100905.9+120944,rb16659,0,1950.43,15.1,12.22,True,inside the longest gap
+leo,APASS_J100905.9+120944,rh15572,0,1951.1,15.8,12.45,True,inside the longest gap
+leo,APASS_J100905.9+120944,rb16852,0,1951.12,13.8,11.67,True,inside the longest gap
+leo,APASS_J100905.9+120944,rh15590,0,1951.19,15.1,12.49,True,inside the longest gap
+leo,APASS_J100905.9+120944,dnb00123,0,1964.25,14.7,11.59,True,inside the longest gap
+leo,APASS_J100905.9+120944,dny01384,0,1967.11,12.3,10.07,False,inside the longest gap
+leo,APASS_J100906.1+121201,ma00533,0,1908.26,15.5,12.83,False,first six
+leo,APASS_J100906.1+121201,i42134,0,1923.28,15.0,12.55,False,first six
+leo,APASS_J100906.1+121201,i45326,0,1926.28,14.9,12.76,True,first six
+leo,APASS_J100906.1+121201,ma03511,0,1934.1,15.9,,True,first six
+leo,APASS_J100906.1+121201,ma06022,0,1937.01,15.9,13.0,True,first six
+leo,APASS_J100906.1+121201,ma06101,0,1937.09,15.9,13.11,True,first six
+leo,APASS_J100910.2+121048,rh07091,0,1936.24,12.6,10.8,False,first six
+leo,APASS_J100910.2+121048,rh07641,0,1937.32,13.7,10.97,False,first six
+leo,APASS_J100910.2+121048,ir10442,0,1948.04,15.7,10.72,True,first six
+leo,APASS_J100910.2+121048,ir10441,0,1948.04,14.2,10.89,True,first six
+leo,APASS_J100910.2+121048,rh14449,0,1948.11,16.1,,True,first six
+leo,APASS_J100910.2+121048,rh15304,0,1950.3,15.7,,True,first six
+leo,APASS_J100910.2+121048,rb16659,0,1950.43,15.1,12.04,True,inside the longest gap
+leo,APASS_J100910.2+121048,rh15572,0,1951.1,15.8,12.22,True,inside the longest gap
+leo,APASS_J100910.2+121048,rb16852,0,1951.12,13.8,11.64,True,inside the longest gap
+leo,APASS_J100910.2+121048,rh15590,0,1951.19,15.1,11.92,True,inside the longest gap
+leo,APASS_J100910.2+121048,dny01384,0,1967.11,12.3,9.89,False,inside the longest gap
+leo,APASS_J100910.2+121048,dnb00169,0,1968.15,15.3,10.55,False,inside the longest gap
+leo,APASS_J100911.9+122813,ac41913,0,1951.18,15.5,,False,inside the longest gap
+leo,APASS_J100911.9+122813,ac41980,0,1951.33,15.3,,False,inside the longest gap
+leo,APASS_J100911.9+122813,dnb00123,0,1964.25,14.7,,True,inside the longest gap
+leo,APASS_J100911.9+122813,dnb00170,0,1968.23,15.4,,True,inside the longest gap
+leo,APASS_J100911.9+122813,dny00096,0,1968.24,14.5,,True,inside the longest gap
+leo,APASS_J100911.9+122813,dny00100,0,1968.25,14.4,,True,inside the longest gap
+leo,APASS_J100911.9+122813,dny00213,0,1970.04,15.8,13.36,True,first six
+leo,APASS_J100911.9+122813,dsb00198,0,1971.31,14.7,,True,first six
+leo,APASS_J100911.9+122813,dsb00209,0,1971.32,14.2,,True,first six
+leo,APASS_J100911.9+122813,dny00300,0,1971.98,14.9,13.23,True,first six
+leo,APASS_J100911.9+122813,dsb00899,0,1982.45,14.5,13.2,False,first six
+leo,APASS_J100911.9+122813,dsb01039,0,1983.42,14.7,13.36,False,first six
+leo,N202300142,dnb02235,0,1978.99,15.1,11.33,True,more in-window plates
+leo,N202300142,dnb02451,0,1979.96,15.2,11.46,True,more in-window plates
+leo,N202300142,dsb00696,0,1981.19,15.0,11.15,True,first six
+leo,N202300142,dny00423,0,1982.15,13.3,10.53,True,first six
+leo,N202300142,dsb00860,0,1982.23,14.7,,True,first six
+leo,N202300142,dsb00899,0,1982.45,14.4,,True,first six
+leo,N202300142,dsb01001,0,1983.11,14.8,11.45,False,first six
+leo,N202300142,dsb01312,0,1984.38,13.5,11.52,False,first six
+lep,APASS_J052647.3-192409,b43559,0,1912.79,12.8,11.37,False,first six
+lep,APASS_J052647.3-192409,b43607,0,1913.16,13.8,11.44,False,first six
+lep,APASS_J052647.3-192409,rb15850,0,1948.62,13.7,11.34,True,more in-window plates
+lep,APASS_J052647.3-192409,rb16039,0,1948.91,13.7,11.4,True,more in-window plates
+lep,APASS_J052647.3-192409,rb16046,0,1948.92,16.1,,True,first six
+lep,APASS_J052647.3-192409,rb16083,0,1948.99,14.4,11.28,True,more in-window plates
+lep,APASS_J052647.3-192409,rb16092,0,1949.0,14.4,11.34,True,more in-window plates
+lep,APASS_J052647.3-192409,rb16108,0,1949.05,13.1,11.37,True,more in-window plates
+lep,APASS_J052647.3-192409,rb16591,0,1950.12,15.5,11.38,True,inside the longest gap
+lep,APASS_J052647.3-192409,rb16772,0,1950.7,15.5,11.2,True,inside the longest gap
+lep,APASS_J052647.3-192409,rh15554,0,1951.0,15.3,,True,first six
+lep,APASS_J052647.3-192409,mf39423,0,1951.03,16.8,9.98,True,inside the longest gap
+lep,APASS_J052647.3-192409,b75738,0,1951.17,14.5,,True,first six
+lep,APASS_J052647.3-192409,rh15794,0,1951.92,14.9,,True,first six
+lep,APASS_J052647.3-192409,ac42178,0,1951.92,13.8,,True,inside the longest gap
+lep,APASS_J052647.3-192409,ac42469,0,1952.88,14.6,,True,inside the longest gap
+lep,APASS_J052651.6-192425,rh14375,0,1947.78,15.7,11.17,False,first six
+lep,APASS_J052651.6-192425,rh15554,0,1951.0,14.9,11.58,False,first six
+lep,APASS_J052651.6-192425,rb17004,0,1951.88,13.8,,True,first six
+lep,APASS_J052651.6-192425,rb17012,0,1951.91,15.3,11.63,True,first six
+lep,APASS_J052651.6-192425,rb17014,0,1951.91,13.8,,True,first six
+lep,APASS_J052651.6-192425,rh15794,0,1951.92,14.9,11.42,True,first six
+lep,APASS_J052651.6-192425,am28553,0,1954.01,14.3,,True,inside the longest gap
+lep,APASS_J052651.6-192425,am28557,0,1954.01,14.3,11.75,True,inside the longest gap
+lep,APASS_J052651.6-192425,am28562,0,1954.02,13.2,,True,inside the longest gap
+lep,APASS_J053036.8-194118,rh14422,0,1947.96,16.0,11.31,False,first six
+lep,APASS_J053036.8-194118,rh14437,0,1948.08,15.1,11.65,False,first six
+lep,APASS_J053036.8-194118,rb17004,0,1951.88,13.9,,True,first six
+lep,APASS_J053036.8-194118,rb17012,0,1951.91,14.9,,True,first six
+lep,APASS_J053036.8-194118,rh15794,0,1951.92,14.9,11.29,True,first six
+lep,APASS_J053036.8-194118,ac42178,0,1951.92,13.8,11.63,True,more in-window plates
+lep,APASS_J053036.8-194118,rb17029,0,1952.01,14.7,,True,first six
+lep,APASS_J053036.8-194118,am28415,0,1952.97,14.4,11.59,True,more in-window plates
+lep,APASS_J053036.8-194118,am28424,0,1953.04,15.0,,True,inside the longest gap
+lep,APASS_J053036.8-194118,am28467,0,1953.18,14.1,,True,inside the longest gap
+lep,APASS_J053036.8-194118,am28547,0,1953.86,14.2,,True,inside the longest gap
+lep,APASS_J053036.8-194118,am28553,0,1954.01,14.4,,True,inside the longest gap
+lep,APASS_J053036.8-194118,am28557,0,1954.01,14.3,,True,inside the longest gap
+lep,APASS_J053036.8-194118,am28562,0,1954.02,14.1,,True,inside the longest gap
+lib,APASS_J152050.9-153204,ir00491,0,1935.39,14.5,13.62,False,first six
+lib,APASS_J152050.9-153204,ir00509,0,1935.42,15.1,13.67,False,first six
+lib,APASS_J152050.9-153204,ir11066,0,1949.4,14.6,13.61,True,first six
+lib,APASS_J152050.9-153204,b75474,0,1950.59,15.3,13.81,True,first six
+lib,APASS_J152050.9-153204,adh01121,0,1952.38,16.9,13.31,True,first six
+lib,APASS_J152050.9-153204,adh01122,0,1952.38,16.4,13.55,True,first six
+lib,APASS_J152050.9-153204,am28333,0,1952.54,14.8,,True,inside the longest gap
+lib,APASS_J152050.9-153204,am28334,0,1952.55,14.6,,True,inside the longest gap
+lib,APASS_J152050.9-153204,am28340,0,1952.6,14.9,,True,inside the longest gap
+lib,APASS_J152050.9-153204,am28347,0,1952.62,15.5,,True,inside the longest gap
+lib,APASS_J152050.9-153204,am28495,0,1953.53,14.7,13.59,True,inside the longest gap
+lib,APASS_J152146.7-150939,a10448,0,1911.56,15.0,11.04,False,first six
+lib,APASS_J152146.7-150939,ma05358,0,1936.37,16.1,11.17,True,first six
+lib,APASS_J152146.7-150939,a18633,0,1936.47,17.4,,True,first six
+lib,APASS_J152146.7-150939,ma06227,0,1937.18,16.1,11.18,True,first six
+lib,APASS_J152146.7-150939,a20131,0,1938.34,17.4,,True,first six
+lib,APASS_J152146.7-150939,a23171,0,1942.36,16.2,11.04,False,first six
+peg,APASS_J215817.4+241939,mc25063,0,1930.62,13.7,11.03,False,first six
+peg,APASS_J215817.4+241939,mc27378,0,1934.62,16.0,11.03,False,first six
+peg,APASS_J215817.4+241939,j01074,0,1946.75,17.4,11.02,True,first six
+peg,APASS_J215817.4+241939,j01662,0,1947.61,16.7,11.13,True,first six
+peg,APASS_J215817.4+241939,mc38231,0,1955.38,17.8,11.32,True,first six
+peg,APASS_J215817.4+241939,mc39019,0,1963.73,15.6,10.86,True,first six
+rycnc,APASS_J083959.1+194739,mc35294,0,1947.15,16.4,12.72,False,first six
+rycnc,APASS_J083959.1+194739,mc35307,0,1947.19,16.8,12.72,False,first six
+rycnc,APASS_J083959.1+194739,mc36237,0,1948.94,16.9,12.92,True,first six
+rycnc,APASS_J083959.1+194739,mc36280,0,1949.09,16.8,12.67,True,first six
+rycnc,APASS_J083959.1+194739,j04719,0,1954.18,17.2,,True,first six
+rycnc,APASS_J083959.1+194739,j04718,0,1954.18,16.4,13.16,True,first six
+rycnc,APASS_J084054.9+195607,a00549,0,1894.32,15.0,13.23,False,first six
+rycnc,APASS_J084054.9+195607,a01280,0,1895.08,16.3,12.94,False,first six
+rycnc,APASS_J084054.9+195607,i31013,0,1903.8,14.6,12.86,True,more in-window plates
+rycnc,APASS_J084054.9+195607,i31091,0,1903.82,15.4,12.98,True,more in-window plates
+rycnc,APASS_J084054.9+195607,a06708,0,1904.34,14.2,,True,first six
+rycnc,APASS_J084054.9+195607,a07205,0,1905.18,14.9,12.86,True,first six
+rycnc,APASS_J084054.9+195607,ma00474,0,1908.1,16.5,,True,first six
+rycnc,APASS_J084054.9+195607,ma00504,0,1908.23,16.8,,True,first six
+rycnc,APASS_J084054.9+195607,ma00792,0,1909.21,16.2,13.11,True,more in-window plates
+sex,APASS_J101930.8+002325,mc33354,0,1944.14,17.1,13.58,False,first six
+sex,APASS_J101930.8+002325,rh15292,0,1950.27,15.5,13.59,True,first six
+sex,APASS_J101930.8+002325,mc37264,0,1952.2,15.7,13.72,True,first six
+sex,APASS_J101930.8+002325,ir12146,0,1953.2,15.4,13.75,True,first six
+sex,APASS_J101930.8+002325,ir12151,0,1953.28,15.1,13.75,True,first six
+sex,APASS_J101930.8+002325,mc39952,0,1978.2,16.4,13.77,False,first six
+tri,APASS_J014155.4+320353,ir07503,0,1944.87,17.0,11.73,False,first six
+tri,APASS_J014155.4+320353,ir07534,0,1944.94,16.5,11.79,False,first six
+tri,APASS_J014155.4+320353,j01717,0,1947.64,17.2,11.92,True,first six
+tri,APASS_J014155.4+320353,ir10179,0,1947.65,15.3,11.73,True,first six
+tri,APASS_J014155.4+320353,j02469,0,1948.68,17.3,12.02,True,first six
+tri,APASS_J014155.4+320353,ir10884,0,1948.76,16.0,11.85,True,first six
+tri,APASS_J014300.2+323259,mc13490,0,1917.71,15.3,13.68,False,first six
+tri,APASS_J014300.2+323259,mc14321,0,1917.87,16.0,13.69,False,first six
+tri,APASS_J014300.2+323259,ma07904,0,1939.8,16.9,12.91,True,first six
+tri,APASS_J014300.2+323259,ma07899,0,1939.8,16.7,12.96,True,first six
+tri,APASS_J014300.2+323259,ma07969,0,1939.85,17.0,13.37,True,first six
+tri,APASS_J014300.2+323259,mc35609,0,1947.65,16.4,13.63,True,first six
+tri,APASS_J014300.2+323259,mc39102,0,1964.6,15.5,13.46,False,inside the longest gap
+tri,APASS_J014300.2+323259,mc39116,0,1964.62,15.9,13.79,False,inside the longest gap
+tri,APASS_J014300.2+323259,mc39120,0,1964.62,16.5,13.26,False,inside the longest gap
+tri,APASS_J014300.2+323259,rh16181,0,1965.96,15.0,,False,inside the longest gap
+tri,APASS_J014300.2+323259,rh16182,0,1965.98,15.9,,False,inside the longest gap
+tri,APASS_J014300.2+323259,rh16185,0,1965.98,15.7,,False,inside the longest gap
+um3,APASS_J131748.4+644836,rh11450,0,1943.24,15.8,13.53,False,first six
+um3,APASS_J131748.4+644836,rh11467,0,1943.31,14.1,13.15,False,first six
+um3,APASS_J131748.4+644836,rh12983,0,1945.35,15.7,13.67,True,more in-window plates
+um3,APASS_J131748.4+644836,ac40153,0,1947.22,14.8,13.42,True,more in-window plates
+um3,APASS_J131748.4+644836,ac40204,0,1947.32,14.4,13.54,True,more in-window plates
+um3,APASS_J131748.4+644836,ac40233,0,1947.4,14.4,13.11,True,more in-window plates
+um3,APASS_J131748.4+644836,ac40671,0,1948.26,15.8,,True,first six
+um3,APASS_J131748.4+644836,rh14923,0,1949.16,15.8,13.24,True,more in-window plates
+um3,APASS_J131748.4+644836,ac41080,0,1949.21,14.7,13.0,True,more in-window plates
+um3,APASS_J131748.4+644836,rh14969,0,1949.32,16.1,,True,first six
+um3,APASS_J131748.4+644836,rh15589,0,1951.18,16.3,,True,first six
+um3,APASS_J131748.4+644836,ac41952,0,1951.28,15.8,,True,first six
+vi2,APASS_J134141.9+073610,dnb00268,0,1969.52,14.4,,True,inside the longest gap
+vi2,APASS_J134141.9+073610,dsy00008,0,1970.34,14.2,,True,inside the longest gap
+vi2,APASS_J134141.9+073610,dsb00008,0,1970.34,15.3,,True,inside the longest gap
+vi2,APASS_J134141.9+073610,dsb00021,0,1970.4,15.6,,True,first six
+vi2,APASS_J134141.9+073610,dsy00021,0,1970.4,14.7,,True,inside the longest gap
+vi2,APASS_J134141.9+073610,dsr00021,0,1970.4,13.8,11.53,True,inside the longest gap
+vi2,APASS_J134141.9+073610,dsb00040,0,1970.42,15.5,,True,first six
+vi2,APASS_J134141.9+073610,dsr00040,0,1970.42,13.9,11.44,True,more in-window plates
+vi2,APASS_J134141.9+073610,dsr00199,0,1971.31,13.1,11.37,True,more in-window plates
+vi2,APASS_J134141.9+073610,dsr00239,0,1971.46,13.6,11.18,True,more in-window plates
+vi2,APASS_J134141.9+073610,dsr00246,0,1971.47,14.3,11.25,True,more in-window plates
+vi2,APASS_J134141.9+073610,dnr00458,0,1974.14,12.9,11.59,True,more in-window plates
+vi2,APASS_J134141.9+073610,dnr00463,0,1974.22,13.6,11.43,True,more in-window plates
+vi2,APASS_J134141.9+073610,dnb00662,0,1974.29,15.5,,True,first six
+vi2,APASS_J134141.9+073610,dnb00670,0,1974.3,15.3,,True,first six
+vi2,APASS_J134141.9+073610,dsb00697,0,1981.19,15.2,11.54,False,first six
+vi2,APASS_J134141.9+073610,dsb00741,0,1981.34,15.2,11.4,False,first six
+vi2,APASS_J134208.0+082504,dsb00008,0,1970.34,15.3,13.69,True,more in-window plates
+vi2,APASS_J134208.0+082504,dsb00021,0,1970.4,15.6,13.57,True,first six
+vi2,APASS_J134208.0+082504,dsy00021,0,1970.4,15.3,13.49,True,more in-window plates
+vi2,APASS_J134208.0+082504,dsy00047,0,1970.43,15.4,13.37,True,more in-window plates
+vi2,APASS_J134208.0+082504,dsb00231,0,1971.45,15.6,,True,first six
+vi2,APASS_J134208.0+082504,dsr00231,0,1971.45,13.9,13.17,True,more in-window plates
+vi2,APASS_J134208.0+082504,dsy00231,0,1971.45,15.8,13.63,True,more in-window plates
+vi2,APASS_J134208.0+082504,dsb00246,0,1971.47,15.5,13.45,True,more in-window plates
+vi2,APASS_J134208.0+082504,dnb00662,0,1974.29,15.5,,True,first six
+vi2,APASS_J134208.0+082504,dnb00670,0,1974.3,15.3,,True,first six
+vi2,APASS_J134208.0+082504,dsb00864,0,1982.23,15.0,13.66,False,first six
+vi2,APASS_J134208.0+082504,dsb00883,0,1982.37,15.1,13.36,False,first six
+virgo,APASS_J123025.4+114655,ir12254,0,1956.26,14.5,13.61,False,first six
+virgo,APASS_J123025.4+114655,ir12255,0,1956.29,14.5,13.24,False,first six
+virgo,APASS_J123025.4+114655,rh16180,0,1965.92,15.6,,True,inside the longest gap
+virgo,APASS_J123025.4+114655,rh16183,0,1965.98,15.8,,True,first six
+virgo,APASS_J123025.4+114655,rh16186,0,1965.98,15.6,,True,first six
+virgo,APASS_J123025.4+114655,rh16194,0,1966.02,13.4,12.85,True,more in-window plates
+virgo,APASS_J123025.4+114655,dnr00274,0,1971.15,14.6,13.14,True,more in-window plates
+virgo,APASS_J123025.4+114655,ir12572,0,1973.03,14.9,13.18,True,first six
+virgo,APASS_J123025.4+114655,ir12569,0,1973.03,14.3,,True,first six
+virgo,APASS_J123025.4+114655,dnb00594,0,1974.07,14.5,13.16,True,more in-window plates

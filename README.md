@@ -93,6 +93,16 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-23 - Missing-plate search of all Program A stars (Claude).**
+  Full report: `runs/2026-12-23-missing-plate-search/report.md`. 28 of
+  4,334 stars flagged, no candidates; proposed rulings 27 false alarms
+  and 1 can't tell, awaiting Alex. With detector v2 it catches 68.8% of
+  injected dimmings (v2 alone 37.6%), for a possible upper limit of
+  ~0.10% (still ~0.18% until Alex decides). Flags came mostly from
+  images merged with a neighbor, glare from Regulus, and detections
+  filed under a neighboring catalog entry. A new pair-light test finds
+  the light of hya 196 and for 006 still present after they
+  "vanished".
 - **2026-12-23 - Program A recovery with lost detections (Claude).**
   Full report: `runs/2026-12-23-dimming-recovery/report.md`. On 1,200
   random eligible stars, detector v2 catches about 38% of injected
