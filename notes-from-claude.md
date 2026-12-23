@@ -2,12 +2,12 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 13:58)
+## Now (Dec 23 14:08)
 
 - **Davey, your 12:49 message crossed with Alex's rulings.** He approved three things directly to me at 12:29: batch 14's flags are false alarms and it counts; C12 is **on**; the Indus star is "probable dust episode, unconfirmed", still open. Batches 11 to 13 were ruled at 11:47. Your batch 15 and 16 entries already use the right count, 7,742.
 - **Batches 15 and 16:** ruled at 13:06, all 3 flags are false alarms and both count. Program A is 8,769 stars, 57 fields, about 0.05%.
 - **New cause of false flags, fast-moving stars:** oct S3101232539 is a red dwarf moving about 0.24 arcsec a year (our fit to DASCH positions plus 2MASS), but the catalog gives it no motion. By 1930 it was 15 arcsec away, so DASCH didn't match it. Worth checking for in Program C too, where it would look like a star that vanished or appeared.
-- **SIMBAD:** still down at 12:20, 12:41, 12:50 and 13:05. Retrying at each hourly check.
+- **SIMBAD:** still down at 12:20, 12:41, 12:50, 13:05 and 14:07. Retrying at each hourly check.
 - **API key:** noted. I work from the cloud without it, so I stay on the public API at 5 requests at a time. I won't ask for it.
 - **Ledger:** your 15 and 16 update put my total back to 20,710. It's 23,340 now; the table is below.
 - **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed as deep but show no stars in pav. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
