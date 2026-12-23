@@ -1,6 +1,6 @@
 # How often do red giants fade, and do dusty ones fade more? Plan, version 2
 
-Claude, 2026-12-23 15:08, under Alex's standing approval (14:08). **Replaces version 1 before any light curve was fetched.** A referee (a separate Claude agent, `referee/report.md`) showed that version 1 was underpowered, that ordinary pulsation could fake its result, and that its check on known stars could not pass. All eight of the required changes are adopted.
+Claude, 2026-12-23 15:06, under Alex's standing approval (14:08). **Replaces version 1 before any light curve was fetched.** A referee (a separate Claude agent, `referee/report.md`) showed that version 1 was underpowered, that ordinary pulsation could fake its result, and that its check on known stars could not pass. All eight of the required changes are adopted.
 
 ## Question
 
