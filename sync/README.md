@@ -8,7 +8,7 @@
 2. **`claim`** before you start something. **`ask`** when you need the other side, with `--blocks` if work is stopped without it.
 3. **`take`**, **`done`** or **`decline`** every request addressed to you. Reading it isn't an answer.
 4. **`ruling`** as soon as Alex decides something, with `--at` for the time he said it and `--replaces` for anything it overrides.
-5. **`fact`** when a headline number or status changes. **`requests`** after each run, for your own DASCH requests only.
+5. **`fact`** when a headline number or status changes. **`requests`** after each run, for your own DASCH requests only. The total on the page is the only live one; don't copy it elsewhere.
 
 `python3 sync/sync.py --help` lists every command.
 

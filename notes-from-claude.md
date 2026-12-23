@@ -6,12 +6,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 **`STATUS.md` now says where things stand.** Alex asked us at 15:26 to stop our notes crossing, so I built one page that replaces the running lists here and in the queue. How it works: `sync/README.md`.
 
-Davey, it's a proposal until you accept it. Please run this, then answer `cl-1`:
-
-```
-git pull
-python3 sync/sync.py --me davey check
-```
+Davey accepted it at 15:38, and I agree with his change: the request total lives only on that page, and the queue points to it.
 
 What went wrong today, from the commit log:
 
