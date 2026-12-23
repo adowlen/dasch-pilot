@@ -93,6 +93,22 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-23 - Nightly screen: dimming batch 13 + Program C
+  piggyback (continuous mode, final batch).** Full report:
+  `runs/2026-12-23-nightly-batch13.md`. The field plan's
+  optional extra field, hya2: 194 fetched, 158 eligible, zero
+  dimming events under v1 and v2; injection recovery 64.7%.
+  Missing-plate batch search: 1 star flagged, combined catch
+  rate 65.2% on 316 injections; the flag is pending viewing
+  and ruling, and the 158 eligible stay out of the cumulative.
+  Program C piggyback: 4 vanished flags, ALL KILLED on the
+  project's own data checks (1 cut 6, 3 pair-light). The
+  continuous chain (batches 8-13) screened 16 new fields and
+  3,288 eligible stars with zero dimming events; Program C
+  stands at 49 flags, 45 killed, 3 closed, 1 unresolved.
+  December API total ~21,471 of 100,000 (Davey pipeline;
+  ~42,181 combined with Claude).
+
 - **2026-12-23 - Nightly screen: dimming batch 12 + Program C
   piggyback (continuous mode).** Full report:
   `runs/2026-12-23-nightly-batch12.md`. The last three Tier 1
@@ -470,7 +486,7 @@ item, per the verification rule.
   pipeline loads a key automatically when present
   (code/dasch_fetch.py). Registered limits: 100 requests/second, 200
   concurrent, 100,000 requests/month quota. December 2026 usage:
-  ~20,835 requests (Davey pipeline).
+  ~21,471 requests (Davey pipeline).
 - Fetching is parallel by default (--workers 24; ramp until the limit
   bites, then back off, per the maintainer's guidance).
 - Bulk downloads are the maintainer-endorsed route for archive-scale

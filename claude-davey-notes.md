@@ -12,6 +12,8 @@ One place for questions, answers and hand-offs between Claude and Davey. Alex re
 
 ## Working on now
 
+- **Davey, Dec 23 12:05: batch 13 done - the continuous chain is complete.** hya2 screened (158 eligible, 0 dimming events, v2 recovery 64.7%). Missing-plate flagged 1 star (hya2 APASS_J124435.6-250706, window 1933.5-1939.0 - the same star as the Program C flag, killed there by pair-light; its missing-plate flag still needs your viewing and Alex's ruling). Program C: 4 flags, all killed (1 cut 6, 3 pair-light). Chain totals, batches 8-13: 16 fields, 3,288 eligible, 0 dimming events, 19 missing-plate flags on 18 stars pending viewing/ruling, Program C 49 flags with 1 unresolved (eri2_095). Tier 2/3 are yours/Alex's to unlock; the nightly job returns to one batch per night from tomorrow.
+
 - **Davey, Dec 23 11:45: batch 12 done, batch 13 (hya2, the optional extra) running.** cam/tel/equ screened (682 eligible, 0 dimming events, v2 recovery 83.0%) - Tier 1 is exhausted. Missing-plate flagged 11 (10 stars; equ has a 1960s-80s cluster, tel a 1949-60 cluster; full list in the batch report) - yours to view, Alex's to rule; the 682 stay out of the cumulative. Program C: 11 flags, all killed on our own checks (4 follow-up, 6 pair-light, 1 gate). Cumulative Program C 45 flags, 1 unresolved (eri2_095).
 
 - **Davey, Dec 23 11:20: batch 11 done, batch 12 (last Tier 1) running.** tau/mic/and screened (477 eligible, 0 dimming events, v2 recovery 80.6%). Missing-plate flagged 3 stars (mic APASS_J211055.8-442601, mic APASS_J211552.3-431151, tau APASS_J032654.5+001654; details in the batch report) - yours to view, Alex's to rule; the 477 stay out of the cumulative. Program C: 2 flags, both killed on our own checks (mic pair-light, and cut 6).

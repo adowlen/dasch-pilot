@@ -1,0 +1,4 @@
+star,sep_arcsec,star_mag,neighbor_mag,pair_predicted,neighbor_alone,n_alone,merged_normal,n_normal,err_normal,merged_missing,n_missing,err_missing,same_camera
+hya2_078,25.5,13.51,12.83,12.37,12.87,120,12.15,203,0.043,12.09,30,0.053,{}
+hya2_111,37.9,13.55,10.1,10.06,10.13,52,9.89,224,0.019,9.73,91,0.028,"{""rb"": [[100, 9.82], [11, 10.01]]}"
+hya2_117,25.4,13.7,11.78,11.61,11.79,95,11.5,231,0.021,11.44,85,0.025,"{""am"": [[58, 11.49], [9, 11.59]]}"

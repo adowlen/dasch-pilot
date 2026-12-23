@@ -314,8 +314,41 @@
    "total": 21,
    "measured_subset": 0,
    "basis": "ESTIMATE: 14 light curves + 7 querycat cones via the public API curl route in pair_light_batch12.py"
+  },
+  {
+   "run": "2026-12-23-dimming-batch13",
+   "lightcurve": 289,
+   "querycat": 9,
+   "total": 298,
+   "measured_subset": 298,
+   "basis": "measured live by the instrumented parallel fetcher (per-field api_requests.json)"
+  },
+  {
+   "run": "2026-12-23-vanished-batch13 (Program C piggyback, parallel)",
+   "lightcurve": 299,
+   "querycat": 0,
+   "total": 299,
+   "measured_subset": 299,
+   "basis": "measured live by the instrumented parallel fetcher (per-field api_requests.json)"
+  },
+  {
+   "run": "2026-12-23-cutout-gate-batch13",
+   "querycat": 8,
+   "lightcurve": 13,
+   "cutout": 12,
+   "total": 33,
+   "measured_subset": 33,
+   "basis": "instrumented counts from the gate run (api_requests.json in the gate folder)"
+  },
+  {
+   "run": "2026-12-23-pair-light-batch13",
+   "lightcurve": 6,
+   "querycat": 3,
+   "total": 9,
+   "measured_subset": 0,
+   "basis": "ESTIMATE: 6 light curves + 3 querycat cones via the public API curl route in pair_light_batch13.py"
   }
  ],
- "month_total_requests": 20835,
- "quota_fraction": 0.2084
+ "month_total_requests": 21474,
+ "quota_fraction": 0.2147
 }

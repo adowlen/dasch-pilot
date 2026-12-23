@@ -53,8 +53,8 @@ Helium critiques were needed.**
   adjudications in candidates/van_hya2_*.
 
 **Cumulative Program C flags: 49 (45 killed, 3 closed, 1
-unresolved).** December API total (Davey pipeline): ~21,471 of
-100,000; combined with Claude's ~20,710, ~42,181 (~42%).
+unresolved).** December API total (Davey pipeline): ~21,474 of
+100,000; combined with Claude's ~20,710, ~42,184 (~42%).
 
 ## Continuous-mode chain summary (batches 8-13, 2026-12-23)
 
