@@ -1,0 +1,20 @@
+[12:20:23] cha: patch (112.678,-83.244): 997 rows, 997 unique so far
+[12:20:28] cha: patch (114.900,-83.244): 960 rows, 1525 unique so far
+[12:20:33] cha: patch (117.122,-83.244): 999 rows, 2101 unique so far
+[12:20:39] cha: patch (112.678,-82.800): 912 rows, 2968 unique so far
+[12:20:46] cha: patch (114.900,-82.800): 933 rows, 3478 unique so far
+[12:20:50] cha: patch (117.122,-82.800): 868 rows, 3929 unique so far
+[12:20:55] cha: patch (112.678,-82.356): 852 rows, 4718 unique so far
+[12:20:59] cha: patch (114.900,-82.356): 782 rows, 5128 unique so far
+[12:21:04] cha: patch (117.122,-82.356): 726 rows, 5568 unique so far
+[12:21:04] cha: census: 8029 patch rows, 5568 unique
+[12:21:04] cha: fetch band 9.9-14.1: 199 sources
+[12:22:21] cha: processed 25/199 band sources
+[12:22:22] cha: processed 50/199 band sources
+[12:22:22] cha: processed 75/199 band sources
+[12:22:22] cha: processed 100/199 band sources
+[12:22:23] cha: processed 125/199 band sources
+[12:22:23] cha: processed 150/199 band sources
+[12:22:23] cha: processed 175/199 band sources
+[12:22:24] cha: done: 199 band sources, 199 new
+[12:22:24] cha: API requests this field: {'lightcurve': 291, 'querycat': 9, 'total': 300, 'field': 'cha', 'workers': 24}

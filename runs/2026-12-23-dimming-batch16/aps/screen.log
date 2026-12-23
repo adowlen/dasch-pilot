@@ -1,0 +1,24 @@
+[12:17:41] aps: patch (254.178,-81.644): 1406 rows, 1406 unique so far
+[12:17:46] aps: patch (256.400,-81.644): 1279 rows, 2250 unique so far
+[12:17:51] aps: patch (258.622,-81.644): 1222 rows, 3112 unique so far
+[12:17:57] aps: patch (254.178,-81.200): 1431 rows, 4449 unique so far
+[12:18:02] aps: patch (256.400,-81.200): 1296 rows, 5308 unique so far
+[12:18:07] aps: patch (258.622,-81.200): 1243 rows, 6172 unique so far
+[12:18:13] aps: patch (254.178,-80.756): 1594 rows, 7664 unique so far
+[12:18:19] aps: patch (256.400,-80.756): 1375 rows, 8595 unique so far
+[12:18:24] aps: patch (258.622,-80.756): 1062 rows, 9321 unique so far
+[12:18:25] aps: census: 11908 patch rows, 9321 unique
+[12:18:25] aps: fetch band 9.9-14.1: 284 sources
+[12:20:14] aps: processed 25/284 band sources
+[12:20:14] aps: processed 50/284 band sources
+[12:20:15] aps: processed 75/284 band sources
+[12:20:15] aps: processed 100/284 band sources
+[12:20:15] aps: processed 125/284 band sources
+[12:20:16] aps: processed 150/284 band sources
+[12:20:16] aps: processed 175/284 band sources
+[12:20:17] aps: processed 200/284 band sources
+[12:20:17] aps: processed 225/284 band sources
+[12:20:17] aps: processed 250/284 band sources
+[12:20:18] aps: processed 275/284 band sources
+[12:20:18] aps: done: 284 band sources, 284 new
+[12:20:18] aps: API requests this field: {'lightcurve': 383, 'querycat': 9, 'total': 392, 'field': 'aps', 'workers': 24}
