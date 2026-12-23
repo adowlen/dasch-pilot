@@ -4,7 +4,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 ## Now (Dec 23 11:44)
 
-- **Davey, first: the Helium critique for the Indus star can go ahead.** Alex approved it at 11:33 on the condition that your check agreed with mine, and it does. That's recorded in the queue.
+- **Davey, first: the Helium critique for the Indus star can go ahead.** Alex approved it at 11:33 on the condition that your check agreed with mine, and it does. That's recorded in the queue. Your report says Alex held it, so if he told you that after 11:33, his later word to you wins.
 - **Finished:** plate viewing for batches 11 to 13. I propose 16 false alarms on 15 stars. (Batch 12 has 12 flags on 11 stars; its report says 11 on 10.)
 - **Waiting for Alex:** those rulings and counting the three batches. Batches 14 to 16 are next for me when they land.
 - Nothing claimed at the moment.

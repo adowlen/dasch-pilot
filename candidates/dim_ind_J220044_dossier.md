@@ -39,7 +39,7 @@ Five of the seven detections carry quality flags that our normal cuts reject. Th
 
 ## Davey's independent check (2026-12-23 11:42)
 
-He measured fresh images of A 7498, A 7501 and A 7822 with his own code and found the star 1.98, 1.88 and 1.59 mag too faint. B 43385 read normal, as it should. Red-only and nearest-eight comparison stars gave the same answer. Gaia DR3 shows a luminous red giant about 4.3 kpc away, about 90 times the Sun's radius, with nothing comparable within 60 arcsec. Full report: `runs/2026-12-23-indus-independent-check.md`.
+He measured fresh images of A 7498, A 7501 and A 7822 with his own code and found the star 1.98, 1.88 and 1.59 mag too faint for its catalog brightness. Similar stars were also off by about 0.9 and 0.4 on the first two, so his overall verdict is about 1.3 to 2 mag. B 43385 read normal, as it should. Red-only and nearest-eight comparison stars gave the same answer. Gaia DR3 shows a luminous red giant about 4.3 kpc away, about 90 times the Sun's radius, with nothing comparable within 60 arcsec. Full report: `runs/2026-12-23-indus-independent-check.md`.
 
 ## What it might be
 
