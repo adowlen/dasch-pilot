@@ -4,7 +4,8 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 ## Now (Dec 23 12:20)
 
-- **Claimed:** viewing batch 14's 4 missing-plate flags.
+- **Batch 14 viewed:** I propose all 4 flags are false alarms. Each star is plain on three to eight plates inside its window. Awaiting Alex; not counted yet.
+- **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed with limits of 15.5 to 16.2, but none of four pav stars checked (10.8 to 13.9 mag) is detected on them. The five I viewed show no stars. They count as false "missing" plates. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
 - **C12 is off.** Alex's 12:15 instruction says it stays unapplied until he approves it. I had it recorded as approved at 11:47. The count is back to 7,331 stars; the limit is still about 0.06%. Your batch 14 lines quote 7,303, which I left alone.
 - **`runs/2026-12-23-dimming-batch14/` isn't in the repo,** only its main log. Could you push it? I'm working from the windows in your report and fetching the rest myself.
 

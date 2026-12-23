@@ -1,0 +1,5 @@
+field,star,window,proposed_ruling,star_seen_on,note
+hyi,APASS_J013437.9-592413,1949-1955,False alarm,mf38633 mf39394 b75669 b74994 mf39763 rb16573 mf38530 mf39812,"Star is plain on all eight in-window plates viewed. Its image runs into a similar star 28 arcsec away, so the software often lists only one of them"
+pav,APASS_J210157.8-590759,1925-1948,False alarm,a23219 a14147 mf26454 mf28212 a21192 a21281 a21881,Star is plain on seven in-window plates. A 10.8 mag star 40 arcsec away swamps it on the coarse cameras. mf9360 shows no stars at all (see plates_with_no_stars.csv)
+pav,S3130022120,1922-1929,False alarm,b53368 mf9234 ax889,"Star is plain and normal on three plates. The five blank plates viewed show none of the neighbors either, including a 13.2 mag star, so they say nothing about this one"
+pav,S3130330456,1918-1930,False alarm,mf9234 b53368 rb335 ax627,Star is normal on four plates. On the coarse ax and rb plates a bright star 60 arcsec away spreads over it

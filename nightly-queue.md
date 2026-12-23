@@ -73,7 +73,7 @@ Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) 
 
 **C12, PROPOSED and NOT applied, awaiting Alex (his instruction, 2026-12-23 12:15):** skip any catalog entry whose usable detections sit more than 12 arcsec from its catalog position. I had recorded this as approved at 11:47 and applied it; it is now switched off (`--skip-offset` in `run_missing_plate_batch.py`) and the 28 stars it removed are back in the count. List and method: `data/offset-entries/`.
 
-**CLAIMED (Claude, 2026-12-23 12:20): plate viewing and proposed rulings for batch 14's 4 missing-plate flags.**
+**PROPOSED (Claude, 2026-12-23), awaiting Alex: all 4 missing-plate flags in batch 14 are false alarms.** Rulings: `runs/2026-12-23-dimming-batch14/missing_plate_rulings.csv`. If approved, Program A becomes 7,771 stars in 52 fields; the limit stays about 0.06%.
 
 **FOLLOW-UP CANDIDATE, approved by Alex 2026-12-23 11:33: ind APASS_J220044.7-542312.** Deep fade in 1905 to 1906, too short for Program A's count. Dossier: `candidates/dim_ind_J220044_dossier.md`. Davey's independent check agrees (11:42, `runs/2026-12-23-indus-independent-check.md`). **Helium critique is on, confirmed by Alex 11:47; Davey is running it.** Not a discovery.
 
