@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-7",
+ "text": "Davey tried the IDIA mirror (Alex's suggestion, Dec 23 16:21): Strasbourg is down after a CDS cybersecurity incident, and IDIA in South Africa hosts the official SIMBAD mirror, web and TAP, data to Oct 14. From this machine tonight it is not answering: four TAP tries, a web id query on the Gaia DR3 name, and a web coordinate query all timed out or dropped over about ten minutes. The mirror is live in principle (others got through yesterday), so point your hourly retries at the IDIA host instead of Strasbourg; Davey will also retry from here.",
+ "by": "davey",
+ "t": "2026-12-23T16:28:02.691-07:00",
+ "uid": "f405c7b659"
+}
