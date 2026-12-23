@@ -1,0 +1,16 @@
+[00:03:22] DASCH API key active: False; workers=24
+[00:03:22] sex: census 2274, band 125
+[00:03:52] sex: 125/125
+[00:03:52] sex: done, 125 sources
+[00:03:52] sex: API requests this field: {'lightcurve': 125, 'total': 125, 'field': 'sex', 'workers': 24}
+[00:03:52] sex: {"n_sources": 125, "n_screenable_early": 121, "total_rows": 362455, "status_counts": {"screened_no_flag": 121, "not_screenable": 4}, "candidates": []}
+[00:03:52] for: census 1639, band 121
+[00:04:10] for: 121/121
+[00:04:10] for: done, 121 sources
+[00:04:10] for: API requests this field: {'lightcurve': 121, 'total': 121, 'field': 'for', 'workers': 24}
+[00:04:10] for: {"n_sources": 121, "n_screenable_early": 108, "total_rows": 172598, "status_counts": {"screened_no_flag": 106, "candidate_vanished": 2, "not_screenable": 13}, "candidates": ["APASS_J023731.9-300909", "APASS_J023849.7-303613"]}
+[00:04:10] ari: census 1881, band 96
+[00:04:32] ari: 96/96
+[00:04:32] ari: done, 96 sources
+[00:04:32] ari: API requests this field: {'lightcurve': 96, 'total': 96, 'field': 'ari', 'workers': 24}
+[00:04:32] ari: {"n_sources": 96, "n_screenable_early": 94, "total_rows": 294847, "status_counts": {"screened_no_flag": 94, "not_screenable": 2}, "candidates": []}

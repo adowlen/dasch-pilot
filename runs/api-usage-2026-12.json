@@ -108,8 +108,33 @@
    "total": 92,
    "measured_subset": 0,
    "basis": "ESTIMATE: 82 eligible sources fetched via Session (1 request per fetched source) + probe/screen session queries (refcat, exposures); finalist check read the cached session, VSX/Gaia are not DASCH API"
+  },
+  {
+   "run": "2026-12-22-dimming-batch6",
+   "lightcurve": 342,
+   "querycat": 27,
+   "total": 369,
+   "measured_subset": 369,
+   "basis": "measured live by the instrumented parallel fetcher (per-field api_requests.json)"
+  },
+  {
+   "run": "2026-12-22-vanished-batch6 (Program C piggyback, parallel)",
+   "lightcurve": 342,
+   "querycat": 0,
+   "total": 342,
+   "measured_subset": 342,
+   "basis": "measured live by the instrumented parallel fetcher (per-field api_requests.json)"
+  },
+  {
+   "run": "2026-12-22-cutout-gate-batch6",
+   "querycat": 8,
+   "lightcurve": 9,
+   "cutout": 18,
+   "total": 35,
+   "measured_subset": 35,
+   "basis": "instrumented counts from the gate runs (round 1: querycat 8, lightcurve 9, cutout 11; round 2: cutout 7; injection calibration used cached cutouts)"
   }
  ],
- "month_total_requests": 10948,
- "quota_fraction": 0.1095
+ "month_total_requests": 11694,
+ "quota_fraction": 0.1169
 }

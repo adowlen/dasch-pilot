@@ -1,0 +1,18 @@
+[23:57:35] sex: patch (154.556,-0.444): 287 rows, 287 unique so far
+[23:57:39] sex: patch (155.000,-0.444): 254 rows, 524 unique so far
+[23:57:43] sex: patch (155.444,-0.444): 264 rows, 772 unique so far
+[23:57:47] sex: patch (154.556,0.000): 283 rows, 1043 unique so far
+[23:57:51] sex: patch (155.000,0.000): 271 rows, 1282 unique so far
+[23:57:55] sex: patch (155.444,0.000): 284 rows, 1535 unique so far
+[23:57:59] sex: patch (154.556,0.444): 273 rows, 1790 unique so far
+[23:58:03] sex: patch (155.000,0.444): 278 rows, 2043 unique so far
+[23:58:08] sex: patch (155.444,0.444): 266 rows, 2274 unique so far
+[23:58:08] sex: census: 2460 patch rows, 2274 unique
+[23:58:08] sex: fetch band 9.9-14.1: 125 sources
+[23:58:44] sex: processed 25/125 band sources
+[23:58:45] sex: processed 50/125 band sources
+[23:58:45] sex: processed 75/125 band sources
+[23:58:45] sex: processed 100/125 band sources
+[23:58:45] sex: processed 125/125 band sources
+[23:58:45] sex: done: 125 band sources, 125 new
+[23:58:45] sex: API requests this field: {'lightcurve': 125, 'querycat': 9, 'total': 134, 'field': 'sex', 'workers': 24}

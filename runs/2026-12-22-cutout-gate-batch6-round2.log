@@ -1,0 +1,34 @@
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate-batch6/sessions/van_for_006`
+- Query target: `2:37:31.9 -30:09:09
+- Refcat: 194 sources from `apass`
+- Exposures: 6261 relevant exposures
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate-batch6/sessions/van_for_006/cutouts/05828_rb16990m0s0.fits`
+  van_for_006 r2 plate rb 16990 1951.8 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate-batch6/sessions/van_for_006/cutouts/05594_am28053m0s0.fits`
+  van_for_006 r2 plate am 28053 1950.7 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate-batch6/sessions/van_for_006/cutouts/05779_rb16828m0s0.fits`
+  van_for_006 r2 plate rb 16828 1951.0 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate-batch6/sessions/van_for_006/cutouts/05487_am27990m0s0.fits`
+  van_for_006 r2 plate am 27990 1950.6 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate-batch6/sessions/van_for_006/cutouts/05636_rb16795m0s0.fits`
+  van_for_006 r2 plate rb 16795 1950.8 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate-batch6/sessions/van_for_006/cutouts/05836_am28221m0s0.fits`
+  van_for_006 r2 plate am 28221 1951.9 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate-batch6/sessions/van_for_006/cutouts/05690_rb16823m0s0.fits`
+  van_for_006 r2 plate rb 16823 1950.9 -> absent
+van_for_006 combined: {'present': 1, 'absent': 8, 'n_plates': 12} INCONCLUSIVE
+API operation counts (round2): {'querycat': 0, 'lightcurve': 0, 'cutout': 7}

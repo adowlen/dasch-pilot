@@ -1,0 +1,58 @@
+[
+  {
+    "plate": "dsb 952",
+    "angle_offset_deg": 60.0,
+    "status": "present",
+    "peak": false,
+    "ap_sig": 21.627259836176634,
+    "mirror_sig": 9.301307846892525
+  },
+  {
+    "plate": "dsb 952",
+    "angle_offset_deg": 100.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 20.963331751831312,
+    "mirror_sig": 1.5732245175208999
+  },
+  {
+    "plate": "dsb 952",
+    "angle_offset_deg": 140.0,
+    "status": "present",
+    "peak": false,
+    "ap_sig": 19.740110823093534,
+    "mirror_sig": 12.79930880632002
+  },
+  {
+    "plate": "dsb 952",
+    "angle_offset_deg": 180.0,
+    "status": "ambiguous",
+    "peak": false,
+    "ap_sig": 20.627360412740597,
+    "mirror_sig": 2.181782068756165
+  },
+  {
+    "plate": "dsb 952",
+    "angle_offset_deg": 220.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 20.811382761855363,
+    "mirror_sig": 1.2032395046978126
+  },
+  {
+    "plate": "dsb 952",
+    "angle_offset_deg": 260.0,
+    "status": "present",
+    "peak": false,
+    "ap_sig": 19.698488764630135,
+    "mirror_sig": 11.50237097117104
+  },
+  {
+    "plate": "dsb 952",
+    "angle_offset_deg": 300.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 21.33814422956079,
+    "mirror_sig": 1.61903781470288
+  }
+]

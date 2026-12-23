@@ -1,0 +1,17 @@
+{
+ "sex": {
+  "n_screenable_early": 121,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.494027013699
+ },
+ "for": {
+  "n_screenable_early": 108,
+  "frac_last_det_before_1950": 0.018518518518518517,
+  "median_last_det": 1989.667666043836
+ },
+ "ari": {
+  "n_screenable_early": 94,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.8172013369867
+ }
+}

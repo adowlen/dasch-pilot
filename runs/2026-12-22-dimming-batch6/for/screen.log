@@ -1,0 +1,17 @@
+[23:58:49] for: patch (39.487,-30.444): 201 rows, 201 unique so far
+[23:58:53] for: patch (40.000,-30.444): 201 rows, 384 unique so far
+[23:58:57] for: patch (40.513,-30.444): 221 rows, 591 unique so far
+[23:59:01] for: patch (39.487,-30.000): 198 rows, 777 unique so far
+[23:59:05] for: patch (40.000,-30.000): 160 rows, 918 unique so far
+[23:59:10] for: patch (40.513,-30.000): 227 rows, 1114 unique so far
+[23:59:14] for: patch (39.487,-29.556): 186 rows, 1282 unique so far
+[23:59:18] for: patch (40.000,-29.556): 189 rows, 1449 unique so far
+[23:59:22] for: patch (40.513,-29.556): 222 rows, 1639 unique so far
+[23:59:22] for: census: 1805 patch rows, 1639 unique
+[23:59:22] for: fetch band 9.9-14.1: 121 sources
+[23:59:50] for: processed 25/121 band sources
+[23:59:50] for: processed 50/121 band sources
+[23:59:50] for: processed 75/121 band sources
+[23:59:50] for: processed 100/121 band sources
+[23:59:50] for: done: 121 band sources, 121 new
+[23:59:50] for: API requests this field: {'querycat': 9, 'lightcurve': 121, 'total': 130, 'field': 'for', 'workers': 24}

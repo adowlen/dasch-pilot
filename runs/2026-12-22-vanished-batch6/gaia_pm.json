@@ -1,0 +1,16 @@
+{
+ "for:APASS_J023731.9-300909": {
+  "sep0": 0.22,
+  "G": 12.484851,
+  "pm_mas_yr": 14.8,
+  "disp_1950_2016_arcsec": 1.0,
+  "disp_lastdet_2016_arcsec": 1.0
+ },
+ "for:APASS_J023849.7-303613": {
+  "sep0": 0.76,
+  "G": 10.425222,
+  "pm_mas_yr": 43.7,
+  "disp_1950_2016_arcsec": 2.9,
+  "disp_lastdet_2016_arcsec": 2.9
+ }
+}

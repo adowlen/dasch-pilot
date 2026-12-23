@@ -1,0 +1,53 @@
+DASCH API key active: False (public API); workers=24
+[23:57:35] sex: patch (154.556,-0.444): 287 rows, 287 unique so far
+[23:57:39] sex: patch (155.000,-0.444): 254 rows, 524 unique so far
+[23:57:43] sex: patch (155.444,-0.444): 264 rows, 772 unique so far
+[23:57:47] sex: patch (154.556,0.000): 283 rows, 1043 unique so far
+[23:57:51] sex: patch (155.000,0.000): 271 rows, 1282 unique so far
+[23:57:55] sex: patch (155.444,0.000): 284 rows, 1535 unique so far
+[23:57:59] sex: patch (154.556,0.444): 273 rows, 1790 unique so far
+[23:58:03] sex: patch (155.000,0.444): 278 rows, 2043 unique so far
+[23:58:08] sex: patch (155.444,0.444): 266 rows, 2274 unique so far
+[23:58:08] sex: census: 2460 patch rows, 2274 unique
+[23:58:08] sex: fetch band 9.9-14.1: 125 sources
+[23:58:44] sex: processed 25/125 band sources
+[23:58:45] sex: processed 50/125 band sources
+[23:58:45] sex: processed 75/125 band sources
+[23:58:45] sex: processed 100/125 band sources
+[23:58:45] sex: processed 125/125 band sources
+[23:58:45] sex: done: 125 band sources, 125 new
+[23:58:45] sex: API requests this field: {'lightcurve': 125, 'querycat': 9, 'total': 134, 'field': 'sex', 'workers': 24}
+[23:58:49] for: patch (39.487,-30.444): 201 rows, 201 unique so far
+[23:58:53] for: patch (40.000,-30.444): 201 rows, 384 unique so far
+[23:58:57] for: patch (40.513,-30.444): 221 rows, 591 unique so far
+[23:59:01] for: patch (39.487,-30.000): 198 rows, 777 unique so far
+[23:59:05] for: patch (40.000,-30.000): 160 rows, 918 unique so far
+[23:59:10] for: patch (40.513,-30.000): 227 rows, 1114 unique so far
+[23:59:14] for: patch (39.487,-29.556): 186 rows, 1282 unique so far
+[23:59:18] for: patch (40.000,-29.556): 189 rows, 1449 unique so far
+[23:59:22] for: patch (40.513,-29.556): 222 rows, 1639 unique so far
+[23:59:22] for: census: 1805 patch rows, 1639 unique
+[23:59:22] for: fetch band 9.9-14.1: 121 sources
+[23:59:50] for: processed 25/121 band sources
+[23:59:50] for: processed 50/121 band sources
+[23:59:50] for: processed 75/121 band sources
+[23:59:50] for: processed 100/121 band sources
+[23:59:50] for: done: 121 band sources, 121 new
+[23:59:50] for: API requests this field: {'querycat': 9, 'lightcurve': 121, 'total': 130, 'field': 'for', 'workers': 24}
+[23:59:54] ari: patch (44.546,11.556): 203 rows, 203 unique so far
+[23:59:58] ari: patch (45.000,11.556): 213 rows, 402 unique so far
+[00:00:02] ari: patch (45.454,11.556): 215 rows, 599 unique so far
+[00:00:07] ari: patch (44.546,12.000): 240 rows, 833 unique so far
+[00:00:11] ari: patch (45.000,12.000): 244 rows, 1054 unique so far
+[00:00:15] ari: patch (45.454,12.000): 237 rows, 1268 unique so far
+[00:00:19] ari: patch (44.546,12.444): 226 rows, 1480 unique so far
+[00:00:23] ari: patch (45.000,12.444): 235 rows, 1681 unique so far
+[00:00:28] ari: patch (45.454,12.444): 220 rows, 1881 unique so far
+[00:00:28] ari: census: 2033 patch rows, 1881 unique
+[00:00:28] ari: fetch band 9.9-14.1: 96 sources
+[00:00:59] ari: processed 25/96 band sources
+[00:01:00] ari: processed 50/96 band sources
+[00:01:00] ari: processed 75/96 band sources
+[00:01:00] ari: done: 96 band sources, 96 new
+[00:01:00] ari: API requests this field: {'querycat': 9, 'lightcurve': 96, 'total': 105, 'field': 'ari', 'workers': 24}
+API requests this run: {'querycat': 27, 'lightcurve': 342, 'total': 369}

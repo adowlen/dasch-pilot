@@ -1,0 +1,16 @@
+[23:59:54] ari: patch (44.546,11.556): 203 rows, 203 unique so far
+[23:59:58] ari: patch (45.000,11.556): 213 rows, 402 unique so far
+[00:00:02] ari: patch (45.454,11.556): 215 rows, 599 unique so far
+[00:00:07] ari: patch (44.546,12.000): 240 rows, 833 unique so far
+[00:00:11] ari: patch (45.000,12.000): 244 rows, 1054 unique so far
+[00:00:15] ari: patch (45.454,12.000): 237 rows, 1268 unique so far
+[00:00:19] ari: patch (44.546,12.444): 226 rows, 1480 unique so far
+[00:00:23] ari: patch (45.000,12.444): 235 rows, 1681 unique so far
+[00:00:28] ari: patch (45.454,12.444): 220 rows, 1881 unique so far
+[00:00:28] ari: census: 2033 patch rows, 1881 unique
+[00:00:28] ari: fetch band 9.9-14.1: 96 sources
+[00:00:59] ari: processed 25/96 band sources
+[00:01:00] ari: processed 50/96 band sources
+[00:01:00] ari: processed 75/96 band sources
+[00:01:00] ari: done: 96 band sources, 96 new
+[00:01:00] ari: API requests this field: {'querycat': 9, 'lightcurve': 96, 'total': 105, 'field': 'ari', 'workers': 24}

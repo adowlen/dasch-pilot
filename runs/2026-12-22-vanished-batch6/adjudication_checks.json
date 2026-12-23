@@ -1,0 +1,26 @@
+{
+ "for:APASS_J023731.9-300909": {
+  "expected_late_det": 25.45,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 1.0,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.018518518518518517,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "for:APASS_J023849.7-303613": {
+  "expected_late_det": 14.26,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 2.9,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.018518518518518517,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ }
+}

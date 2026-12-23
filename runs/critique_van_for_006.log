@@ -1,0 +1,14 @@
+attempt failed (rc=1): Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini.py", line 113, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini.py", line 88, in main
+    with urllib.request.build_opener(NoRedirect()).open(request, timeout=900) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py"
+retrying once on the free tier...
+attempt failed (rc=1): error: HTTP 429 from Gemini API: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-helium, description: Generate content reques
+CRITIQUE BLOCKED: no complete response after two free attempts; see the raw response file.
