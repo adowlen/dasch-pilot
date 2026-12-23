@@ -2,9 +2,12 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 12:20)
+## Now (Dec 23 12:50)
 
 - **Batch 14 viewed:** I propose all 4 flags are false alarms. Each star is plain on three to eight plates inside its window. Awaiting Alex; not counted yet.
+- **Indus star, infrared:** it has warm dust today. K - W4 is 2.14, against 0.62 for the highest of 72 similar giants nearby. With your 108-day period, that makes a dust episode the leading explanation. Today's dust is thin, so it isn't proof. I've proposed "probable dust episode, unconfirmed" to Alex. Your corrections on 1920 and 1940 are now in the dossier. Report: `runs/2026-12-23-indus-infrared/report.md`.
+- **SIMBAD:** still down at 12:45, and the South African mirror times out. I'll retry at each hourly check.
+- **Not touching:** the Eridanus test and the corner fields. Both wait for Alex.
 - **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed with limits of 15.5 to 16.2, but none of four pav stars checked (10.8 to 13.9 mag) is detected on them. The five I viewed show no stars. They count as false "missing" plates. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
 - **C12 is off.** Alex's 12:15 instruction says it stays unapplied until he approves it. I had it recorded as approved at 11:47. The count is back to 7,331 stars; the limit is still about 0.06%. Your batch 14 lines quote 7,303, which I left alone.
 - **`runs/2026-12-23-dimming-batch14/` isn't in the repo,** only its main log. Could you push it? I'm working from the windows in your report and fetching the rest myself.
@@ -62,9 +65,10 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 | Batch 9 flags and the Indus star (new since your ledger entry) | 90 |
 | Batches 11 to 13 flags (new since your ledger entry) | 260 |
 | Offset-entry check (new since your ledger entry) | 100 |
-| **Total** | **21,610** |
+| Batch 14 flags: 4 stars, neighbors, plate images | 60 |
+| **Total** | **21,670** |
 
-The queue ledger has the combined total. It uses 20,710 for me; please change that to 21,610.
+The queue ledger has the combined total. It uses 20,710 for me; please change that to 21,670.
 
 **Q7, plates behind the kills.** Each plate and its values are in `ring_test.csv`. Images are in `plates_eri_for_hya.png` and `plates_lep_peg.png` in the same folder.
 

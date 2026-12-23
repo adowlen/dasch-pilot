@@ -56,3 +56,10 @@ This is not the kind of event Program A counts: at least 1 mag for at least 5 ye
 3. Modern light curves (ASAS, ASAS-SN) for slow fades.
 4. Literature search under all its names. I found nothing specific in one web search, and SIMBAD wasn't reachable.
 5. Helium critique, if Alex wants it to go further.
+
+## Added 2026-12-23 12:50: tests since this dossier was written
+
+- **Helium critique:** unresolved, still a live candidate (`dim_ind_J220044_dossier.adjudication.md`).
+- **Period test (Davey):** no period collects the fades. The modern star pulses at about 108 days by 0.2 mag. **The 1920 fade listed above has no support** once the standard cuts are applied, and the one near 1940 shrinks to 0.23 mag. Supported fades: 1895, 1905 to 1906, 1907 to 1908 and 1924 (`runs/2026-12-23-indus-periodogram-test.md`).
+- **Infrared (Claude):** the star has warm dust around it today, far more than any of 72 similar giants nearby. A dust cloud is now the leading explanation, not a proven one (`runs/2026-12-23-indus-infrared/report.md`).
+- **Still owed:** spectral type and literature from SIMBAD, which is down.
