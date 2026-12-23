@@ -90,3 +90,49 @@ def call_with_backoff(fn, counter, endpoint, max_attempts=4):
                 time.sleep(delay + random.uniform(0, delay * 0.5))
                 delay *= 2
     raise last_exc
+
+
+# --- Wrong-date plate list (added 2026-12-23) ---
+# data/plate-dates/wrong_dates.csv holds plates whose DR7 archive dates
+# are believed wrong (Claude's plate-number analysis; the AC 1917 block
+# is the confirmed case). Screens record per-source counts of detections
+# on listed plates so dossiers can flag date-driven artifacts instead of
+# silently consuming the archive dates. The list is evidence, not a
+# correction: detections are flagged, never re-dated.
+_WRONG_DATES = None
+
+
+def wrong_dates():
+    """Return {(series_lower, platenum): proposed_utc} for listed plates.
+
+    Cached after first load. Empty dict if the CSV is missing.
+    """
+    global _WRONG_DATES
+    if _WRONG_DATES is None:
+        _WRONG_DATES = {}
+        path = os.path.join(PROJECT, "data", "plate-dates",
+                            "wrong_dates.csv")
+        try:
+            import csv
+            with open(path) as f:
+                for row in csv.DictReader(f):
+                    _WRONG_DATES[(row["series"].strip().lower(),
+                                  int(row["plate"]))] = row["proposed_utc"]
+        except OSError:
+            pass
+    return _WRONG_DATES
+
+
+def wrong_date_flags(series, plates):
+    """Flag detections on wrong-date plates.
+
+    series/plates: equal-length arrays for a set of detections.
+    Returns (count, ["series plate->YYYY", ...]) with the proposed year.
+    """
+    wrong = wrong_dates()
+    hits = []
+    for s, p in zip(series, plates):
+        key = (str(s).strip().lower(), int(p))
+        if key in wrong:
+            hits.append(f"{key[0]} {key[1]}->{wrong[key][:4]}")
+    return len(hits), hits

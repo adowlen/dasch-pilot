@@ -64,6 +64,7 @@ from astropy.table import Table  # noqa: E402
 from astropy.time import Time  # noqa: E402
 
 sys.path.insert(0, os.path.join(PROJECT, "code"))
+import dasch_fetch  # noqa: E402  (wrong-date plate flags)
 from daschlab.photometry import AFlags  # noqa: E402
 
 STANDARD_BAD = int(
@@ -183,6 +184,11 @@ def process_source(ref_text, meta, df):
     rec["rej_defect_det"] = int(c3.sum())
     surv = surv[~c3]
     rec["n_det_good"] = int(len(surv))
+    wd_raw_n, _ = dasch_fetch.wrong_date_flags(ser[d], plate[d])
+    wd_post_n, wd_post = dasch_fetch.wrong_date_flags(ser[surv], plate[surv])
+    rec["n_det_wrongdate_raw"] = int(wd_raw_n)
+    rec["n_det_wrongdate_post"] = int(wd_post_n)
+    rec["wrongdate_post"] = wd_post
 
     good = np.zeros(len(df), dtype=bool)
     good[surv] = True

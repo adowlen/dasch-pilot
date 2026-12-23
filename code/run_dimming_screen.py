@@ -394,6 +394,13 @@ def process_source(client, src):
 
     n_post = len(surv)
     rec["n_det_post"] = int(n_post)
+    wd_raw_n, _ = dasch_fetch.wrong_date_flags(ser_all[d_idx],
+                                               plate_all[d_idx])
+    wd_post_n, wd_post = dasch_fetch.wrong_date_flags(ser_all[surv],
+                                                      plate_all[surv])
+    rec["n_det_wrongdate_raw"] = int(wd_raw_n)
+    rec["n_det_wrongdate_post"] = int(wd_post_n)
+    rec["wrongdate_post"] = wd_post
     rec["rej_rate_det"] = float(n_det - n_post) / n_det if n_det else None
     if n_post < MIN_DET_SAVE:
         rec["status"] = "below_save_threshold"
