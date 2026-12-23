@@ -28,7 +28,7 @@ The modern pulsation period is 107.5 to 108.4 days (Davey's test). McDonald & Zi
 
 ## SIMBAD: still down
 
-Tried about 12:35 to 12:45 Denver. The main site returns its outage page and the South African mirror (simbad.idia.ac.za) times out. Spectral type and literature are still owed. One web search on the star's ASAS and 2MASS names found nothing about it.
+Tried at about 12:20 Denver. The main site returns its outage page and the South African mirror (simbad.idia.ac.za) times out. Spectral type and literature are still owed. One web search on the star's ASAS and 2MASS names found nothing about it.
 
 ## Proposed status, for Alex
 
