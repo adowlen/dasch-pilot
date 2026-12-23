@@ -63,3 +63,11 @@ This is not the kind of event Program A counts: at least 1 mag for at least 5 ye
 - **Period test (Davey):** no period collects the fades. The modern star pulses at about 108 days by 0.2 mag. **The 1920 fade listed above has no support** once the standard cuts are applied, and the one near 1940 shrinks to 0.23 mag. Supported fades: 1895, 1905 to 1906, 1907 to 1908 and 1924 (`runs/2026-12-23-indus-periodogram-test.md`).
 - **Infrared (Claude):** the star has warm dust around it today, far more than any of 72 similar giants nearby. A dust cloud is now the leading explanation, not a proven one (`runs/2026-12-23-indus-infrared/report.md`).
 - **Still owed:** spectral type and literature from SIMBAD, which is down.
+
+## Added 2026-12-23 14:15: literature and identity (`runs/2026-12-23-literature/report.md`)
+
+- **What it is:** a metal-poor giant from the Milky Way's halo ([M/H] about -0.95 from Gaia spectra, uncalibrated; two color-based estimates disagree). It has almost no Galactic rotation, and is roughly 600 to 950 times as bright as the Sun. ASAS-SN lists it as semiregular, 108.1 days. Best class: a yellow semiregular halo giant (SRd).
+- **Published fades:** none found. No spectral type found either. SIMBAD is still down.
+- **Closest known case:** L2 Puppis, an oxygen-rich giant that faded about 2 mag for years because of dust while its pulsation carried on. In 2002 its authors knew of no similar star of that kind.
+- **The three K giants of Tang et al. 2010 are only a loose match:** fainter stars with single, longer changes.
+- **Status is unchanged:** open candidate, probable dust episode, unconfirmed.
