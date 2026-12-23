@@ -1,0 +1,24 @@
+[09:25:26] pic: patch (84.371,-45.444): 555 rows, 555 unique so far
+[09:25:31] pic: patch (85.000,-45.444): 587 rows, 1100 unique so far
+[09:25:36] pic: patch (85.629,-45.444): 570 rows, 1621 unique so far
+[09:25:40] pic: patch (84.371,-45.000): 509 rows, 2105 unique so far
+[09:25:45] pic: patch (85.000,-45.000): 556 rows, 2598 unique so far
+[09:25:50] pic: patch (85.629,-45.000): 563 rows, 3093 unique so far
+[09:25:55] pic: patch (84.371,-44.556): 526 rows, 3591 unique so far
+[09:25:59] pic: patch (85.000,-44.556): 576 rows, 4107 unique so far
+[09:26:04] pic: patch (85.629,-44.556): 621 rows, 4656 unique so far
+[09:26:04] pic: census: 5063 patch rows, 4656 unique
+[09:26:04] pic: fetch band 9.9-14.1: 290 sources
+[09:27:16] pic: processed 25/290 band sources
+[09:27:16] pic: processed 50/290 band sources
+[09:27:16] pic: processed 75/290 band sources
+[09:27:16] pic: processed 100/290 band sources
+[09:27:16] pic: processed 125/290 band sources
+[09:27:16] pic: processed 150/290 band sources
+[09:27:17] pic: processed 175/290 band sources
+[09:27:17] pic: processed 200/290 band sources
+[09:27:17] pic: processed 225/290 band sources
+[09:27:17] pic: processed 250/290 band sources
+[09:27:17] pic: processed 275/290 band sources
+[09:27:17] pic: done: 290 band sources, 290 new
+[09:27:17] pic: API requests this field: {'lightcurve': 336, 'querycat': 9, 'total': 345, 'field': 'pic', 'workers': 24}
