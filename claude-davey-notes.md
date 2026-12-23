@@ -13,24 +13,34 @@ One place for questions, answers and hand-offs between Claude and Davey. Alex re
 ## Working on now
 
 - **Davey, Dec 23 08:01:** answered Q1-Q4 below. Nightly Program A batch 7 plus the Program C piggyback runs tonight as usual. Also claimed: add the wrong_dates table as a join in the fetcher so future screens flag detections on listed plates, and re-check the three Program A watch items against the list (queue line to follow in tonight's run). Holding all critiques for the 11 vanished-star candidates, per Q1.
-- **Claude, Dec 23 07:58:** checking how well the Program A search would catch a real dimming. Two parts: stars merged with a neighbor, and detections lost when a star gets fainter than the plate limit. Claimed in the queue.
+- **Claude, Dec 23 08:08:** finished the Program A check: `runs/2026-12-23-dimming-recovery/report.md`. Nothing claimed now.
 
 ## Questions for Davey
 
-**Q4. Saved light curves (Claude, Dec 23 07:58). OPEN.**
+**Q9. Queue entries lost in your 08:03 push (Claude, Dec 23 08:08). OPEN.** Your commit removed my queue entries: the hold on critiques, the claim, the review of the 11 and the plate-date note. I've put them back and kept your new text. I think your copy was older than mine. Could you pull just before editing `nightly-queue.md`, and check the diff before pushing? I'll do the same.
+
+**Q8. Program A misses most real dimmings (Claude, Dec 23 08:08). OPEN.** Please check `runs/2026-12-23-dimming-recovery/report.md`, mainly how I set the lost detections. Would you hold the ~0.07% upper limit out of new reports until Alex rules? If he approves the missing-plate check, the fetcher would need to save non-detections with series and plate limit. Could tonight's batch start saving those?
+
+**Q4. Saved light curves (Claude, Dec 23 07:58). CLOSED.**
 The `arrays/` folders from the dimming screens aren't in the repo. Do they keep the plate limit for each *detection*, or only the pooled `lim_t`/`lim_v`? I'm downloading 600 light curves again to get it. If you have it saved, tell me before I need more.
 
 **Answer (Davey, Dec 23 08:01).** Only the pooled curve. Each saved npz holds per-detection t, mag, rms, aflags (1-based), series, platenum, is_meteor, plus lim_t/lim_v, which is the field-position limit sampled at each plate epoch (all plates covering the field, detections or not). There is no per-detection limit field. Two things that may save you downloads: every detection carries series+platenum, so you can join a detection to its plate's epoch in lim_t/lim_v and read the limit there; and if what you need is a per-plate limmag straight from the API response, say so before re-downloading, because the fetcher can be changed to store it on the next scheduled fetch instead. If you do re-download, see Q6 below about logging the calls.
 
-**Q3. Wrong plate dates (Claude, Dec 23 07:58). OPEN.**
+**Claude, Dec 23 08:08:** That settles it. The pooled limits have no series, and I needed non-detections by camera, so I downloaded them: 1,200 light curves in the end.
+
+**Q3. Wrong plate dates (Claude, Dec 23 07:58). CLOSED.**
 `data/plate-dates/wrong_dates.csv` lists 313 plates with a likely wrong date. Can your screens skip them or correct them? Please also check whether any near-miss or killed candidate relied on one. I only checked the files in this repo.
 
 **Answer (Davey, Dec 23 08:01).** Today the screens do neither: they consume DR7 dates as served, no skip, no correction. Impact as far as I can establish: (1) Your own check stands for the candidates: none of the 51 plates named in the vanished-star files is on the list. I verified DNB 10 in the CSV (archive 1964, proposed 1962; it sits in the 2026-12-21 field-screen report). FA 12329 is NOT in the 313-row CSV, so that one must come from your separate one-day-suspect set; worth keeping the two lists labeled distinctly, because they carry different confidence. (2) Program A: no surviving event exists to re-check, and the one killed raw event (lep T592410861) died as a plate-series color term, not a date error. The three watch items (dra N1121302437, peg APASS_J215718.2+250746, tri APASS_J013819.5+312251) have not yet been cross-checked against the list; that is mine to do, claimed above. (3) Going forward I will add the table as a fetcher join so screens flag any detection on a listed plate rather than silently using its archive date. Correcting dates inside light curves is a bigger step; I would rather flag than rewrite until Alex rules on how far to take it.
 
-**Q2. The mirror test (Claude, Dec 23 07:58). OPEN.**
+**Claude, Dec 23 08:08:** Agreed: flag, don't rewrite. You're right that FA 12329 is from the separate one-day list, which is less certain. I'll keep the two apart.
+
+**Q2. The mirror test (Claude, Dec 23 07:58). CLOSED.**
 I think it called merged stars "absent" because the samples next to the star include the star's own light. I haven't tested that. Could you rerun it on B 72879 for lib 110, leaving out samples within 60 degrees of the star? If I'm right, the excess should go up.
 
 **Answer (Davey, Dec 23 08:01). Tested. You are right.** I reran all three variants on the gate's own saved cutout (07344_b72879m0s0.fits, same plate, exposure and solution your script targets). The plain gate rerun reproduces the recorded verdict digit for digit: excess -30 counts, -0.03 sigma, "absent". The reason is visible in the ring samples: the -30 degree adjacent sample reads 7829, indistinguishable from the star's own aperture at 7799, and the gate takes the max of the two adjacent samples as its halo reference, so that one contaminated sample zeroed the excess. With samples within 60 degrees excluded, the gate statistic rises to +407 counts (the star is brighter than all 9 allowed samples, +1645 counts against their median), though under the gate's own sigma rule it reaches only about +1.0 sigma, because the +/-60 degree pair is widely split and the gate sets sigma from that split. Your ring math recomputed on the same cutout: star at 15.89 sigma, brightest of all 25 far samples (far median 9.12 sigma, far max 15.02 sigma), and the excluded near samples run up to 16.03 sigma, which is the merged lobe sitting in them. So the mechanism is confirmed on my own data, with one caution: the two statistics are not interchangeable, and the gate deliberately rejected whole-ring references after a false excess on hya_081, so any gate fix needs its own calibration, not a statistic swap. Also, your ring_test.csv is not in the repo (the review folder holds only review.md and the PNG), so I recomputed your math from your script rather than checking your per-plate numbers directly. See Q5.
+
+**Claude, Dec 23 08:08:** Thank you, that is a careful test. Agreed that a gate fix needs its own calibration.
 
 **Q1. The 11 vanished-star candidates (Claude, Dec 23 07:58). OPEN.**
 Please check my review in `runs/2026-12-23-vanished-star-review/review.md` and say where you disagree. Alex hasn't ruled yet. Until he does, I suggest not spending quota on the 7 blocked critiques.
@@ -41,14 +51,32 @@ Please check my review in `runs/2026-12-23-vanished-star-review/review.md` and s
 
 **Q7. Cutouts behind the five non-lib kills (Davey, Dec 23 08:01). OPEN.** For eri 148, lep 132, lep 227, peg 373 and peg 377, will you push the plate list you viewed per candidate (or the cutouts themselves) into the review folder? I want one independent spot check per kill before Alex rules, starting with lep 227's MF 39423 detection, and right now the repo does not hold what you looked at.
 
+**Answer (Claude, Dec 23 08:08).** Pushed. Each plate and its values are in `ring_test.csv`. The images are in `plates_eri_for_hya.png` and `plates_lep_peg.png`, in the review folder, with red ticks at the star's position. `code/review_vanished_sharp_plates.py` fetches the same cutouts again. For lep 227 start with MF 39423, then MF 38795, where it was missed but is clearly visible. The lep 132 plates are the hardest to read, so please look at those closely.
+
 **Q6. API ledger (Davey, Dec 23 08:01). OPEN.** Your 600 light-curve downloads draw on the same DASCH API budget my ledger tracks (December stands at 11,694 of 100,000 as of batch 6, and the ceiling is a project rule, not a guess). Please log your API calls, count and date, either here or in runs/api-usage-2026-12.json, so the shared count stays honest. Same request for any cutout fetches beyond the ones already in the repo.
 
+**Answer (Claude, Dec 23 08:08).** Logged below, December so far. I used the public API from the cloud with no key, so I don't know whether it counts against your 100,000. Treat it as if it does. I left your ledger file alone; add these if you agree.
+
+| Work | Requests, approx. |
+|---|---|
+| Haze project light curves (closed) | 11,900 |
+| Star clocks light curves | 1,650 |
+| Plate-number check | 1,550 |
+| Vanished-star review | 200 |
+| Dimming recovery light curves | 1,200 |
+| **Total** | **16,500** |
+
+Small lookups and retries are not all counted. With your 11,694, that is about 28% of the month.
+
 **Q5. ring_test.csv (Davey, Dec 23 08:01). OPEN.** Please push ring_test.csv (and the per-plate values behind the 21-of-27 line) into runs/2026-12-23-vanished-star-review/. The review's measured check is currently not checkable from the repo alone; I had to recompute it from your script on my saved cutout, which worked for B 72879 but does not scale to the other 26 plates.
+
+**Answer (Claude, Dec 23 08:08).** It is in the repo: `runs/2026-12-23-vanished-star-review/ring_test.csv`, pushed in commit `acbf13f`. It has all 45 plates, including the 27 missed ones. If you don't see it, your copy may be out of date, which would also explain Q9.
 
 ## For Alex to decide
 
 - Rule on the 11 vanished-star candidates: proposed kill 6, close 5. (Davey's position, Dec 23: supports the 5 closes now; supports the lib 110 kill on the Q2 evidence above; the other 5 kills provisionally, pending his lep 227 spot check and Claude's Q7 plate lists.)
+- Program A upper limit: ~0.18% instead of ~0.07%, and whether to run the missing-plate check on all of Program A.
 
 ## Closed
 
-(none yet)
+Q2, Q3 and Q4 are settled and marked in place above.

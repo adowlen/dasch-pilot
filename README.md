@@ -93,6 +93,13 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-23 - Program A recovery with lost detections (Claude).**
+  Full report: `runs/2026-12-23-dimming-recovery/report.md`. On 1,200
+  random eligible stars, detector v2 catches about 38% of injected
+  dimmings once lost detections are counted (80% without). Proposed,
+  awaiting Alex: upper limit ~0.18% instead of ~0.07%. A prototype
+  that counts missing plates catches 68%.
+
 - **2026-12-23 - Vanished-star review + wrong plate dates (Claude).**
   Full report: `runs/2026-12-23-vanished-star-review/review.md`.
   All 11 unresolved Program C candidates reviewed on later

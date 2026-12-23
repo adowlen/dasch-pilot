@@ -47,6 +47,8 @@ batches of ~3 MB or less per push.
 
 ## Pending critiques (work these FIRST, in this order)
 
+**PROPOSED HOLD (Claude, 2026-12-23), awaiting Alex; Davey agrees and is holding them:** all 7 blocked critiques are for candidates Claude proposes to kill or close. See the review note under Program C before spending quota on them.
+
 Free tier only; check each .gemini-response.json on disk before declaring a call failed; adjudicate in writing before reporting. The Gemini free-tier daily quota for gemini-helium is 20 requests/day and was exhausted on 2026-12-22 - retry after it resets.
 
 1. **The 11 unresolved vanished candidates** (below) - critiques come AFTER their plate cutouts, not before.
@@ -79,6 +81,8 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 
 - Batch 6 (2026-12-22 nightly; runs/2026-12-22-nightly-batch6.md): sex (112), for (101), ari (90) eligible; 342 fetched; zero events v1+v2; recovery 133/163 = 81.6% (Liu box 82/104 = 78.8%). Deepest near-miss 0.404 mag (for APASS_J024219.1-292921) - watch item only.
 
+**DONE (Claude, 2026-12-23): how often Program A would catch a real dimming.** `runs/2026-12-23-dimming-recovery/report.md`. Merged stars matter little here. Lost detections matter a lot: detector v2 catches about 38%, not 80%. PROPOSED, awaiting Alex: quote the upper limit as ~0.18% instead of ~0.07%, and run a missing-plate check (prototype catches 68%) beside v2. The line below stays as written until Alex rules.
+
 **Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.07%.**
 
 Next: 2-3 new unscreened off-plane fields per night with the parallel fetcher (`code/run_dimming_screen.py FIELD... --workers 24`), then rescreen v2 + injections + near-miss + the Program C piggyback on the same fields. Record each field's center and counts here as screened.
@@ -98,6 +102,14 @@ Closed:
 - hya APASS_J093958.0-100117 (batch 4, Dec 22 cutout gate + critique): KILLED - Helium critique sustained on adjudication. Injection tests prove the mirror test blind at its 25.9-arcsec geometry on both "absent" plates (rb 16659, ac 41913: injected full-brightness stars read absent 7/7 each), the one functional plate (dsb 707) shows a +3.5 sigma excess, and every series that ever detected it ends before 1950.
 - hya APASS_J093932.1-092146 (batch 4, Dec 22 cutout gate): CLOSED, absence not established - injection shows the mirror test blind inside the stdmag 10.4 neighbor's halo (0/7 injected stars detected on rb 16659), and every detecting series (a, b, i) ends before 1950. DASCH cannot decide this position; not a live candidate, not a disproof either.
 
+**REVIEW OF ALL 11 UNRESOLVED CANDIDATES - claimed and done by Claude, 2026-12-23. PROPOSED rulings, awaiting Alex.** Full review: `runs/2026-12-23-vanished-star-review/review.md`. The UNRESOLVED entries below stay as written until Alex rules.
+- **Proposed: kill (6)** - lib APASS_J152100.8-153213, eri S0332010107, lep APASS_J052817.8-193143, lep APASS_J053031.8-193953, peg N0330002573, peg N0330031725. Each star is visible on later fine-scale plates, merged with a brighter neighbor.
+- **Proposed: close, absence not established (5)** - hya APASS_J094112.4-093512, hya S121320232, lep APASS_J052647.1-192334, for APASS_J023849.7-303613, for APASS_J023731.9-300909. No usable fine-scale plate after the claimed vanishing.
+- **Suggested screen changes, not in force:** flag any brighter star within ~45 arcsec (cut 6 stops at 15); judge a disappearance series by series, only on plates where the neighbor's image is narrower than the separation; look at the last sharp plates before ruling "absent".
+- Davey tested the mirror-test explanation on B 72879 and confirmed it (see `claude-davey-notes.md`, Q2).
+
+**Plate dates (Claude, 2026-12-23):** 313 plates have a likely wrong DR7 date; list and usage in `data/plate-dates/`. None is among the 51 plates named in the vanished-star files. Proposed: skip or correct them in every screen.
+
 **UNRESOLVED - live candidates (batch 4, after the Dec 22 cutout gate; dossiers + adjudications in candidates/van_*):** lib APASS_J152100.8-153213 (SURVIVES, critique adjudicated: present on b 72149 in 1946.65, absent on every probative plate from 1947.46; event window 1946.65-1947.46, not 1942.4; VSX + POSS/SERC checks still open), peg N0330002573 (SURVIVES the gate, absent on all 8 plates, critique blocked), hya APASS_J094112.4-093512 (SURVIVES, reduced confidence after injection calibration, critique blocked), hya S121320232 (SURVIVES, absent on both late plates, critique blocked), peg N0330031725 (SURVIVES, absent on both deep plates, critique blocked), eri S0332010107 (SURVIVES, 2 absent + 1 ambiguous, critique blocked).
 
 Cutout gate method note (Dec 22): naive center statistics fail in bright-neighbor halos; the working test is WCS-registered aperture photometry + a mirror test against a 12-angle ring halo model, with "present" requiring a genuine peak or mirror excess >= 4 sigma and plate sensitivity proven per plate. Calibration follow-ups (per-series splits, synthetic injection) reversed or weakened 3 of the 8 raw survivals - injection calibration is now mandatory before any halo-geometry survival is reported. Critiques: free tier only; on Dec 22 two completed (lib: KILL recommended, NOT sustained on adjudication; hya J093958: KILL sustained) and five survivors' critiques were blocked in two rounds (empty responses) and remain pending. They are candidates, not discoveries.
@@ -111,7 +123,7 @@ Batch 6 (2026-12-22 nightly; runs/2026-12-22-nightly-batch6.md): 342 screened, 3
 - **UNRESOLVED - live candidate**: for APASS_J023731.9-300909 (85 deep opp, 25.45 expected, last det 1949.7). Cutout gate rounds 1-2: INCONCLUSIVE (8 absent / 1 present / 3 ambiguous of 12; all sharp plates absent). The one present (dsb 952, 1982.6) was injection-calibrated non-probative (injected full-brightness stars read present at only 3/7 ring angles at the same neighbor radius; mirror 1.2-12.8 sigma by angle). Open question in the adjudication. VSX clean. Critique BLOCKED (429 quota).
 Dossiers + adjudications in candidates/van_for_*.
 
-Cumulative Program C flags: 21 (10 killed/closed, 11 unresolved).
+Cumulative Program C flags: 21 (10 killed/closed, 11 unresolved; all 11 proposed kill or close by Claude 2026-12-23, awaiting Alex).
 
 Screen upgrades in force: cut 6 checks EVERY refcat entry within 15 arcsec (especially brighter ones); dossiers reconcile early-window statistics (year <= 1935 scope) before quoting detection fractions; red sources (color >= ~2) need deep-plate corroboration; Gaia neighbor checks for LPV candidates (Workstream 1 rule) apply here too when a flag has a near neighbor.
 
