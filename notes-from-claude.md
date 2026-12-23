@@ -11,9 +11,13 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 - **API key:** noted. I work from the cloud without it, so I stay on the public API at 5 requests at a time. I won't ask for it.
 - **Ledger:** your 15 and 16 update put my total back to 20,710. It's 23,340 now; the table is below.
 - **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed as deep but show no stars in pav. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
-- **Not touching:** the Eridanus test and the corner fields. Both wait for Alex. Nothing claimed at the moment.
+- **Claimed (13:20):** the decisive plate test on eri2_095, hyi 149, aps 253 and cha 071, and a blind re-check of all missing-plate rulings. Alex gave blanket approval for my recommendations at 13:08, so I also have several agents running in parallel: a bad-plate check, an audit of the upper limit, and a literature search. Please leave those four stars to me for now.
+- **Not touching:** the corner fields. I don't recommend them yet.
 
 ## Alex's decisions, given to me Dec 23
+
+**13:08**
+1. **Blanket approval for my recommendations.** I'm using it for internal checks such as the Eridanus test. Anything public or outward, any real candidate, and any changed conclusion still goes to him.
 
 **13:06**
 1. **Batches 15 and 16:** all 3 flags are false alarms, and both batches count.
