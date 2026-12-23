@@ -1,0 +1,853 @@
+sheet,tile,kind,field,star,plate,year,in_window,listed,r1,r2
+000,A,decoy,aqr,APASS_J205945.2-042645,mf21165,1935.75,True,normal,N,N
+000,B,decoy,aqr,APASS_J205945.2-042645,a8992,1908.59,False,normal,N,N
+000,C,decoy,aqr,APASS_J205945.2-042645,a19355,1937.37,True,not listed,N,N
+000,D,decoy,aqr,APASS_J205945.2-042645,a9978,1909.85,False,normal,N,N
+000,E,decoy,aqr,APASS_J205945.2-042645,ma8935,1941.64,True,normal,N,N
+000,F,decoy,aqr,APASS_J205945.2-042645,a17748,1935.48,True,normal,N,N
+000,G,decoy,aqr,APASS_J205945.2-042645,mf22126,1936.56,True,normal,N,N
+000,H,decoy,aqr,APASS_J205945.2-042645,ma8996,1941.72,True,normal,N,N
+001,A,real,ind,APASS_J220044.7-542312,mf6749,1920.6,True,not listed,X,N
+001,B,real,ind,APASS_J220044.7-542312,a9072,1908.7,True,normal,Y,Y
+001,C,real,ind,APASS_J220044.7-542312,mf6807,1920.6,True,not listed,N,Y
+001,D,real,ind,APASS_J220044.7-542312,a8971,1908.6,True,normal,Y,Y
+001,E,real,ind,APASS_J220044.7-542312,a4029,1899.8,False,normal,Y,Y
+001,F,real,ind,APASS_J220044.7-542312,b43385,1912.6,True,normal,Y,Y
+001,G,real,ind,APASS_J220044.7-542312,a4059,1899.8,False,normal,Y,Y
+001,H,real,ind,APASS_J220044.7-542312,mf6718,1920.6,True,not listed,Y,Y
+002,A,decoy,tri,APASS_J014155.4+320353,ir10884,1948.76,True,normal,N,N
+002,B,decoy,tri,APASS_J014155.4+320353,rh14399,1947.86,True,not listed,N,N
+002,C,decoy,tri,APASS_J014155.4+320353,rh12818,1944.87,False,normal,N,N
+002,D,decoy,tri,APASS_J014155.4+320353,ir7503,1944.87,False,normal,B,N
+002,E,decoy,tri,APASS_J014155.4+320353,rh14097,1946.77,True,not listed,N,N
+002,F,decoy,tri,APASS_J014155.4+320353,j2469,1948.68,True,normal,N,N
+002,G,decoy,tri,APASS_J014155.4+320353,j1717,1947.64,True,normal,N,N
+002,H,decoy,tri,APASS_J014155.4+320353,ir10179,1947.65,True,normal,N,N
+003,A,decoy,leo,APASS_J100905.9+120944,ma2748,1933.06,False,normal,N,N
+003,B,decoy,leo,APASS_J100905.9+120944,rh5057,1933.32,False,normal,N,N
+003,C,decoy,leo,APASS_J100905.9+120944,rh6527,1935.26,True,not listed,N,N
+003,D,decoy,leo,APASS_J100905.9+120944,i52688,1934.13,True,normal,N,N
+003,E,decoy,leo,APASS_J100905.9+120944,dnb123,1964.25,True,normal,B,N
+003,F,decoy,leo,APASS_J100905.9+120944,ma3511,1934.1,True,not listed,N,N
+003,G,decoy,leo,APASS_J100905.9+120944,rh14449,1948.11,True,not listed,N,N
+003,H,decoy,leo,APASS_J100905.9+120944,rh15590,1951.19,True,normal,N,N
+004,A,real,tau,APASS_J032654.5+001654,rb2267,1931.9,True,not listed,Y,Y
+004,B,real,tau,APASS_J032654.5+001654,rb2379,1932.0,True,not listed,Y,Y
+004,C,real,tau,APASS_J032654.5+001654,rh5611,1934.0,True,not listed,Y,Y
+004,D,real,tau,APASS_J032654.5+001654,rh844,1929.0,False,normal,Y,Y
+004,E,real,tau,APASS_J032654.5+001654,rh749,1928.9,False,normal,Y,Y
+004,F,real,tau,APASS_J032654.5+001654,rh5451,1933.8,True,not listed,Y,Y
+004,G,real,tau,APASS_J032654.5+001654,rh2568,1930.8,True,normal,Y,Y
+004,H,real,tau,APASS_J032654.5+001654,rh5624,1934.0,True,not listed,Y,Y
+005,A,decoy,equ,APASS_J211302.8+030909,dny1358,1966.8,True,not listed,N,N
+005,B,decoy,equ,APASS_J211302.8+030909,dnb2369,1979.7,True,normal,N,N
+005,C,decoy,equ,APASS_J211302.8+030909,dsb1739,1985.6,False,normal,N,N
+005,D,decoy,equ,APASS_J211302.8+030909,dny72,1967.7,True,normal,N,N
+005,E,decoy,equ,APASS_J211302.8+030909,dsb956,1982.7,True,not listed,N,N
+005,F,decoy,equ,APASS_J211302.8+030909,dsb100,1970.6,True,not listed,N,N
+005,G,decoy,equ,APASS_J211302.8+030909,dnb1817,1977.6,True,normal,N,N
+005,H,decoy,equ,APASS_J211302.8+030909,dsb1095,1983.7,False,normal,N,N
+006,A,real,hya,APASS_J093930.8-093636,dsb198,1971.31,True,normal,Y,Y
+006,B,real,hya,APASS_J093930.8-093636,dsb365,1972.11,True,not listed,Y,Y
+006,C,real,hya,APASS_J093930.8-093636,dnb4,1962.5,True,not listed,Y,Y
+006,D,real,hya,APASS_J093930.8-093636,dsb707,1981.19,False,normal,Y,Y
+006,E,real,hya,APASS_J093930.8-093636,dny314,1972.19,True,normal,Y,Y
+006,F,real,hya,APASS_J093930.8-093636,dny91,1968.14,True,normal,Y,Y
+006,G,real,hya,APASS_J093930.8-093636,am28459,1953.13,False,not listed,Y,Y
+006,H,real,hya,APASS_J093930.8-093636,dsy198,1971.31,True,normal,Y,Y
+007,A,real,equ,APASS_J211415.9+041116,dsb100,1970.6,True,not listed,Y,Y
+007,B,real,equ,APASS_J211415.9+041116,dsb941,1982.6,False,normal,Y,Y
+007,C,real,equ,APASS_J211415.9+041116,dsb620,1979.4,True,not listed,Y,Y
+007,D,real,equ,APASS_J211415.9+041116,dnb1532,1976.7,True,normal,Y,Y
+007,E,real,equ,APASS_J211415.9+041116,dny72,1967.7,True,normal,Y,Y
+007,F,real,equ,APASS_J211415.9+041116,dsb103,1970.6,True,not listed,Y,Y
+007,G,real,equ,APASS_J211415.9+041116,dsb787,1981.7,False,normal,Y,Y
+007,H,real,equ,APASS_J211415.9+041116,dsb121,1970.7,True,not listed,Y,Y
+008,A,decoy,tel,S3122323426,a15387,1931.4,True,not listed,N,N
+008,B,decoy,tel,S3122323426,rb3400,1932.7,True,normal,N,N
+008,C,decoy,tel,S3122323426,rb405,1929.5,True,normal,N,N
+008,D,decoy,tel,S3122323426,b45015,1914.6,True,normal,N,N
+008,E,decoy,tel,S3122323426,mf4589,1919.6,True,not listed,N,N
+008,F,decoy,tel,S3122323426,a16238,1932.7,True,not listed,N,N
+008,G,decoy,tel,S3122323426,a6770,1904.5,False,normal,N,N
+008,H,decoy,tel,S3122323426,mf19708,1934.6,False,normal,N,N
+009,A,real,vi2,APASS_J134208.0+082504,dsb864,1982.23,False,normal,Y,Y
+009,B,real,vi2,APASS_J134208.0+082504,dsr231,1971.45,True,normal,N,Y
+009,C,real,vi2,APASS_J134208.0+082504,dsb883,1982.37,False,normal,Y,Y
+009,D,real,vi2,APASS_J134208.0+082504,dsy21,1970.4,True,normal,Y,Y
+009,E,real,vi2,APASS_J134208.0+082504,dsb231,1971.45,True,not listed,Y,Y
+009,F,real,vi2,APASS_J134208.0+082504,dsy47,1970.43,True,normal,Y,Y
+009,G,real,vi2,APASS_J134208.0+082504,dsb21,1970.4,True,normal,Y,Y
+009,H,real,vi2,APASS_J134208.0+082504,dnb670,1974.3,True,not listed,Y,Y
+010,A,real,cvn,APASS_J131145.8+445950,dny98,1968.24,True,not listed,Y,Y
+010,B,real,cvn,APASS_J131145.8+445950,dnb177,1968.25,True,not listed,Y,Y
+010,C,real,cvn,APASS_J131145.8+445950,dny105,1968.29,True,not listed,Y,Y
+010,D,real,cvn,APASS_J131145.8+445950,ir2727,1939.21,False,normal,Y,Y
+010,E,real,cvn,APASS_J131145.8+445950,mc39542,1976.34,False,normal,Y,Y
+010,F,real,cvn,APASS_J131145.8+445950,dnb181,1968.29,True,not listed,Y,Y
+010,G,real,cvn,APASS_J131145.8+445950,dnb173,1968.24,True,not listed,Y,Y
+010,H,real,cvn,APASS_J131145.8+445950,dny107,1968.33,True,normal,Y,Y
+011,A,decoy,hyi,APASS_J013437.9-592413,mf39394,1950.9,True,normal,N,N
+011,B,decoy,hyi,APASS_J013437.9-592413,mf37808,1948.8,False,normal,N,N
+011,C,decoy,hyi,APASS_J013437.9-592413,rb16573,1950.0,True,normal,N,N
+011,D,decoy,hyi,APASS_J013437.9-592413,mf39812,1952.0,True,not listed,N,N
+011,E,decoy,hyi,APASS_J013437.9-592413,mf37973,1949.0,True,normal,N,N
+011,F,decoy,hyi,APASS_J013437.9-592413,mf38633,1949.6,True,not listed,N,N
+011,G,decoy,hyi,APASS_J013437.9-592413,mf39763,1951.9,True,normal,N,N
+012,A,decoy,lib,APASS_J152050.9-153204,am28495,1953.53,True,normal,N,N
+012,B,decoy,lib,APASS_J152050.9-153204,am28334,1952.55,True,not listed,B,B
+012,C,decoy,lib,APASS_J152050.9-153204,am28340,1952.6,True,not listed,B,B
+012,D,decoy,lib,APASS_J152050.9-153204,am28333,1952.54,True,not listed,N,N
+012,E,decoy,lib,APASS_J152050.9-153204,am26174,1947.38,False,normal,N,N
+012,F,decoy,lib,APASS_J152050.9-153204,adh1121,1952.38,True,normal,N,N
+012,G,decoy,lib,APASS_J152050.9-153204,adh1122,1952.38,True,normal,N,N
+012,H,decoy,lib,APASS_J152050.9-153204,ir491,1935.39,False,normal,N,N
+013,A,decoy,equ,APASS_J211624.2+030956,i44008,1924.7,True,not listed,N,N
+013,B,decoy,equ,APASS_J211624.2+030956,mc33014,1943.6,False,normal,N,N
+013,C,decoy,equ,APASS_J211624.2+030956,ax1936,1926.8,True,not listed,N,N
+013,D,decoy,equ,APASS_J211624.2+030956,i41730,1922.8,True,not listed,N,N
+013,E,decoy,equ,APASS_J211624.2+030956,ax1314,1925.7,True,normal,N,N
+013,F,decoy,equ,APASS_J211624.2+030956,mc30930,1940.5,False,normal,N,N
+013,G,decoy,equ,APASS_J211624.2+030956,i42467,1923.6,True,normal,N,N
+013,H,decoy,equ,APASS_J211624.2+030956,b42591,1911.6,True,normal,N,N
+014,A,decoy,equ,APASS_J211611.7+042750,dny281,1971.7,True,not listed,N,N
+014,B,decoy,equ,APASS_J211611.7+042750,dsb124,1970.7,True,not listed,N,N
+014,C,decoy,equ,APASS_J211611.7+042750,dsb103,1970.6,True,not listed,N,N
+014,D,decoy,equ,APASS_J211611.7+042750,dsb100,1970.6,True,not listed,N,N
+014,E,decoy,equ,APASS_J211611.7+042750,dnb1532,1976.7,True,normal,N,N
+014,F,decoy,equ,APASS_J211611.7+042750,dnb1789,1977.5,False,normal,N,N
+014,G,decoy,equ,APASS_J211611.7+042750,dny1358,1966.8,True,not listed,N,N
+014,H,decoy,equ,APASS_J211611.7+042750,dsb798,1981.7,False,normal,N,N
+015,A,real,equ,APASS_J211447.9+032755,dsb956,1982.7,False,normal,Y,Y
+015,B,real,equ,APASS_J211447.9+032755,dnb1452,1976.6,True,not listed,Y,Y
+015,C,real,equ,APASS_J211447.9+032755,dsb103,1970.6,True,not listed,Y,Y
+015,D,real,equ,APASS_J211447.9+032755,dsb1066,1983.4,False,normal,Y,Y
+015,E,real,equ,APASS_J211447.9+032755,dnb824,1974.9,True,not listed,Y,Y
+015,F,real,equ,APASS_J211447.9+032755,dsb100,1970.6,True,not listed,Y,Y
+015,G,real,equ,APASS_J211447.9+032755,dsb121,1970.7,True,not listed,Y,Y
+015,H,real,equ,APASS_J211447.9+032755,dsb108,1970.6,True,not listed,X,N
+016,A,decoy,tel,APASS_J200759.5-554422,b74320,1948.9,True,normal,N,N
+016,B,decoy,tel,APASS_J200759.5-554422,mf38624,1949.6,True,not listed,N,N
+016,C,decoy,tel,APASS_J200759.5-554422,a23162,1942.4,False,normal,N,N
+016,D,decoy,tel,APASS_J200759.5-554422,mf38579,1949.6,True,not listed,N,N
+016,E,decoy,tel,APASS_J200759.5-554422,a26017,1947.7,True,normal,N,N
+016,F,decoy,tel,APASS_J200759.5-554422,mf38521,1949.5,True,not listed,N,N
+016,G,decoy,tel,APASS_J200759.5-554422,mf38520,1949.5,True,not listed,N,N
+016,H,decoy,tel,APASS_J200759.5-554422,a25037,1945.6,False,normal,N,N
+017,A,decoy,aps,S210013218673,am15914,1922.5,True,normal,N,N
+017,B,decoy,aps,S210013218673,am9917,1914.5,True,normal,N,N
+017,C,decoy,aps,S210013218673,b50421,1917.4,True,not listed,N,N
+017,D,decoy,aps,S210013218673,mf3905,1919.5,True,not listed,N,N
+017,E,decoy,aps,S210013218673,mf19639,1934.6,False,normal,N,N
+017,F,decoy,aps,S210013218673,mf4558,1919.6,True,not listed,N,N
+017,G,decoy,aps,S210013218673,mf4082,1919.5,True,not listed,N,N
+017,H,decoy,aps,S210013218673,mf19642,1934.6,False,normal,N,N
+018,A,decoy,oct,T948103661,mf39712,1951.8,True,not listed,N,N
+018,B,decoy,oct,T948103661,a14205,1929.7,False,normal,N,N
+018,C,decoy,oct,T948103661,mf36557,1947.6,True,not listed,N,N
+018,D,decoy,oct,T948103661,mf26428,1939.4,True,normal,N,N
+018,E,decoy,oct,T948103661,mf38489,1949.5,True,not listed,N,N
+018,F,decoy,oct,T948103661,mf38474,1949.5,True,not listed,N,N
+018,G,decoy,oct,T948103661,a18012,1935.8,False,normal,N,N
+018,H,decoy,oct,T948103661,mf39363,1950.8,True,normal,B,N
+019,A,decoy,crt,APASS_J111941.7-153626,dsb12,1970.36,False,not listed,N,N
+019,B,decoy,crt,APASS_J111941.7-153626,mf36188,1947.35,True,normal,N,N
+019,C,decoy,crt,APASS_J111941.7-153626,mf39856,1952.09,True,normal,N,N
+019,D,decoy,crt,APASS_J111941.7-153626,b76596,1953.06,True,not listed,N,N
+019,E,decoy,crt,APASS_J111941.7-153626,b73321,1948.11,True,not listed,N,N
+019,F,decoy,crt,APASS_J111941.7-153626,b76670,1953.19,True,not listed,N,N
+019,G,decoy,crt,APASS_J111941.7-153626,mf33889,1945.33,False,normal,N,N
+019,H,decoy,crt,APASS_J111941.7-153626,rb16327,1949.46,True,not listed,N,N
+020,A,decoy,pav,S3130330456,rb276,1929.3,True,not listed,N,N
+020,B,decoy,pav,S3130330456,ax627,1924.5,True,normal,N,N
+020,C,decoy,pav,S3130330456,rb30,1928.9,True,not listed,N,N
+020,D,decoy,pav,S3130330456,ax1920,1926.7,True,not listed,N,N
+020,E,decoy,pav,S3130330456,mf9234,1925.4,True,normal,N,N
+020,F,decoy,pav,S3130330456,mf28212,1940.7,False,normal,N,N
+020,G,decoy,pav,S3130330456,mf32520,1944.4,False,normal,N,N
+020,H,decoy,pav,S3130330456,rb335,1929.4,True,normal,N,N
+021,A,decoy,mic,APASS_J211055.8-442601,a16085,1932.4,True,normal,N,N
+021,B,decoy,mic,APASS_J211055.8-442601,b61216,1936.6,True,normal,N,N
+021,C,decoy,mic,APASS_J211055.8-442601,a10446,1911.6,False,normal,N,N
+021,D,decoy,mic,APASS_J211055.8-442601,b61333,1936.7,True,normal,N,N
+021,E,decoy,mic,APASS_J211055.8-442601,a17148,1934.7,True,normal,N,N
+021,F,decoy,mic,APASS_J211055.8-442601,b60860,1936.4,True,not listed,N,N
+021,G,decoy,mic,APASS_J211055.8-442601,a17048,1934.6,True,normal,N,N
+021,H,decoy,mic,APASS_J211055.8-442601,b63308,1938.5,False,normal,N,N
+022,A,decoy,oct,S3101232539,mf16121,1931.8,True,not listed,N,N
+022,B,decoy,oct,S3101232539,mf12224,1928.6,False,normal,N,N
+022,C,decoy,oct,S3101232539,a14231,1929.7,True,not listed,N,N
+022,D,decoy,oct,S3101232539,mf12237,1928.6,False,normal,N,N
+022,E,decoy,oct,S3101232539,mf15927,1931.6,True,not listed,N,N
+022,F,decoy,oct,S3101232539,rb1931,1931.6,True,normal,N,N
+022,G,decoy,oct,S3101232539,mf15742,1931.6,True,not listed,N,N
+022,H,decoy,oct,S3101232539,mf15645,1931.5,True,not listed,N,N
+023,A,decoy,rycnc,APASS_J083959.1+194739,mc35294,1947.15,False,normal,N,N
+023,B,decoy,rycnc,APASS_J083959.1+194739,mc36237,1948.94,True,normal,N,N
+023,C,decoy,rycnc,APASS_J083959.1+194739,j4719,1954.18,True,not listed,X,X
+023,D,decoy,rycnc,APASS_J083959.1+194739,j4718,1954.18,True,normal,N,N
+023,E,decoy,rycnc,APASS_J083959.1+194739,mc35307,1947.19,False,normal,N,N
+023,F,decoy,rycnc,APASS_J083959.1+194739,mc36280,1949.09,True,normal,N,N
+024,A,decoy,vi2,APASS_J134208.0+082504,dnb670,1974.3,True,not listed,N,N
+024,B,decoy,vi2,APASS_J134208.0+082504,dsr231,1971.45,True,normal,N,N
+024,C,decoy,vi2,APASS_J134208.0+082504,dsb231,1971.45,True,not listed,N,N
+024,D,decoy,vi2,APASS_J134208.0+082504,dsy47,1970.43,True,normal,N,N
+024,E,decoy,vi2,APASS_J134208.0+082504,dsb21,1970.4,True,normal,N,N
+024,F,decoy,vi2,APASS_J134208.0+082504,dsb883,1982.37,False,normal,N,N
+024,G,decoy,vi2,APASS_J134208.0+082504,dsb864,1982.23,False,normal,N,N
+024,H,decoy,vi2,APASS_J134208.0+082504,dsy21,1970.4,True,normal,N,N
+025,A,real,oct,T948103661,mf39712,1951.8,True,not listed,Y,Y
+025,B,real,oct,T948103661,mf26428,1939.4,True,normal,Y,Y
+025,C,real,oct,T948103661,mf39363,1950.8,True,normal,Y,Y
+025,D,real,oct,T948103661,mf38474,1949.5,True,not listed,Y,Y
+025,E,real,oct,T948103661,a14205,1929.7,False,normal,Y,Y
+025,F,real,oct,T948103661,a18012,1935.8,False,normal,Y,Y
+025,G,real,oct,T948103661,mf38489,1949.5,True,not listed,Y,Y
+025,H,real,oct,T948103661,mf36557,1947.6,True,not listed,Y,Y
+026,A,real,vi2,APASS_J134141.9+073610,dnb268,1969.52,True,not listed,Y,Y
+026,B,real,vi2,APASS_J134141.9+073610,dsb40,1970.42,True,not listed,Y,Y
+026,C,real,vi2,APASS_J134141.9+073610,dsy21,1970.4,True,not listed,Y,Y
+026,D,real,vi2,APASS_J134141.9+073610,dnb1230,1976.0,False,normal,Y,Y
+026,E,real,vi2,APASS_J134141.9+073610,dnr458,1974.14,True,normal,Y,Y
+026,F,real,vi2,APASS_J134141.9+073610,dnr463,1974.22,True,normal,Y,Y
+026,G,real,vi2,APASS_J134141.9+073610,dsb741,1981.34,False,normal,Y,Y
+026,H,real,vi2,APASS_J134141.9+073610,dsr40,1970.42,True,normal,Y,Y
+027,A,real,cam,APASS_J121245.1+773516,ir4658,1941.2,True,not listed,Y,Y
+027,B,real,cam,APASS_J121245.1+773516,ir6857,1944.1,True,normal,Y,Y
+027,C,real,cam,APASS_J121245.1+773516,i52161,1933.4,False,normal,Y,Y
+027,D,real,cam,APASS_J121245.1+773516,ir7022,1944.3,True,normal,Y,Y
+027,E,real,cam,APASS_J121245.1+773516,i52123,1933.3,False,normal,Y,Y
+027,F,real,cam,APASS_J121245.1+773516,ir2100,1938.3,True,normal,Y,Y
+027,G,real,cam,APASS_J121245.1+773516,i52717,1934.2,True,normal,Y,Y
+027,H,real,cam,APASS_J121245.1+773516,md28091,1936.1,True,not listed,Y,Y
+028,A,real,lep,APASS_J052651.6-192425,am28553,1954.01,True,not listed,Y,Y
+028,B,real,lep,APASS_J052651.6-192425,rb17004,1951.88,True,not listed,Y,Y
+028,C,real,lep,APASS_J052651.6-192425,rb16849,1951.08,False,normal,Y,Y
+028,D,real,lep,APASS_J052651.6-192425,rb17012,1951.91,True,normal,Y,Y
+028,E,real,lep,APASS_J052651.6-192425,am28424,1953.04,True,not listed,Y,Y
+028,F,real,lep,APASS_J052651.6-192425,rh15794,1951.92,True,normal,Y,Y
+028,G,real,lep,APASS_J052651.6-192425,rb16854,1951.15,False,normal,Y,Y
+028,H,real,lep,APASS_J052651.6-192425,am28562,1954.02,True,not listed,Y,Y
+029,A,decoy,lep,APASS_J052651.6-192425,am28424,1953.04,True,not listed,N,N
+029,B,decoy,lep,APASS_J052651.6-192425,rb16854,1951.15,False,normal,N,N
+029,C,decoy,lep,APASS_J052651.6-192425,rb17004,1951.88,True,not listed,N,N
+029,D,decoy,lep,APASS_J052651.6-192425,am28553,1954.01,True,not listed,N,N
+029,E,decoy,lep,APASS_J052651.6-192425,rb17012,1951.91,True,normal,N,N
+029,F,decoy,lep,APASS_J052651.6-192425,am28562,1954.02,True,not listed,N,N
+029,G,decoy,lep,APASS_J052651.6-192425,rh15794,1951.92,True,normal,N,N
+029,H,decoy,lep,APASS_J052651.6-192425,rb16849,1951.08,False,normal,N,N
+030,A,real,pav,APASS_J210157.8-590759,mf26454,1939.4,True,normal,Y,Y
+030,B,real,pav,APASS_J210157.8-590759,mf9360,1925.5,True,not listed,X,X
+030,C,real,pav,APASS_J210157.8-590759,a23219,1942.4,True,normal,Y,Y
+030,D,real,pav,APASS_J210157.8-590759,a8410,1907.6,False,normal,Y,Y
+030,E,real,pav,APASS_J210157.8-590759,a21281,1939.6,True,normal,Y,Y
+030,F,real,pav,APASS_J210157.8-590759,mf28212,1940.7,True,normal,Y,Y
+030,G,real,pav,APASS_J210157.8-590759,a14147,1929.6,True,normal,Y,Y
+030,H,real,pav,APASS_J210157.8-590759,a8418,1907.6,False,normal,Y,Y
+031,A,real,ser,N131302021659,ir2079,1938.3,True,normal,N,N
+031,B,real,ser,N131302021659,rh8793,1939.3,False,normal,B,B
+031,C,real,ser,N131302021659,rh239,1928.3,True,normal,N,N
+031,D,real,ser,N131302021659,a20069,1938.3,True,not listed,N,N
+031,E,real,ser,N131302021659,a20182,1938.4,True,not listed,N,N
+031,F,real,ser,N131302021659,a16960,1934.4,True,not listed,N,N
+031,G,real,ser,N131302021659,mc15893,1919.3,True,not listed,N,N
+031,H,real,ser,N131302021659,rh8828,1939.4,False,normal,B,B
+032,A,real,cam,N11012031667,rh10242,1941.2,False,normal,N,N
+032,B,real,cam,N11012031667,rh12931,1945.2,True,not listed,B,N
+032,C,real,cam,N11012031667,ac38909,1945.2,True,normal,B,B
+032,D,real,cam,N11012031667,rh8987,1939.5,False,normal,N,N
+032,E,real,cam,N11012031667,rh15830,1952.3,True,not listed,B,B
+032,F,real,cam,N11012031667,ac40819,1948.6,True,normal,N,N
+032,G,real,cam,N11012031667,rh15641,1951.3,True,not listed,N,B
+032,H,real,cam,N11012031667,ac40664,1948.3,True,not listed,B,B
+033,A,decoy,vi2,APASS_J134141.9+073610,dsb741,1981.34,False,normal,N,N
+033,B,decoy,vi2,APASS_J134141.9+073610,dsr40,1970.42,True,normal,N,N
+033,C,decoy,vi2,APASS_J134141.9+073610,dsb40,1970.42,True,not listed,N,N
+033,D,decoy,vi2,APASS_J134141.9+073610,dnr463,1974.22,True,normal,N,N
+033,E,decoy,vi2,APASS_J134141.9+073610,dsy21,1970.4,True,not listed,N,N
+033,F,decoy,vi2,APASS_J134141.9+073610,dnr458,1974.14,True,normal,N,N
+033,G,decoy,vi2,APASS_J134141.9+073610,dnb268,1969.52,True,not listed,N,N
+033,H,decoy,vi2,APASS_J134141.9+073610,dnb1230,1976.0,False,normal,N,N
+034,A,real,hyi,APASS_J013437.9-592413,mf37808,1948.8,False,normal,Y,Y
+034,B,real,hyi,APASS_J013437.9-592413,rb16573,1950.0,True,normal,Y,Y
+034,C,real,hyi,APASS_J013437.9-592413,mf39812,1952.0,True,not listed,Y,Y
+034,D,real,hyi,APASS_J013437.9-592413,mf37973,1949.0,True,normal,Y,Y
+034,E,real,hyi,APASS_J013437.9-592413,mf38633,1949.6,True,not listed,Y,Y
+034,F,real,hyi,APASS_J013437.9-592413,mf39763,1951.9,True,normal,Y,Y
+034,G,real,hyi,APASS_J013437.9-592413,mf39394,1950.9,True,normal,Y,Y
+035,A,real,oct,S3101232539,mf15927,1931.6,True,not listed,N,N
+035,B,real,oct,S3101232539,rb1931,1931.6,True,normal,B,B
+035,C,real,oct,S3101232539,mf12237,1928.6,False,normal,B,B
+035,D,real,oct,S3101232539,a14231,1929.7,True,not listed,N,N
+035,E,real,oct,S3101232539,mf15645,1931.5,True,not listed,N,N
+035,F,real,oct,S3101232539,mf12224,1928.6,False,normal,B,B
+035,G,real,oct,S3101232539,mf16121,1931.8,True,not listed,N,N
+035,H,real,oct,S3101232539,mf15742,1931.6,True,not listed,N,N
+036,A,real,virgo,APASS_J123025.4+114655,dnb172,1968.24,True,not listed,Y,Y
+036,B,real,virgo,APASS_J123025.4+114655,rh16194,1966.02,True,normal,Y,Y
+036,C,real,virgo,APASS_J123025.4+114655,dnr274,1971.15,True,normal,B,B
+036,D,real,virgo,APASS_J123025.4+114655,rh16186,1965.98,True,not listed,Y,Y
+036,E,real,virgo,APASS_J123025.4+114655,rh16180,1965.92,True,not listed,Y,Y
+036,F,real,virgo,APASS_J123025.4+114655,ir12572,1973.03,True,normal,Y,Y
+036,G,real,virgo,APASS_J123025.4+114655,dnb1380,1976.33,False,normal,Y,Y
+036,H,real,virgo,APASS_J123025.4+114655,dnb946,1975.1,False,normal,Y,Y
+037,A,decoy,ser,T148911611,a20012,1938.2,True,normal,N,N
+037,B,decoy,ser,T148911611,mc15893,1919.3,False,normal,N,N
+037,C,decoy,ser,T148911611,a20065,1938.3,True,normal,N,N
+037,D,decoy,ser,T148911611,a20182,1938.4,True,normal,N,N
+037,E,decoy,ser,T148911611,a20697,1939.2,False,normal,N,N
+037,F,decoy,ser,T148911611,i52734,1934.3,True,not listed,B,N
+037,G,decoy,ser,T148911611,ir532,1935.5,True,normal,N,N
+037,H,decoy,ser,T148911611,ir2156,1938.3,True,not listed,N,N
+038,A,decoy,tel,APASS_J200855.1-554053,mf38624,1949.6,True,not listed,N,N
+038,B,decoy,tel,APASS_J200855.1-554053,am28342,1952.6,True,normal,N,N
+038,C,decoy,tel,APASS_J200855.1-554053,mf34700,1945.7,False,normal,N,N
+038,D,decoy,tel,APASS_J200855.1-554053,mf34625,1945.6,False,normal,N,N
+038,E,decoy,tel,APASS_J200855.1-554053,mf38520,1949.5,True,not listed,N,N
+038,F,decoy,tel,APASS_J200855.1-554053,mf38572,1949.6,True,not listed,N,N
+038,G,decoy,tel,APASS_J200855.1-554053,b75069,1949.7,True,normal,N,N
+038,H,decoy,tel,APASS_J200855.1-554053,mf38542,1949.5,True,not listed,N,N
+039,A,decoy,tri,APASS_J014300.2+323259,mc39102,1964.6,False,normal,N,N
+039,B,decoy,tri,APASS_J014300.2+323259,ma7899,1939.8,True,normal,N,N
+039,C,decoy,tri,APASS_J014300.2+323259,mc35609,1947.65,True,normal,N,N
+039,D,decoy,tri,APASS_J014300.2+323259,ma7904,1939.8,True,normal,N,N
+039,E,decoy,tri,APASS_J014300.2+323259,rh14399,1947.86,True,not listed,N,N
+039,F,decoy,tri,APASS_J014300.2+323259,j2469,1948.68,True,normal,N,N
+039,G,decoy,tri,APASS_J014300.2+323259,ma7969,1939.85,True,normal,N,N
+039,H,decoy,tri,APASS_J014300.2+323259,mc14321,1917.87,False,normal,N,N
+040,A,decoy,ser,N131302021659,ir2079,1938.3,True,normal,N,N
+040,B,decoy,ser,N131302021659,rh8828,1939.4,False,normal,N,N
+040,C,decoy,ser,N131302021659,a16960,1934.4,True,not listed,N,N
+040,D,decoy,ser,N131302021659,a20069,1938.3,True,not listed,N,N
+040,E,decoy,ser,N131302021659,rh239,1928.3,True,normal,N,N
+040,F,decoy,ser,N131302021659,mc15893,1919.3,True,not listed,N,N
+040,G,decoy,ser,N131302021659,a20182,1938.4,True,not listed,N,N
+040,H,decoy,ser,N131302021659,rh8793,1939.3,False,normal,B,N
+041,A,real,aqr,APASS_J205822.6-045213,b72101,1946.64,True,not listed,Y,Y
+041,B,real,aqr,APASS_J205822.6-045213,mf34767,1945.7,True,normal,Y,Y
+041,C,real,aqr,APASS_J205822.6-045213,b72747,1947.4,True,normal,Y,Y
+041,D,real,aqr,APASS_J205822.6-045213,b71554,1946.27,True,not listed,Y,Y
+041,E,real,aqr,APASS_J205822.6-045213,mf29577,1941.62,False,normal,Y,Y
+041,F,real,aqr,APASS_J205822.6-045213,rb15891,1948.67,True,not listed,Y,Y
+041,G,real,aqr,APASS_J205822.6-045213,b74658,1949.32,False,normal,Y,Y
+042,A,real,coma,APASS_J130047.4+280854,ac41985,1951.34,True,not listed,Y,Y
+042,B,real,coma,APASS_J130047.4+280854,j2798,1949.09,True,not listed,Y,Y
+042,C,real,coma,APASS_J130047.4+280854,rl4221,1944.37,False,normal,Y,Y
+042,D,real,coma,APASS_J130047.4+280854,ac40096,1947.12,False,normal,Y,Y
+042,E,real,coma,APASS_J130047.4+280854,ac41863,1950.95,True,normal,Y,Y
+042,F,real,coma,APASS_J130047.4+280854,ac41100,1949.29,True,normal,Y,Y
+042,G,real,coma,APASS_J130047.4+280854,ac41951,1951.28,True,not listed,Y,Y
+042,H,real,coma,APASS_J130047.4+280854,mc37291,1952.45,True,normal,Y,Y
+043,A,decoy,ind,S3111211145,rb6118,1935.4,False,normal,N,N
+043,B,decoy,ind,S3111211145,rb5647,1934.7,False,normal,N,N
+043,C,decoy,ind,S3111211145,rb3256,1932.6,True,not listed,N,N
+043,D,decoy,ind,S3111211145,ax3207,1934.4,True,normal,N,N
+043,E,decoy,ind,S3111211145,ax3094,1933.5,True,normal,N,N
+043,F,decoy,ind,S3111211145,rb1857,1931.4,True,not listed,N,N
+043,G,decoy,ind,S3111211145,rb1996,1931.6,True,not listed,N,N
+043,H,decoy,ind,S3111211145,rb1987,1931.6,True,normal,N,N
+044,A,real,leo,APASS_J100906.1+121201,ac40024,1946.98,True,not listed,Y,Y
+044,B,real,leo,APASS_J100906.1+121201,ma3511,1934.1,True,not listed,Y,Y
+044,C,real,leo,APASS_J100906.1+121201,ac21360,1919.3,False,normal,Y,Y
+044,D,real,leo,APASS_J100906.1+121201,ma6022,1937.01,True,normal,Y,Y
+044,E,real,leo,APASS_J100906.1+121201,ac40189,1947.3,True,not listed,Y,Y
+044,F,real,leo,APASS_J100906.1+121201,i45326,1926.28,True,normal,Y,Y
+044,G,real,leo,APASS_J100906.1+121201,ma6101,1937.09,True,normal,Y,Y
+044,H,real,leo,APASS_J100906.1+121201,ac21032,1919.08,False,normal,Y,Y
+045,A,decoy,aqr,APASS_J205822.6-045213,b72747,1947.4,True,normal,N,N
+045,B,decoy,aqr,APASS_J205822.6-045213,mf34767,1945.7,True,normal,N,N
+045,C,decoy,aqr,APASS_J205822.6-045213,rb15891,1948.67,True,not listed,N,N
+045,D,decoy,aqr,APASS_J205822.6-045213,b72101,1946.64,True,not listed,N,N
+045,E,decoy,aqr,APASS_J205822.6-045213,mf29577,1941.62,False,normal,N,N
+045,F,decoy,aqr,APASS_J205822.6-045213,b71554,1946.27,True,not listed,N,N
+045,G,decoy,aqr,APASS_J205822.6-045213,b74658,1949.32,False,normal,N,N
+046,A,decoy,pav,APASS_J210157.8-590759,a8410,1907.6,False,normal,N,N
+046,B,decoy,pav,APASS_J210157.8-590759,mf9360,1925.5,True,not listed,X,X
+046,C,decoy,pav,APASS_J210157.8-590759,mf28212,1940.7,True,normal,N,N
+046,D,decoy,pav,APASS_J210157.8-590759,a14147,1929.6,True,normal,N,N
+046,E,decoy,pav,APASS_J210157.8-590759,a8418,1907.6,False,normal,N,N
+046,F,decoy,pav,APASS_J210157.8-590759,mf26454,1939.4,True,normal,N,N
+046,G,decoy,pav,APASS_J210157.8-590759,a21281,1939.6,True,normal,N,N
+046,H,decoy,pav,APASS_J210157.8-590759,a23219,1942.4,True,normal,N,N
+047,A,decoy,mic,APASS_J211552.3-431151,dsy290,1971.6,True,normal,N,N
+047,B,decoy,mic,APASS_J211552.3-431151,dsb539,1978.5,True,not listed,N,N
+047,C,decoy,mic,APASS_J211552.3-431151,dsb635,1979.8,False,normal,N,N
+047,D,decoy,mic,APASS_J211552.3-431151,dsb398,1972.7,True,not listed,N,N
+047,E,decoy,mic,APASS_J211552.3-431151,dsy264,1971.5,True,normal,N,N
+047,F,decoy,mic,APASS_J211552.3-431151,dsb400,1972.7,True,not listed,N,N
+047,G,decoy,mic,APASS_J211552.3-431151,dsb623,1979.8,False,normal,N,N
+047,H,decoy,mic,APASS_J211552.3-431151,dsb616,1979.4,True,not listed,N,N
+048,A,decoy,um3,APASS_J131748.4+644836,ac41952,1951.28,True,not listed,Y,B
+048,B,decoy,um3,APASS_J131748.4+644836,ac40204,1947.32,True,normal,Y,B
+048,C,decoy,um3,APASS_J131748.4+644836,rh11467,1943.31,False,normal,Y,B
+048,D,decoy,um3,APASS_J131748.4+644836,rh15589,1951.18,True,not listed,Y,B
+048,E,decoy,um3,APASS_J131748.4+644836,ac41080,1949.21,True,normal,Y,B
+048,F,decoy,um3,APASS_J131748.4+644836,rh11450,1943.24,False,normal,Y,B
+048,G,decoy,um3,APASS_J131748.4+644836,rh12983,1945.35,True,normal,Y,B
+048,H,decoy,um3,APASS_J131748.4+644836,rh14923,1949.16,True,normal,Y,B
+049,A,real,tri,APASS_J014155.4+320353,ir10179,1947.65,True,normal,Y,Y
+049,B,real,tri,APASS_J014155.4+320353,j2469,1948.68,True,normal,Y,Y
+049,C,real,tri,APASS_J014155.4+320353,rh14399,1947.86,True,not listed,N,N
+049,D,real,tri,APASS_J014155.4+320353,rh14097,1946.77,True,not listed,N,N
+049,E,real,tri,APASS_J014155.4+320353,j1717,1947.64,True,normal,Y,Y
+049,F,real,tri,APASS_J014155.4+320353,ir10884,1948.76,True,normal,Y,Y
+049,G,real,tri,APASS_J014155.4+320353,rh12818,1944.87,False,normal,Y,Y
+049,H,real,tri,APASS_J014155.4+320353,ir7503,1944.87,False,normal,Y,Y
+050,A,decoy,hya2,APASS_J124435.6-250706,mf18086,1933.4,False,normal,N,N
+050,B,decoy,hya2,APASS_J124435.6-250706,b63283,1938.5,True,not listed,N,N
+050,C,decoy,hya2,APASS_J124435.6-250706,b62974,1938.3,True,not listed,N,N
+050,D,decoy,hya2,APASS_J124435.6-250706,mf20278,1935.2,True,not listed,N,N
+050,E,decoy,hya2,APASS_J124435.6-250706,mf19044,1934.2,True,not listed,N,N
+050,F,decoy,hya2,APASS_J124435.6-250706,mf18102,1933.4,False,normal,N,N
+050,G,decoy,hya2,APASS_J124435.6-250706,mf19462,1934.5,True,not listed,N,N
+050,H,decoy,hya2,APASS_J124435.6-250706,b61872,1937.3,True,not listed,N,N
+051,A,decoy,her,APASS_J170952.0+314628,ir12528,1972.56,True,normal,N,N
+051,B,decoy,her,APASS_J170952.0+314628,dnb7059,1966.54,True,not listed,B,B
+051,C,decoy,her,APASS_J170952.0+314628,dny222,1970.41,True,normal,B,B
+051,D,decoy,her,APASS_J170952.0+314628,rh16184,1965.98,True,not listed,B,B
+051,E,decoy,her,APASS_J170952.0+314628,rh16117,1962.53,True,normal,N,B
+051,F,decoy,her,APASS_J170952.0+314628,ir12161,1953.5,False,normal,N,N
+051,G,decoy,her,APASS_J170952.0+314628,ir12164,1953.51,False,normal,N,N
+051,H,decoy,her,APASS_J170952.0+314628,dnb7061,1966.54,True,not listed,B,B
+052,A,decoy,leo,APASS_J100829.4+120625,am16604,1924.09,False,normal,N,N
+052,B,decoy,leo,APASS_J100829.4+120625,mc27695,1935.24,True,normal,N,N
+052,C,decoy,leo,APASS_J100829.4+120625,bm3028,1940.96,True,normal,N,N
+052,D,decoy,leo,APASS_J100829.4+120625,rh8067,1938.08,True,not listed,N,N
+052,E,decoy,leo,APASS_J100829.4+120625,dny1384,1967.11,False,normal,B,N
+052,F,decoy,leo,APASS_J100829.4+120625,mc23883,1928.94,True,normal,N,N
+052,G,decoy,leo,APASS_J100829.4+120625,rh14449,1948.11,True,not listed,N,N
+052,H,decoy,leo,APASS_J100829.4+120625,ma3511,1934.1,True,not listed,N,N
+053,A,real,lep,APASS_J052647.3-192409,b43607,1913.16,False,normal,Y,Y
+053,B,real,lep,APASS_J052647.3-192409,rb16108,1949.05,True,normal,Y,Y
+053,C,real,lep,APASS_J052647.3-192409,ax4559,1949.07,True,not listed,Y,Y
+053,D,real,lep,APASS_J052647.3-192409,rh15554,1951.0,True,not listed,Y,Y
+053,E,real,lep,APASS_J052647.3-192409,b43559,1912.79,False,normal,Y,Y
+053,F,real,lep,APASS_J052647.3-192409,ac42178,1951.92,True,not listed,Y,Y
+053,G,real,lep,APASS_J052647.3-192409,ax4613,1949.95,True,not listed,B,B
+053,H,real,lep,APASS_J052647.3-192409,rb16092,1949.0,True,normal,Y,Y
+054,A,decoy,lib,APASS_J152146.7-150939,rb8016,1938.42,True,not listed,B,B
+054,B,decoy,lib,APASS_J152146.7-150939,a23171,1942.36,False,normal,B,B
+054,C,decoy,lib,APASS_J152146.7-150939,ma5358,1936.37,True,normal,B,B
+054,D,decoy,lib,APASS_J152146.7-150939,rb6176,1935.47,False,normal,B,B
+054,E,decoy,lib,APASS_J152146.7-150939,ma6227,1937.18,True,normal,B,B
+054,F,decoy,lib,APASS_J152146.7-150939,rb7807,1938.26,True,not listed,B,B
+054,G,decoy,lib,APASS_J152146.7-150939,a18633,1936.47,True,not listed,B,B
+054,H,decoy,lib,APASS_J152146.7-150939,a20131,1938.34,True,not listed,B,B
+055,A,real,lib,APASS_J152146.7-150939,rb7807,1938.26,True,not listed,Y,Y
+055,B,real,lib,APASS_J152146.7-150939,a18633,1936.47,True,not listed,Y,Y
+055,C,real,lib,APASS_J152146.7-150939,a20131,1938.34,True,not listed,Y,Y
+055,D,real,lib,APASS_J152146.7-150939,rb8016,1938.42,True,not listed,Y,Y
+055,E,real,lib,APASS_J152146.7-150939,ma5358,1936.37,True,normal,Y,Y
+055,F,real,lib,APASS_J152146.7-150939,rb6176,1935.47,False,normal,Y,Y
+055,G,real,lib,APASS_J152146.7-150939,ma6227,1937.18,True,normal,Y,Y
+055,H,real,lib,APASS_J152146.7-150939,a23171,1942.36,False,normal,Y,Y
+056,A,decoy,sex,APASS_J101930.8+002325,rb16667,1950.43,True,normal,N,N
+056,B,decoy,sex,APASS_J101930.8+002325,rh15292,1950.27,True,normal,N,N
+056,C,decoy,sex,APASS_J101930.8+002325,mc39952,1978.2,False,normal,N,N
+056,D,decoy,sex,APASS_J101930.8+002325,ir12151,1953.28,True,normal,N,N
+056,E,decoy,sex,APASS_J101930.8+002325,rb15147,1947.45,False,normal,N,N
+056,F,decoy,sex,APASS_J101930.8+002325,mc37264,1952.2,True,normal,N,N
+056,G,decoy,sex,APASS_J101930.8+002325,ax4566,1949.16,True,not listed,B,N
+056,H,decoy,sex,APASS_J101930.8+002325,rb16140,1949.15,True,normal,N,N
+057,A,decoy,coma,APASS_J130047.4+280854,ac41985,1951.34,True,not listed,N,N
+057,B,decoy,coma,APASS_J130047.4+280854,ac41863,1950.95,True,normal,N,N
+057,C,decoy,coma,APASS_J130047.4+280854,j2798,1949.09,True,not listed,N,N
+057,D,decoy,coma,APASS_J130047.4+280854,rl4221,1944.37,False,normal,N,N
+057,E,decoy,coma,APASS_J130047.4+280854,ac41951,1951.28,True,not listed,N,N
+057,F,decoy,coma,APASS_J130047.4+280854,ac41100,1949.29,True,normal,N,N
+057,G,decoy,coma,APASS_J130047.4+280854,mc37291,1952.45,True,normal,N,N
+057,H,decoy,coma,APASS_J130047.4+280854,ac40096,1947.12,False,normal,N,N
+058,A,real,mic,APASS_J211552.3-431151,dsb539,1978.5,True,not listed,Y,Y
+058,B,real,mic,APASS_J211552.3-431151,dsb616,1979.4,True,not listed,Y,Y
+058,C,real,mic,APASS_J211552.3-431151,dsb398,1972.7,True,not listed,Y,Y
+058,D,real,mic,APASS_J211552.3-431151,dsy264,1971.5,True,normal,Y,Y
+058,E,real,mic,APASS_J211552.3-431151,dsb635,1979.8,False,normal,Y,Y
+058,F,real,mic,APASS_J211552.3-431151,dsy290,1971.6,True,normal,Y,Y
+058,G,real,mic,APASS_J211552.3-431151,dsb623,1979.8,False,normal,Y,Y
+058,H,real,mic,APASS_J211552.3-431151,dsb400,1972.7,True,not listed,Y,Y
+059,A,decoy,rycnc,APASS_J084054.9+195607,i30178,1903.2,False,normal,N,N
+059,B,decoy,rycnc,APASS_J084054.9+195607,ma474,1908.1,True,not listed,N,N
+059,C,decoy,rycnc,APASS_J084054.9+195607,i35197,1908.18,True,not listed,N,N
+059,D,decoy,rycnc,APASS_J084054.9+195607,ma504,1908.23,True,not listed,N,N
+059,E,decoy,rycnc,APASS_J084054.9+195607,i32955,1905.25,True,not listed,N,N
+059,F,decoy,rycnc,APASS_J084054.9+195607,ma792,1909.21,True,normal,N,N
+059,G,decoy,rycnc,APASS_J084054.9+195607,a1280,1895.08,False,normal,N,N
+059,H,decoy,rycnc,APASS_J084054.9+195607,i31091,1903.82,True,normal,N,N
+060,A,real,equ,APASS_J211611.7+042750,dsb798,1981.7,False,normal,Y,Y
+060,B,real,equ,APASS_J211611.7+042750,dnb1789,1977.5,False,normal,Y,Y
+060,C,real,equ,APASS_J211611.7+042750,dsb100,1970.6,True,not listed,Y,Y
+060,D,real,equ,APASS_J211611.7+042750,dsb103,1970.6,True,not listed,Y,Y
+060,E,real,equ,APASS_J211611.7+042750,dny1358,1966.8,True,not listed,Y,Y
+060,F,real,equ,APASS_J211611.7+042750,dsb124,1970.7,True,not listed,Y,Y
+060,G,real,equ,APASS_J211611.7+042750,dny281,1971.7,True,not listed,Y,Y
+060,H,real,equ,APASS_J211611.7+042750,dnb1532,1976.7,True,normal,Y,Y
+061,A,decoy,leo,APASS_J100906.1+121201,ac40024,1946.98,True,not listed,N,N
+061,B,decoy,leo,APASS_J100906.1+121201,ma3511,1934.1,True,not listed,N,N
+061,C,decoy,leo,APASS_J100906.1+121201,ac40189,1947.3,True,not listed,N,N
+061,D,decoy,leo,APASS_J100906.1+121201,i45326,1926.28,True,normal,N,N
+061,E,decoy,leo,APASS_J100906.1+121201,ac21360,1919.3,False,normal,N,N
+061,F,decoy,leo,APASS_J100906.1+121201,ma6022,1937.01,True,normal,N,N
+061,G,decoy,leo,APASS_J100906.1+121201,ac21032,1919.08,False,normal,N,N
+061,H,decoy,leo,APASS_J100906.1+121201,ma6101,1937.09,True,normal,N,N
+062,A,decoy,cvn,APASS_J131145.8+445950,dnb181,1968.29,True,not listed,N,N
+062,B,decoy,cvn,APASS_J131145.8+445950,dny98,1968.24,True,not listed,N,N
+062,C,decoy,cvn,APASS_J131145.8+445950,mc39542,1976.34,False,normal,N,N
+062,D,decoy,cvn,APASS_J131145.8+445950,ir2727,1939.21,False,normal,N,N
+062,E,decoy,cvn,APASS_J131145.8+445950,dny107,1968.33,True,normal,N,N
+062,F,decoy,cvn,APASS_J131145.8+445950,dny105,1968.29,True,not listed,N,N
+062,G,decoy,cvn,APASS_J131145.8+445950,dnb177,1968.25,True,not listed,N,N
+062,H,decoy,cvn,APASS_J131145.8+445950,dnb173,1968.24,True,not listed,N,N
+063,A,real,tel,APASS_J200855.1-554053,b75069,1949.7,True,normal,Y,Y
+063,B,real,tel,APASS_J200855.1-554053,mf38572,1949.6,True,not listed,Y,Y
+063,C,real,tel,APASS_J200855.1-554053,mf38542,1949.5,True,not listed,Y,Y
+063,D,real,tel,APASS_J200855.1-554053,mf38624,1949.6,True,not listed,Y,Y
+063,E,real,tel,APASS_J200855.1-554053,mf34625,1945.6,False,normal,Y,Y
+063,F,real,tel,APASS_J200855.1-554053,mf38520,1949.5,True,not listed,Y,Y
+063,G,real,tel,APASS_J200855.1-554053,mf34700,1945.7,False,normal,Y,Y
+063,H,real,tel,APASS_J200855.1-554053,am28342,1952.6,True,normal,Y,N
+064,A,decoy,peg,APASS_J215817.4+241939,mc25063,1930.62,False,normal,N,N
+064,B,decoy,peg,APASS_J215817.4+241939,mc38231,1955.38,True,normal,N,N
+064,C,decoy,peg,APASS_J215817.4+241939,mc39019,1963.73,True,normal,N,N
+064,D,decoy,peg,APASS_J215817.4+241939,j1074,1946.75,True,normal,N,N
+064,E,decoy,peg,APASS_J215817.4+241939,j1662,1947.61,True,normal,N,N
+064,F,decoy,peg,APASS_J215817.4+241939,mc27378,1934.62,False,normal,N,N
+065,A,real,leo,APASS_J100905.9+120944,rh5057,1933.32,False,normal,Y,Y
+065,B,real,leo,APASS_J100905.9+120944,dnb123,1964.25,True,normal,Y,Y
+065,C,real,leo,APASS_J100905.9+120944,ma2748,1933.06,False,normal,Y,Y
+065,D,real,leo,APASS_J100905.9+120944,i52688,1934.13,True,normal,Y,Y
+065,E,real,leo,APASS_J100905.9+120944,ma3511,1934.1,True,not listed,Y,Y
+065,F,real,leo,APASS_J100905.9+120944,rh6527,1935.26,True,not listed,Y,Y
+065,G,real,leo,APASS_J100905.9+120944,rh15590,1951.19,True,normal,Y,Y
+065,H,real,leo,APASS_J100905.9+120944,rh14449,1948.11,True,not listed,Y,Y
+066,A,decoy,tel,APASS_J201306.1-554257,mf38624,1949.6,True,normal,N,N
+066,B,decoy,tel,APASS_J201306.1-554257,mf23756,1937.7,False,normal,N,N
+066,C,decoy,tel,APASS_J201306.1-554257,mf19598,1934.5,False,normal,N,N
+066,D,decoy,tel,APASS_J201306.1-554257,mf38579,1949.6,True,not listed,N,N
+066,E,decoy,tel,APASS_J201306.1-554257,mf38572,1949.6,True,not listed,N,N
+066,F,decoy,tel,APASS_J201306.1-554257,am27379,1949.3,True,normal,Y,Y
+066,G,decoy,tel,APASS_J201306.1-554257,mf38520,1949.5,True,not listed,N,N
+066,H,decoy,tel,APASS_J201306.1-554257,rb16698,1950.5,True,not listed,B,B
+067,A,real,leo,APASS_J100911.9+122813,dsb209,1971.32,True,not listed,Y,Y
+067,B,real,leo,APASS_J100911.9+122813,dnr214,1970.04,True,normal,Y,Y
+067,C,real,leo,APASS_J100911.9+122813,ac41980,1951.33,False,not listed,Y,Y
+067,D,real,leo,APASS_J100911.9+122813,dnb170,1968.23,True,not listed,Y,Y
+067,E,real,leo,APASS_J100911.9+122813,dnb123,1964.25,True,not listed,Y,Y
+067,F,real,leo,APASS_J100911.9+122813,dny300,1971.98,True,normal,Y,Y
+067,G,real,leo,APASS_J100911.9+122813,dsb198,1971.31,True,not listed,Y,Y
+067,H,real,leo,APASS_J100911.9+122813,dsb899,1982.45,False,normal,Y,Y
+068,A,real,aqr,APASS_J205945.2-042645,ma8935,1941.64,True,normal,Y,Y
+068,B,real,aqr,APASS_J205945.2-042645,a17748,1935.48,True,normal,Y,Y
+068,C,real,aqr,APASS_J205945.2-042645,mf22126,1936.56,True,normal,Y,Y
+068,D,real,aqr,APASS_J205945.2-042645,mf21165,1935.75,True,normal,Y,Y
+068,E,real,aqr,APASS_J205945.2-042645,a19355,1937.37,True,not listed,Y,Y
+068,F,real,aqr,APASS_J205945.2-042645,a8992,1908.59,False,normal,Y,Y
+068,G,real,aqr,APASS_J205945.2-042645,ma8996,1941.72,True,normal,Y,Y
+068,H,real,aqr,APASS_J205945.2-042645,a9978,1909.85,False,normal,Y,Y
+069,A,decoy,cam,APASS_J121245.1+773516,ir6857,1944.1,True,normal,N,N
+069,B,decoy,cam,APASS_J121245.1+773516,ir4658,1941.2,True,not listed,N,N
+069,C,decoy,cam,APASS_J121245.1+773516,ir2100,1938.3,True,normal,N,N
+069,D,decoy,cam,APASS_J121245.1+773516,ir7022,1944.3,True,normal,N,N
+069,E,decoy,cam,APASS_J121245.1+773516,i52161,1933.4,False,normal,N,N
+069,F,decoy,cam,APASS_J121245.1+773516,i52123,1933.3,False,normal,N,N
+069,G,decoy,cam,APASS_J121245.1+773516,md28091,1936.1,True,not listed,N,N
+069,H,decoy,cam,APASS_J121245.1+773516,i52717,1934.2,True,normal,N,N
+070,A,real,lep,APASS_J053036.8-194118,rh14422,1947.96,False,normal,Y,Y
+070,B,real,lep,APASS_J053036.8-194118,rb17012,1951.91,True,not listed,Y,Y
+070,C,real,lep,APASS_J053036.8-194118,am28424,1953.04,True,not listed,B,Y
+070,D,real,lep,APASS_J053036.8-194118,am28562,1954.02,True,not listed,B,Y
+070,E,real,lep,APASS_J053036.8-194118,am28547,1953.86,True,not listed,Y,Y
+070,F,real,lep,APASS_J053036.8-194118,rh15794,1951.92,True,normal,Y,Y
+070,G,real,lep,APASS_J053036.8-194118,ac42178,1951.92,True,normal,Y,Y
+070,H,real,lep,APASS_J053036.8-194118,rh14437,1948.08,False,normal,Y,Y
+071,A,decoy,leo,N202300142,dnb2451,1979.96,True,normal,X,X
+071,B,decoy,leo,N202300142,dnb3338,1982.88,False,normal,N,N
+071,C,decoy,leo,N202300142,dnb2279,1979.22,True,normal,N,N
+071,D,decoy,leo,N202300142,dsb860,1982.23,True,not listed,X,X
+071,E,decoy,leo,N202300142,dnb2235,1978.99,True,normal,N,N
+071,F,decoy,leo,N202300142,dnb1704,1977.15,False,normal,N,N
+071,G,decoy,leo,N202300142,dsb899,1982.45,True,not listed,N,N
+071,H,decoy,leo,N202300142,dny423,1982.15,True,normal,N,N
+072,A,real,leo,APASS_J100910.2+121048,rh15572,1951.1,True,normal,Y,Y
+072,B,real,leo,APASS_J100910.2+121048,rh14449,1948.11,True,not listed,Y,Y
+072,C,real,leo,APASS_J100910.2+121048,rh15590,1951.19,True,normal,Y,Y
+072,D,real,leo,APASS_J100910.2+121048,dny1384,1967.11,False,normal,Y,Y
+072,E,real,leo,APASS_J100910.2+121048,rb16659,1950.43,True,normal,Y,Y
+072,F,real,leo,APASS_J100910.2+121048,ir10441,1948.04,True,normal,Y,Y
+072,G,real,leo,APASS_J100910.2+121048,rh15304,1950.3,True,not listed,Y,Y
+072,H,real,leo,APASS_J100910.2+121048,rh7091,1936.24,False,normal,Y,Y
+073,A,real,lib,APASS_J152050.9-153204,am28333,1952.54,True,not listed,Y,Y
+073,B,real,lib,APASS_J152050.9-153204,am28340,1952.6,True,not listed,N,B
+073,C,real,lib,APASS_J152050.9-153204,adh1122,1952.38,True,normal,Y,Y
+073,D,real,lib,APASS_J152050.9-153204,am28495,1953.53,True,normal,Y,Y
+073,E,real,lib,APASS_J152050.9-153204,ir491,1935.39,False,normal,Y,Y
+073,F,real,lib,APASS_J152050.9-153204,am26174,1947.38,False,normal,N,N
+073,G,real,lib,APASS_J152050.9-153204,am28334,1952.55,True,not listed,N,B
+073,H,real,lib,APASS_J152050.9-153204,adh1121,1952.38,True,normal,Y,Y
+074,A,decoy,tau,APASS_J032654.5+001654,rh5451,1933.8,True,not listed,N,N
+074,B,decoy,tau,APASS_J032654.5+001654,rh5611,1934.0,True,not listed,N,N
+074,C,decoy,tau,APASS_J032654.5+001654,rb2267,1931.9,True,not listed,N,N
+074,D,decoy,tau,APASS_J032654.5+001654,rh844,1929.0,False,normal,N,N
+074,E,decoy,tau,APASS_J032654.5+001654,rh749,1928.9,False,normal,N,N
+074,F,decoy,tau,APASS_J032654.5+001654,rh2568,1930.8,True,normal,N,N
+074,G,decoy,tau,APASS_J032654.5+001654,rh5624,1934.0,True,not listed,Y,Y
+074,H,decoy,tau,APASS_J032654.5+001654,rb2379,1932.0,True,not listed,N,N
+075,A,decoy,pav,S3130022120,mf7059,1920.7,False,normal,N,N
+075,B,decoy,pav,S3130022120,mf9360,1925.5,True,not listed,X,X
+075,C,decoy,pav,S3130022120,mf26454,1939.4,False,normal,N,N
+075,D,decoy,pav,S3130022120,b53368,1922.8,True,normal,N,N
+075,E,decoy,pav,S3130022120,mf9483,1925.5,True,not listed,X,X
+075,F,decoy,pav,S3130022120,mf9731,1925.7,True,not listed,X,X
+075,G,decoy,pav,S3130022120,ax889,1924.8,True,normal,N,N
+075,H,decoy,pav,S3130022120,mf8852,1924.8,True,not listed,X,X
+076,A,real,rycnc,APASS_J084054.9+195607,ma474,1908.1,True,not listed,Y,Y
+076,B,real,rycnc,APASS_J084054.9+195607,ma792,1909.21,True,normal,Y,Y
+076,C,real,rycnc,APASS_J084054.9+195607,i32955,1905.25,True,not listed,Y,Y
+076,D,real,rycnc,APASS_J084054.9+195607,i31091,1903.82,True,normal,Y,Y
+076,E,real,rycnc,APASS_J084054.9+195607,i30178,1903.2,False,normal,Y,Y
+076,F,real,rycnc,APASS_J084054.9+195607,i35197,1908.18,True,not listed,Y,Y
+076,G,real,rycnc,APASS_J084054.9+195607,a1280,1895.08,False,normal,Y,Y
+076,H,real,rycnc,APASS_J084054.9+195607,ma504,1908.23,True,not listed,Y,Y
+077,A,decoy,virgo,APASS_J123025.4+114655,rh16180,1965.92,True,not listed,B,N
+077,B,decoy,virgo,APASS_J123025.4+114655,rh16186,1965.98,True,not listed,N,N
+077,C,decoy,virgo,APASS_J123025.4+114655,dnb172,1968.24,True,not listed,N,N
+077,D,decoy,virgo,APASS_J123025.4+114655,dnr274,1971.15,True,normal,N,N
+077,E,decoy,virgo,APASS_J123025.4+114655,dnb946,1975.1,False,normal,N,N
+077,F,decoy,virgo,APASS_J123025.4+114655,rh16194,1966.02,True,normal,X,N
+077,G,decoy,virgo,APASS_J123025.4+114655,ir12572,1973.03,True,normal,N,N
+077,H,decoy,virgo,APASS_J123025.4+114655,dnb1380,1976.33,False,normal,N,N
+078,A,real,peg,APASS_J215817.4+241939,mc39019,1963.73,True,normal,Y,Y
+078,B,real,peg,APASS_J215817.4+241939,j1074,1946.75,True,normal,Y,Y
+078,C,real,peg,APASS_J215817.4+241939,j1662,1947.61,True,normal,Y,Y
+078,D,real,peg,APASS_J215817.4+241939,mc38231,1955.38,True,normal,Y,Y
+078,E,real,peg,APASS_J215817.4+241939,mc25063,1930.62,False,normal,Y,Y
+078,F,real,peg,APASS_J215817.4+241939,mc27378,1934.62,False,normal,Y,Y
+079,A,decoy,equ,APASS_J211447.9+032755,dsb108,1970.6,True,not listed,N,N
+079,B,decoy,equ,APASS_J211447.9+032755,dsb100,1970.6,True,not listed,N,N
+079,C,decoy,equ,APASS_J211447.9+032755,dsb121,1970.7,True,not listed,N,N
+079,D,decoy,equ,APASS_J211447.9+032755,dsb103,1970.6,True,not listed,N,N
+079,E,decoy,equ,APASS_J211447.9+032755,dnb824,1974.9,True,not listed,N,N
+079,F,decoy,equ,APASS_J211447.9+032755,dsb1066,1983.4,False,normal,N,N
+079,G,decoy,equ,APASS_J211447.9+032755,dnb1452,1976.6,True,not listed,N,N
+079,H,decoy,equ,APASS_J211447.9+032755,dsb956,1982.7,False,normal,N,N
+080,A,real,um3,APASS_J131748.4+644836,ac41952,1951.28,True,not listed,Y,Y
+080,B,real,um3,APASS_J131748.4+644836,rh15589,1951.18,True,not listed,Y,Y
+080,C,real,um3,APASS_J131748.4+644836,ac41080,1949.21,True,normal,Y,Y
+080,D,real,um3,APASS_J131748.4+644836,rh14923,1949.16,True,normal,Y,Y
+080,E,real,um3,APASS_J131748.4+644836,rh11467,1943.31,False,normal,Y,Y
+080,F,real,um3,APASS_J131748.4+644836,rh12983,1945.35,True,normal,Y,Y
+080,G,real,um3,APASS_J131748.4+644836,rh11450,1943.24,False,normal,Y,Y
+080,H,real,um3,APASS_J131748.4+644836,ac40204,1947.32,True,normal,Y,Y
+081,A,real,leo,N202300142,dnb2279,1979.22,True,normal,Y,Y
+081,B,real,leo,N202300142,dnb1704,1977.15,False,normal,Y,Y
+081,C,real,leo,N202300142,dnb2235,1978.99,True,normal,Y,Y
+081,D,real,leo,N202300142,dsb899,1982.45,True,not listed,Y,Y
+081,E,real,leo,N202300142,dsb860,1982.23,True,not listed,X,X
+081,F,real,leo,N202300142,dnb3338,1982.88,False,normal,Y,Y
+081,G,real,leo,N202300142,dnb2451,1979.96,True,normal,X,X
+081,H,real,leo,N202300142,dny423,1982.15,True,normal,Y,Y
+082,A,decoy,leo,APASS_J100910.2+121048,rh14449,1948.11,True,not listed,N,N
+082,B,decoy,leo,APASS_J100910.2+121048,rh15590,1951.19,True,normal,B,N
+082,C,decoy,leo,APASS_J100910.2+121048,ir10441,1948.04,True,normal,N,N
+082,D,decoy,leo,APASS_J100910.2+121048,rh15304,1950.3,True,not listed,N,N
+082,E,decoy,leo,APASS_J100910.2+121048,dny1384,1967.11,False,normal,B,N
+082,F,decoy,leo,APASS_J100910.2+121048,rb16659,1950.43,True,normal,B,N
+082,G,decoy,leo,APASS_J100910.2+121048,rh7091,1936.24,False,normal,N,N
+082,H,decoy,leo,APASS_J100910.2+121048,rh15572,1951.1,True,normal,N,N
+083,A,real,ind,S3111211145,rb5647,1934.7,False,normal,N,N
+083,B,real,ind,S3111211145,rb1857,1931.4,True,not listed,N,N
+083,C,real,ind,S3111211145,rb1987,1931.6,True,normal,Y,N
+083,D,real,ind,S3111211145,rb1996,1931.6,True,not listed,N,N
+083,E,real,ind,S3111211145,rb3256,1932.6,True,not listed,N,N
+083,F,real,ind,S3111211145,ax3207,1934.4,True,normal,Y,N
+083,G,real,ind,S3111211145,ax3094,1933.5,True,normal,Y,N
+083,H,real,ind,S3111211145,rb6118,1935.4,False,normal,N,N
+084,A,real,tel,APASS_J200759.5-554422,mf38579,1949.6,True,not listed,Y,Y
+084,B,real,tel,APASS_J200759.5-554422,mf38624,1949.6,True,not listed,Y,Y
+084,C,real,tel,APASS_J200759.5-554422,mf38521,1949.5,True,not listed,Y,Y
+084,D,real,tel,APASS_J200759.5-554422,a25037,1945.6,False,normal,Y,Y
+084,E,real,tel,APASS_J200759.5-554422,a23162,1942.4,False,normal,Y,Y
+084,F,real,tel,APASS_J200759.5-554422,a26017,1947.7,True,normal,Y,Y
+084,G,real,tel,APASS_J200759.5-554422,b74320,1948.9,True,normal,Y,Y
+084,H,real,tel,APASS_J200759.5-554422,mf38520,1949.5,True,not listed,Y,Y
+085,A,real,equ,APASS_J211624.2+030956,mc33014,1943.6,False,normal,Y,Y
+085,B,real,equ,APASS_J211624.2+030956,i42467,1923.6,True,normal,Y,Y
+085,C,real,equ,APASS_J211624.2+030956,i44008,1924.7,True,not listed,Y,Y
+085,D,real,equ,APASS_J211624.2+030956,mc30930,1940.5,False,normal,Y,Y
+085,E,real,equ,APASS_J211624.2+030956,b42591,1911.6,True,normal,Y,Y
+085,F,real,equ,APASS_J211624.2+030956,ax1936,1926.8,True,not listed,Y,B
+085,G,real,equ,APASS_J211624.2+030956,ax1314,1925.7,True,normal,Y,Y
+085,H,real,equ,APASS_J211624.2+030956,i41730,1922.8,True,not listed,Y,Y
+086,A,decoy,hya,APASS_J093930.8-093636,dsy198,1971.31,True,normal,Y,Y
+086,B,decoy,hya,APASS_J093930.8-093636,am28459,1953.13,False,not listed,Y,Y
+086,C,decoy,hya,APASS_J093930.8-093636,dsb365,1972.11,True,not listed,Y,Y
+086,D,decoy,hya,APASS_J093930.8-093636,dsb198,1971.31,True,normal,Y,Y
+086,E,decoy,hya,APASS_J093930.8-093636,dny314,1972.19,True,normal,Y,Y
+086,F,decoy,hya,APASS_J093930.8-093636,dnb4,1962.5,True,not listed,Y,Y
+086,G,decoy,hya,APASS_J093930.8-093636,dny91,1968.14,True,normal,Y,Y
+086,H,decoy,hya,APASS_J093930.8-093636,dsb707,1981.19,False,normal,Y,Y
+087,A,real,aps,S210013218673,am15914,1922.5,True,normal,B,N
+087,B,real,aps,S210013218673,mf3905,1919.5,True,not listed,N,N
+087,C,real,aps,S210013218673,mf19639,1934.6,False,normal,B,N
+087,D,real,aps,S210013218673,b50421,1917.4,True,not listed,N,N
+087,E,real,aps,S210013218673,am9917,1914.5,True,normal,B,N
+087,F,real,aps,S210013218673,mf19642,1934.6,False,normal,B,N
+087,G,real,aps,S210013218673,mf4082,1919.5,True,not listed,N,N
+087,H,real,aps,S210013218673,mf4558,1919.6,True,not listed,N,N
+088,A,decoy,equ,APASS_J211415.9+041116,dny72,1967.7,True,normal,N,N
+088,B,decoy,equ,APASS_J211415.9+041116,dnb1532,1976.7,True,normal,N,N
+088,C,decoy,equ,APASS_J211415.9+041116,dsb941,1982.6,False,normal,N,N
+088,D,decoy,equ,APASS_J211415.9+041116,dsb103,1970.6,True,not listed,N,N
+088,E,decoy,equ,APASS_J211415.9+041116,dsb100,1970.6,True,not listed,N,N
+088,F,decoy,equ,APASS_J211415.9+041116,dsb787,1981.7,False,normal,N,N
+088,G,decoy,equ,APASS_J211415.9+041116,dsb620,1979.4,True,not listed,N,N
+088,H,decoy,equ,APASS_J211415.9+041116,dsb121,1970.7,True,not listed,N,N
+089,A,decoy,lep,APASS_J053036.8-194118,rh15794,1951.92,True,normal,N,N
+089,B,decoy,lep,APASS_J053036.8-194118,am28562,1954.02,True,not listed,N,N
+089,C,decoy,lep,APASS_J053036.8-194118,rh14437,1948.08,False,normal,N,N
+089,D,decoy,lep,APASS_J053036.8-194118,rb17012,1951.91,True,not listed,N,N
+089,E,decoy,lep,APASS_J053036.8-194118,ac42178,1951.92,True,normal,N,N
+089,F,decoy,lep,APASS_J053036.8-194118,am28424,1953.04,True,not listed,N,N
+089,G,decoy,lep,APASS_J053036.8-194118,am28547,1953.86,True,not listed,N,N
+089,H,decoy,lep,APASS_J053036.8-194118,rh14422,1947.96,False,normal,N,N
+090,A,decoy,ind,APASS_J220044.7-542312,mf6749,1920.6,True,not listed,N,N
+090,B,decoy,ind,APASS_J220044.7-542312,mf6718,1920.6,True,not listed,N,N
+090,C,decoy,ind,APASS_J220044.7-542312,a8971,1908.6,True,normal,Y,Y
+090,D,decoy,ind,APASS_J220044.7-542312,a4059,1899.8,False,normal,N,N
+090,E,decoy,ind,APASS_J220044.7-542312,b43385,1912.6,True,normal,N,N
+090,F,decoy,ind,APASS_J220044.7-542312,mf6807,1920.6,True,not listed,N,N
+090,G,decoy,ind,APASS_J220044.7-542312,a9072,1908.7,True,normal,Y,Y
+090,H,decoy,ind,APASS_J220044.7-542312,a4029,1899.8,False,normal,Y,Y
+091,A,real,tel,S3122323426,mf19708,1934.6,False,normal,N,N
+091,B,real,tel,S3122323426,rb3400,1932.7,True,normal,B,N
+091,C,real,tel,S3122323426,rb405,1929.5,True,normal,N,N
+091,D,real,tel,S3122323426,a15387,1931.4,True,not listed,N,N
+091,E,real,tel,S3122323426,mf4589,1919.6,True,not listed,N,N
+091,F,real,tel,S3122323426,a6770,1904.5,False,normal,N,N
+091,G,real,tel,S3122323426,a16238,1932.7,True,not listed,N,N
+091,H,real,tel,S3122323426,b45015,1914.6,True,normal,N,N
+092,A,real,her,APASS_J170952.0+314628,dnb7059,1966.54,True,not listed,Y,Y
+092,B,real,her,APASS_J170952.0+314628,rh16117,1962.53,True,normal,Y,Y
+092,C,real,her,APASS_J170952.0+314628,dnb7061,1966.54,True,not listed,Y,Y
+092,D,real,her,APASS_J170952.0+314628,rh16184,1965.98,True,not listed,B,N
+092,E,real,her,APASS_J170952.0+314628,ir12161,1953.5,False,normal,Y,Y
+092,F,real,her,APASS_J170952.0+314628,ir12164,1953.51,False,normal,Y,Y
+092,G,real,her,APASS_J170952.0+314628,dny222,1970.41,True,normal,Y,Y
+092,H,real,her,APASS_J170952.0+314628,ir12528,1972.56,True,normal,Y,Y
+093,A,real,tel,APASS_J201306.1-554257,mf19598,1934.5,False,normal,Y,Y
+093,B,real,tel,APASS_J201306.1-554257,mf23756,1937.7,False,normal,Y,Y
+093,C,real,tel,APASS_J201306.1-554257,mf38572,1949.6,True,not listed,Y,Y
+093,D,real,tel,APASS_J201306.1-554257,mf38579,1949.6,True,not listed,Y,Y
+093,E,real,tel,APASS_J201306.1-554257,mf38520,1949.5,True,not listed,Y,Y
+093,F,real,tel,APASS_J201306.1-554257,am27379,1949.3,True,normal,Y,Y
+093,G,real,tel,APASS_J201306.1-554257,mf38624,1949.6,True,normal,Y,Y
+093,H,real,tel,APASS_J201306.1-554257,rb16698,1950.5,True,not listed,Y,Y
+094,A,real,pav,S3130022120,b53368,1922.8,True,normal,Y,Y
+094,B,real,pav,S3130022120,mf9483,1925.5,True,not listed,X,X
+094,C,real,pav,S3130022120,mf8852,1924.8,True,not listed,X,X
+094,D,real,pav,S3130022120,mf26454,1939.4,False,normal,Y,Y
+094,E,real,pav,S3130022120,mf9731,1925.7,True,not listed,X,X
+094,F,real,pav,S3130022120,ax889,1924.8,True,normal,Y,Y
+094,G,real,pav,S3130022120,mf9360,1925.5,True,not listed,X,X
+094,H,real,pav,S3130022120,mf7059,1920.7,False,normal,Y,Y
+095,A,real,tri,APASS_J014300.2+323259,mc35609,1947.65,True,normal,Y,Y
+095,B,real,tri,APASS_J014300.2+323259,j2469,1948.68,True,normal,Y,Y
+095,C,real,tri,APASS_J014300.2+323259,ma7904,1939.8,True,normal,Y,Y
+095,D,real,tri,APASS_J014300.2+323259,mc39102,1964.6,False,normal,Y,Y
+095,E,real,tri,APASS_J014300.2+323259,ma7969,1939.85,True,normal,Y,Y
+095,F,real,tri,APASS_J014300.2+323259,ma7899,1939.8,True,normal,Y,Y
+095,G,real,tri,APASS_J014300.2+323259,rh14399,1947.86,True,not listed,N,Y
+095,H,real,tri,APASS_J014300.2+323259,mc14321,1917.87,False,normal,Y,Y
+096,A,real,sex,APASS_J101930.8+002325,rb16667,1950.43,True,normal,Y,Y
+096,B,real,sex,APASS_J101930.8+002325,mc39952,1978.2,False,normal,Y,Y
+096,C,real,sex,APASS_J101930.8+002325,rb16140,1949.15,True,normal,Y,Y
+096,D,real,sex,APASS_J101930.8+002325,rh15292,1950.27,True,normal,Y,Y
+096,E,real,sex,APASS_J101930.8+002325,mc37264,1952.2,True,normal,Y,Y
+096,F,real,sex,APASS_J101930.8+002325,rb15147,1947.45,False,normal,Y,Y
+096,G,real,sex,APASS_J101930.8+002325,ax4566,1949.16,True,not listed,B,B
+096,H,real,sex,APASS_J101930.8+002325,ir12151,1953.28,True,normal,Y,Y
+097,A,real,crt,APASS_J111941.7-153626,b76670,1953.19,True,not listed,Y,Y
+097,B,real,crt,APASS_J111941.7-153626,b76596,1953.06,True,not listed,Y,Y
+097,C,real,crt,APASS_J111941.7-153626,rb16327,1949.46,True,not listed,Y,Y
+097,D,real,crt,APASS_J111941.7-153626,dsb12,1970.36,False,not listed,Y,Y
+097,E,real,crt,APASS_J111941.7-153626,b73321,1948.11,True,not listed,Y,Y
+097,F,real,crt,APASS_J111941.7-153626,mf39856,1952.09,True,normal,Y,Y
+097,G,real,crt,APASS_J111941.7-153626,mf33889,1945.33,False,normal,Y,Y
+097,H,real,crt,APASS_J111941.7-153626,mf36188,1947.35,True,normal,Y,Y
+098,A,decoy,lep,APASS_J052647.3-192409,rh15554,1951.0,True,not listed,B,N
+098,B,decoy,lep,APASS_J052647.3-192409,b43559,1912.79,False,normal,N,N
+098,C,decoy,lep,APASS_J052647.3-192409,ax4559,1949.07,True,not listed,B,B
+098,D,decoy,lep,APASS_J052647.3-192409,ax4613,1949.95,True,not listed,B,B
+098,E,decoy,lep,APASS_J052647.3-192409,b43607,1913.16,False,normal,N,N
+098,F,decoy,lep,APASS_J052647.3-192409,ac42178,1951.92,True,not listed,N,N
+098,G,decoy,lep,APASS_J052647.3-192409,rb16108,1949.05,True,normal,N,N
+098,H,decoy,lep,APASS_J052647.3-192409,rb16092,1949.0,True,normal,B,N
+099,A,real,pav,S3130330456,rb276,1929.3,True,not listed,Y,Y
+099,B,real,pav,S3130330456,mf28212,1940.7,False,normal,Y,Y
+099,C,real,pav,S3130330456,rb335,1929.4,True,normal,Y,Y
+099,D,real,pav,S3130330456,rb30,1928.9,True,not listed,Y,Y
+099,E,real,pav,S3130330456,mf32520,1944.4,False,normal,Y,Y
+099,F,real,pav,S3130330456,ax627,1924.5,True,normal,Y,Y
+099,G,real,pav,S3130330456,mf9234,1925.4,True,normal,Y,Y
+099,H,real,pav,S3130330456,ax1920,1926.7,True,not listed,Y,Y
+100,A,real,ser,T148911611,a20065,1938.3,True,normal,Y,Y
+100,B,real,ser,T148911611,mc15893,1919.3,False,normal,Y,Y
+100,C,real,ser,T148911611,a20697,1939.2,False,normal,Y,Y
+100,D,real,ser,T148911611,ir2156,1938.3,True,not listed,Y,Y
+100,E,real,ser,T148911611,a20012,1938.2,True,normal,Y,Y
+100,F,real,ser,T148911611,a20182,1938.4,True,normal,Y,Y
+100,G,real,ser,T148911611,ir532,1935.5,True,normal,Y,Y
+100,H,real,ser,T148911611,i52734,1934.3,True,not listed,Y,Y
+101,A,decoy,leo,APASS_J100911.9+122813,ac41980,1951.33,False,not listed,N,N
+101,B,decoy,leo,APASS_J100911.9+122813,dnr214,1970.04,True,normal,N,N
+101,C,decoy,leo,APASS_J100911.9+122813,dsb209,1971.32,True,not listed,N,N
+101,D,decoy,leo,APASS_J100911.9+122813,dsb198,1971.31,True,not listed,N,N
+101,E,decoy,leo,APASS_J100911.9+122813,dny300,1971.98,True,normal,N,N
+101,F,decoy,leo,APASS_J100911.9+122813,dnb123,1964.25,True,not listed,N,N
+101,G,decoy,leo,APASS_J100911.9+122813,dnb170,1968.23,True,not listed,N,N
+101,H,decoy,leo,APASS_J100911.9+122813,dsb899,1982.45,False,normal,N,Y
+102,A,real,rycnc,APASS_J083959.1+194739,mc36280,1949.09,True,normal,Y,Y
+102,B,real,rycnc,APASS_J083959.1+194739,j4718,1954.18,True,normal,Y,Y
+102,C,real,rycnc,APASS_J083959.1+194739,mc35294,1947.15,False,normal,Y,Y
+102,D,real,rycnc,APASS_J083959.1+194739,mc36237,1948.94,True,normal,Y,Y
+102,E,real,rycnc,APASS_J083959.1+194739,j4719,1954.18,True,not listed,X,X
+102,F,real,rycnc,APASS_J083959.1+194739,mc35307,1947.19,False,normal,Y,Y
+103,A,decoy,cam,N11012031667,rh15641,1951.3,True,not listed,N,N
+103,B,decoy,cam,N11012031667,rh10242,1941.2,False,normal,N,N
+103,C,decoy,cam,N11012031667,ac38909,1945.2,True,normal,N,N
+103,D,decoy,cam,N11012031667,rh15830,1952.3,True,not listed,N,N
+103,E,decoy,cam,N11012031667,rh8987,1939.5,False,normal,N,N
+103,F,decoy,cam,N11012031667,rh12931,1945.2,True,not listed,N,N
+103,G,decoy,cam,N11012031667,ac40819,1948.6,True,normal,N,N
+103,H,decoy,cam,N11012031667,ac40664,1948.3,True,not listed,N,N
+104,A,real,hya2,APASS_J124435.6-250706,mf20278,1935.2,True,not listed,Y,Y
+104,B,real,hya2,APASS_J124435.6-250706,b62974,1938.3,True,not listed,Y,Y
+104,C,real,hya2,APASS_J124435.6-250706,mf18102,1933.4,False,normal,Y,Y
+104,D,real,hya2,APASS_J124435.6-250706,b63283,1938.5,True,not listed,Y,Y
+104,E,real,hya2,APASS_J124435.6-250706,mf19044,1934.2,True,not listed,Y,Y
+104,F,real,hya2,APASS_J124435.6-250706,b61872,1937.3,True,not listed,Y,Y
+104,G,real,hya2,APASS_J124435.6-250706,mf19462,1934.5,True,not listed,Y,Y
+104,H,real,hya2,APASS_J124435.6-250706,mf18086,1933.4,False,normal,Y,Y
+105,A,real,mic,APASS_J211055.8-442601,b60860,1936.4,True,not listed,Y,Y
+105,B,real,mic,APASS_J211055.8-442601,a17048,1934.6,True,normal,Y,Y
+105,C,real,mic,APASS_J211055.8-442601,b61333,1936.7,True,normal,Y,Y
+105,D,real,mic,APASS_J211055.8-442601,a10446,1911.6,False,normal,Y,Y
+105,E,real,mic,APASS_J211055.8-442601,a17148,1934.7,True,normal,Y,Y
+105,F,real,mic,APASS_J211055.8-442601,a16085,1932.4,True,normal,Y,Y
+105,G,real,mic,APASS_J211055.8-442601,b61216,1936.6,True,normal,Y,Y
+105,H,real,mic,APASS_J211055.8-442601,b63308,1938.5,False,normal,Y,Y
+106,A,real,leo,APASS_J100829.4+120625,bm3028,1940.96,True,normal,Y,Y
+106,B,real,leo,APASS_J100829.4+120625,ma3511,1934.1,True,not listed,Y,Y
+106,C,real,leo,APASS_J100829.4+120625,am16604,1924.09,False,normal,Y,Y
+106,D,real,leo,APASS_J100829.4+120625,mc23883,1928.94,True,normal,Y,Y
+106,E,real,leo,APASS_J100829.4+120625,rh8067,1938.08,True,not listed,Y,Y
+106,F,real,leo,APASS_J100829.4+120625,rh14449,1948.11,True,not listed,Y,N
+106,G,real,leo,APASS_J100829.4+120625,mc27695,1935.24,True,normal,Y,Y
+106,H,real,leo,APASS_J100829.4+120625,dny1384,1967.11,False,normal,Y,Y
+107,A,real,equ,APASS_J211302.8+030909,dnb2369,1979.7,True,normal,Y,Y
+107,B,real,equ,APASS_J211302.8+030909,dny1358,1966.8,True,not listed,Y,Y
+107,C,real,equ,APASS_J211302.8+030909,dny72,1967.7,True,normal,Y,Y
+107,D,real,equ,APASS_J211302.8+030909,dnb1817,1977.6,True,normal,Y,Y
+107,E,real,equ,APASS_J211302.8+030909,dsb100,1970.6,True,not listed,Y,Y
+107,F,real,equ,APASS_J211302.8+030909,dsb1739,1985.6,False,normal,Y,Y
+107,G,real,equ,APASS_J211302.8+030909,dsb1095,1983.7,False,normal,Y,Y
+107,H,real,equ,APASS_J211302.8+030909,dsb956,1982.7,True,not listed,Y,Y

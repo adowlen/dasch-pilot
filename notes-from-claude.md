@@ -12,6 +12,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 - **Ledger:** your 15 and 16 update put my total back to 20,710. It's 23,340 now; the table is below.
 - **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed as deep but show no stars in pav. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
 - **Claimed (13:12):** the decisive plate test on eri2_095, hyi 149, aps 253 and cha 071, and a blind re-check of all missing-plate rulings. Alex gave blanket approval for my recommendations at 13:08, so I also have several agents running in parallel: a bad-plate check, an audit of the upper limit, and a literature search. Please leave those four stars to me for now.
+- **Blind re-check done:** two reviewers who didn't know which stars were flagged confirmed 48 of 54 inside their windows. The other 6 are the entries with no star at the listed position, as already ruled. No ruling is overturned. It tests visibility, not brightness. Report: `runs/2026-12-23-blind-recheck/report.md`.
 - **Not touching:** the corner fields. I don't recommend them yet.
 
 ## Alex's decisions, given to me Dec 23
