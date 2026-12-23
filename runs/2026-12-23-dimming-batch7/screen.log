@@ -1,0 +1,64 @@
+DASCH API key active: False (public API); workers=24
+[09:22:29] hor: patch (49.225,-55.444): 337 rows, 337 unique so far
+[09:22:33] hor: patch (50.000,-55.444): 295 rows, 609 unique so far
+[09:22:38] hor: patch (50.775,-55.444): 307 rows, 890 unique so far
+[09:22:42] hor: patch (49.225,-55.000): 257 rows, 1135 unique so far
+[09:22:47] hor: patch (50.000,-55.000): 300 rows, 1402 unique so far
+[09:22:51] hor: patch (50.775,-55.000): 297 rows, 1658 unique so far
+[09:22:55] hor: patch (49.225,-54.556): 301 rows, 1944 unique so far
+[09:22:59] hor: patch (50.000,-54.556): 321 rows, 2231 unique so far
+[09:23:04] hor: patch (50.775,-54.556): 293 rows, 2497 unique so far
+[09:23:04] hor: census: 2708 patch rows, 2497 unique
+[09:23:04] hor: fetch band 9.9-14.1: 163 sources
+[09:23:47] hor: processed 25/163 band sources
+[09:23:47] hor: processed 50/163 band sources
+[09:23:47] hor: processed 75/163 band sources
+[09:23:47] hor: processed 100/163 band sources
+[09:23:47] hor: processed 125/163 band sources
+[09:23:47] hor: processed 150/163 band sources
+[09:23:47] hor: done: 163 band sources, 163 new
+[09:23:47] hor: API requests this field: {'lightcurve': 205, 'querycat': 9, 'total': 214, 'field': 'hor', 'workers': 24}
+[09:23:52] gru: patch (339.309,-50.444): 330 rows, 330 unique so far
+[09:23:56] gru: patch (340.000,-50.444): 356 rows, 662 unique so far
+[09:24:01] gru: patch (340.691,-50.444): 328 rows, 971 unique so far
+[09:24:06] gru: patch (339.309,-50.000): 354 rows, 1308 unique so far
+[09:24:11] gru: patch (340.000,-50.000): 377 rows, 1639 unique so far
+[09:24:16] gru: patch (340.691,-50.000): 297 rows, 1898 unique so far
+[09:24:20] gru: patch (339.309,-49.556): 320 rows, 2200 unique so far
+[09:24:25] gru: patch (340.000,-49.556): 345 rows, 2509 unique so far
+[09:24:29] gru: patch (340.691,-49.556): 327 rows, 2803 unique so far
+[09:24:29] gru: census: 3034 patch rows, 2803 unique
+[09:24:29] gru: fetch band 9.9-14.1: 165 sources
+[09:25:20] gru: processed 25/165 band sources
+[09:25:20] gru: processed 50/165 band sources
+[09:25:21] gru: processed 75/165 band sources
+[09:25:21] gru: processed 100/165 band sources
+[09:25:21] gru: processed 125/165 band sources
+[09:25:21] gru: processed 150/165 band sources
+[09:25:21] gru: done: 165 band sources, 165 new
+[09:25:21] gru: API requests this field: {'lightcurve': 210, 'querycat': 9, 'total': 219, 'field': 'gru', 'workers': 24}
+[09:25:26] pic: patch (84.371,-45.444): 555 rows, 555 unique so far
+[09:25:31] pic: patch (85.000,-45.444): 587 rows, 1100 unique so far
+[09:25:36] pic: patch (85.629,-45.444): 570 rows, 1621 unique so far
+[09:25:40] pic: patch (84.371,-45.000): 509 rows, 2105 unique so far
+[09:25:45] pic: patch (85.000,-45.000): 556 rows, 2598 unique so far
+[09:25:50] pic: patch (85.629,-45.000): 563 rows, 3093 unique so far
+[09:25:55] pic: patch (84.371,-44.556): 526 rows, 3591 unique so far
+[09:25:59] pic: patch (85.000,-44.556): 576 rows, 4107 unique so far
+[09:26:04] pic: patch (85.629,-44.556): 621 rows, 4656 unique so far
+[09:26:04] pic: census: 5063 patch rows, 4656 unique
+[09:26:04] pic: fetch band 9.9-14.1: 290 sources
+[09:27:16] pic: processed 25/290 band sources
+[09:27:16] pic: processed 50/290 band sources
+[09:27:16] pic: processed 75/290 band sources
+[09:27:16] pic: processed 100/290 band sources
+[09:27:16] pic: processed 125/290 band sources
+[09:27:16] pic: processed 150/290 band sources
+[09:27:17] pic: processed 175/290 band sources
+[09:27:17] pic: processed 200/290 band sources
+[09:27:17] pic: processed 225/290 band sources
+[09:27:17] pic: processed 250/290 band sources
+[09:27:17] pic: processed 275/290 band sources
+[09:27:17] pic: done: 290 band sources, 290 new
+[09:27:17] pic: API requests this field: {'lightcurve': 336, 'querycat': 9, 'total': 345, 'field': 'pic', 'workers': 24}
+API requests this run: {'querycat': 27, 'lightcurve': 751, 'total': 778}

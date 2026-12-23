@@ -1,0 +1,19 @@
+[09:23:52] gru: patch (339.309,-50.444): 330 rows, 330 unique so far
+[09:23:56] gru: patch (340.000,-50.444): 356 rows, 662 unique so far
+[09:24:01] gru: patch (340.691,-50.444): 328 rows, 971 unique so far
+[09:24:06] gru: patch (339.309,-50.000): 354 rows, 1308 unique so far
+[09:24:11] gru: patch (340.000,-50.000): 377 rows, 1639 unique so far
+[09:24:16] gru: patch (340.691,-50.000): 297 rows, 1898 unique so far
+[09:24:20] gru: patch (339.309,-49.556): 320 rows, 2200 unique so far
+[09:24:25] gru: patch (340.000,-49.556): 345 rows, 2509 unique so far
+[09:24:29] gru: patch (340.691,-49.556): 327 rows, 2803 unique so far
+[09:24:29] gru: census: 3034 patch rows, 2803 unique
+[09:24:29] gru: fetch band 9.9-14.1: 165 sources
+[09:25:20] gru: processed 25/165 band sources
+[09:25:20] gru: processed 50/165 band sources
+[09:25:21] gru: processed 75/165 band sources
+[09:25:21] gru: processed 100/165 band sources
+[09:25:21] gru: processed 125/165 band sources
+[09:25:21] gru: processed 150/165 band sources
+[09:25:21] gru: done: 165 band sources, 165 new
+[09:25:21] gru: API requests this field: {'lightcurve': 210, 'querycat': 9, 'total': 219, 'field': 'gru', 'workers': 24}

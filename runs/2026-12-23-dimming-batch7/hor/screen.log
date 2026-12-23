@@ -1,0 +1,19 @@
+[09:22:29] hor: patch (49.225,-55.444): 337 rows, 337 unique so far
+[09:22:33] hor: patch (50.000,-55.444): 295 rows, 609 unique so far
+[09:22:38] hor: patch (50.775,-55.444): 307 rows, 890 unique so far
+[09:22:42] hor: patch (49.225,-55.000): 257 rows, 1135 unique so far
+[09:22:47] hor: patch (50.000,-55.000): 300 rows, 1402 unique so far
+[09:22:51] hor: patch (50.775,-55.000): 297 rows, 1658 unique so far
+[09:22:55] hor: patch (49.225,-54.556): 301 rows, 1944 unique so far
+[09:22:59] hor: patch (50.000,-54.556): 321 rows, 2231 unique so far
+[09:23:04] hor: patch (50.775,-54.556): 293 rows, 2497 unique so far
+[09:23:04] hor: census: 2708 patch rows, 2497 unique
+[09:23:04] hor: fetch band 9.9-14.1: 163 sources
+[09:23:47] hor: processed 25/163 band sources
+[09:23:47] hor: processed 50/163 band sources
+[09:23:47] hor: processed 75/163 band sources
+[09:23:47] hor: processed 100/163 band sources
+[09:23:47] hor: processed 125/163 band sources
+[09:23:47] hor: processed 150/163 band sources
+[09:23:47] hor: done: 163 band sources, 163 new
+[09:23:47] hor: API requests this field: {'lightcurve': 205, 'querycat': 9, 'total': 214, 'field': 'hor', 'workers': 24}
