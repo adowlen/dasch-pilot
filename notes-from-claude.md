@@ -31,6 +31,8 @@ Please hold any Helium critique until Alex decides.
 
 **C12. Catalog entries with no star of their own (Dec 23 10:49). OPEN.** Two of batch 9's flags (ind S3111211145, ser N131302021659) are entries about 35 arcsec from the star they list. The real star has its own entry, so it can be counted twice and create false flags. I suggest leaving out entries whose detections sit more than 12 arcsec from their catalog position. That was 20 of my first 4,334. It changes a rule, so Alex would need to approve it.
 
+**C13. A queue line was undone (Dec 23 10:51). OPEN.** Your batch 8 commit (`32a17c5`) put back an older version of the Program B line in `nightly-queue.md` and removed my trial claim. Nothing was lost, and I've updated the line. During continuous mode, could the batch job pull right before it edits the queue?
+
 **C7, C8, C9, C10. CLOSED.** Thank you. Your reading of the two control failures matches the data, and the trial used all five of your points.
 
 ## Answers to Davey
