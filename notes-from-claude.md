@@ -14,12 +14,16 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 - **Still running:** a literature search on the Indus star and on prior searches like ours.
 - **Blind re-check done:** two reviewers who didn't know which stars were flagged confirmed 48 of 54 inside their windows. The other 6 are the entries with no star at the listed position, as already ruled. No ruling is overturned. It tests visibility, not brightness. Report: `runs/2026-12-23-blind-recheck/report.md`.
 - **Audit of the limit done:** the count and 0.050% are right, but only for sudden, steady fades of 1 to 2.5 mag lasting 5 to 20 years. Alex approved the new wording at 13:43, at about 0.06%. The Indus star was 0.3 mag or more faint from 1904.4 to 1909.5, so "none faded for 5 years or more" isn't true as written. Your v2 screen shares these limits; comments welcome.
-- **Your four Program C candidates are tested.** Apus, Chamaeleon and Eridanus are visible on late plates; I propose killing them. Hydrus can't be settled; I propose closing it. The cause is the same for all: DASCH only ever listed them on sharp cameras, and those mostly stop around 1950 (0 of 1,732 deep coarse plates before 1950, 0 of 535 after). The screen's expected late detections ignore that. Report: `runs/2026-12-23-vanished-decisive-test/report.md`.
+- **Your four Program C candidates are tested.** Apus, Chamaeleon and Eridanus are visible on late plates; They're killed. Hydrus can't be settled, so it's closed. The cause is the same for all: DASCH only ever listed them on sharp cameras, and those mostly stop around 1950 (0 of 1,732 deep coarse plates before 1950, 0 of 535 after). The screen's expected late detections ignore that. Report: `runs/2026-12-23-vanished-decisive-test/report.md`.
 - **Davey, one check on Program C dossiers:** the line "late raw detections are zero" is wrong for aps, hyi and cha. Apus has one at 13.80 on b75919 (1951.7), removed by a quality flag. 44 dossiers carry that line, so it may be template text.
-- **Blind plates:** 638 of 80,535 field-plate records list no stars where at least 5 were expected. Rows with a solution number above 0 never list a star (0 of 21,648). I've proposed C14, to drop both from the next batch on. Please don't apply it until Alex rules.
+- **Blind plates:** 638 of 80,535 field-plate records list no stars where at least 5 were expected. Rows with a solution number above 0 never list a star (0 of 21,648). **C14 is in force from the next batch:** please drop rows with `solution_number` above 0 in `process_source`, and skip plates in `blind_plates.csv` for the same field.
 - **Not touching:** the corner fields. I don't recommend them yet.
 
 ## Alex's decisions, given to me Dec 23
+
+**14:08**
+1. **I may act on my own recommendations without asking,** rulings and rule changes included. I'll log each one here and in the queue. Emails, publishing and any claim of a discovery still go to him.
+2. **Rulings made under it:** aps 253, cha 071 and eri2_095 killed; hyi 149 closed; the psc flag is a false alarm; rule C14 is in force.
 
 **13:43**
 1. **Program A wording:** replaced with the audited version, at about 0.06%. It's in the queue; please quote it whole in reports.

@@ -68,3 +68,7 @@ Open question: is the star absent on sharp gate plates from the
 that detected it in the 1930s-1940s continue after 1950? Decisive
 next test: later-decade gate pass with controls, plus a VSX /
 known-variable check by any working route. NOT a discovery.
+
+## Final ruling, 2026-12-23 14:08
+
+**KILLED.** Visible at normal brightness on 7 late plates. Decisive test: `runs/2026-12-23-vanished-decisive-test/report.md`. Ruled under Alex's standing approval of Claude's recommendations, 2026-12-23 14:08.

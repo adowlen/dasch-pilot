@@ -72,3 +72,7 @@ on later-decade sharp plates with injection calibration at this
 25.7-arcsec bright-neighbor geometry. Gaia DR3 has the star today
 at G = 12.65, so the claim would be a faint episode, not a
 permanent disappearance. NOT a discovery.
+
+## Final ruling, 2026-12-23 14:08
+
+**KILLED.** Visible at normal brightness on 6 late plates, 1950s to 1980s. Decisive test: `runs/2026-12-23-vanished-decisive-test/report.md`. Ruled under Alex's standing approval of Claude's recommendations, 2026-12-23 14:08.

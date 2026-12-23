@@ -21,12 +21,15 @@ from run_missing_plate_search import WRONG
 # C12: skip entries whose detections sit over 12 arcsec from their catalog position
 OFFSET = set(pd.read_csv(os.path.join(R.ROOT, 'data', 'offset-entries', 'offset_entries.csv')).star)
 
-def rows(z):
+# C14: known blind plates are left out, by field. Rows with a solution number above 0 must be dropped when the arrays are saved
+B_ = pd.read_csv(os.path.join(R.ROOT, 'runs', '2026-12-23-blind-plates', 'blind_plates.csv')); BLIND = {k: set(zip(g.series, g.plate.astype(int))) for k, g in B_[B_.solution <= 0].groupby('field')}
+
+def rows(z, field=''):
     """all usable detections and non-detections: time, series, limit, magnitude (nan if none)"""
     k = ~np.isin(z['series'].astype(str), list(R.METEOR)); t, m, s, p = z['t'][k], z['mag'][k], z['series'][k].astype(str), z['platenum'][k]
     i = np.clip(np.searchsorted(z['lim_t'], t), 0, len(z['lim_t']) - 1); lim = np.where(z['lim_t'][i] == t, z['lim_v'][i], np.nan)
     q = ~np.isin(z['n_series'].astype(str), list(R.METEOR)); T = np.r_[t, z['n_t'][q]]; S = np.r_[s, z['n_series'][q].astype(str)]; N = np.r_[p, z['n_platenum'][q]]
-    L = np.r_[lim, z['n_lim'][q]].astype(float); L[(L > 90) | (L < 0)] = np.nan; g = np.array([(a, int(b)) not in WRONG for a, b in zip(S, N)])
+    L = np.r_[lim, z['n_lim'][q]].astype(float); L[(L > 90) | (L < 0)] = np.nan; bl = BLIND.get(field, ()); g = np.array([(a, int(b)) not in WRONG and (a, int(b)) not in bl for a, b in zip(S, N)])
     return T[g], S[g], L[g], np.r_[m, np.full(q.sum(), np.nan)][g]
 
 def merge(ev):
@@ -36,8 +39,8 @@ def merge(ev):
         else: out.append([a, b])
     return out
 
-def search(z, mag, seed, P):
-    t, ser, lim, m = rows(z); use = np.isfinite(m); med = np.median(m[use]); deep = np.isfinite(lim) & (lim >= med + .75); normal = use & (abs(m - med) < .5); fl, inj = [], []
+def search(z, mag, seed, P, field=''):
+    t, ser, lim, m = rows(z, field); use = np.isfinite(m); med = np.median(m[use]); deep = np.isfinite(lim) & (lim >= med + .75); normal = use & (abs(m - med) < .5); fl, inj = [], []
     for a, b in merge(find(t, ser, deep, normal)):
         w = deep & (t >= a) & (t < b); fl.append(dict(median=round(float(med), 2), start=round(float(a), 1), end=round(float(b), 1), deep_plates=int(w.sum()), normal=int((w & normal).sum()), missing=int((w & ~use).sum())))
     k = np.where(use)[0]; k = k[np.argsort(t[k], kind='stable')]; T, M, S, x = t[k], m[k], ser[k], np.where(np.isfinite(lim[k]), lim[k], 99) - mag; rng = np.random.default_rng([20261227, seed])
@@ -59,6 +62,6 @@ if __name__ == '__main__':
         for s in st:
             z = np.load(os.path.join(bd, f, 'arrays', 'src_%04d.npz' % s['src_index']))
             if 'n_t' not in z.files: raise SystemExit(f + ': arrays have no non-detections (run before 2026-12-23); use run_missing_plate_search.py')
-            fl, inj = search(z, s['stdmag'], s['src_index'], P); h = dict(field=f, star=s['ref_text'], ra=s['ra_deg'], dec=s['dec_deg'], stdmag=s['stdmag']); F += [dict(h, **x) for x in fl]; I += [dict(field=f, star=s['ref_text'], **x) for x in inj]
+            fl, inj = search(z, s['stdmag'], s['src_index'], P, f); h = dict(field=f, star=s['ref_text'], ra=s['ra_deg'], dec=s['dec_deg'], stdmag=s['stdmag']); F += [dict(h, **x) for x in fl]; I += [dict(field=f, star=s['ref_text'], **x) for x in inj]
     pd.DataFrame(F, columns='field star ra dec stdmag median start end deep_plates normal missing'.split()).to_csv(os.path.join(bd, 'missing_plate_flags.csv'), index=False); I = pd.DataFrame(I); I.to_csv(os.path.join(bd, 'missing_plate_injections.csv'), index=False)
     print('eligible', sum(n.values()), n); print('stars flagged', len({x['star'] for x in F})); print('injections %d caught: v2 %.3f, missing-plate %.3f, either %.3f' % (len(I), I.v2.mean(), I.missing.mean(), (I.v2 | I.missing).mean()))

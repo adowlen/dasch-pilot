@@ -75,3 +75,7 @@ faint episode on a star Gaia sees today at G = 12.85. Decisive next
 test: cutout-gate negative controls on 1920-1939 non-detection deep
 plates plus a larger late-plate sample. Novelty UNVERIFIED (VSX
 HTTP 403). Not a discovery.
+
+## Final ruling, 2026-12-23 14:08
+
+**KILLED, on judgment.** Plainly visible at its place on 3 plates from 1950 and 1951, reading 0.5 to 0.7 mag bright, not faint. Decisive test: `runs/2026-12-23-vanished-decisive-test/report.md`. Ruled under Alex's standing approval of Claude's recommendations, 2026-12-23 14:08.

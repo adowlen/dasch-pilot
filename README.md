@@ -226,6 +226,12 @@ item, per the verification rule.
   unresolved. December API total ~14,554 of 100,000 (Davey
   pipeline; ~35,264 combined with Claude).
 
+- **2026-12-23 - Program C has no open candidates (14:08).** The last
+  four were tested on early and late plates: three are visible on
+  late plates (killed), one can't be settled (closed). 55 flags: 51
+  killed, 4 closed. The screen's expected late detections ignored
+  that sharp cameras mostly stop around 1950:
+  `runs/2026-12-23-vanished-decisive-test/report.md`.
 - **2026-12-23 - Program A wording, ruled by Alex (13:43).**
   Among 8,769 stars of magnitude 10 to 14 in 57 fields, we
   found no confirmed fade of 1 magnitude or more that lasted 5

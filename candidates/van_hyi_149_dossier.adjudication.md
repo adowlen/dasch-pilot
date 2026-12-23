@@ -79,3 +79,7 @@ Decisive next test: cutout gate on the sharpest 1970s-1980s deep
 plates at this position, plus plate-level review of the four 1910s
 deep detections. Until then the source stays a live candidate. It is
 NOT a discovery and must not be described as one.
+
+## Final ruling, 2026-12-23 14:08
+
+**CLOSED.** Lost in its neighbor's glare on every late plate, and DASCH lists no later sharp plate. Decisive test: `runs/2026-12-23-vanished-decisive-test/report.md`. Ruled under Alex's standing approval of Claude's recommendations, 2026-12-23 14:08.
