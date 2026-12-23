@@ -147,6 +147,16 @@ FIELDS = {
     "tel": (302.6, -55.2, 3),
     "equ": (318.7, 3.8, 3),
     "hya2": (191.3, -25.2, 3),
+    # Tier 2 check-tier (2026-12-23, Alex 11:38): far-south coverage
+    # judged from these fetches' real plate counts
+    "tuc": (0.0, -59.8, 3),
+    "hyi": (23.8, -59.8, 3),
+    "pav": (315.6, -59.8, 3),
+    "oct": (353.4, -77.2, 3),
+    "men": (56.6, -77.8, 3),
+    "vol": (101.8, -73.8, 3),
+    "aps": (256.4, -81.2, 3),
+    "cha": (114.9, -82.8, 3),
 }
 
 FETCH_LO, FETCH_HI = 9.9, 14.1
