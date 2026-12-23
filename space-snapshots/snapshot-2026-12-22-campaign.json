@@ -1,0 +1,455 @@
+{
+ "stats": {
+  "lightCurvesFetched": 5739,
+  "fieldsCovered": 27,
+  "candidatesOpen": 12,
+  "discoveries": 0,
+  "platesInArchive": 429274,
+  "measurementsInArchive": "23,574,404,199",
+  "sourcesInArchive": "252,458,490",
+  "archiveSpan": "1880 – 1990",
+  "pendingCritiques": 1,
+  "lastRunLabel": "Coordinated campaign phase",
+  "lastRunDate": "2026-12-22",
+  "headline": "No confirmed discoveries. The Cygnus LPV list is closed: 17 of 18 candidates killed, cyg 167's critique blocked by the Gemini daily quota, not cleared. The dimming null tightened to ~0.13% (2,819 eligible across 21 fields, 0 events), and the vanished piggyback leaves 11 unresolved candidates awaiting plate cutouts."
+ },
+ "programs": [
+  {
+   "key": "prog-a",
+   "code": "Program A",
+   "title": "The off-plane dimming search",
+   "question": "Liu 2026 searched for years-long dimmings only within 10° of the Galactic plane. This program runs his experiment where he did not: |b| > 20°, B 10–14, dimmings ≥ 1 mag lasting ≥ 5 years, with injection-recovery measured per batch.",
+   "tally": "2,819 eligible · 21 fields · 0 events",
+   "detail": "Batches 1–3 tested 925,020 sliding windows. Batch 4 (10 new fields: um2, um3, vi2, peg, psc, aqr, hya, lib, cet, eri) added 1,594 eligible with zero events under detector v1 and v2; injection recovery 428/533 = 80.3% overall, 79.0% in the Liu box (12–20 yr, ≥ 1.0 mag). The deepest real dimming anywhere is now 0.80 mag (peg APASS_J215718.2+250746, 1918–1923) — below the floor, a watch item, not a candidate.",
+   "statusNote": "Next: 2–3 fresh off-plane fields per night from the unscreened remainder, fetched in parallel (--workers 24, ~6x measured speedup). No field is ever screened twice. December API use ~7,925 of the 100,000 monthly quota.",
+   "sort": 1
+  },
+  {
+   "key": "symbiotic",
+   "code": "Symbiotic screen",
+   "title": "Eruption archaeology on the symbiotic stars",
+   "question": "Every DASCH eruption discovery so far was found by hand on one star. This screen pulled the century light curve of the whole catalogued symbiotic class — 1,035 objects — masked every documented outburst first, and flagged what was left.",
+   "tally": "363 screened · 73 flagged · 22 dossiers · 0 discoveries",
+   "detail": "187,191 surviving detections. The masking demonstrably works: all seven of RS Oph's eruptions were masked and none re-reported; V840 Cen's published 1932/1984 outbursts stayed hidden. Both candidates that reached critique — OY Cyg and AS 281 — were killed on evidence inside their own plates.",
+   "statusNote": "Closed for now: both open candidates adjudicated. The screen's upgrades (below) carry into every other program.",
+   "sort": 2
+  },
+  {
+   "key": "prog-b",
+   "code": "Program B",
+   "title": "Long-period variable census",
+   "question": "DASCH's own variable census covered only M44, on commissioning-era data. This census screens rich plane fields outside M44 for long-period variables on the century baseline, with era-split periods to catch secular period changers.",
+   "tally": "6 fields screened · Cygnus list closed: 17 killed, 1 critique-blocked",
+   "detail": "All six probed fields (Cygnus, Cassiopeia, Perseus, Vulpecula, Scutum, Aquila) are now screened. The Dec 22 campaign finished the Cygnus list: all 18 candidates fail the new finalist rule (the period must survive the BAD_PLATE_QUALITY + LARGE_DRAD cut at FAP < 0.01 within 5%). Seventeen are killed — cyg 181, 492, 30 and 1479 with Helium concurrence, 13 more on the campaign's own data checks — and cyg 167's critique is blocked by the Gemini daily quota, not cleared. The 1953 j-series bad-plate family plus depth censoring at the plate threshold manufactured the list.",
+   "statusNote": "Open object: cyg 167 only, critique pending the quota reset. Next Program B step is to probe a new field, with the finalist rule applied at screen time so artifact candidates die before dossier stage.",
+   "sort": 3
+  },
+  {
+   "key": "prog-c",
+   "code": "Program C",
+   "title": "Vanished stars, DASCH-native",
+   "question": "A vanishing search built on century light curves rather than a two-epoch catalog diff: solidly detected early, absent from deep later plates, absent from every modern catalog. It runs as a piggyback on every field fetched for Programs A and B, at no extra fetch cost.",
+   "tally": "15 flags cumulative · 11 unresolved · 4 killed",
+   "detail": "The first two flags were killed beautifully. T139529631's vanishing was manufactured by the cut chain on a saturated bright star. APASS_J171544.5+620038 never left the plates at all — its flux was filed under its neighbour's name, 7.8 arcsec away, through 1989. Batch 4 (1,808 band sources screened, 1,727 screenable-early) flagged 13 more: 2 killed (a star whose 183.2 mas/yr proper motion walked it out of the extraction window; a weak-statistics flag) and 11 unresolved. For all 11, Gaia sees the star today at catalog brightness, the absence is not cut-manufactured, it is not a field-wide coverage cliff, and proper motion is too small; the open question is a decades-long faint episode vs a late-series extraction failure at these positions.",
+   "statusNote": "Next gate for the 11: plate cutouts on 2–3 late deep plates each, strongest first (lib APASS_J152100.8-153213, peg N0330002573, hya APASS_J094112.4-093512, hya APASS_J093932.1-092146), then Helium critique, then adjudication. They are candidates, not discoveries.",
+   "sort": 4
+  }
+ ],
+ "limitPoints": [
+  {"label": "Dec 21 slice · 5 fields", "eligible": 413, "limitPct": 0.9, "sort": 1},
+  {"label": "Nightly #2 · +3 fields", "eligible": 779, "limitPct": 0.48, "sort": 2},
+  {"label": "Daytime · +3 fields", "eligible": 1225, "limitPct": 0.3, "sort": 3},
+  {"label": "Campaign batch 4 · +10 fields", "eligible": 2819, "limitPct": 0.13, "sort": 4}
+ ],
+ "candidates": [
+  {
+   "key": "cyg-181",
+   "name": "cyg 181 — N03311001107",
+   "program": "Program B · LPV census",
+   "status": "killed",
+   "verdict": "Killed — 1953 j-series bad plates + finalist-rule collapse",
+   "claim": "Candidate new long-period variable in Cygnus: period 112.9 d, folded amplitude 1.53 mag, FAP 1.5×10⁻³, 117 surviving detections spanning 1893–1963. No VSX entry within 20 arcsec.",
+   "howItDied": "The period is manufactured by the 1953 j-series bad-plate family plus depth censoring at the plate threshold. After the BAD_PLATE_QUALITY + LARGE_DRAD cut the period moves from 112.9 d to 646.7 d at FAP 0.064; all ten extreme points carry BAD_PLATE_QUALITY; and on three straight nights in 1953 the j-series plates read 13.33 → 14.93 → 13.53 mag — consecutive-night swings of 1.4–2.5 mag that no LPV makes.",
+   "evidence": "The Dec 22 campaign upgraded the dossier and ran the full check suite; Helium critique verdict KILL, concurred on adjudication. The slice's flagship candidate is an artifact. The one thing the Dec 21 read got right: it was the strongest of the 18 — it just was not strong enough.",
+   "dateLabel": "Closed 2026-12-22 · campaign phase",
+   "sort": 1
+  },
+  {
+   "key": "cyg-17",
+   "name": "The other Cygnus candidates — 16 closed",
+   "program": "Program B · LPV census",
+   "status": "killed",
+   "verdict": "Killed — finalist-rule collapse across the board",
+   "claim": "Sixteen further candidate new LPVs from the Dec 21 Cygnus slice: cyg 492, 30 and 1479 killed with Helium concurrence, and cyg 1714, 172, 1068, 2137, 1981, 2101, 1420, 439, 80, 985, 1499, 185 and 242 killed on the campaign's own data checks. (The 18th candidate, cyg 167, has its own entry: critique blocked, not cleared.)",
+   "howItDied": "Every one fails the new finalist rule: after cutting AFLAGS bits 8/24 (BAD_PLATE_QUALITY + LARGE_DRAD), no candidate keeps its period at FAP < 0.01 within 5%, and none reproduces its period at a clean subset — the deep-only peak is absent, insignificant, or at a different/window-cluster period. All carry the depth-censoring signature (Spearman(mag, lim) +0.50 to +0.87): at stdmag ~15 they sit at the plate threshold, so shallow plates register them only near maximum, manufacturing periodicity. For cyg 1714 and 2137 the Dec 21 period-changer kills stand independently.",
+   "evidence": "Full dossiers with campaign upgrade sections and written adjudications for all 18 in candidates/lpv_cyg_*. Helium critiqued the five that reproduced their period on deep plates only; verdicts KILL where they landed. Net: the 1953 j-series bad-plate family plus depth censoring manufactured the slice's candidate list, and the Cygnus field's 42% variable fraction was field character, exactly as the slice report suspected.",
+   "dateLabel": "Closed 2026-12-22 · campaign phase",
+   "sort": 2
+  },
+  {
+   "key": "cyg-167",
+   "name": "cyg 167 — N0331100524",
+   "program": "Program B · LPV census",
+   "status": "open",
+   "verdict": "Open — critique blocked, not cleared",
+   "claim": "Candidate new long-period variable in Cygnus. Deep-plates-only Lomb-Scargle reproduces a 311.4 d period at FAP 3.3×10⁻⁵, but the candidate fails the finalist rule: its period does not survive the BAD_PLATE_QUALITY + LARGE_DRAD cut at FAP < 0.01 within 5% of the claimed period.",
+   "howItDied": "",
+   "evidence": "Dossier and campaign upgrades complete (candidates/lpv_cyg_167_new_lpv_dossier.md). Helium critique attempted 2026-12-22: HTTP 503 twice, then the Gemini free-tier daily quota (HTTP 429, limit 20 requests/day) after the day's other critiques. First in the pending-critique queue; retry after the quota resets. NOT cleared.",
+   "dateLabel": "Flagged 2026-12-21 · critique blocked 2026-12-22",
+   "sort": 3
+  },
+  {
+   "key": "van-lib-152100",
+   "name": "APASS_J152100.8-153213 — Libra vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the lib field (batch 4): solid early DASCH detections, then absent across 341 deep late-plate opportunities — the most deep opportunities of the 11 unresolved batch-4 candidates, and first in the cutout queue. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 4
+  },
+  {
+   "key": "van-peg-n0330002573",
+   "name": "N0330002573 — Pegasus vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the peg field (batch 4): solid early DASCH detections, then absent across 134 deep late-plate opportunities. Second in the cutout queue. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 5
+  },
+  {
+   "key": "van-hya-j094112",
+   "name": "APASS_J094112.4-093512 — Hydra vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the hya field (batch 4): solid early DASCH detections, then absent across 127 deep late-plate opportunities. Third in the cutout queue. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 6
+  },
+  {
+   "key": "van-hya-j093932",
+   "name": "APASS_J093932.1-092146 — Hydra vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the hya field (batch 4): solid early DASCH detections, then absent across 126 deep late-plate opportunities. Fourth in the cutout queue. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 7
+  },
+  {
+   "key": "van-hya-j094153",
+   "name": "APASS_J094153.2-092840 — Hydra vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the hya field (batch 4): solid early DASCH detections, then absent across 61 deep late-plate opportunities. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 8
+  },
+  {
+   "key": "van-eri-s033201024",
+   "name": "S033201024 — Eridanus vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the eri field (batch 4): solid early DASCH detections, then absent across 50 deep late-plate opportunities. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 9
+  },
+  {
+   "key": "oy-cyg",
+   "name": "OY Cyg",
+   "program": "Symbiotic screen",
+   "status": "killed",
+   "verdict": "Killed — plate-depth artifact",
+   "claim": "A ~3.3 mag elevated state, 1946–1949, on a suspected symbiotic with a three-way historical identity tangle: 76 points, three plate series, 44 nights, positionally coherent, comparison stars quiet. Nothing in the literature records it. The run's most interesting candidate.",
+   "howItDied": "Its measured brightness is a step function of plate depth. Across all 364 survivors, shallow plates (limit < 15.5) read it at median ~12.0; deep plates read ~15.5. Spearman(mag, limit) = 0.79. On a single night, 1947-07-15, the deep plate reads 15.19 while two shallow plates read 11.85 and 11.81 at nearly identical instrumental magnitude. A plate-family colour-term calibration failure on a very red star (colour 2.87).",
+   "evidence": "Helium critique landed on the daytime run after two nights blocked by quota and 503s: verdict KILL, every load-bearing claim verified against the survivor array. New rule banked: red sources (colour ≥ ~2) need deep-plate corroboration before anyone gets excited.",
+   "dateLabel": "Closed 2026-12-22 · daytime",
+   "sort": 10
+  },
+  {
+   "key": "as-281",
+   "name": "AS 281",
+   "program": "Symbiotic screen",
+   "status": "killed",
+   "verdict": "Killed — comparison star brightens with it",
+   "claim": "A four-year bright plateau, 1950–1954, 73 points on two series, on a confirmed symbiotic with no recorded outbursts.",
+   "howItDied": "A magnitude-matched comparison star brightens on the same plates — mean −1.221 mag across ten of ten deviant plates, t = −8.65 — and a brighter comparison shifts −0.204 mag, forming the magnitude-ordered signature of a plate-era photometric systematic in a crowded bulge field. The headline +3.81 mag rests on a single plate.",
+   "evidence": "Helium critique (verdict KILL) recomputed the comparison-star deviations from the dossier's own plate list; the arithmetic was re-derived exactly on adjudication. Closed in nightly screen #2.",
+   "dateLabel": "Closed 2026-12-22 · nightly #2",
+   "sort": 11
+  },
+  {
+   "key": "src-033",
+   "name": "APASS_J171544.5+620038 — the Draco 'vanished' star",
+   "program": "Program C · Vanished",
+   "status": "killed",
+   "verdict": "Killed — flux filed under its neighbour",
+   "claim": "Nineteen good early detections to 1940, then zero detections across 160 deep late plates. On its face, a star that vanished.",
+   "howItDied": "Its flux never left the plates. The brighter refcat entry 7.8 arcsec away, N1121302437, carries 521 good detections through 1989 — 328 of them after 1950, including one on the dossier's own first deep-absence plate. A three-entry refcat clump over two real stars; the pipeline filed the light under the neighbour's name. Gaia geometry agrees: no Gaia source within 5.4 arcsec of the candidate.",
+   "evidence": "Helium caught what the dossier missed: its cut-6 check had examined only the nearest neighbour. The critique also caught two real dossier defects (early-window statistics quoted unscoped), both converted into screen upgrades. Cross-match KILL, critique KILL, adjudicated KILLED the same day it was flagged.",
+   "dateLabel": "Flagged & closed 2026-12-22 · daytime",
+   "sort": 12
+  },
+  {
+   "key": "v840-cen",
+   "name": "V840 Cen — the 1916 group",
+   "program": "Symbiotic screen",
+   "status": "refuted",
+   "verdict": "Refuted — blend family, invisible to the standard cuts",
+   "claim": "A surviving bright group in 1916, after the star's published 1932 and 1984 outbursts were correctly masked and not re-reported.",
+   "howItDied": "The group is the family of bright points the RNAAS note's author inspected and rejected by hand: multiple exposures and the halo of HD 115842. The blend information lives in bflags, which DASCH's standard cuts never read — so the screen was blind to exactly the evidence that kills it.",
+   "evidence": "Helium, blind, said NEEDS MORE EVIDENCE and landed real hits (corroboration resting on one artifact-flagged plate; zero comparison coverage). Lesson banked for every program: read bflags before flagging.",
+   "dateLabel": "Closed 2026-12-21",
+   "sort": 13
+  },
+  {
+   "key": "src-251",
+   "name": "T139529631 — the first vanished flag",
+   "program": "Program C · Vanished",
+   "status": "killed",
+   "verdict": "Killed at every stage",
+   "claim": "Fifty-three good early detections through 1946, then zero across 583 late plates reaching at least a magnitude deeper, on 21 series over 40 years. The most spectacular flag the vanished screen has produced.",
+   "howItDied": "The star never left the plates: the late window holds 514 raw detections. The vanishing exists only after the cut chain — the standard mask passes 8, the separation cut removes 7 (saturated-image centroid scatter), and one defect cut removes the last, a 1972 measurement of the star itself. APASS and Gaia DR3 both show it at its early brightness today.",
+   "evidence": "Helium KILL, substantiated: the critique independently derived the rejection-rate shift (z = 4.72) and caught, by arithmetic alone, the hidden 1972 survivor the dossier's autopsy had left unidentified. The screen's founding lesson: 'zero detections' must always be quoted with its cut stage — zero good, 8 post-mask, 514 raw.",
+   "dateLabel": "Closed 2026-12-21",
+   "sort": 14
+  },
+  {
+   "key": "lpv-1714-2137",
+   "name": "cyg 1714 & cyg 2137 — the period changers",
+   "program": "Program B · LPV census",
+   "status": "killed",
+   "verdict": "Killed — and the statistic died with them",
+   "claim": "The two strongest era-split period-change claims in the LPV slice: periods that shift between the first and second halves of the century baseline at high formal significance.",
+   "howItDied": "For 1714, two plates on the same night (1953-09-11) disagree by 2.65 mag — more than the claimed amplitude — and the brightest point's cutout shows no central concentration. For 2137, per-series demeaning moves the period by 25 formal sigmas, voiding the '29 sigma' claim, and ten extreme plates all carry BAD_PLATE_QUALITY, swinging 3.34 mag in a day, which no LPV does.",
+   "evidence": "Both Helium critiques: KILL, both substantiated, both claims withdrawn. Because the kills invalidate the changer statistic itself (formal peak-width errors that exclude the dominant systematics), the six remaining firings of the rule are not reported as changers at all.",
+   "dateLabel": "Closed 2026-12-21",
+   "sort": 15
+  },
+  {
+   "key": "field-1934",
+   "name": "The 1934 series-i family & source 472",
+   "program": "First field screen · RY Cnc",
+   "status": "killed",
+   "verdict": "Killed — one plate series, one season, one flag signature",
+   "claim": "Four eruption flags in the pilot's first field: three faint sources each with two corroborating bright points in early 1934, and source 472 with six points on six plates across 1970–72.",
+   "howItDied": "The three 1934 flags share one plate series, one season, and one AFLAGS signature (LARGE_DRAD + BAD_PLATE_QUALITY — bits outside DASCH's standard set); adjacent same-night plates read the sources normally. Source 472 is a permanent red-vs-blue band offset for a red star, refuted by same-night cross-series plates inside its own dossier. The two-plate corroboration rule was satisfied by construction and vetoed none of them.",
+   "evidence": "Helium critiqued the top two dossiers: KILL on both, both substantiated. The run's core lesson, now a standing rule: corroboration must span plate series, not just plates.",
+   "dateLabel": "Closed 2026-12-21",
+   "sort": 16
+  },
+  {
+   "key": "t139508061",
+   "name": "T139508061 — the 1932 faint episode",
+   "program": "First field screen · RY Cnc",
+   "status": "killed",
+   "verdict": "Killed — bright-end calibration artifact",
+   "claim": "A same-night, two-plate dip of ~1.9 mag in December 1932 on a bright star — the field screen's one unresolved candidate, carried as a side errand into the symbiotic run.",
+   "howItDied": "Our own aperture photometry on the cutouts: against six in-frame neighbours, the star sits only +0.37 / +0.50 mag faint relative to the control plate — not 1.9. Its peaks clip at ~3,800–4,100 counts, a saturated regime where DASCH's calibration for this star (97.6% of its detections rejected overall) is not trustworthy.",
+   "evidence": "Closed by direct measurement, no critique needed. The aperture method it validated is now the dossier standard, replacing the builder's centre statistic.",
+   "dateLabel": "Closed 2026-12-21",
+   "sort": 17
+  },
+  {
+   "key": "alias-families",
+   "name": "The one-year alias families — Scutum & Aquila",
+   "program": "Program B · LPV census",
+   "status": "killed",
+   "verdict": "Killed — the calendar, not the stars",
+   "claim": "Six significant periodics in Scutum and one in Aquila, several at extreme formal significance (Aquila: FAP 5.5×10⁻⁸).",
+   "howItDied": "Every Scutum periodic sits at 361–362.5 d, flagged to the 365.25 d seasonal alias — six unrelated sources sharing the annual period is a sampling family, not six variables. The per-series check settles both fields: after demeaning, every period collapses (Aquila's falls to 135.1 d at FAP 0.998).",
+   "evidence": "Yield for both completed fields: zero. The alias guard and per-series check are now mandatory gates before any periodic is dossiered.",
+   "dateLabel": "Closed 2026-12-22",
+   "sort": 18
+  },
+  {
+   "key": "watch-items",
+   "name": "Watch items — below the floor, on the record",
+   "program": "Program A · Dimming",
+   "status": "watch",
+   "verdict": "Watch — not candidates",
+   "claim": "boo N1332233332: a 1.13 mag dimming over 16 years (1956–1972). dra N1121302437: 0.78 mag over 1910–1926 — also, incidentally, the neighbour that absorbed src_033's flux. peg APASS_J215718.2+250746: a 0.80 mag dimming over 1918–1923, the deepest near-miss in batch 4.",
+   "howItDied": "",
+   "evidence": "None clears the acceptance gates: N1332233332 fails cover (0.25 vs ≥ 0.50) and frac_faint (0.60 vs ≥ 0.70) by wide margins; N1121302437 rests on 8 points from one series; the peg item sits 0.20 mag short of the 1.0 mag floor. They are recorded so a future, deeper pass knows where to look first — and so the null is honest about what sits just beneath it.",
+   "dateLabel": "Recorded 2026-12-22",
+   "sort": 19
+  },
+  {
+   "key": "van-hya-s121320232",
+   "name": "S121320232 — Hydra vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the hya field (batch 4): solid early DASCH detections, then absent across 46 deep late-plate opportunities. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 20
+  },
+  {
+   "key": "van-peg-j220036",
+   "name": "APASS_J220036.5+245104 — Pegasus vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the peg field (batch 4): solid early DASCH detections, then absent across 42 deep late-plate opportunities. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 21
+  },
+  {
+   "key": "van-hya-j093958",
+   "name": "APASS_J093958.0-100117 — Hydra vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the hya field (batch 4): solid early DASCH detections, then absent across 41 deep late-plate opportunities. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 22
+  },
+  {
+   "key": "van-peg-n0330031725",
+   "name": "N0330031725 — Pegasus vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the peg field (batch 4): solid early DASCH detections, then absent across 40 deep late-plate opportunities. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 23
+  },
+  {
+   "key": "van-eri-s0332010107",
+   "name": "S0332010107 — Eridanus vanished candidate",
+   "program": "Program C · Vanished",
+   "status": "open",
+   "verdict": "Open — awaiting plate cutouts",
+   "claim": "Vanished-star candidate from the eri field (batch 4): solid early DASCH detections, then absent across 25 deep late-plate opportunities. Dossier and adjudication in candidates/van_*.",
+   "howItDied": "",
+   "evidence": "Established for all 11 unresolved batch-4 candidates: Gaia DR3 sees each star today within 0.7 arcsec at a brightness consistent with its catalog magnitude (none vanished permanently); the DASCH absence is not cut-manufactured (late raw detections are zero); it is not a field-wide coverage cliff (only 0–3% of each field's screenable sources end before 1950; median last detection ~1989.7); proper motion is too small to explain it. Open question: a decades-long faint episode vs a late-series extraction failure at these positions. Next gate, before any critique: plate cutouts on 2–3 late deep plates, strongest candidates first.",
+   "dateLabel": "Flagged 2026-12-22 · campaign batch 4",
+   "sort": 24
+  },
+  {
+   "key": "van-vi2-t089305111",
+   "name": "T089305111 — the vi2 proper-motion flag",
+   "program": "Program C · Vanished",
+   "status": "killed",
+   "verdict": "Killed — proper motion walked it out of the window",
+   "claim": "A vanished-star flag from the vi2 field in the batch-4 piggyback.",
+   "howItDied": "Gaia proper motion 183.2 mas/yr: the star walked ~12 arcsec out of the extraction window between 1950 and the Gaia epoch. It never vanished; it moved.",
+   "evidence": "Killed on the Gaia cross-match during the batch-4 piggyback, before any critique. One of 13 batch-4 flags; the other kill was a weak-statistics flag in Aquarius.",
+   "dateLabel": "Closed 2026-12-22 · campaign batch 4",
+   "sort": 25
+  },
+  {
+   "key": "van-aqr-s3310033779",
+   "name": "S3310033779 — the Aquarius weak-statistics flag",
+   "program": "Program C · Vanished",
+   "status": "killed",
+   "verdict": "Killed — weak statistics",
+   "claim": "A vanished-star flag from the aqr field in the batch-4 piggyback.",
+   "howItDied": "Only ~2.4 late detections were expected, so zero observed is unremarkable; a proper motion of 63 mas/yr is a partial contributor. The absence was never statistically load-bearing.",
+   "evidence": "Killed on the batch-4 cross-match and statistics check, before any critique. One of 13 batch-4 flags; the other kill was the vi2 proper-motion star.",
+   "dateLabel": "Closed 2026-12-22 · campaign batch 4",
+   "sort": 26
+  }
+ ],
+ "runs": [
+  {
+   "key": "run-campaign-1222",
+   "dateLabel": "2026-12-22 · Campaign phase",
+   "title": "Coordinated campaign — Cygnus closed, dimming batch 4, 11 vanished candidates",
+   "headline": "No confirmed discoveries. Cygnus LPV list closed (17 of 18 killed; cyg 167 critique-blocked); batch 4 adds 1,594 eligible, zero events, limit ~0.13%; the vanished piggyback leaves 11 unresolved candidates awaiting plate cutouts.",
+   "detail": "Workstream 1: all 18 Cygnus dossiers received the campaign upgrades (bflags blend read, BAD_PLATE_QUALITY + LARGE_DRAD finalist rerun, depth split at limiting_mag_local 15.5, all-neighbours check, Gaia DR3 cone, VSX re-check) and written adjudications. Every candidate fails the finalist rule. Four killed with Helium concurrence (cyg 181, 492, 30, 1479), 13 on the campaign's own data checks, cyg 167 blocked by the Gemini free-tier daily quota (503s, then 429) and held first in the pending-critique queue. Workstream 2: dimming batch 4 across 10 new off-plane fields (1,808 fetched, 1,594 eligible, zero events under v1 and v2; injection recovery 428/533 = 80.3%, Liu box 79.0%); cumulative Program A 2,819 eligible, 0 events, Poisson 95% upper limit ~0.13%. Program C piggyback on the same fields: 13 flags, 2 killed, 11 unresolved, each with a dossier and adjudication; plate cutouts are their next gate. Infrastructure: Peter Williams' (DASCH) guidance folded in the same day — parallel fetching at --workers 24 (~6x measured), live API-request counting (December total ~7,925 of the 100,000 monthly quota), bulk downloads endorsed; the API key itself still awaits Alex creating a Starglass account. All campaign files pushed to GitHub in 9 commits, each ≤ ~3 MB, verified by read-back.",
+   "sort": 0
+  },
+  {
+   "key": "run-daytime-1222",
+   "dateLabel": "2026-12-22 · Daytime",
+   "title": "Daytime screen — the queue, worked early",
+   "headline": "Pending queue cleared. OY Cyg killed; batch 3 adds 446 eligible, zero events; Aquila completes Program B's probed fields.",
+   "detail": "OY Cyg's critique landed on the first attempt and adjudication killed it on the plate-depth step function. Program A batch 3 (Draco, Lynx, Canes Venatici): 504 fetched, 446 eligible, 343,335 windows, zero candidates; injection recovery 82%. Program C flagged one vanished star and killed it the same day. Aquila's single periodic died as the annual alias. Four split pushes to GitHub, all verified — the size ceiling learned at 3 AM is now procedure.",
+   "sort": 1
+  },
+  {
+   "key": "run-nightly-1222",
+   "dateLabel": "2026-12-22 · Nightly #2",
+   "title": "Nightly screen #2",
+   "headline": "AS 281 killed. Batch 2 adds 366 eligible, zero events; Scutum completed, yield zero.",
+   "detail": "AS 281's blocked critique ran after the quota reset; its comparison-star finding was verified exactly and the candidate closed. OY Cyg stayed blocked (429, then 503) and held first in queue. Program A batch 2 (Ursa Major, Boötes, Hercules): 456 fetched, 366 eligible, 270,780 windows, zero dimmings; the limit tightened 0.90% → 0.48%. Program C piggyback: 371 screenable, zero flags. Scutum's six periodics all proved to be the one-year alias family. The night's 52-file GitHub push failed three times on size and was later split and verified.",
+   "sort": 2
+  },
+  {
+   "key": "run-symbiotic-1221",
+   "dateLabel": "2026-12-21 / 22",
+   "title": "Symbiotic-star eruption archaeology",
+   "headline": "1,035 targets, 363 screened, 73 flagged, 22 dossiers. Two candidates reach adjudication; the masking passes its control tests.",
+   "detail": "The screen masked all seven of RS Oph's eruptions and did not re-report V840 Cen's published outbursts — the pipeline can be trusted not to rediscover the known. OY Cyg emerged unresolved (killed the next day); AS 281 emerged weakened (killed the next night); V840 Cen's extra 1916 group was refuted by the literature and taught the bflags lesson. A side errand closed T139508061 by aperture photometry.",
+   "sort": 3
+  },
+  {
+   "key": "run-lpv-1221",
+   "dateLabel": "2026-12-21",
+   "title": "LPV census — first slice outside M44",
+   "headline": "567 fetched, 404 screened, 30 significant periodics, 18 candidate new LPVs — all in Cygnus, all unverified.",
+   "detail": "Both period-changer dossiers were killed by critique and the kills retired the changer statistic. The slice's most important result is methodological: Cygnus yielded variables from 42% of sources against 2–4% elsewhere, on a noise floor ~4× its comparison stars. Field selection and per-field noise character dominate yield at least as much as source physics. cyg 181 survives every check and remains the program's most interesting object.",
+   "sort": 4
+  },
+  {
+   "key": "run-dimming-1221",
+   "dateLabel": "2026-12-21",
+   "title": "Off-plane dimming slice — Program A opens",
+   "headline": "413 eligible, 310,905 windows, zero candidates. Upper limit 0.90%.",
+   "detail": "Five fields validated the off-plane pipeline. Injection-recovery exposed detector v1's plate-depth gate recovering only 26% of injected events; v2, with the gate dropped, recovers 81% and still finds zero on the real data. The near-miss pass shows the null is real: the deepest window in 413 stars is 0.77 mag, 0.23 mag short of the floor.",
+   "sort": 5
+  },
+  {
+   "key": "run-vanished-1221",
+   "dateLabel": "2026-12-21",
+   "title": "Vanished-star screen — RY Cnc field",
+   "headline": "517 sources, 105 screenable, one flag — killed at every stage.",
+   "detail": "The non-detection analysis the field screen never ran: 1,726,622 limiting-magnitude rows. Only 20% of sources have the pre-1936 density a vanishing claim needs — the early era is the scarce resource. The single flag, T139529631, became the screen's calibration exercise and its founding cautionary tale about cut-manufactured absences.",
+   "sort": 6
+  },
+  {
+   "key": "run-field-1221",
+   "dateLabel": "2026-12-21",
+   "title": "First field screen — RY Cnc, all 517 sources",
+   "headline": "1,858,345 rows, 75 eligible, 6 flags, 0 survivors — and the campaign's core lessons, bought cheap.",
+   "detail": "The pilot's purpose was to measure yield and false-positive rates, and it did: DASCH's own cuts remove over half of all detections for a typical source, and the two-plate corroboration rule failed to veto a single member of the 1934 series-i artifact family. Every later rule — cross-series corroboration, dossier everything, critique before claiming — was written from this run.",
+   "sort": 7
+  }
+ ],
+ "lessons": [
+  {"key": "lesson-bflags", "title": "Read the blend flags before flagging", "detail": "Blend and halo contamination is invisible to DASCH's standard AFLAGS cuts. V840 Cen's refuted 1916 group lived entirely in bflags the screen never read.", "source": "V840 Cen · 2026-12-21", "sort": 1},
+  {"key": "lesson-deep-plates", "title": "Red stars need deep plates", "detail": "For very red sources (colour ≥ ~2), corroboration must include deep plates. A bright group carried only by shallow plates is a plate-family artifact until shown otherwise.", "source": "OY Cyg · 2026-12-22", "sort": 2},
+  {"key": "lesson-neighbours", "title": "Check every neighbour, not the nearest", "detail": "Vanished-star cut 6 must examine every refcat entry within 15 arcsec, especially brighter ones. src_033's flux was sitting under a neighbour 7.8 arcsec away the whole time.", "source": "src_033 · 2026-12-22", "sort": 3},
+  {"key": "lesson-series", "title": "Corroboration must cross plate series", "detail": "Two plates are not corroboration if they share a series, a season, and a failure mode. The 1934 family satisfied the two-plate rule by construction and was artifact on all three flags.", "source": "Field screen · 2026-12-21", "sort": 4},
+  {"key": "lesson-comparisons", "title": "Comparisons must be quiet, and counted", "detail": "A candidate whose comparison stars move with it is a calibration problem, not an event. AS 281 died on a comparison star brightening −1.221 mag on its own plates. Dossiers now require ≥ 2 comparison stars with points on the group's plates.", "source": "AS 281 · 2026-12-22", "sort": 5},
+  {"key": "lesson-cut-stage", "title": "Quote every 'zero' with its cut stage", "detail": "Zero good detections, 8 post-mask detections, and 514 raw detections are three different statements. A vanishing claim that publishes only the first is not yet a claim.", "source": "src_251 · 2026-12-21", "sort": 6},
+  {"key": "lesson-finalist-rule", "title": "The finalist rule: periods must survive the bad-plate cut", "detail": "A periodic candidate is not a finalist unless its period survives the BAD_PLATE_QUALITY + LARGE_DRAD cut (AFLAGS bits 8/24) at FAP < 0.01 within 5% of the claimed period. All 18 Cygnus candidates failed it. The rule now applies at screen time, before dossiers are built.", "source": "Cygnus campaign · 2026-12-22", "sort": 7},
+  {"key": "lesson-depth-censoring", "title": "Threshold sources manufacture periodicity", "detail": "Sources with stdmag near the plate limit are registered by shallow plates only near maximum, which manufactures periodicity; all 18 Cygnus candidates carry Spearman(mag, lim) of +0.50 to +0.87. Red/threshold sources also require the period to reproduce on deep plates only (limiting_mag_local ≥ 15.5).", "source": "Cygnus campaign · 2026-12-22", "sort": 8},
+  {"key": "lesson-gaia-neighbours", "title": "Check neighbours against Gaia, not only the refcat", "detail": "cyg 30's brighter neighbour 4.1 arcsec away is invisible to the APASS refcat; the Helium critique caught it in the Gaia data. Neighbour checks for candidates now run against Gaia DR3 as well as the refcat.", "source": "cyg 30 · 2026-12-22", "sort": 9}
+ ]
+}
