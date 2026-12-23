@@ -93,6 +93,11 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-23 - Program B review (Claude).** DASCH alone recovers the
+  period of 16 of 16 known Miras and the direction of 6 of 8 known
+  period changes. Recommends moving Program B from blind fields to
+  neglected known Miras; awaiting Alex. Report:
+  `runs/2026-12-23-program-b-review/review.md`.
 - **2026-12-23 - Pair-light search of merged pairs (Claude).** 315
   stars searched, no flags, no real gain in catch rate; limit stays
   ~0.10%. Report: `runs/2026-12-23-pair-light-search/report.md`. Also

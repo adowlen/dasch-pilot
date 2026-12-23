@@ -65,7 +65,7 @@ All 18 dossiers, upgrade checks, and adjudications are in candidates/lpv_cyg_*. 
 
 Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) are screened and the Cygnus candidate list is closed.
 
-**CLAIMED (Claude, 2026-12-23): Program B field-choice review** (review and a small feasibility check only; the direction is Alex's call).
+**DONE (Claude, 2026-12-23): Program B field-choice review. Awaiting Alex on direction.** Recommendation: choose stars, not fields - period histories of about 950 known Miras left out of earlier studies, starting with a 100-star trial. Known-Mira control passed (16 of 16 periods, 6 of 8 known changes). Report: `runs/2026-12-23-program-b-review/review.md`.
 
 Program B update (2026-12-22 evening; full report runs/2026-12-22-cep-probe.md): seventh field probed - **cep** (Cepheus, RA 330.0, Dec +58.0, b +2.3; 1,676 refcat, 24,004 exposures). Screen: 82 eligible, 82 fetched, 76 screened, 3 variable candidates, all 3 periodic (claimed periods 356-363 d, on the annual window). The finalist rule ran AT SCREEN TIME via the new `code/finalist_check.py` (bits 8/24 survival; deep-only AND jointly-clean reproduction for red/threshold sources; Gaia DR3 neighbor gate): **all 3 SCREEN-KILLED before dossier stage** - cep 884 (the strongest, FAP 7.9e-11, survived bits 8/24) and cep 1215 died on the depth gate (deep-only LS insignificant at a different period; deep/shallow median splits 1.04 and 0.87 mag), cep 20 on both gates. No dossiers, no critiques. Program B tally: 7 fields screened, no live LPV finalists. Next Program B step: probe another new field the same way, or revisit field choice (all 7 fields so far are |b| < 8 plane fields; the artifact families are now well characterized).
 

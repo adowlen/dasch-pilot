@@ -56,5 +56,5 @@ if __name__ == '__main__':
             z = np.load(os.path.join(bd, f, 'arrays', 'src_%04d.npz' % s['src_index']))
             if 'n_t' not in z.files: raise SystemExit(f + ': arrays have no non-detections (run before 2026-12-23); use run_missing_plate_search.py')
             fl, inj = search(z, s['stdmag'], s['src_index'], P); h = dict(field=f, star=s['ref_text'], ra=s['ra_deg'], dec=s['dec_deg'], stdmag=s['stdmag']); F += [dict(h, **x) for x in fl]; I += [dict(field=f, star=s['ref_text'], **x) for x in inj]
-    pd.DataFrame(F).to_csv(os.path.join(bd, 'missing_plate_flags.csv'), index=False); I = pd.DataFrame(I); I.to_csv(os.path.join(bd, 'missing_plate_injections.csv'), index=False)
+    pd.DataFrame(F, columns='field star ra dec stdmag median start end deep_plates normal missing'.split()).to_csv(os.path.join(bd, 'missing_plate_flags.csv'), index=False); I = pd.DataFrame(I); I.to_csv(os.path.join(bd, 'missing_plate_injections.csv'), index=False)
     print('eligible', sum(n.values()), n); print('stars flagged', len({x['star'] for x in F})); print('injections %d caught: v2 %.3f, missing-plate %.3f, either %.3f' % (len(I), I.v2.mean(), I.missing.mean(), (I.v2 | I.missing).mean()))
