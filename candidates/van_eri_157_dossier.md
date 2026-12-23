@@ -69,3 +69,41 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+## Plate cutout gate (2026-12-22)
+
+Method: daschlab cutouts (835x835 px, 1.44 arcsec/px, WCS-
+registered) on late deep plates (year >= 1950, limiting_mag_local in
+[m_early+1.0, m_early+3.5], after the last good detection), selected
+round-robin across series, plus one early control plate where the
+star was detected near m_early. Each cutout is measured with
+aperture photometry (r = 4 px) at the WCS-predicted position of
+every refcat star, a peak/prominence finder, and a mirror test: the
+target's aperture is compared against the local halo level of the
+strongest nearby interferer, modeled from a 12-angle ring at the
+target's own radius (adjacent-angle samples). A plate reads
+"present" only with a genuine peak at the position or a mirror
+excess >= 4 sigma over the local halo model; "absent" requires
+excess <= 2 sigma with plate sensitivity proven (in-frame witness
+stars of similar magnitude detected, or comparison stars detected
+at normal magnitudes on the same plates from their own light
+curves); anything else is "ambiguous" or "contaminated". The
+classifier was calibrated on the control plates and on visual
+inspection of the contested cutouts (code/check_vanished_cutouts.py,
+runs/2026-12-22-cutout-gate/).
+
+Interferer geometry: nearest refcat neighbor S033201022 (stdmag 13.83) at 16.1 arcsec; 0 refcat entries within 15 arcsec. Comparison stars detected at normal magnitudes on the late plates: True.
+
+| series | platenum | year | lim | status | peak | ap_sig | mirror_sig |
+|---|---|---|---|---|---|---|---|
+| b | 76608 | 1953.1 | 17.23 | ambiguous | no | 30 | 2.8 |
+| mf | 39414 | 1951.0 | 16.89 | present | no | 34 | 7.8 |
+| rb | 16771 | 1950.7 | 16.03 | absent | no | 9 | -1.0 |
+| ax | 4623 | 1950.0 | 15.77 | absent | no | 9 | 0.1 |
+| dsb | 429 | 1972.9 | 15.60 | absent | no | 10 | -0.7 |
+| am | 28414 | 1953.0 | 15.48 | absent | no | 5 | -0.3 |
+| dsy | 171 | 1971.0 | 15.01 | absent | no | 5 | -1.1 |
+| b | 75650 | 1950.9 | 17.16 | present | no | 30 | 6.6 |
+| b | 14530 | 1895.7 | 15.53 | ambiguous | no | 12 | 3.9 | (early control)
+
+**Gate verdict: DIES (extraction failure).** The star IS on the late deep plates: mf 39414 (1951) and b 75650 (1951) read present (mirror excess 7.8 and 6.6 sigma, aperture signal ~30-34 sigma), and b 76608 (1953) shows a compact core at the catalog position on visual inspection (aperture signal 30 sigma; the automated reading is 'ambiguous' only because the 13.8-mag neighbor 16 arcsec away contaminates the halo ring at that small radius). Shallower plates (lim <= 16.0) read absent - this red (color 1.22) star sits near their blue-band limit - but on the deepest plates the flux is present at a level DASCH extracts for witness stars, and the pipeline recorded nothing after 1948.9. The absence is an extraction failure; the candidate dies.

@@ -1,31 +1,18 @@
 # Adjudication: S033201024 (field eri) - vanished flag
 
-Date: 2026-12-22. Dossier: `van_eri_157_dossier.md`.
+Date: 2026-12-22 (cutout gate added same day). Dossier: `van_eri_157_dossier.md`.
 
-## Ruling: **UNRESOLVED - live candidate**
+## Ruling: **KILLED - present on late plates (extraction failure)**
 
-What is established:
-- The star exists today: Gaia DR3 has it 0.18 arcsec from the
-  catalog position at G = 13.078272, consistent with its APASS stdmag
-  13.89. It did not vanish permanently.
-- The DASCH absence is not cut-manufactured (late raw detections are
-  zero) and not a field-wide coverage effect (field control in the
-  dossier: only 1% of the
-  field's screenable sources end before 1950).
-- Proper motion (11.6 mas/yr, ~0.8
-  arcsec since 1950) is too small to walk it out of the extraction
-  window.
-
-Open question: why does DASCH stop detecting a star that is still there
-after 1948.9, across 50 deep
-opportunities? The candidates are a decades-long faint episode (the star
-really was below the plate limit for ~40 years and has since recovered -
-an astrophysical claim that would need the cutout gate), a positional /
-extraction failure on the late plate series at this position, or an
-identity problem in the early detections.
-
-Required next steps, in order: (1) plate cutouts on 2-3 late deep plates
-at the catalog position with comparison stars; (2) Helium critique of
-this dossier (blocked 2026-12-22 by the free-tier daily quota, HTTP 429;
-retry after reset); (3) VSX check. Until then the source stays a live
-candidate. It is NOT a discovery and must not be described as one.
+**Cutout gate (2026-12-22): DIES.** The star is visibly present
+on the deepest late plates: mf 39414 (1951) and b 75650 (1951)
+read present with mirror excesses of 7.8 and 6.6 sigma and
+aperture signals of ~30-34 sigma, and b 76608 (1953) shows a
+compact core at the catalog position on visual inspection. On
+those plates DASCH extracts witness stars of similar magnitude;
+it recorded nothing for this source after 1948.9. The shallower
+plates (lim <= 16.0) read absent, consistent with this red
+(color 1.22) star sitting near their blue-band limit, but the
+screen's claim - never detected after 1948.9 despite 50 deep
+opportunities - is a pipeline extraction failure on the plates
+that matter. Closed. It was never a discovery claim.

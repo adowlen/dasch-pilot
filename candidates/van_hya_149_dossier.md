@@ -70,3 +70,55 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+## Plate cutout gate (2026-12-22)
+
+Method: daschlab cutouts (835x835 px, 1.44 arcsec/px, WCS-
+registered) on late deep plates (year >= 1950, limiting_mag_local in
+[m_early+1.0, m_early+3.5], after the last good detection), selected
+round-robin across series, plus one early control plate where the
+star was detected near m_early. Each cutout is measured with
+aperture photometry (r = 4 px) at the WCS-predicted position of
+every refcat star, a peak/prominence finder, and a mirror test: the
+target's aperture is compared against the local halo level of the
+strongest nearby interferer, modeled from a 12-angle ring at the
+target's own radius (adjacent-angle samples). A plate reads
+"present" only with a genuine peak at the position or a mirror
+excess >= 4 sigma over the local halo model; "absent" requires
+excess <= 2 sigma with plate sensitivity proven (in-frame witness
+stars of similar magnitude detected, or comparison stars detected
+at normal magnitudes on the same plates from their own light
+curves); anything else is "ambiguous" or "contaminated". The
+classifier was calibrated on the control plates and on visual
+inspection of the contested cutouts (code/check_vanished_cutouts.py,
+runs/2026-12-22-cutout-gate/).
+
+Interferer geometry: nearest refcat neighbor S121323110173 (stdmag 17.67) at 10.9 arcsec; 1 refcat entries within 15 arcsec. Comparison stars detected at normal magnitudes on the late plates: False.
+
+| series | platenum | year | lim | status | peak | ap_sig | mirror_sig |
+|---|---|---|---|---|---|---|---|
+| rb | 16659 | 1950.4 | 16.29 | ambiguous | no | 16 | -0.3 |
+| dsb | 707 | 1981.2 | 15.76 | absent | no | 14 | 1.3 |
+| am | 28161 | 1951.2 | 15.46 | ambiguous | no | 11 | -0.7 |
+| ac | 41913 | 1951.2 | 15.43 | ambiguous | no | 4 | -1.3 |
+| rh | 15236 | 1950.0 | 15.24 | absent | no | 23 | 0.4 |
+| ax | 4628 | 1950.1 | 15.08 | absent | no | 12 | -0.3 |
+| dnb | 856 | 1974.9 | 15.03 | absent | no | 22 | -0.1 |
+| dsy | 198 | 1971.3 | 14.43 | absent | no | 21 | 1.3 |
+| rb | 16667 | 1950.4 | 16.10 | absent | no | 19 | -0.3 | (round 2, sharp series)
+| am | 28292 | 1952.2 | 15.26 | ambiguous | no | 12 | -0.8 | (round 2, sharp series)
+| ac | 41884 | 1951.0 | 15.09 | ambiguous | no | 7 | -1.1 | (round 2, sharp series)
+| rh | 15582 | 1951.2 | 15.19 | ambiguous | no | 14 | 0.5 | (round 2, sharp series)
+| ax | 4629 | 1950.1 | 14.76 | ambiguous | no | 9 | -0.6 | (round 2, sharp series)
+| rb | 16629 | 1950.3 | 15.71 | absent | no | 16 | 0.8 | (round 2, sharp series)
+| am | 28433 | 1953.1 | 15.25 | absent | no | 21 | -0.8 | (round 2, sharp series)
+| i | 12692 | 1895.3 | 14.90 | present | no | 12 | 11.2 | (early control)
+
+**Gate verdict: SURVIVES (absent branch).** 15 plates: 0 present, 8 absent, 7 ambiguous. Two deep patrol plates (dsb 707, dnb 856) initially read present under a 3-point mirror test; the ring halo model and visual inspection showed a merged blend dominated by the stdmag ~10.9 (Gaia G 9.6) neighbor 26 arcsec away, with no core at the target position. The sharp-series plates (rb, ac, am, rh, ax, 1950-1953) show no target image. Not an extraction failure at catalog brightness.
+
+## Cutout gate addendum (2026-12-22, calibration follow-up)
+
+1. **Synthetic injection (rb 16659).** A full-brightness 13.42-mag star injected at the target's exact 25.6-arcsec radius from APASS_J094110.8-093523 (stdmag 10.94) at seven other angles: 2 present (peak found), 4 absent, 1 ambiguous. The gate is only partially sensitive in this geometry on this plate - a present star is missed more often than not - so the absent readings carry less weight than the raw 15-plate count suggests. They are not worthless: zero peaks across 15 plates is still unlikely (order 0.5% if every plate behaved like rb 16659 at ~30% per-plate peak detection, and several of the 15 are sharper or less blended), but the margin is thinner than the gate section implies.
+2. **Per-series split.** The fine series that detected the star (a 9/10, b 4/25, i 13/18 pre-1950 deep rows) end before 1950; rb, which carries much of the late record, extracted it only once in 128 pre-1950 deep rows - the LC silence alone would be weak evidence. The cutouts, not the LC, carry this candidate.
+
+Revised gate outcome: SURVIVES, with reduced confidence. The two round-1 "present" plates are a neighbor blend (adjudicated in the gate section); on the remaining plates the star shows no core anywhere, and the injection test shows a present star would still be caught a fair fraction of the time. Helium critique pending: two rounds of free-tier attempts on 2026-12-22 (initial + retry) all returned no complete response.

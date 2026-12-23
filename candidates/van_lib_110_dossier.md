@@ -70,3 +70,51 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+## Plate cutout gate (2026-12-22)
+
+Method: daschlab cutouts (835x835 px, 1.44 arcsec/px, WCS-
+registered) on late deep plates (year >= 1950, limiting_mag_local in
+[m_early+1.0, m_early+3.5], after the last good detection), selected
+round-robin across series, plus one early control plate where the
+star was detected near m_early. Each cutout is measured with
+aperture photometry (r = 4 px) at the WCS-predicted position of
+every refcat star, a peak/prominence finder, and a mirror test: the
+target's aperture is compared against the local halo level of the
+strongest nearby interferer, modeled from a 12-angle ring at the
+target's own radius (adjacent-angle samples). A plate reads
+"present" only with a genuine peak at the position or a mirror
+excess >= 4 sigma over the local halo model; "absent" requires
+excess <= 2 sigma with plate sensitivity proven (in-frame witness
+stars of similar magnitude detected, or comparison stars detected
+at normal magnitudes on the same plates from their own light
+curves); anything else is "ambiguous" or "contaminated". The
+classifier was calibrated on the control plates and on visual
+inspection of the contested cutouts (code/check_vanished_cutouts.py,
+runs/2026-12-22-cutout-gate/).
+
+Interferer geometry: nearest refcat neighbor APASS_J152103.1-153231 (stdmag 14.03) at 37.8 arcsec; 0 refcat entries within 15 arcsec. Comparison stars detected at normal magnitudes on the late plates: True.
+
+| series | platenum | year | lim | status | peak | ap_sig | mirror_sig |
+|---|---|---|---|---|---|---|---|
+| dsr | 59 | 1970.5 | 14.16 | absent | no | 23 | 0.1 |
+| dsb | 84 | 1970.6 | 14.16 | absent | no | 34 | -1.3 |
+| dsy | 74 | 1970.5 | 14.15 | absent | no | 33 | -0.2 |
+| dnb | 3001 | 1982.2 | 14.15 | absent | no | 14 | 1.7 |
+| am | 28209 | 1951.6 | 14.10 | absent | no | 16 | -0.3 |
+| ac | 41568 | 1950.3 | 13.90 | absent | no | 32 | 0.4 |
+| dny | 109 | 1968.4 | 13.89 | absent | no | 21 | -0.1 |
+| kh | 92 | 1951.2 | 13.48 | absent | no | 4 | -0.0 |
+| b | 15689 | 1896.3 | 13.02 | present | yes | 57 | 2.8 | (early control)
+
+**Gate verdict: SURVIVES (absent branch).** All 8 late deep plates (1950-1989, five series families) read absent: the catalog position sits inside the saturated halo of the mag 9.12 neighbor 41 arcsec away on the coarse patrol plates, but the mirror test shows zero excess over the neighbor's own halo at the target's radius on every plate, and the comparison star (stdmag 11.43, fainter than the target) is detected at normal magnitudes on the same plates. The early control reads present. The star is genuinely not on these plates at anything near its catalog brightness.
+
+## Cutout gate addendum (2026-12-22, critique response)
+
+Three follow-ups were run after the Helium critique challenged the gate's calibration and the screen's pooled statistics (full adjudication in the critique adjudication file):
+
+1. **Per-series split (from the cached light curve).** The patrol series never detected this star in ANY era (deep rows before 1942.44: am 0/517, ac 0/232, ax 0/191, ai 0/72 good detections) - the neighbor's halo defeats extraction on coarse plates, so most of the "341 deep opportunities" are non-probative. The fine b series detected it 81/197 times before 1942.44 (41%) and 0/26 times after. Opportunity accounting corrected: deep rows after 1942.44 total 851 (510 in 1942.44-1950 plus 341 after 1950); the probative subset is the fine-series plates plus the injection-calibrated cutouts below.
+2. **Post-1942 b-series cutouts (the series that saw it 81 times).** b 72149 (1946.65, lim 16.32): target PRESENT - local peak found, mirror excess +8.5 sigma; the light curve holds a raw detection at mag 10.44 on this plate, rejected by AFLAGS (34078720). b 72879 (1947.46, lim 15.33): ABSENT (mirror -0.03). b 75474 (1950.59, lim 15.44): ABSENT (mirror +0.11). The image-level disappearance is bracketed to 1946.65-1947.46; the screen's "last detection 1942.4" was a flag-cut artifact.
+3. **Synthetic injection calibration.** A 10.70-mag star (the comparison star's own image scaled up) injected at the target's exact 41-arcsec radius from APASS_J152101.4-153253 (stdmag 9.12, the halo source) at other angles: dsr 59 and dsy 74 classify the injections PRESENT (4/4, peaks at 48-75 sigma) while the real target reads absent on both - the gate is sensitive in this geometry on those plates. On dsb 84 the gate is blind (0/2 injections detected); dsb 84's absent reading is discounted and removed from the evidence base.
+
+Revised gate outcome: SURVIVES, on the corrected evidence: present 1946.65, absent on every probative plate from 1947.46 through 1982.2 (b 72879, b 75474, dsr 59 and dsy 74 injection-calibrated, kh 92, dnb 3001, dny 109). Still open: VSX check, POSS-I/SERC independent plates, Gaia characterization of the target and the 9.12 neighbor.

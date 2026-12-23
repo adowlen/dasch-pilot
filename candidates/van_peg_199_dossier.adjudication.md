@@ -1,31 +1,22 @@
 # Adjudication: APASS_J220036.5+245104 (field peg) - vanished flag
 
-Date: 2026-12-22. Dossier: `van_peg_199_dossier.md`.
+Date: 2026-12-22 (cutout gate added same day). Dossier: `van_peg_199_dossier.md`.
 
-## Ruling: **UNRESOLVED - live candidate**
+## Ruling: **KILLED - deblend artifact (cut-6 pair)**
 
-What is established:
-- The star exists today: Gaia DR3 has it 0.31 arcsec from the
-  catalog position at G = 13.16779, consistent with its APASS stdmag
-  13.80. It did not vanish permanently.
-- The DASCH absence is not cut-manufactured (late raw detections are
-  zero) and not a field-wide coverage effect (field control in the
-  dossier: only 1% of the
-  field's screenable sources end before 1950).
-- Proper motion (18.4 mas/yr, ~1.2
-  arcsec since 1950) is too small to walk it out of the extraction
-  window.
+The candidate is half of an unresolvable pair: APASS_J220036.9+
+245102 (stdmag 13.7) sits 6 arcsec away, 4 px at the cutout
+scale, inside one DASCH image on every plate ever taken of this
+field. The queue's cut 6 (every refcat entry within 15 arcsec,
+especially brighter ones) disqualifies the flag on its own.
 
-Open question: why does DASCH stop detecting a star that is still there
-after 1946.8, across 42 deep
-opportunities? The candidates are a decades-long faint episode (the star
-really was below the plate limit for ~40 years and has since recovered -
-an astrophysical claim that would need the cutout gate), a positional /
-extraction failure on the late plate series at this position, or an
-identity problem in the early detections.
-
-Required next steps, in order: (1) plate cutouts on 2-3 late deep plates
-at the catalog position with comparison stars; (2) Helium critique of
-this dossier (blocked 2026-12-22 by the free-tier daily quota, HTTP 429;
-retry after reset); (3) VSX check. Until then the source stays a live
-candidate. It is NOT a discovery and must not be described as one.
+**Cutout gate (2026-12-22): the pair never vanished.** Flux is
+present at the blend position on late plates (mc 40228, 1980:
+aperture signal 34.6 sigma with a peak at the position; dny
+1360, 1967: peak at the position). DASCH detected the target's
+entry until 1946.8 and then stopped filing flux under it - the
+src_033 failure family (flux filed under the neighbor's entry),
+not an astrophysical disappearance. The control-plate analysis
+also failed outright (NaN statistics in the blend), a further
+sign the pair is below the pipeline's resolution. Closed. It
+was never a discovery claim.

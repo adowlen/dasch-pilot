@@ -1,31 +1,20 @@
 # Adjudication: APASS_J094153.2-092840 (field hya) - vanished flag
 
-Date: 2026-12-22. Dossier: `van_hya_164_dossier.md`.
+Date: 2026-12-22 (cutout gate added same day). Dossier: `van_hya_164_dossier.md`.
 
-## Ruling: **UNRESOLVED - live candidate**
+## Ruling: **KILLED - cut-6 brighter-neighbor blend**
 
-What is established:
-- The star exists today: Gaia DR3 has it 4.7 arcsec from the
-  catalog position at G = 13.194027, consistent with its APASS stdmag
-  13.26. It did not vanish permanently.
-- The DASCH absence is not cut-manufactured (late raw detections are
-  zero) and not a field-wide coverage effect (field control in the
-  dossier: only 2% of the
-  field's screenable sources end before 1950).
-- Proper motion (11.4 mas/yr, ~0.8
-  arcsec since 1950) is too small to walk it out of the extraction
-  window.
+The candidate fails the queue's cut 6, which the dossier stage
+under-weighted: a brighter refcat star (S1213231125, stdmag
+12.23) sits 5.7 arcsec from the target and a second entry
+(S1213231126, stdmag 14.63) at 4.8 arcsec. At DASCH plate
+resolution (~1.44 arcsec/px, image widths of several px) the
+three sources are one blended image on every plate.
 
-Open question: why does DASCH stop detecting a star that is still there
-after 1939.9, across 61 deep
-opportunities? The candidates are a decades-long faint episode (the star
-really was below the plate limit for ~40 years and has since recovered -
-an astrophysical claim that would need the cutout gate), a positional /
-extraction failure on the late plate series at this position, or an
-identity problem in the early detections.
-
-Required next steps, in order: (1) plate cutouts on 2-3 late deep plates
-at the catalog position with comparison stars; (2) Helium critique of
-this dossier (blocked 2026-12-22 by the free-tier daily quota, HTTP 429;
-retry after reset); (3) VSX check. Until then the source stays a live
-candidate. It is NOT a discovery and must not be described as one.
+**Cutout gate (2026-12-22): undecidable, and moot.** All 8 late
+plates and the early control read ambiguous; the control's
+aperture signal (61 sigma) is the blend's flux, not the target's.
+The star's early "detections" were never separable from the
+brighter companion's, so its later "absence" is a deblend
+artifact of the src_033/V840 Cen family, not an astrophysical
+signal. Closed. It was never a discovery claim.

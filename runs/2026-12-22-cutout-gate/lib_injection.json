@@ -1,0 +1,66 @@
+[
+  {
+    "plate": "dsb 84",
+    "angle_offset_deg": 100.0,
+    "status": "absent",
+    "peak": null,
+    "ap_sig": 56.97005933456178,
+    "mirror_sig": -0.8597566599140994
+  },
+  {
+    "plate": "dsb 84",
+    "angle_offset_deg": 180.0,
+    "status": "absent",
+    "peak": null,
+    "ap_sig": 31.77180239137292,
+    "mirror_sig": -10.633082419861472
+  },
+  {
+    "plate": "dsy 74",
+    "angle_offset_deg": 100.0,
+    "status": "present",
+    "peak": {
+      "dist_px": 4.897234455096188,
+      "height_sig": 74.9841238698854,
+      "prominence_sig": 3.127093112071305
+    },
+    "ap_sig": 89.39162775193684,
+    "mirror_sig": 3.868364861723151
+  },
+  {
+    "plate": "dsy 74",
+    "angle_offset_deg": 180.0,
+    "status": "present",
+    "peak": {
+      "dist_px": 5.156979801601464,
+      "height_sig": 70.8239561132705,
+      "prominence_sig": 1.7286504670672904
+    },
+    "ap_sig": 85.41437418833831,
+    "mirror_sig": 0.7530640215526294
+  },
+  {
+    "plate": "dsr 59",
+    "angle_offset_deg": 100.0,
+    "status": "present",
+    "peak": {
+      "dist_px": 4.399139940675077,
+      "height_sig": 52.33790663057328,
+      "prominence_sig": 9.164501056123804
+    },
+    "ap_sig": 60.30498964990691,
+    "mirror_sig": 32.31866805873662
+  },
+  {
+    "plate": "dsr 59",
+    "angle_offset_deg": 180.0,
+    "status": "present",
+    "peak": {
+      "dist_px": 3.2969556383637193,
+      "height_sig": 48.05572507423237,
+      "prominence_sig": 7.2343763894590944
+    },
+    "ap_sig": 55.39237858762894,
+    "mirror_sig": 0.6140308432519376
+  }
+]

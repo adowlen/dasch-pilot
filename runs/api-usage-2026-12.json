@@ -91,8 +91,17 @@
    "total": 1388,
    "measured_subset": 1388,
    "basis": "measured live by the instrumented parallel fetcher (per-field api_requests.json)"
+  },
+  {
+   "run": "2026-12-22-cutout-gate",
+   "querycat": 19,
+   "lightcurve": 23,
+   "cutout": 41,
+   "total": 83,
+   "measured_subset": 77,
+   "basis": "instrumented counts from the gate runs (querycat 16, lightcurve 23, cutout 24 + 14 round-2 cutouts = 77) plus 3 b-series cutouts and ~3 session-open querycats from the calibration follow-ups (per-series splits and injections used cached data)"
   }
  ],
- "month_total_requests": 10773,
+ "month_total_requests": 10856,
  "quota_fraction": 0.1077
 }

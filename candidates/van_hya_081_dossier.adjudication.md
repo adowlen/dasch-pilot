@@ -1,31 +1,20 @@
-# Adjudication: APASS_J093932.1-092146 (field hya) - vanished flag
+# Adjudication: APASS_J093932.1-092146 (hya 81) - closed at the cutout gate, absence not established
 
-Date: 2026-12-22. Dossier: `van_hya_081_dossier.md`.
+Program C vanished-star screen, batch 4 (2026-12-22). Cutout gate run 2026-12-22 (runs/2026-12-22-cutout-gate/), calibration follow-up the same day. (The Helium critique of this dossier was blocked by free-tier failures on 2026-12-22; this ruling rests on the calibration data, not on a critique.)
 
-## Ruling: **UNRESOLVED - live candidate**
+## Campaign adjudication (pre-gate)
 
-What is established:
-- The star exists today: Gaia DR3 has it 0.49 arcsec from the
-  catalog position at G = 12.520105, consistent with its APASS stdmag
-  13.37. It did not vanish permanently.
-- The DASCH absence is not cut-manufactured (late raw detections are
-  zero) and not a field-wide coverage effect (field control in the
-  dossier: only 2% of the
-  field's screenable sources end before 1950).
-- Proper motion (29.8 mas/yr, ~2.0
-  arcsec since 1950) is too small to walk it out of the extraction
-  window.
+The dossier's claims were checked against the screen outputs and the Gaia cross-match and held as written: 121 good detections, early median 13.38, last detection 1942.54, 126 deep late opportunities with zero detections, Gaia DR3 counterpart at 0.65 arcsec (G 12.71, pm 2.3 mas/yr), no refcat star within 15 arcsec (cut 6 passes), field control unremarkable. Open question referred to cutouts.
 
-Open question: why does DASCH stop detecting a star that is still there
-after 1947.1, across 126 deep
-opportunities? The candidates are a decades-long faint episode (the star
-really was below the plate limit for ~40 years and has since recovered -
-an astrophysical claim that would need the cutout gate), a positional /
-extraction failure on the late plate series at this position, or an
-identity problem in the early detections.
+## Cutout gate (raw, then adjudicated)
 
-Required next steps, in order: (1) plate cutouts on 2-3 late deep plates
-at the catalog position with comparison stars; (2) Helium critique of
-this dossier (blocked 2026-12-22 by the free-tier daily quota, HTTP 429;
-retry after reset); (3) VSX check. Until then the source stays a live
-candidate. It is NOT a discovery and must not be described as one.
+15 plates examined (rounds 1-2): 11 absent, 1 ambiguous, 3 "present" readings that are all core-less halo-shoulder excesses inside the stdmag 10.4 neighbor's halo (peak = None on every plate, including the 1915 control mf 38004, which classifies present only through the same halo shoulder). On the raw counts the candidate survived on the faint branch: no plate shows a stellar core at the position after 1950.
+
+## Calibration follow-up (decisive)
+
+1. Injection: a full-brightness 13.37-mag star placed at the target's halo geometry on rb 16659 (the cleanest plate) classifies 0 present / 2 ambiguous / 5 absent in 7 trials. The mirror test is blind inside this halo; a present star and an absent star give the same readings. The gate's absent verdicts are therefore non-probative for this candidate.
+2. Per-series split: every series that ever detected the star (a, b, i) ends before 1950; the post-1950 series (rb, rh) detected it only rarely (7/134, 7/50) even pre-1950. The light-curve silence after 1950 is fully explained without an event.
+
+## Ruling
+
+Closed at the cutout gate: absence not established. Unlike the gate kills proven by positive image evidence (eri S033201024, peg APASS_J220036.5+245104), nothing here shows the star present after 1950 either; DASCH simply cannot decide this position, because the target sits inside a brighter neighbor's halo on every late plate and the fine series that resolved it stopped covering the field in 1950. The candidate does not survive as a live candidate and is not reportable as a faint episode. It is not a discovery.

@@ -1,0 +1,58 @@
+[
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 60.0,
+    "status": "present",
+    "peak": true,
+    "ap_sig": 24.096563995306916,
+    "mirror_sig": -0.721657882458599
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 100.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 19.480607445634707,
+    "mirror_sig": -1.2793563677683604
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 140.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 16.18296835428796,
+    "mirror_sig": -1.4704093276720291
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 180.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 17.492221000991336,
+    "mirror_sig": -0.9373850260033532
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 220.0,
+    "status": "present",
+    "peak": true,
+    "ap_sig": 23.121891688918854,
+    "mirror_sig": -0.5362235964387098
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 260.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 24.492565729987685,
+    "mirror_sig": -0.22614225079092667
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 300.0,
+    "status": "ambiguous",
+    "peak": false,
+    "ap_sig": 23.958590139561437,
+    "mirror_sig": 2.0190619798872596
+  }
+]

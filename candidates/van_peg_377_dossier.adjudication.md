@@ -1,31 +1,27 @@
 # Adjudication: N0330031725 (field peg) - vanished flag
 
-Date: 2026-12-22. Dossier: `van_peg_377_dossier.md`.
+Date: 2026-12-22 (cutout gate added same day). Dossier: `van_peg_377_dossier.md`.
 
-## Ruling: **UNRESOLVED - live candidate**
+## Ruling: **UNRESOLVED - live candidate (cutout gate SURVIVED)**
 
-What is established:
-- The star exists today: Gaia DR3 has it 0.07 arcsec from the
-  catalog position at G = 12.495629, consistent with its APASS stdmag
-  13.55. It did not vanish permanently.
-- The DASCH absence is not cut-manufactured (late raw detections are
-  zero) and not a field-wide coverage effect (field control in the
-  dossier: only 1% of the
-  field's screenable sources end before 1950).
-- Proper motion (4.0 mas/yr, ~0.3
-  arcsec since 1950) is too small to walk it out of the extraction
-  window.
+What is established (dossier): the star is in Gaia DR3 today at
+catalog brightness; the late absence is not cut-manufactured and
+not a field-wide coverage cliff; proper motion is too small.
 
-Open question: why does DASCH stop detecting a star that is still there
-after 1946.8, across 40 deep
-opportunities? The candidates are a decades-long faint episode (the star
-really was below the plate limit for ~40 years and has since recovered -
-an astrophysical claim that would need the cutout gate), a positional /
-extraction failure on the late plate series at this position, or an
-identity problem in the early detections.
+**Cutout gate (2026-12-22): SURVIVED.** Both late deep plates
+read absent (mc 37104, lim 17.4: mirror excess -0.6 sigma; rh
+15489, lim 16.1: -0.1 sigma; witnesses at 11-15 sigma). This is
+the reddest of the eleven (color 1.79), and the queue's
+red-source rule cuts in the candidate's favor here: the deepest
+plates in its set are exactly the ones that show nothing. The
+control reads present at 12.9 sigma. Detail in the dossier's
+cutout-gate section.
 
-Required next steps, in order: (1) plate cutouts on 2-3 late deep plates
-at the catalog position with comparison stars; (2) Helium critique of
-this dossier (blocked 2026-12-22 by the free-tier daily quota, HTTP 429;
-retry after reset); (3) VSX check. Until then the source stays a live
-candidate. It is NOT a discovery and must not be described as one.
+Open question: decades-long faint episode (for a red source,
+a B-band episode is also the easiest to hide in). Next steps:
+Helium critique of the updated dossier, then VSX check. It is
+NOT a discovery and must not be described as one.
+
+## Critique status (2026-12-22)
+
+The Helium critique was attempted twice on 2026-12-22 (initial run and a retry round) and blocked both times: the free-tier calls returned no complete response (empty .gemini-response.json on disk, verified). This matches the evening's pattern - two critiques completed early (lib, hya J093958), then every subsequent call failed. The critique remains pending; this candidate's gate ruling stands on the cutout evidence above and is not final until a critique is adjudicated.

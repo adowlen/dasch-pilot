@@ -69,3 +69,36 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+## Plate cutout gate (2026-12-22)
+
+Method: daschlab cutouts (835x835 px, 1.44 arcsec/px, WCS-
+registered) on late deep plates (year >= 1950, limiting_mag_local in
+[m_early+1.0, m_early+3.5], after the last good detection), selected
+round-robin across series, plus one early control plate where the
+star was detected near m_early. Each cutout is measured with
+aperture photometry (r = 4 px) at the WCS-predicted position of
+every refcat star, a peak/prominence finder, and a mirror test: the
+target's aperture is compared against the local halo level of the
+strongest nearby interferer, modeled from a 12-angle ring at the
+target's own radius (adjacent-angle samples). A plate reads
+"present" only with a genuine peak at the position or a mirror
+excess >= 4 sigma over the local halo model; "absent" requires
+excess <= 2 sigma with plate sensitivity proven (in-frame witness
+stars of similar magnitude detected, or comparison stars detected
+at normal magnitudes on the same plates from their own light
+curves); anything else is "ambiguous" or "contaminated". The
+classifier was calibrated on the control plates and on visual
+inspection of the contested cutouts (code/check_vanished_cutouts.py,
+runs/2026-12-22-cutout-gate/).
+
+Interferer geometry: nearest refcat neighbor APASS_J034154.3-251046 (stdmag 15.02) at 6.6 arcsec; 2 refcat entries within 15 arcsec. Comparison stars detected at normal magnitudes on the late plates: True.
+
+| series | platenum | year | lim | status | peak | ap_sig | mirror_sig |
+|---|---|---|---|---|---|---|---|
+| b | 75708 | 1951.1 | 17.30 | ambiguous | no | 31 | 2.7 |
+| mf | 39414 | 1951.0 | 16.95 | absent | no | 26 | 0.5 |
+| rb | 17024 | 1952.0 | 16.06 | absent | no | 14 | -0.1 |
+| b | 68128 | 1942.9 | 15.79 | present | no | 15 | 7.3 | (early control)
+
+**Gate verdict: SURVIVES (absent branch).** mf 39414 and rb 17024 read absent (mirror excess 0.5 and -0.1 sigma, witnesses at 28 and 11 sigma); b 75708 reads ambiguous (broad flux at the position, mirror excess 2.7 sigma, no core). The control reads present (7.3 sigma). Only 25 deep opportunities exist for this candidate, the fewest of the eleven; the two clean plates are decisive against presence at catalog brightness.

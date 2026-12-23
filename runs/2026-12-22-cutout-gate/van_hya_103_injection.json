@@ -1,0 +1,170 @@
+[
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 60.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 17.204686700545885,
+    "mirror_sig": 0.1288090074354448
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 100.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 16.60874902755144,
+    "mirror_sig": -0.09147374377870923
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 140.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 13.579460177748398,
+    "mirror_sig": -0.9543298517020472
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 180.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 8.970720324965678,
+    "mirror_sig": -1.6071614199006572
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 220.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 7.977402066196982,
+    "mirror_sig": -1.0524400446992583
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 260.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 6.545721668980649,
+    "mirror_sig": -3.1929870072945445
+  },
+  {
+    "plate": "rb 16659",
+    "angle_offset_deg": 300.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 10.909309545604135,
+    "mirror_sig": -0.8760591665731222
+  },
+  {
+    "plate": "ac 41913",
+    "angle_offset_deg": 60.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": -0.9431932090769365,
+    "mirror_sig": -4.049430308395571
+  },
+  {
+    "plate": "ac 41913",
+    "angle_offset_deg": 100.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 2.071463403059439,
+    "mirror_sig": -1.5607606481165286
+  },
+  {
+    "plate": "ac 41913",
+    "angle_offset_deg": 140.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 4.250800069769997,
+    "mirror_sig": -1.2975997969327728
+  },
+  {
+    "plate": "ac 41913",
+    "angle_offset_deg": 180.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 9.340181672476433,
+    "mirror_sig": -0.7384517767004978
+  },
+  {
+    "plate": "ac 41913",
+    "angle_offset_deg": 220.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 12.073004646356289,
+    "mirror_sig": -0.05128878661610807
+  },
+  {
+    "plate": "ac 41913",
+    "angle_offset_deg": 260.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 10.97246786379271,
+    "mirror_sig": -0.6321270331872634
+  },
+  {
+    "plate": "ac 41913",
+    "angle_offset_deg": 300.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 7.315482838399732,
+    "mirror_sig": -1.439111325405396
+  },
+  {
+    "plate": "dsb 707",
+    "angle_offset_deg": 60.0,
+    "status": "present",
+    "peak": true,
+    "ap_sig": 19.919954048729597,
+    "mirror_sig": 0.2542920651939738
+  },
+  {
+    "plate": "dsb 707",
+    "angle_offset_deg": 100.0,
+    "status": "present",
+    "peak": true,
+    "ap_sig": 21.234920952484543,
+    "mirror_sig": 1.434313990955926
+  },
+  {
+    "plate": "dsb 707",
+    "angle_offset_deg": 140.0,
+    "status": "present",
+    "peak": true,
+    "ap_sig": 20.398696292593293,
+    "mirror_sig": 8.938833855148184
+  },
+  {
+    "plate": "dsb 707",
+    "angle_offset_deg": 180.0,
+    "status": "present",
+    "peak": true,
+    "ap_sig": 20.246035341192687,
+    "mirror_sig": 6.574346541178659
+  },
+  {
+    "plate": "dsb 707",
+    "angle_offset_deg": 220.0,
+    "status": "present",
+    "peak": true,
+    "ap_sig": 20.247273404537623,
+    "mirror_sig": 0.5312073969802716
+  },
+  {
+    "plate": "dsb 707",
+    "angle_offset_deg": 260.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 21.777215995414625,
+    "mirror_sig": 1.7031875949142024
+  },
+  {
+    "plate": "dsb 707",
+    "angle_offset_deg": 300.0,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 21.356931874242264,
+    "mirror_sig": 1.4834640160729207
+  }
+]

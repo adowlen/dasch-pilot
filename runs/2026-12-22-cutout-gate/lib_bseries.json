@@ -1,0 +1,35 @@
+[
+  {
+    "plate": "b 72149",
+    "year": 1946.65,
+    "lim": 16.324076,
+    "status": "present",
+    "peak": true,
+    "ap_sig": 21.616059948539593,
+    "mirror_sig": 8.485294117647058,
+    "witness_median_ap_sig": null,
+    "n_witnesses": 0
+  },
+  {
+    "plate": "b 75474",
+    "year": 1950.59,
+    "lim": 15.441873,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 21.68916214186628,
+    "mirror_sig": 0.11147540983606558,
+    "witness_median_ap_sig": null,
+    "n_witnesses": 0
+  },
+  {
+    "plate": "b 72879",
+    "year": 1947.46,
+    "lim": 15.326381,
+    "status": "absent",
+    "peak": false,
+    "ap_sig": 27.59658164247131,
+    "mirror_sig": -0.02786809103576405,
+    "witness_median_ap_sig": null,
+    "n_witnesses": 0
+  }
+]

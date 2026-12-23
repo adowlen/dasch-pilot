@@ -69,3 +69,35 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+## Plate cutout gate (2026-12-22)
+
+Method: daschlab cutouts (835x835 px, 1.44 arcsec/px, WCS-
+registered) on late deep plates (year >= 1950, limiting_mag_local in
+[m_early+1.0, m_early+3.5], after the last good detection), selected
+round-robin across series, plus one early control plate where the
+star was detected near m_early. Each cutout is measured with
+aperture photometry (r = 4 px) at the WCS-predicted position of
+every refcat star, a peak/prominence finder, and a mirror test: the
+target's aperture is compared against the local halo level of the
+strongest nearby interferer, modeled from a 12-angle ring at the
+target's own radius (adjacent-angle samples). A plate reads
+"present" only with a genuine peak at the position or a mirror
+excess >= 4 sigma over the local halo model; "absent" requires
+excess <= 2 sigma with plate sensitivity proven (in-frame witness
+stars of similar magnitude detected, or comparison stars detected
+at normal magnitudes on the same plates from their own light
+curves); anything else is "ambiguous" or "contaminated". The
+classifier was calibrated on the control plates and on visual
+inspection of the contested cutouts (code/check_vanished_cutouts.py,
+runs/2026-12-22-cutout-gate/).
+
+Interferer geometry: nearest refcat neighbor APASS_J215808.4+253411 (stdmag 14.85) at 7.4 arcsec; 2 refcat entries within 15 arcsec. Comparison stars detected at normal magnitudes on the late plates: True.
+
+| series | platenum | year | lim | status | peak | ap_sig | mirror_sig |
+|---|---|---|---|---|---|---|---|
+| mc | 37104 | 1951.6 | 17.39 | absent | no | 10 | -0.6 |
+| rh | 15489 | 1950.8 | 16.11 | absent | no | 17 | -0.1 |
+| mc | 14199 | 1917.9 | 15.73 | present | no | 16 | 12.9 | (early control)
+
+**Gate verdict: SURVIVES (absent branch).** Both late deep plates read absent (mc 37104 at lim 17.4, rh 15489 at lim 16.1; mirror excesses -0.6 and -0.1 sigma with witnesses at 11-15 sigma). This is the reddest candidate (color 1.79); the queue's red-source rule requires deep-plate corroboration, and these are the deepest plates in its set - they show nothing. The control reads present (12.9 sigma).

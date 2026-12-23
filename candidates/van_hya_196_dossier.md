@@ -70,3 +70,35 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+## Plate cutout gate (2026-12-22)
+
+Method: daschlab cutouts (835x835 px, 1.44 arcsec/px, WCS-
+registered) on late deep plates (year >= 1950, limiting_mag_local in
+[m_early+1.0, m_early+3.5], after the last good detection), selected
+round-robin across series, plus one early control plate where the
+star was detected near m_early. Each cutout is measured with
+aperture photometry (r = 4 px) at the WCS-predicted position of
+every refcat star, a peak/prominence finder, and a mirror test: the
+target's aperture is compared against the local halo level of the
+strongest nearby interferer, modeled from a 12-angle ring at the
+target's own radius (adjacent-angle samples). A plate reads
+"present" only with a genuine peak at the position or a mirror
+excess >= 4 sigma over the local halo model; "absent" requires
+excess <= 2 sigma with plate sensitivity proven (in-frame witness
+stars of similar magnitude detected, or comparison stars detected
+at normal magnitudes on the same plates from their own light
+curves); anything else is "ambiguous" or "contaminated". The
+classifier was calibrated on the control plates and on visual
+inspection of the contested cutouts (code/check_vanished_cutouts.py,
+runs/2026-12-22-cutout-gate/).
+
+Interferer geometry: nearest refcat neighbor S121320234 (stdmag 13.08) at 15.9 arcsec; 0 refcat entries within 15 arcsec. Comparison stars detected at normal magnitudes on the late plates: True.
+
+| series | platenum | year | lim | status | peak | ap_sig | mirror_sig |
+|---|---|---|---|---|---|---|---|
+| dsb | 727 | 1981.3 | 17.02 | absent | no | 3 | -0.3 |
+| rb | 16659 | 1950.4 | 16.26 | absent | no | 13 | -0.2 |
+| b | 31307 | 1903.0 | 15.49 | ambiguous | no | 13 | 3.9 | (early control)
+
+**Gate verdict: SURVIVES (absent branch).** Both late deep plates read absent (dsb 727: aperture signal 2.7 sigma, flat; rb 16659: mirror excess -0.2 sigma with witnesses at 8 sigma). The control plate is blend-limited (stdmag 13.1 neighbor at 16 arcsec; control mirror excess +3.9 sigma, aperture 12.8 sigma), so the calibration is weaker than for the other survivors, but the late plates' own witness stars prove sensitivity and the target position carries no excess over the neighbor's halo.

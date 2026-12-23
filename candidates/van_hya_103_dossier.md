@@ -70,3 +70,45 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+## Plate cutout gate (2026-12-22)
+
+Method: daschlab cutouts (835x835 px, 1.44 arcsec/px, WCS-
+registered) on late deep plates (year >= 1950, limiting_mag_local in
+[m_early+1.0, m_early+3.5], after the last good detection), selected
+round-robin across series, plus one early control plate where the
+star was detected near m_early. Each cutout is measured with
+aperture photometry (r = 4 px) at the WCS-predicted position of
+every refcat star, a peak/prominence finder, and a mirror test: the
+target's aperture is compared against the local halo level of the
+strongest nearby interferer, modeled from a 12-angle ring at the
+target's own radius (adjacent-angle samples). A plate reads
+"present" only with a genuine peak at the position or a mirror
+excess >= 4 sigma over the local halo model; "absent" requires
+excess <= 2 sigma with plate sensitivity proven (in-frame witness
+stars of similar magnitude detected, or comparison stars detected
+at normal magnitudes on the same plates from their own light
+curves); anything else is "ambiguous" or "contaminated". The
+classifier was calibrated on the control plates and on visual
+inspection of the contested cutouts (code/check_vanished_cutouts.py,
+runs/2026-12-22-cutout-gate/).
+
+Interferer geometry: nearest refcat neighbor APASS_J093958.6-100141 (stdmag 12.91) at 25.9 arcsec; 0 refcat entries within 15 arcsec. Comparison stars detected at normal magnitudes on the late plates: True.
+
+| series | platenum | year | lim | status | peak | ap_sig | mirror_sig |
+|---|---|---|---|---|---|---|---|
+| rb | 16659 | 1950.4 | 16.30 | absent | no | 12 | -0.2 |
+| dsb | 707 | 1981.2 | 15.74 | ambiguous | no | 11 | 3.5 |
+| ac | 41913 | 1951.2 | 15.42 | absent | no | 4 | -1.0 |
+| a | 5224 | 1901.4 | 15.01 | present | no | 9 | 8.9 | (early control)
+
+**Gate verdict: SURVIVES (absent branch).** rb 16659 and ac 41913 read absent with witnesses; dsb 707 reads ambiguous (3.5 sigma shoulder excess inside the stdmag 12.9 neighbor's halo at 26 arcsec, no core - the same patrol-plate pattern adjudicated for hya J093932). The control reads present (mirror excess 8.9 sigma). No plate shows the star at catalog brightness.
+
+## Cutout gate addendum (2026-12-22, critique adjudication)
+
+The Helium critique of this dossier was adjudicated with two new analyses (full text in the adjudication file), and the gate verdict is REVISED:
+
+1. **Per-series split.** Every series that ever detected the star (a 7/8, b 11/13, i 6/6, mf 60/171 pre-1950 deep rows) has ZERO deep plates after 1950. Every series present after 1950 (rb 0/73, ac 0/12, am 0/11, ax 0/23, rh 0/28 pre-1950) never detected it in any era. The light-curve record is fully explained by the series mix plus the 25.9-arcsec neighbor blend.
+2. **Synthetic injection.** A full-brightness 13.98-mag star injected at the target's exact 25.9-arcsec radius from APASS_J093958.6-100141 at seven other angles: rb 16659 reads it ABSENT 7/7 and ac 41913 ABSENT 7/7 - the mirror test is blind in this geometry on both plates (adjacent-angle ring samples sit 9.3 px from the target center and absorb the star into the halo model). On dsb 707 the gate works (5/7 present via peak) - and the real target there reads a +3.5 sigma excess, consistent with present-but-fainter, not absent.
+
+Revised outcome: KILLED at the gate. Both "absent" plates are proven non-probative, the only functional plate shows an excess, and the light-curve record needs no event. The critique's KILL recommendation is sustained (its Gaia-presence argument alone would not have sufficed; the calibration data decides it).

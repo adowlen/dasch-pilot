@@ -1,31 +1,29 @@
 # Adjudication: APASS_J094112.4-093512 (field hya) - vanished flag
 
-Date: 2026-12-22. Dossier: `van_hya_149_dossier.md`.
+Date: 2026-12-22 (cutout gate added same day). Dossier: `van_hya_149_dossier.md`.
 
-## Ruling: **UNRESOLVED - live candidate**
+## Ruling: **UNRESOLVED - live candidate (cutout gate SURVIVED)**
 
-What is established:
-- The star exists today: Gaia DR3 has it 0.45 arcsec from the
-  catalog position at G = 12.588332, consistent with its APASS stdmag
-  13.42. It did not vanish permanently.
-- The DASCH absence is not cut-manufactured (late raw detections are
-  zero) and not a field-wide coverage effect (field control in the
-  dossier: only 2% of the
-  field's screenable sources end before 1950).
-- Proper motion (29.0 mas/yr, ~1.9
-  arcsec since 1950) is too small to walk it out of the extraction
-  window.
+What is established (dossier): the star is in Gaia DR3 today at
+catalog brightness (G = 12.59, 0.5 arcsec); the late absence is
+not cut-manufactured and not a field-wide coverage cliff; proper
+motion is too small. Its last good detection (1938.2) is the
+earliest of the eleven.
 
-Open question: why does DASCH stop detecting a star that is still there
-after 1938.2, across 127 deep
-opportunities? The candidates are a decades-long faint episode (the star
-really was below the plate limit for ~40 years and has since recovered -
-an astrophysical claim that would need the cutout gate), a positional /
-extraction failure on the late plate series at this position, or an
-identity problem in the early detections.
+**Cutout gate (2026-12-22): SURVIVED.** 15 plates examined: 0
+present, 8 absent, 7 ambiguous. Two deep patrol plates (dsb 707,
+dnb 856) read present under the first (3-point mirror) halo model;
+the ring halo model and direct visual inspection showed a merged
+blend dominated by the bright neighbor (Gaia G 9.6) 26 arcsec
+away, with no core at the target position on any plate. The
+sharp-series plates of 1950-1953 (rb, ac, am, rh, ax) show no
+target image. Detail in the dossier's cutout-gate section.
 
-Required next steps, in order: (1) plate cutouts on 2-3 late deep plates
-at the catalog position with comparison stars; (2) Helium critique of
-this dossier (blocked 2026-12-22 by the free-tier daily quota, HTTP 429;
-retry after reset); (3) VSX check. Until then the source stays a live
-candidate. It is NOT a discovery and must not be described as one.
+Open question: a decades-long faint episode beginning before
+1938 is the leading explanation. Next steps: Helium critique of
+the updated dossier, then VSX check. It is NOT a discovery and
+must not be described as one.
+
+## Calibration addendum (2026-12-22)
+
+Injection and per-series follow-ups (dossier addendum has the numbers) reduce confidence without reversing the ruling: the gate is only partially sensitive at this 25.6-arcsec geometry (2/7 injected stars detected on rb 16659), and the light curve alone would be weak (rb extracted the star once in 128 pre-1950 deep rows; the detecting fine series end in 1950). What carries the candidate is the image record across 15 plates and four series: no stellar core at the position on any of them, including sharp plates where the neighbor 18 px away is resolved and where injections are caught a fair fraction of the time. Ruling stands: SURVIVES the cutout gate, confidence reduced from the raw counts. Helium critique still pending (two rounds of free-tier attempts on 2026-12-22 all blocked); this candidate is not final until the critique is adjudicated.

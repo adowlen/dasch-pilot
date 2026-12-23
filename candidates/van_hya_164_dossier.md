@@ -70,3 +70,41 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+## Plate cutout gate (2026-12-22)
+
+Method: daschlab cutouts (835x835 px, 1.44 arcsec/px, WCS-
+registered) on late deep plates (year >= 1950, limiting_mag_local in
+[m_early+1.0, m_early+3.5], after the last good detection), selected
+round-robin across series, plus one early control plate where the
+star was detected near m_early. Each cutout is measured with
+aperture photometry (r = 4 px) at the WCS-predicted position of
+every refcat star, a peak/prominence finder, and a mirror test: the
+target's aperture is compared against the local halo level of the
+strongest nearby interferer, modeled from a 12-angle ring at the
+target's own radius (adjacent-angle samples). A plate reads
+"present" only with a genuine peak at the position or a mirror
+excess >= 4 sigma over the local halo model; "absent" requires
+excess <= 2 sigma with plate sensitivity proven (in-frame witness
+stars of similar magnitude detected, or comparison stars detected
+at normal magnitudes on the same plates from their own light
+curves); anything else is "ambiguous" or "contaminated". The
+classifier was calibrated on the control plates and on visual
+inspection of the contested cutouts (code/check_vanished_cutouts.py,
+runs/2026-12-22-cutout-gate/).
+
+Interferer geometry: nearest refcat neighbor S1213231126 (stdmag 14.63) at 4.8 arcsec; 2 refcat entries within 15 arcsec. Comparison stars detected at normal magnitudes on the late plates: True.
+
+| series | platenum | year | lim | status | peak | ap_sig | mirror_sig |
+|---|---|---|---|---|---|---|---|
+| rb | 16659 | 1950.4 | 16.26 | ambiguous | no | 9 | -1.3 |
+| dsb | 707 | 1981.2 | 15.75 | ambiguous | no | 12 | 0.1 |
+| ac | 41913 | 1951.2 | 15.54 | ambiguous | no | 4 | -0.5 |
+| rh | 15240 | 1950.0 | 15.36 | ambiguous | no | 12 | 0.0 |
+| am | 28433 | 1953.1 | 15.25 | ambiguous | no | 11 | -0.5 |
+| ax | 4628 | 1950.1 | 15.08 | ambiguous | no | 11 | 0.1 |
+| dnb | 856 | 1974.9 | 15.03 | ambiguous | no | 14 | -0.2 |
+| rb | 16667 | 1950.4 | 16.09 | ambiguous | no | 10 | -1.5 |
+| a | 5778 | 1902.3 | 14.67 | ambiguous | no | 61 | 0.1 | (early control)
+
+**Gate verdict: DIES (cut-6 blend).** The cutouts cannot decide this candidate and were never going to: a brighter refcat star (S1213231125, stdmag 12.23) sits 5.7 arcsec away and a second entry (stdmag 14.63) at 4.8 arcsec - inside one DASCH image width. Every plate, including the early control, is a single blended image (control aperture signal 61 sigma is the blend, not the target). Per the queue's cut 6 (every refcat entry within 15 arcsec, especially brighter ones), the candidate's photometry was never separable; the flag is a blend artifact.

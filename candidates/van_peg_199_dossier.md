@@ -69,3 +69,39 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+## Plate cutout gate (2026-12-22)
+
+Method: daschlab cutouts (835x835 px, 1.44 arcsec/px, WCS-
+registered) on late deep plates (year >= 1950, limiting_mag_local in
+[m_early+1.0, m_early+3.5], after the last good detection), selected
+round-robin across series, plus one early control plate where the
+star was detected near m_early. Each cutout is measured with
+aperture photometry (r = 4 px) at the WCS-predicted position of
+every refcat star, a peak/prominence finder, and a mirror test: the
+target's aperture is compared against the local halo level of the
+strongest nearby interferer, modeled from a 12-angle ring at the
+target's own radius (adjacent-angle samples). A plate reads
+"present" only with a genuine peak at the position or a mirror
+excess >= 4 sigma over the local halo model; "absent" requires
+excess <= 2 sigma with plate sensitivity proven (in-frame witness
+stars of similar magnitude detected, or comparison stars detected
+at normal magnitudes on the same plates from their own light
+curves); anything else is "ambiguous" or "contaminated". The
+classifier was calibrated on the control plates and on visual
+inspection of the contested cutouts (code/check_vanished_cutouts.py,
+runs/2026-12-22-cutout-gate/).
+
+Interferer geometry: nearest refcat neighbor APASS_J220036.9+245102 (stdmag 13.72) at 6.0 arcsec; 2 refcat entries within 15 arcsec. Comparison stars detected at normal magnitudes on the late plates: True.
+
+| series | platenum | year | lim | status | peak | ap_sig | mirror_sig |
+|---|---|---|---|---|---|---|---|
+| mc | 37104 | 1951.6 | 17.14 | ambiguous | no | 2 | -1.9 |
+| rh | 15489 | 1950.8 | 16.19 | ambiguous | no | 13 | -0.1 |
+| dnb | 3784 | 1983.8 | 15.43 | ambiguous | no | 9 | -0.3 |
+| dny | 1360 | 1966.8 | 15.00 | present | yes | 9 | 0.2 |
+| ac | 41739 | 1950.7 | 15.00 | ambiguous | no | 1 | -0.1 |
+| mc | 40228 | 1979.7 | 17.11 | present | yes | 35 | -0.1 |
+| a | 2014 | 1896.6 | 14.61 | ambiguous | no | nan | nan | (early control)
+
+**Gate verdict: DIES (deblend artifact).** An equal-brightness refcat companion (APASS_J220036.9+245102, stdmag 13.7 vs the target's 13.80) sits 6 arcsec away - 4 px, inside one DASCH image on every plate. Flux IS present at the blend position on late plates (mc 40228, 1980: aperture signal 34.6 sigma with a peak at the position; dny 1360, 1967: peak at the position), so the pair never vanished; DASCH simply stopped filing flux under this entry after 1946.8. A deblend/catalog artifact of exactly the src_033 family. The candidate dies.

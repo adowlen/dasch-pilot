@@ -1,0 +1,351 @@
+=== van_lib_110 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_lib_110`
+- Query target: `15:21:00.8 -15:32:13
+- Refcat: 670 sources from `apass`
+- Exposures: 9142 relevant exposures
+  van_lib_110 plate dsr 59 1970.5 -> contaminated
+  van_lib_110 plate dsb 84 1970.6 -> contaminated
+  van_lib_110 plate dsy 74 1970.5 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_lib_110/cutouts/09007_dnb03001m0s0.fits`
+  van_lib_110 plate dnb 3001 1982.2 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 8 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_lib_110/cutouts/08328_am28209m1s0.fits`
+  van_lib_110 plate am 28209 1951.6 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_lib_110/cutouts/08075_ac41568m2s0.fits`
+  van_lib_110 plate ac 41568 1950.3 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_lib_110/cutouts/08775_dny00109m0s0.fits`
+  van_lib_110 plate dny 109 1968.4 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 7 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_lib_110/cutouts/08260_kh00092m0s0.fits`
+  van_lib_110 plate kh 92 1951.2 -> ambiguous
+van_lib_110 INCONCLUSIVE ['contaminated', 'contaminated', 'contaminated', 'contaminated', 'contaminated', 'contaminated', 'contaminated', 'ambiguous'] ctrl: present
+=== van_peg_373 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 22:02:33.5 +25:14:05
+- Querying API ...
+- Retrieved 967 sources from reference catalog "apass" in 6 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 17667 relevant exposures in 35 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 3573 rows in 8 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/lightcurves/N0330002573.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 7 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/cutouts/15955_mc36897m0s0.fits`
+  van_peg_373 plate mc 36897 1950.7 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/cutouts/16189_rh15489m1s0.fits`
+  van_peg_373 plate rh 15489 1950.8 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/cutouts/17368_dnb00223m0s0.fits`
+  van_peg_373 plate dnb 223 1968.8 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 8 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/cutouts/17349_dny01360m0s0.fits`
+  van_peg_373 plate dny 1360 1966.8 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 9 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/cutouts/16177_ac41795m0s0.fits`
+  van_peg_373 plate ac 41795 1950.8 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 9 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/cutouts/15685_mc36867m0s0.fits`
+  van_peg_373 plate mc 36867 1950.6 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 8 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/cutouts/16512_rh15741m1s0.fits`
+  van_peg_373 plate rh 15741 1951.7 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/cutouts/17495_dnb03175m1s0.fits`
+  van_peg_373 plate dnb 3175 1982.6 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 7 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/cutouts/04412_mc13171m0s0.fits`
+- Querying API ...
+- Fetched 3598 rows in 12 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/lightcurves/APASS_J220236.3+251306.ecsv`
+- Querying API ...
+- Fetched 3551 rows in 13 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/lightcurves/N033000218113.ecsv`
+- Querying API ...
+- Fetched 3551 rows in 12 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_peg_373/lightcurves/APASS_J220223.7+251608.ecsv`
+van_peg_373 INCONCLUSIVE ['contaminated', 'contaminated', 'contaminated', 'ambiguous', 'ambiguous', 'ambiguous', 'contaminated', 'contaminated'] ctrl: ambiguous
+=== van_hya_149 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 9:41:12.4 -9:35:12
+- Querying API ...
+- Retrieved 434 sources from reference catalog "apass" in 5 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 8351 relevant exposures in 19 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 2664 rows in 8 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/lightcurves/APASS_J094112.4-093512.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/cutouts/07202_rb16659m0s0.fits`
+  van_hya_149 plate rb 16659 1950.4 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/cutouts/08173_dsb00707m0s0.fits`
+  van_hya_149 plate dsb 707 1981.2 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/cutouts/07496_am28161m0s0.fits`
+  van_hya_149 plate am 28161 1951.2 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/cutouts/07486_ac41913m0s0.fits`
+  van_hya_149 plate ac 41913 1951.2 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/cutouts/06984_rh15236m0s0.fits`
+  van_hya_149 plate rh 15236 1950.0 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/cutouts/07057_ax04628m0s0.fits`
+  van_hya_149 plate ax 4628 1950.1 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/cutouts/08066_dnb00856m0s0.fits`
+  van_hya_149 plate dnb 856 1974.9 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/cutouts/08014_dsy00198m0s0.fits`
+  van_hya_149 plate dsy 198 1971.3 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 10 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/cutouts/00060_i12692m0s0.fits`
+- Querying API ...
+- Fetched 2659 rows in 9 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/lightcurves/S12132315802.ecsv`
+- Querying API ...
+- Fetched 2648 rows in 9 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/lightcurves/S12132315803.ecsv`
+- Querying API ...
+- Fetched 2641 rows in 8 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_149/lightcurves/S12132315738.ecsv`
+van_hya_149 INCONCLUSIVE ['contaminated', 'contaminated', 'ambiguous', 'contaminated', 'contaminated', 'ambiguous', 'contaminated', 'contaminated'] ctrl: contaminated
+=== van_hya_081 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 9:39:32.1 -9:21:46
+- Querying API ...
+- Retrieved 420 sources from reference catalog "apass" in 5 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 8315 relevant exposures in 19 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 2701 rows in 9 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/lightcurves/APASS_J093932.1-092146.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/cutouts/07166_rb16659m0s0.fits`
+  van_hya_081 plate rb 16659 1950.4 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/cutouts/08137_dsb00707m0s0.fits`
+  van_hya_081 plate dsb 707 1981.2 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 7 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/cutouts/07448_ac41913m0s0.fits`
+  van_hya_081 plate ac 41913 1951.2 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/cutouts/07642_am28433m0s0.fits`
+  van_hya_081 plate am 28433 1953.1 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/cutouts/06950_rh15236m0s0.fits`
+  van_hya_081 plate rh 15236 1950.0 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/cutouts/07055_ax04629m0s0.fits`
+  van_hya_081 plate ax 4629 1950.1 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/cutouts/08030_dnb00856m0s0.fits`
+  van_hya_081 plate dnb 856 1974.9 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/cutouts/07978_dsy00198m0s0.fits`
+  van_hya_081 plate dsy 198 1971.3 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/cutouts/01210_b39982m0s0.fits`
+- Querying API ...
+- Fetched 2689 rows in 6 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/lightcurves/APASS_J093943.1-092151.ecsv`
+- Querying API ...
+- Fetched 2717 rows in 7 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/lightcurves/APASS_J093940.8-091814.ecsv`
+- Querying API ...
+- Fetched 2692 rows in 5 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_081/lightcurves/APASS_J093933.7-091703.ecsv`
+van_hya_081 INCONCLUSIVE ['contaminated', 'contaminated', 'contaminated', 'contaminated', 'contaminated', 'contaminated', 'contaminated', 'contaminated'] ctrl: present
+=== van_hya_164 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 9:41:53.2 -9:28:40
+- Querying API ...
+- Retrieved 407 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 8328 relevant exposures in 15 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 2656 rows in 5 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/lightcurves/APASS_J094153.2-092840.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/cutouts/07178_rb16659m0s0.fits`
+  van_hya_164 plate rb 16659 1950.4 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/cutouts/08150_dsb00707m0s0.fits`
+  van_hya_164 plate dsb 707 1981.2 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/cutouts/07462_ac41913m0s0.fits`
+  van_hya_164 plate ac 41913 1951.2 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/cutouts/06962_rh15240m0s0.fits`
+  van_hya_164 plate rh 15240 1950.0 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/cutouts/07656_am28433m0s0.fits`
+  van_hya_164 plate am 28433 1953.1 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/cutouts/07034_ax04628m0s0.fits`
+  van_hya_164 plate ax 4628 1950.1 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/cutouts/08044_dnb00856m0s0.fits`
+  van_hya_164 plate dnb 856 1974.9 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/cutouts/07180_rb16667m0s0.fits`
+  van_hya_164 plate rb 16667 1950.4 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 9 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/cutouts/00376_a05778m0s0.fits`
+- Querying API ...
+- Fetched 2683 rows in 6 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/lightcurves/APASS_J094149.4-092905.ecsv`
+- Querying API ...
+- Fetched 2653 rows in 5 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/lightcurves/APASS_J094150.5-093029.ecsv`
+- Querying API ...
+- Fetched 2628 rows in 6 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_164/lightcurves/APASS_J094207.2-092639.ecsv`
+van_hya_164 INCONCLUSIVE ['contaminated', 'ambiguous', 'contaminated', 'ambiguous', 'contaminated', 'contaminated', 'ambiguous', 'contaminated'] ctrl: ambiguous
+=== van_eri_157 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 3:38:03.1 -24:58:17
+- Querying API ...
+- Retrieved 242 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 6720 relevant exposures in 12 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 1472 rows in 3 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/lightcurves/S033201024.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/cutouts/06591_b76608m0s0.fits`
+  van_eri_157 plate b 76608 1953.1 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/cutouts/06302_mf39414m0s0.fits`
+  van_eri_157 plate mf 39414 1951.0 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/cutouts/06067_rb16771m1s0.fits`
+  van_eri_157 plate rb 16771 1950.7 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/cutouts/05995_ax04623m0s0.fits`
+  van_eri_157 plate ax 4623 1950.0 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/cutouts/06657_dsb00429m0s0.fits`
+  van_eri_157 plate dsb 429 1972.9 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/cutouts/06586_am28414m0s0.fits`
+  van_eri_157 plate am 28414 1953.0 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/cutouts/06649_dsy00171m0s0.fits`
+  van_eri_157 plate dsy 171 1971.0 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/cutouts/06174_b75650m0s0.fits`
+  van_eri_157 plate b 75650 1950.9 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/cutouts/00128_b14530m0s0.fits`
+- Querying API ...
+- Fetched 1494 rows in 4 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/lightcurves/S033201015.ecsv`
+- Querying API ...
+- Fetched 1457 rows in 3 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/lightcurves/APASS_J033750.7-245711.ecsv`
+- Querying API ...
+- Fetched 1524 rows in 3 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_eri_157/lightcurves/APASS_J033756.6-250137.ecsv`
+van_eri_157 INCONCLUSIVE ['contaminated', 'contaminated', 'contaminated', 'contaminated', 'contaminated', 'contaminated', 'ambiguous', 'contaminated'] ctrl: contaminated
+=== van_hya_196 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 9:38:05.9 -9:34:18
+- Querying API ...
+- Retrieved 452 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 8341 relevant exposures in 15 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 2637 rows in 5 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/lightcurves/S121320232.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/cutouts/08167_dsb00727m0s0.fits`
+  van_hya_196 plate dsb 727 1981.3 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/cutouts/07201_rb16659m0s0.fits`
+  van_hya_196 plate rb 16659 1950.4 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/cutouts/07483_ac41913m0s0.fits`
+  van_hya_196 plate ac 41913 1951.2 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 8 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/cutouts/07679_am28433m0s0.fits`
+  van_hya_196 plate am 28433 1953.1 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 8 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/cutouts/07484_rh15590m0s0.fits`
+  van_hya_196 plate rh 15590 1951.2 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 8 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/cutouts/07059_ax04628m0s0.fits`
+  van_hya_196 plate ax 4628 1950.1 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 9 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/cutouts/08057_dnb00856m0s0.fits`
+  van_hya_196 plate dnb 856 1974.9 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 8 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/cutouts/08163_dsb00707m0s0.fits`
+  van_hya_196 plate dsb 707 1981.2 -> contaminated
+- Querying API ...
+- Fetched 1399680 bytes in 9 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/cutouts/00415_b31307m0s0.fits`
+- Querying API ...
+- Fetched 2649 rows in 8 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/lightcurves/APASS_J093809.9-093230.ecsv`
+- Querying API ...
+- Fetched 2645 rows in 7 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-22-cutout-gate/sessions/van_hya_196/lightcurves/APASS_J093801.0-093039.ecsv`
+- Querying API ...
