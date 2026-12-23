@@ -93,6 +93,17 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-23 - Vanished-star review + wrong plate dates (Claude).**
+  Full report: `runs/2026-12-23-vanished-star-review/review.md`.
+  All 11 unresolved Program C candidates reviewed on later
+  fine-scale plates. Proposed, awaiting Alex: kill 6 (the star is
+  visible, merged with a brighter neighbor), close 5 as absence not
+  established. Date errors do not explain any of them. Also added:
+  313 plates with a likely wrong DR7 date, in `data/plate-dates/`.
+  Requests, approximate and not added to the API ledger: about 200
+  for this review and 1,550 for the plate-number work on Dec 22, plus
+  the earlier star-clocks downloads, which were not counted.
+
 - **2026-12-22 - Nightly screen: dimming batch 6 + Program C
   piggyback.** Full report: `runs/2026-12-22-nightly-batch6.md`.
   Three new off-plane fields (sex, for, ari): 342 fetched, 303
