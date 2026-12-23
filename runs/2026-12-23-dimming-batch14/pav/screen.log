@@ -1,0 +1,23 @@
+[11:42:52] pav: patch (314.716,-60.244): 673 rows, 673 unique so far
+[11:42:57] pav: patch (315.600,-60.244): 626 rows, 1250 unique so far
+[11:43:02] pav: patch (316.484,-60.244): 643 rows, 1848 unique so far
+[11:43:06] pav: patch (314.716,-59.800): 622 rows, 2433 unique so far
+[11:43:11] pav: patch (315.600,-59.800): 654 rows, 3010 unique so far
+[11:43:16] pav: patch (316.484,-59.800): 638 rows, 3576 unique so far
+[11:43:20] pav: patch (314.716,-59.356): 646 rows, 4189 unique so far
+[11:43:25] pav: patch (315.600,-59.356): 633 rows, 4759 unique so far
+[11:43:30] pav: patch (316.484,-59.356): 609 rows, 5304 unique so far
+[11:43:30] pav: census: 5744 patch rows, 5304 unique
+[11:43:30] pav: fetch band 9.9-14.1: 253 sources
+[11:44:40] pav: processed 25/253 band sources
+[11:44:40] pav: processed 50/253 band sources
+[11:44:40] pav: processed 75/253 band sources
+[11:44:40] pav: processed 100/253 band sources
+[11:44:41] pav: processed 125/253 band sources
+[11:44:41] pav: processed 150/253 band sources
+[11:44:41] pav: processed 175/253 band sources
+[11:44:41] pav: processed 200/253 band sources
+[11:44:41] pav: processed 225/253 band sources
+[11:44:41] pav: processed 250/253 band sources
+[11:44:41] pav: done: 253 band sources, 253 new
+[11:44:41] pav: API requests this field: {'querycat': 9, 'lightcurve': 322, 'total': 331, 'field': 'pav', 'workers': 24}
