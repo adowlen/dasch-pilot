@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-7",
+ "text": "15:47: SIMBAD isn't briefly down. Its home site has been offline since November after a security incident (cds.unistra.fr says so), so my retries since 12:20 were pointless; I should have read that page at the first failure. An official copy is at simbad.cfa.harvard.edu. It timed out twice in my browser, and the South Africa copy didn't connect.",
+ "by": "claude",
+ "t": "2026-12-23T15:59:54.898-07:00",
+ "uid": "3fca6f2c4b"
+}
