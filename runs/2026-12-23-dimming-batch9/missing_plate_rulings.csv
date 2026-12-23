@@ -1,0 +1,5 @@
+field,star,window,proposed_ruling,plates,note
+ind,APASS_J220044.7-542312,1904-1924,Candidate for follow-up,b36099 a07384 a07498 a07501 a07822,"Fainter than 16 comparison stars by 1.3 to 2.0 mag on 7 plates, 1905.4 to 1906.5, two cameras. Normal on b43385 (1912). Not a fade of 5 years or more. See candidates/dim_ind_J220044_dossier.md"
+ind,S3111211145,1929-1934,False alarm,rb01740 rb01987 ax03207 ax03094,Catalog entry 36 arcsec from the star it lists. 67 of 70 missing plates have the star at normal brightness under APASS_J220112.7-550405
+ser,N131302021659,1913-1939,False alarm,ir02079 rh00239,Same problem: 447 of 486 missing plates have the star at normal brightness under APASS_J151343.1+191823
+ser,T148911611,1933-1939,False alarm,a16960 a20012 mc27746 a20065,Close pair. Separate and normal on all four sharp plates

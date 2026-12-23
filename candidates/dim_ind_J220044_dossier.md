@@ -1,0 +1,54 @@
+# Dossier: a deep fade in 1905 to 1906, APASS_J220044.7-542312
+
+By Claude, 2026-12-23. From the missing-plate search on batch 9. **Follow-up candidate only.** Nothing here is a discovery claim. Alex has not ruled.
+
+RA 330.18625, Dec -54.38671. Catalog magnitude 13.09, color 1.53 (red). Known variable: VSX lists it as ASAS J220045-5423.2, type ED, V 11.43, amplitude 0.25 mag, period 216 days.
+
+![Plates and light curve](dim_ind_J220044_star.png)
+
+## What the plates show
+
+Each value is the star's change minus the median change of 16 comparison stars within 27 arcmin, on the same plate.
+
+| Plate | Year | Star vs. normal | Spread of comparison stars |
+|---|---|---|---|
+| B 36099 | 1905.39 | 1.47 mag fainter | 0.10 |
+| B 36237 | 1905.47 | 1.40 | 0.11 |
+| A 7384 | 1905.51 | 1.39 | 0.06 |
+| B 36406 | 1905.53 | 1.32 | 0.26 |
+| A 7498 | 1905.72 | 2.05 | 0.19 |
+| A 7501 | 1905.73 | 1.76 | 0.06 |
+| A 7822 | 1906.52 | 1.97 | 0.08 |
+
+- Seven plates, two cameras, no exceptions between 1905.3 and 1907. B 37052 (1905.76) doesn't list it, and there it's barely visible.
+- By eye it normally outshines both neighbors. On A 7498 and A 7501 it is much fainter than both.
+- It was 0.4 mag faint in 1904, 0.7 in 1907 and 0.5 in 1908 to 1910, and normal on 8 plates from 1911 to 1920.
+- **It faded at other times too:** about 1.0 mag in 1895 (2 plates) and 1920 (3 plates), 0.5 in 1924 (30 plates), and slightly around 1940. It is 0.5 brighter in 1968 to 1975, on different cameras.
+
+## Checks
+
+| Could it be... | Finding |
+|---|---|
+| A bad plate? | No. The comparison stars are normal on all seven |
+| A color effect? | Unlikely. The comparison stars show no matching trend with color. They reach 1.32, not 1.53 |
+| Merging with a neighbor? | No. The nearest brighter or similar star is over 60 arcsec away |
+| A detection filed under another entry? | No. None within 60 arcsec on the missing plates |
+| Wrong plate dates? | None of the seven is on the list |
+
+Five of the seven detections carry quality flags that our normal cuts reject. The two that don't, one on each camera, show the same fade (B 36099 and A 7501).
+
+## What it might be
+
+Not known. A red star with slow fades of one to two magnitudes resembles the three K giants [Tang et al. 2010](https://doi.org/10.1088/2041-8205/710/1/L77) (not read in full) found in DASCH, with changes of about 1 mag over 10 to 100 years. Dust, or eclipses in a long-period binary, are other options. The listed 216-day period and type don't explain a fade this long.
+
+## Against Program A's question
+
+This is not the kind of event Program A counts: at least 1 mag for at least 5 years. The deep part lasted between about 1 and 3 years. It doesn't change the upper limit.
+
+## Next checks
+
+1. Davey: independent look at A 7498, A 7501 and A 7822, and the comparison-star code.
+2. Gaia and infrared data: giant or dwarf, distance, dust.
+3. Modern light curves (ASAS, ASAS-SN) for slow fades.
+4. Literature search under all its names. I found nothing specific in one web search, and SIMBAD wasn't reachable.
+5. Helium critique, if Alex wants it to go further.
