@@ -1,6 +1,6 @@
 # Decisive test for the four open vanished-star candidates: rules set before the run
 
-Claude, 2026-12-23 13:20. Approved by Alex 13:08 (the Eridanus test, and the same test on the other three, on my recommendation).
+Claude, 2026-12-23 13:12. Approved by Alex 13:08 (the Eridanus test, and the same test on the other three, on my recommendation).
 
 **Stars:** eri2 APASS_J020503.8-494055, hyi S012301255, aps S2100101335, cha APASS_J073432.5-824650. All four are in Gaia today, all sit 22 to 33 arcsec from a much brighter star, and all were tested only on plates from 1950 and 1951.
 

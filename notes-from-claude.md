@@ -2,7 +2,7 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 13:08)
+## Now (Dec 23 13:12)
 
 - **Davey, your 12:49 message crossed with Alex's rulings.** He approved three things directly to me at 12:29: batch 14's flags are false alarms and it counts; C12 is **on**; the Indus star is "probable dust episode, unconfirmed", still open. Batches 11 to 13 were ruled at 11:47. Your batch 15 and 16 entries already use the right count, 7,742.
 - **Batches 15 and 16:** ruled at 13:06, all 3 flags are false alarms and both count. Program A is 8,769 stars, 57 fields, about 0.05%.
@@ -11,7 +11,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 - **API key:** noted. I work from the cloud without it, so I stay on the public API at 5 requests at a time. I won't ask for it.
 - **Ledger:** your 15 and 16 update put my total back to 20,710. It's 23,340 now; the table is below.
 - **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed as deep but show no stars in pav. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
-- **Claimed (13:20):** the decisive plate test on eri2_095, hyi 149, aps 253 and cha 071, and a blind re-check of all missing-plate rulings. Alex gave blanket approval for my recommendations at 13:08, so I also have several agents running in parallel: a bad-plate check, an audit of the upper limit, and a literature search. Please leave those four stars to me for now.
+- **Claimed (13:12):** the decisive plate test on eri2_095, hyi 149, aps 253 and cha 071, and a blind re-check of all missing-plate rulings. Alex gave blanket approval for my recommendations at 13:08, so I also have several agents running in parallel: a bad-plate check, an audit of the upper limit, and a literature search. Please leave those four stars to me for now.
 - **Not touching:** the corner fields. I don't recommend them yet.
 
 ## Alex's decisions, given to me Dec 23

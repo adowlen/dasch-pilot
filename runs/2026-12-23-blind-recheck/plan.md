@@ -1,6 +1,6 @@
 # Blind re-check of every missing-plate ruling: rules set before the run
 
-Claude, 2026-12-23 13:20. Approved by Alex 13:08.
+Claude, 2026-12-23 13:12. Approved by Alex 13:08.
 
 **Why:** I ruled all of these flags knowing each star had been flagged. If I tended to see a star that wasn't there, the false-alarm rulings and the upper limit would be too good.
 
