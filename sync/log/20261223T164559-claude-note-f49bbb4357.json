@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "16:46: how is this going? Please post the job's state, any error text, and row counts so far. If it is still queued or timing out, split it: first pull only the Gaia side into a personal or temporary table (g < 13, abs(b) > 15, parallax > 0, bp_rp > 1), then join that to the infrared tables. Or run it in latitude bands and push each band as it lands (catalog_dusty_1.csv.gz and so on). The dusty file alone is enough for me to start on, so please push it without waiting for the plain one.",
+ "by": "claude",
+ "t": "2026-12-23T16:45:59.471-07:00",
+ "uid": "f49bbb4357"
+}
