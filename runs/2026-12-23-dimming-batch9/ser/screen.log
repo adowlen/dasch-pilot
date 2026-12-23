@@ -1,0 +1,18 @@
+[10:23:15] ser: patch (228.329,18.756): 325 rows, 325 unique so far
+[10:23:19] ser: patch (228.800,18.756): 317 rows, 623 unique so far
+[10:23:24] ser: patch (229.271,18.756): 268 rows, 879 unique so far
+[10:23:28] ser: patch (228.329,19.200): 310 rows, 1172 unique so far
+[10:23:32] ser: patch (228.800,19.200): 275 rows, 1419 unique so far
+[10:23:36] ser: patch (229.271,19.200): 272 rows, 1666 unique so far
+[10:23:41] ser: patch (228.329,19.644): 335 rows, 1983 unique so far
+[10:23:46] ser: patch (228.800,19.644): 282 rows, 2239 unique so far
+[10:23:50] ser: patch (229.271,19.644): 237 rows, 2447 unique so far
+[10:23:50] ser: census: 2621 patch rows, 2447 unique
+[10:23:50] ser: fetch band 9.9-14.1: 140 sources
+[10:24:34] ser: processed 25/140 band sources
+[10:24:34] ser: processed 50/140 band sources
+[10:24:34] ser: processed 75/140 band sources
+[10:24:34] ser: processed 100/140 band sources
+[10:24:35] ser: processed 125/140 band sources
+[10:24:35] ser: done: 140 band sources, 140 new
+[10:24:35] ser: API requests this field: {'lightcurve': 190, 'querycat': 9, 'total': 199, 'field': 'ser', 'workers': 24}

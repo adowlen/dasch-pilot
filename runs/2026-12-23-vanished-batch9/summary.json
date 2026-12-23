@@ -1,0 +1,33 @@
+{
+  "crb": {
+    "n_sources": 111,
+    "n_screenable_early": 103,
+    "total_rows": 275560,
+    "status_counts": {
+      "screened_no_flag": 103,
+      "error": 1,
+      "not_screenable": 7
+    },
+    "candidates": []
+  },
+  "ser": {
+    "n_sources": 140,
+    "n_screenable_early": 128,
+    "total_rows": 406797,
+    "status_counts": {
+      "screened_no_flag": 128,
+      "not_screenable": 12
+    },
+    "candidates": []
+  },
+  "ind": {
+    "n_sources": 206,
+    "n_screenable_early": 187,
+    "total_rows": 550281,
+    "status_counts": {
+      "screened_no_flag": 187,
+      "not_screenable": 19
+    },
+    "candidates": []
+  }
+}

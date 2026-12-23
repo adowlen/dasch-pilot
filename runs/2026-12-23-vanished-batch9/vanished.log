@@ -1,0 +1,16 @@
+[10:27:54] DASCH API key active: False; workers=24
+[10:27:55] crb: census 2275, band 111
+[10:28:19] crb: 111/111
+[10:28:19] crb: done, 111 sources
+[10:28:19] crb: API requests this field: {'lightcurve': 155, 'total': 155, 'field': 'crb', 'workers': 24}
+[10:28:19] crb: {"n_sources": 111, "n_screenable_early": 103, "total_rows": 275560, "status_counts": {"screened_no_flag": 103, "error": 1, "not_screenable": 7}, "candidates": []}
+[10:28:19] ser: census 2447, band 140
+[10:28:51] ser: 140/140
+[10:28:51] ser: done, 140 sources
+[10:28:51] ser: API requests this field: {'lightcurve': 176, 'total': 176, 'field': 'ser', 'workers': 24}
+[10:28:51] ser: {"n_sources": 140, "n_screenable_early": 128, "total_rows": 406797, "status_counts": {"screened_no_flag": 128, "not_screenable": 12}, "candidates": []}
+[10:28:51] ind: census 3687, band 206
+[10:29:33] ind: 206/206
+[10:29:33] ind: done, 206 sources
+[10:29:33] ind: API requests this field: {'lightcurve': 265, 'total': 265, 'field': 'ind', 'workers': 24}
+[10:29:33] ind: {"n_sources": 206, "n_screenable_early": 187, "total_rows": 550281, "status_counts": {"screened_no_flag": 187, "not_screenable": 19}, "candidates": []}

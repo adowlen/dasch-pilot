@@ -1,0 +1,21 @@
+[10:24:39] ind: patch (329.329,-55.244): 485 rows, 485 unique so far
+[10:24:44] ind: patch (330.100,-55.244): 405 rows, 857 unique so far
+[10:24:49] ind: patch (330.871,-55.244): 442 rows, 1276 unique so far
+[10:24:53] ind: patch (329.329,-54.800): 450 rows, 1695 unique so far
+[10:24:58] ind: patch (330.100,-54.800): 464 rows, 2120 unique so far
+[10:25:03] ind: patch (330.871,-54.800): 430 rows, 2497 unique so far
+[10:25:09] ind: patch (329.329,-54.356): 426 rows, 2901 unique so far
+[10:25:18] ind: patch (330.100,-54.356): 426 rows, 3284 unique so far
+[10:25:22] ind: patch (330.871,-54.356): 445 rows, 3687 unique so far
+[10:25:22] ind: census: 3973 patch rows, 3687 unique
+[10:25:22] ind: fetch band 9.9-14.1: 206 sources
+[10:26:33] ind: processed 25/206 band sources
+[10:26:34] ind: processed 50/206 band sources
+[10:26:34] ind: processed 75/206 band sources
+[10:26:34] ind: processed 100/206 band sources
+[10:26:34] ind: processed 125/206 band sources
+[10:26:35] ind: processed 150/206 band sources
+[10:26:35] ind: processed 175/206 band sources
+[10:26:35] ind: processed 200/206 band sources
+[10:26:35] ind: done: 206 band sources, 206 new
+[10:26:35] ind: API requests this field: {'lightcurve': 288, 'querycat': 10, 'total': 298, 'field': 'ind', 'workers': 24}

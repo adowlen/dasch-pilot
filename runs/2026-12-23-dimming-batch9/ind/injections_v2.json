@@ -1,0 +1,780 @@
+{
+  "field": "ind",
+  "detector": "v2",
+  "pool_size": 177,
+  "trials": 60,
+  "valid_trials": 48,
+  "recovered": 39,
+  "by_duration_depth": {
+    "12yr/1.00mag": {
+      "recovered": 2,
+      "trials": 2
+    },
+    "12yr/1.25mag": {
+      "recovered": 6,
+      "trials": 6
+    },
+    "12yr/1.50mag": {
+      "recovered": 2,
+      "trials": 2
+    },
+    "12yr/2.00mag": {
+      "recovered": 2,
+      "trials": 2
+    },
+    "12yr/2.50mag": {
+      "recovered": 1,
+      "trials": 1
+    },
+    "16yr/1.00mag": {
+      "recovered": 2,
+      "trials": 3
+    },
+    "16yr/1.25mag": {
+      "recovered": 1,
+      "trials": 1
+    },
+    "16yr/2.00mag": {
+      "recovered": 1,
+      "trials": 2
+    },
+    "16yr/2.50mag": {
+      "recovered": 1,
+      "trials": 1
+    },
+    "20yr/1.00mag": {
+      "recovered": 2,
+      "trials": 4
+    },
+    "20yr/1.50mag": {
+      "recovered": 2,
+      "trials": 2
+    },
+    "20yr/2.00mag": {
+      "recovered": 2,
+      "trials": 2
+    },
+    "20yr/2.50mag": {
+      "recovered": 0,
+      "trials": 1
+    },
+    "5yr/1.00mag": {
+      "recovered": 0,
+      "trials": 2
+    },
+    "5yr/1.25mag": {
+      "recovered": 2,
+      "trials": 2
+    },
+    "5yr/1.50mag": {
+      "recovered": 1,
+      "trials": 1
+    },
+    "5yr/2.00mag": {
+      "recovered": 3,
+      "trials": 3
+    },
+    "5yr/2.50mag": {
+      "recovered": 5,
+      "trials": 5
+    },
+    "8yr/1.00mag": {
+      "recovered": 0,
+      "trials": 1
+    },
+    "8yr/1.25mag": {
+      "recovered": 2,
+      "trials": 3
+    },
+    "8yr/1.50mag": {
+      "recovered": 2,
+      "trials": 2
+    }
+  },
+  "results": [
+    {
+      "ref_text": "APASS_J215715.5-545553",
+      "duration": 16.0,
+      "depth": 1.0,
+      "start": 1943.0,
+      "end": 1959.0,
+      "n_injected_pts": 308,
+      "recovered": true,
+      "overlap_yr": 16.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.024
+    },
+    {
+      "ref_text": "APASS_J215815.8-544150",
+      "duration": 12.0,
+      "depth": 1.25,
+      "start": 1905.5,
+      "end": 1917.5,
+      "n_injected_pts": 29,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.317
+    },
+    {
+      "ref_text": "APASS_J215953.5-545748",
+      "duration": 12.0,
+      "depth": 1.25,
+      "start": 1900.5,
+      "end": 1912.5,
+      "n_injected_pts": 83,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.227
+    },
+    {
+      "ref_text": "APASS_J220414.4-542649",
+      "duration": 12.0,
+      "depth": 1.0,
+      "start": 1901.5,
+      "end": 1913.5,
+      "n_injected_pts": 42,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.062
+    },
+    {
+      "ref_text": "APASS_J215737.2-542032",
+      "duration": 12.0,
+      "depth": 2.0,
+      "start": 1946.5,
+      "end": 1958.5,
+      "n_injected_pts": 25,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": false,
+      "recovered_depth": 2.034
+    },
+    {
+      "ref_text": "APASS_J215756.9-540725",
+      "duration": 12.0,
+      "depth": 1.0,
+      "start": 1904.5,
+      "end": 1916.5,
+      "n_injected_pts": 21,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.031
+    },
+    {
+      "ref_text": "APASS_J220500.5-552408",
+      "duration": 12.0,
+      "depth": 1.5,
+      "start": 1928.5,
+      "end": 1940.5,
+      "n_injected_pts": 233,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.534
+    },
+    {
+      "ref_text": "S3111213272",
+      "duration": 8.0,
+      "depth": 2.0,
+      "start": 1911.5,
+      "n_injected_pts": 2,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "APASS_J220432.0-551946",
+      "duration": 20.0,
+      "depth": 1.0,
+      "start": 1961.0,
+      "end": 1981.0,
+      "n_injected_pts": 45,
+      "recovered": false,
+      "overlap_yr": 7.5,
+      "recovered_completed": true,
+      "recovered_depth": 1.049
+    },
+    {
+      "ref_text": "APASS_J220325.2-552742",
+      "duration": 20.0,
+      "depth": 1.5,
+      "start": 1938.5,
+      "end": 1958.5,
+      "n_injected_pts": 490,
+      "recovered": true,
+      "overlap_yr": 20.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.491
+    },
+    {
+      "ref_text": "APASS_J220035.8-542847",
+      "duration": 20.0,
+      "depth": 2.0,
+      "start": 1946.5,
+      "end": 1966.5,
+      "n_injected_pts": 82,
+      "recovered": true,
+      "overlap_yr": 16.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.994
+    },
+    {
+      "ref_text": "APASS_J215616.5-545649",
+      "duration": 12.0,
+      "depth": 2.5,
+      "start": 1912.5,
+      "n_injected_pts": 7,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "S3111312140",
+      "duration": 12.0,
+      "depth": 1.25,
+      "start": 1954.5,
+      "n_injected_pts": 0,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "APASS_J220330.5-545938",
+      "duration": 5.0,
+      "depth": 1.5,
+      "start": 1913.0,
+      "n_injected_pts": 2,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "APASS_J220250.6-545842",
+      "duration": 5.0,
+      "depth": 2.0,
+      "start": 1900.0,
+      "end": 1905.0,
+      "n_injected_pts": 85,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.009
+    },
+    {
+      "ref_text": "APASS_J215733.4-543837",
+      "duration": 12.0,
+      "depth": 1.0,
+      "start": 1958.5,
+      "n_injected_pts": 0,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "APASS_J220304.8-551354",
+      "duration": 16.0,
+      "depth": 1.0,
+      "start": 1923.0,
+      "end": 1939.0,
+      "n_injected_pts": 234,
+      "recovered": true,
+      "overlap_yr": 16.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.036
+    },
+    {
+      "ref_text": "APASS_J215737.2-542032",
+      "duration": 5.0,
+      "depth": 2.0,
+      "start": 1916.5,
+      "n_injected_pts": 4,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "APASS_J220353.1-541418",
+      "duration": 12.0,
+      "depth": 1.5,
+      "start": 1953.0,
+      "n_injected_pts": 2,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "APASS_J215630.5-550541",
+      "duration": 5.0,
+      "depth": 1.0,
+      "start": 1980.0,
+      "end": 1985.0,
+      "n_injected_pts": 14,
+      "recovered": false,
+      "overlap_yr": 0.0,
+      "recovered_completed": null,
+      "recovered_depth": null
+    },
+    {
+      "ref_text": "APASS_J220136.9-550304",
+      "duration": 12.0,
+      "depth": 1.25,
+      "start": 1947.5,
+      "end": 1959.5,
+      "n_injected_pts": 151,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.227
+    },
+    {
+      "ref_text": "APASS_J220100.6-552249",
+      "duration": 5.0,
+      "depth": 1.25,
+      "start": 1903.0,
+      "end": 1908.0,
+      "n_injected_pts": 28,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.279
+    },
+    {
+      "ref_text": "APASS_J220454.8-543306",
+      "duration": 16.0,
+      "depth": 1.0,
+      "start": 1965.5,
+      "end": 1981.5,
+      "n_injected_pts": 29,
+      "recovered": false,
+      "overlap_yr": 7.5,
+      "recovered_completed": true,
+      "recovered_depth": 1.068
+    },
+    {
+      "ref_text": "S3111211145",
+      "duration": 5.0,
+      "depth": 2.0,
+      "start": 1927.5,
+      "end": 1932.5,
+      "n_injected_pts": 28,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.013
+    },
+    {
+      "ref_text": "APASS_J215825.2-544940",
+      "duration": 12.0,
+      "depth": 2.5,
+      "start": 1902.5,
+      "end": 1914.5,
+      "n_injected_pts": 25,
+      "recovered": true,
+      "overlap_yr": 10.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.56
+    },
+    {
+      "ref_text": "APASS_J220014.5-550249",
+      "duration": 5.0,
+      "depth": 1.5,
+      "start": 1968.0,
+      "end": 1973.0,
+      "n_injected_pts": 36,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.519
+    },
+    {
+      "ref_text": "APASS_J215905.5-551235",
+      "duration": 16.0,
+      "depth": 2.5,
+      "start": 1934.0,
+      "end": 1950.0,
+      "n_injected_pts": 424,
+      "recovered": true,
+      "overlap_yr": 16.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.482
+    },
+    {
+      "ref_text": "APASS_J215635.3-551624",
+      "duration": 8.0,
+      "depth": 1.25,
+      "start": 1933.0,
+      "end": 1941.0,
+      "n_injected_pts": 414,
+      "recovered": true,
+      "overlap_yr": 8.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.244
+    },
+    {
+      "ref_text": "APASS_J220039.7-550523",
+      "duration": 8.0,
+      "depth": 1.25,
+      "start": 1916.0,
+      "n_injected_pts": 2,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "S3111210285",
+      "duration": 16.0,
+      "depth": 2.0,
+      "start": 1970.0,
+      "end": 1986.0,
+      "n_injected_pts": 64,
+      "recovered": false,
+      "overlap_yr": 5.5,
+      "recovered_completed": false,
+      "recovered_depth": 2.127
+    },
+    {
+      "ref_text": "APASS_J215602.9-542001",
+      "duration": 20.0,
+      "depth": 2.5,
+      "start": 1962.0,
+      "end": 1982.0,
+      "n_injected_pts": 49,
+      "recovered": false,
+      "overlap_yr": 7.5,
+      "recovered_completed": true,
+      "recovered_depth": 2.12
+    },
+    {
+      "ref_text": "APASS_J215612.0-543646",
+      "duration": 5.0,
+      "depth": 2.5,
+      "start": 1929.0,
+      "end": 1934.0,
+      "n_injected_pts": 13,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.524
+    },
+    {
+      "ref_text": "APASS_J215721.0-543032",
+      "duration": 8.0,
+      "depth": 1.5,
+      "start": 1941.5,
+      "end": 1949.5,
+      "n_injected_pts": 270,
+      "recovered": true,
+      "overlap_yr": 8.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.495
+    },
+    {
+      "ref_text": "APASS_J215740.8-540932",
+      "duration": 5.0,
+      "depth": 2.5,
+      "start": 1903.0,
+      "end": 1908.0,
+      "n_injected_pts": 39,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.5
+    },
+    {
+      "ref_text": "APASS_J215929.3-550358",
+      "duration": 8.0,
+      "depth": 1.0,
+      "start": 1960.0,
+      "n_injected_pts": 0,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "APASS_J220120.9-551826",
+      "duration": 8.0,
+      "depth": 2.5,
+      "start": 1973.5,
+      "n_injected_pts": 3,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "APASS_J215558.9-544034",
+      "duration": 5.0,
+      "depth": 1.25,
+      "start": 1948.0,
+      "end": 1953.0,
+      "n_injected_pts": 60,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.188
+    },
+    {
+      "ref_text": "APASS_J220426.5-550136",
+      "duration": 5.0,
+      "depth": 2.0,
+      "start": 1952.0,
+      "n_injected_pts": 4,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "S311121384",
+      "duration": 20.0,
+      "depth": 1.0,
+      "start": 1904.0,
+      "end": 1924.0,
+      "n_injected_pts": 30,
+      "recovered": true,
+      "overlap_yr": 16.5,
+      "recovered_completed": true,
+      "recovered_depth": 1.078
+    },
+    {
+      "ref_text": "APASS_J215654.0-544643",
+      "duration": 12.0,
+      "depth": 2.0,
+      "start": 1945.0,
+      "end": 1957.0,
+      "n_injected_pts": 163,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.001
+    },
+    {
+      "ref_text": "S3111213201",
+      "duration": 8.0,
+      "depth": 1.5,
+      "start": 1941.5,
+      "end": 1949.5,
+      "n_injected_pts": 216,
+      "recovered": true,
+      "overlap_yr": 8.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.482
+    },
+    {
+      "ref_text": "APASS_J220443.3-545005",
+      "duration": 8.0,
+      "depth": 1.25,
+      "start": 1964.0,
+      "end": 1972.0,
+      "n_injected_pts": 15,
+      "recovered": false,
+      "overlap_yr": 0.0,
+      "recovered_completed": null,
+      "recovered_depth": null
+    },
+    {
+      "ref_text": "APASS_J220050.0-544304",
+      "duration": 5.0,
+      "depth": 2.0,
+      "start": 1917.0,
+      "n_injected_pts": 4,
+      "recovered": false,
+      "note": "too few points in window to inject"
+    },
+    {
+      "ref_text": "APASS_J220426.5-550136",
+      "duration": 5.0,
+      "depth": 2.0,
+      "start": 1946.5,
+      "end": 1951.5,
+      "n_injected_pts": 165,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.987
+    },
+    {
+      "ref_text": "APASS_J215639.4-545234",
+      "duration": 20.0,
+      "depth": 2.0,
+      "start": 1924.0,
+      "end": 1944.0,
+      "n_injected_pts": 539,
+      "recovered": true,
+      "overlap_yr": 20.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.004
+    },
+    {
+      "ref_text": "APASS_J215715.5-545553",
+      "duration": 5.0,
+      "depth": 2.5,
+      "start": 1921.0,
+      "end": 1926.0,
+      "n_injected_pts": 61,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.437
+    },
+    {
+      "ref_text": "APASS_J215752.9-544743",
+      "duration": 5.0,
+      "depth": 2.5,
+      "start": 1903.5,
+      "end": 1908.5,
+      "n_injected_pts": 149,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.554
+    },
+    {
+      "ref_text": "APASS_J215835.4-543820",
+      "duration": 20.0,
+      "depth": 1.5,
+      "start": 1947.5,
+      "end": 1967.5,
+      "n_injected_pts": 147,
+      "recovered": true,
+      "overlap_yr": 15.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.5
+    },
+    {
+      "ref_text": "APASS_J215922.7-550222",
+      "duration": 16.0,
+      "depth": 1.25,
+      "start": 1941.5,
+      "end": 1957.5,
+      "n_injected_pts": 472,
+      "recovered": true,
+      "overlap_yr": 16.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.27
+    },
+    {
+      "ref_text": "APASS_J215906.7-545354",
+      "duration": 16.0,
+      "depth": 2.0,
+      "start": 1945.0,
+      "end": 1961.0,
+      "n_injected_pts": 247,
+      "recovered": true,
+      "overlap_yr": 16.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.014
+    },
+    {
+      "ref_text": "APASS_J215938.4-542959",
+      "duration": 12.0,
+      "depth": 1.25,
+      "start": 1929.5,
+      "end": 1941.5,
+      "n_injected_pts": 206,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.23
+    },
+    {
+      "ref_text": "APASS_J220304.8-551354",
+      "duration": 8.0,
+      "depth": 1.25,
+      "start": 1938.0,
+      "end": 1946.0,
+      "n_injected_pts": 282,
+      "recovered": true,
+      "overlap_yr": 8.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.231
+    },
+    {
+      "ref_text": "APASS_J215816.6-540840",
+      "duration": 12.0,
+      "depth": 1.25,
+      "start": 1893.0,
+      "end": 1905.0,
+      "n_injected_pts": 79,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": false,
+      "recovered_depth": 1.245
+    },
+    {
+      "ref_text": "APASS_J215815.0-542321",
+      "duration": 8.0,
+      "depth": 1.0,
+      "start": 1930.0,
+      "end": 1938.0,
+      "n_injected_pts": 68,
+      "recovered": false,
+      "overlap_yr": 0.0,
+      "recovered_completed": null,
+      "recovered_depth": null
+    },
+    {
+      "ref_text": "APASS_J215606.6-541550",
+      "duration": 5.0,
+      "depth": 2.5,
+      "start": 1937.5,
+      "end": 1942.5,
+      "n_injected_pts": 168,
+      "recovered": true,
+      "overlap_yr": 5.0,
+      "recovered_completed": true,
+      "recovered_depth": 2.504
+    },
+    {
+      "ref_text": "S311131311995",
+      "duration": 5.0,
+      "depth": 1.0,
+      "start": 1981.0,
+      "end": 1986.0,
+      "n_injected_pts": 36,
+      "recovered": false,
+      "overlap_yr": 0.0,
+      "recovered_completed": null,
+      "recovered_depth": null
+    },
+    {
+      "ref_text": "S3111210297",
+      "duration": 20.0,
+      "depth": 1.0,
+      "start": 1917.0,
+      "end": 1937.0,
+      "n_injected_pts": 155,
+      "recovered": false,
+      "overlap_yr": 0.0,
+      "recovered_completed": null,
+      "recovered_depth": null
+    },
+    {
+      "ref_text": "APASS_J220118.3-545922",
+      "duration": 12.0,
+      "depth": 1.5,
+      "start": 1966.5,
+      "end": 1978.5,
+      "n_injected_pts": 39,
+      "recovered": true,
+      "overlap_yr": 7.5,
+      "recovered_completed": true,
+      "recovered_depth": 1.312
+    },
+    {
+      "ref_text": "S3111210297",
+      "duration": 12.0,
+      "depth": 1.25,
+      "start": 1928.5,
+      "end": 1940.5,
+      "n_injected_pts": 163,
+      "recovered": true,
+      "overlap_yr": 12.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.216
+    },
+    {
+      "ref_text": "APASS_J215706.0-542105",
+      "duration": 20.0,
+      "depth": 1.0,
+      "start": 1901.5,
+      "end": 1921.5,
+      "n_injected_pts": 45,
+      "recovered": true,
+      "overlap_yr": 19.0,
+      "recovered_completed": true,
+      "recovered_depth": 1.081
+    }
+  ]
+}

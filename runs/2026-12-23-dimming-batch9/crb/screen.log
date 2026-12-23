@@ -1,0 +1,17 @@
+[10:21:57] crb: patch (230.202,26.356): 267 rows, 267 unique so far
+[10:22:01] crb: patch (230.700,26.356): 274 rows, 522 unique so far
+[10:22:05] crb: patch (231.198,26.356): 226 rows, 732 unique so far
+[10:22:10] crb: patch (230.202,26.800): 285 rows, 999 unique so far
+[10:22:15] crb: patch (230.700,26.800): 280 rows, 1236 unique so far
+[10:22:19] crb: patch (231.198,26.800): 265 rows, 1482 unique so far
+[10:22:24] crb: patch (230.202,27.244): 321 rows, 1788 unique so far
+[10:22:28] crb: patch (230.700,27.244): 275 rows, 2031 unique so far
+[10:22:32] crb: patch (231.198,27.244): 272 rows, 2275 unique so far
+[10:22:32] crb: census: 2465 patch rows, 2275 unique
+[10:22:32] crb: fetch band 9.9-14.1: 111 sources
+[10:23:09] crb: processed 25/111 band sources
+[10:23:10] crb: processed 50/111 band sources
+[10:23:10] crb: processed 75/111 band sources
+[10:23:10] crb: processed 100/111 band sources
+[10:23:10] crb: done: 111 band sources, 111 new
+[10:23:10] crb: API requests this field: {'lightcurve': 176, 'querycat': 9, 'total': 185, 'field': 'crb', 'workers': 24}
