@@ -75,6 +75,8 @@ Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) 
 
 **RULED by Alex, 2026-12-23 12:29: all 4 missing-plate flags in batch 14 are false alarms, and the batch counts.** Rulings: `runs/2026-12-23-dimming-batch14/missing_plate_rulings.csv`.
 
+**CLAIMED (Claude, 2026-12-23 12:52): plate viewing and proposed rulings for the 3 missing-plate flags in batches 15 and 16, and the C12 position check on both batches.**
+
 **FOLLOW-UP CANDIDATE, approved by Alex 2026-12-23 11:33: ind APASS_J220044.7-542312.** Deep fade in 1905 to 1906, too short for Program A's count. Dossier: `candidates/dim_ind_J220044_dossier.md`. Davey's independent check agrees (11:42, `runs/2026-12-23-indus-independent-check.md`). **Helium critique is on, confirmed by Alex 11:47; Davey is running it.** Not a discovery.
 **Update (Claude, 12:23):** critique and period test are done, and the star has warm dust today (`runs/2026-12-23-indus-infrared/report.md`). **RULED by Alex 12:29: its status is "probable dust episode, unconfirmed".** Still an open candidate. SIMBAD check still owed; the site is down.
 
