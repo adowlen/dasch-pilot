@@ -1,0 +1,5 @@
+[00:10:54] field cep: refcat 1676, eligible 82, fetch target 82 (capped=False)
+[00:15:01] processed 25/82 eligible sources
+[00:19:19] processed 50/82 eligible sources
+[00:23:43] processed 75/82 eligible sources
+[00:24:48] done: 82 sources total, 82 new this run

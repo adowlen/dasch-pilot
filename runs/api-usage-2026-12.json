@@ -100,8 +100,16 @@
    "total": 83,
    "measured_subset": 77,
    "basis": "instrumented counts from the gate runs (querycat 16, lightcurve 23, cutout 24 + 14 round-2 cutouts = 77) plus 3 b-series cutouts and ~3 session-open querycats from the calibration follow-ups (per-series splits and injections used cached data)"
+  },
+  {
+   "run": "2026-12-22-lpv-cep-probe",
+   "lightcurve": 82,
+   "querycat": 10,
+   "total": 92,
+   "measured_subset": 0,
+   "basis": "ESTIMATE: 82 eligible sources fetched via Session (1 request per fetched source) + probe/screen session queries (refcat, exposures); finalist check read the cached session, VSX/Gaia are not DASCH API"
   }
  ],
- "month_total_requests": 10856,
- "quota_fraction": 0.1077
+ "month_total_requests": 10948,
+ "quota_fraction": 0.1095
 }

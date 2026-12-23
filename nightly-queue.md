@@ -22,7 +22,7 @@ batches of ~3 MB or less per push.
 
 - API key: use one when available. daschlab reads `DASCHLAB_API_KEY` at client creation; `code/dasch_fetch.py` `ensure_api_key()` also loads `private/daschlab_api_key.txt`. STATUS: no key yet - obtaining one needs Alex to create a Starglass account (starglass.cfa.harvard.edu; sign in; head-and-shoulders icon shows the 40-char key). All fetch entry points already call ensure_api_key(). Never print or commit the key.
 - Parallelism: fetch with `--workers 24` (both runners support it; thread-local clients, backoff on 429). Registered limits are 100 req/s and 200 concurrent; Peter's advice is to ramp up until the limit bites, then back off. Measured on the public API at 24 workers: 0.23-0.29 s/source vs ~1.5 s/source serial (~6x).
-- Monthly quota: 100,000 API requests/month for key users. Count actual requests every run (per-field api_requests.json) and keep the ledger in runs/api-usage-YYYY-MM.json current. December 2026 total: ~7,925 (~8% of quota). If a month ever runs hot, Workstream 1 (candidates in hand) has priority over new-field screening.
+- Monthly quota: 100,000 API requests/month for key users. Count actual requests every run (per-field api_requests.json) and keep the ledger in runs/api-usage-YYYY-MM.json current. December 2026 total: ~10,948 (~11% of quota; ledger below is the current figure). If a month ever runs hot, Workstream 1 (candidates in hand) has priority over new-field screening.
 - Bulk downloads are the maintainer-endorsed route for archive-scale work (docs: dasch.cfa.harvard.edu/dr7/bulk-formats; converter in bulk/, fixture-verified, unvalidated on real data). The follow-up ask to the DASCH list is Alex's to send.
 
 ## Pending critiques (work these FIRST, in this order)
@@ -41,7 +41,9 @@ All 18 dossiers, upgrade checks, and adjudications are in candidates/lpv_cyg_*. 
 - KILLED on own data checks (13): cyg 1714, 172, 1068, 2137, 1981, 2101, 1420, 439, 80, 985, 1499, 185, 242 - every one fails the finalist rule and reproduces its period at no clean subset (deep-only peak absent, insignificant, or at a different/window-cluster period). For 1714 and 2137 the Dec 21 period-changer kills stand independently.
 - The Cygnus candidate list is CLOSED: 18 of 18 dead, none survives.
 
-Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) are screened and the Cygnus candidate list is closed. The next Program B step is to PROBE a new field; apply the finalist rule at screen time so artifact candidates die before dossier stage.
+Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) are screened and the Cygnus candidate list is closed.
+
+Program B update (2026-12-22 evening; full report runs/2026-12-22-cep-probe.md): seventh field probed - **cep** (Cepheus, RA 330.0, Dec +58.0, b +2.3; 1,676 refcat, 24,004 exposures). Screen: 82 eligible, 82 fetched, 76 screened, 3 variable candidates, all 3 periodic (claimed periods 356-363 d, on the annual window). The finalist rule ran AT SCREEN TIME via the new `code/finalist_check.py` (bits 8/24 survival; deep-only AND jointly-clean reproduction for red/threshold sources; Gaia DR3 neighbor gate): **all 3 SCREEN-KILLED before dossier stage** - cep 884 (the strongest, FAP 7.9e-11, survived bits 8/24) and cep 1215 died on the depth gate (deep-only LS insignificant at a different period; deep/shallow median splits 1.04 and 0.87 mag), cep 20 on both gates. No dossiers, no critiques. Program B tally: 7 fields screened, no live LPV finalists. Next Program B step: probe another new field the same way, or revisit field choice (all 7 fields so far are |b| < 8 plane fields; the artifact families are now well characterized).
 
 ## Workstream 2 - Program A off-plane dimming (flagship)
 
@@ -87,4 +89,4 @@ Screen upgrades in force: cut 6 checks EVERY refcat entry within 15 arcsec (espe
 
 ## API usage ledger
 
-- 2026-12: ~10,856 requests total (~11% of the 100,000 monthly quota). Detail: runs/api-usage-2026-12.json. Batch 4 dimming 1,898 (cet/eri segment measured live: 240); vanished batch 4 1,808 (1,604 measured live); batch 5 dimming 1,460 (1,442 measured live + ~18 probe estimate); vanished batch 5 1,388 (measured live); earlier runs reconstructed from stats files / labeled estimates.
+- 2026-12: ~10,948 requests total (~11% of the 100,000 monthly quota). Detail: runs/api-usage-2026-12.json. Batch 4 dimming 1,898 (cet/eri segment measured live: 240); vanished batch 4 1,808 (1,604 measured live); batch 5 dimming 1,460 (1,442 measured live + ~18 probe estimate); vanished batch 5 1,388 (measured live); cep LPV probe 92 (estimate); earlier runs reconstructed from stats files / labeled estimates.

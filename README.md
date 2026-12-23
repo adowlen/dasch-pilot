@@ -93,6 +93,20 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-22 - cyg 167 critique + Program B Cepheus probe.**
+  Full report: `runs/2026-12-22-cep-probe.md`. The pending cyg 167
+  Helium critique landed on the evening retry (verdict KILL) and the
+  adjudication killed the candidate with Helium concurrence: the
+  deep-only reproduction concentrated the BAD_PLATE_QUALITY faint
+  extremes instead of excluding them, and the 1953 j-series plates
+  carry same-night 2.7-2.9 mag jumps. Workstream 1 is COMPLETE,
+  18 of 18 Cygnus candidates dead. Program B probed a seventh
+  field, cep (Cepheus): 82 eligible fetched, 3 periodic candidates
+  (all claimed periods 356-363 d), and the finalist rule applied at
+  screen time via the new `code/finalist_check.py` killed all 3
+  before dossier stage (two on the depth gate, one on both gates).
+  No dossiers, no critiques. December API total ~10,948 of 100,000.
+
 - **2026-12-22 - Dimming batch 5, high gear (Programs A + C).**
   Full report: `runs/2026-12-22-dimming-batch5.md`. Six new
   off-plane fields (tri, phe, cnc, crt, cap, lep): 1,388 fetched,

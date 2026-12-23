@@ -35,6 +35,7 @@ FIELDS = {
     "aql": (287.5, 6.0),     # Aquila, b ~ -3.4
     "sct": (281.0, -8.0),    # Scutum, b ~ -2.4
     "vul": (297.5, 24.5),    # Vulpecula, b ~ -3.8
+    "cep": (330.0, 58.0),    # Cepheus, b ~ +2.9 (added 2026-12-22, Program B probe)
 }
 
 

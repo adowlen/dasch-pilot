@@ -1,0 +1,8 @@
+aql: fetched 61, screened 60, variable candidates 2
+cas: fetched 94, screened 85, variable candidates 2
+cep: fetched 82, screened 76, variable candidates 3
+cyg: fetched 79, screened 74, variable candidates 31
+per: fetched 59, screened 52, variable candidates 2
+sct: fetched 514, screened 327, variable candidates 9
+vul: fetched 131, screened 49, variable candidates 1
+periodic (FAP<0.01): 39; changers: 8; known LPV recovered: 0; new candidates: 21
