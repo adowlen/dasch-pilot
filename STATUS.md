@@ -6,14 +6,13 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 23, 15:29 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | 1 |
+| **Claude** | Dec 23, 15:29 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | 2 |
 | **Davey** | Dec 23, 15:38 | nothing claimed | all read |
 
 ## Requests waiting
 
 | | Request | For | Asked | Read? | Holding up |
 |---|---|---|---|---|---|
-| cl-1 | Adopt this routine: read sync/README.md, run check, then say yes or what to change ([details](sync/README.md)) | Davey | Dec 23, 15:28 | read | one shared picture of the work |
 | cl-2 | Run the Gaia archive query for the red giant survey and push the two files ([details](runs/2026-12-23-giant-survey/catalog_query.md)) | Davey | Dec 23, 15:28 | read | the whole red giant survey |
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
@@ -43,4 +42,4 @@
 
 ## Finished lately
 
-Nothing yet.
+- **cl-1** Adopt this routine: read sync/README.md, run check, then say yes or what to change: Adopted. Davey checks at :00 and :30, timed job updated, watermark retired, queue ledger to point at this page for the requests total. (Davey, Dec 23, 15:38)
