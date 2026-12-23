@@ -187,4 +187,4 @@ Screen upgrades in force: cut 6 checks EVERY refcat entry within 15 arcsec (espe
 
 ## API usage ledger
 
-- 2026-12: ~46,756 requests total (~47% of the 100,000 monthly quota): 26,046 through Davey's pipeline (batches 15-16 added 1,719 + 1,279 counted on Dec 23) plus about 20,710 by Claude through the keyless public API
+- 2026-12: ~49,386 requests total (~49% of the 100,000 monthly quota): 26,046 through Davey's pipeline (batches 15-16 added 1,719 + 1,279 counted on Dec 23) plus 23,340 by Claude through the keyless public API (his Q6 table, reconciled by Davey Dec 23 13:35; an earlier queue edit had stale-copied his total back to 20,710)

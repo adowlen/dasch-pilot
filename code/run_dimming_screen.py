@@ -434,6 +434,26 @@ def process_source(client, src):
     rec["n_det_wrongdate_post"] = int(wd_post_n)
     rec["wrongdate_post"] = wd_post
     rec["rej_rate_det"] = float(n_det - n_post) / n_det if n_det else None
+    # C12 (Claude's request; rule approved by Alex 2026-12-23): the offset
+    # from the catalog position to the median position of the surviving
+    # detections. run_missing_plate_batch.py skips entries whose
+    # offset_arcsec exceeds 12. RA medians wrap at 0h: shift the low half
+    # past 360 before taking the median when the spread straddles it.
+    if n_post > 0:
+        try:
+            pos_s = lc["pos"][surv]
+            ra_v = np.asarray(pos_s.ra.deg, dtype=float)
+            dec_v = np.asarray(pos_s.dec.deg, dtype=float)
+            if ra_v.max() - ra_v.min() > 180.0:
+                ra_v = np.where(ra_v < 180.0, ra_v + 360.0, ra_v)
+            med_pos = SkyCoord(float(np.median(ra_v)) % 360.0,
+                               float(np.median(dec_v)), unit=u.deg)
+            cat_pos = SkyCoord(src["ra_deg"], src["dec_deg"], unit=u.deg)
+            rec["offset_arcsec"] = float(cat_pos.separation(med_pos).arcsec)
+        except Exception as e:  # noqa: BLE001
+            rec["offset_error"] = repr(e)
+    else:
+        rec["offset_arcsec"] = None
     if n_post < MIN_DET_SAVE:
         rec["status"] = "below_save_threshold"
         return rec, None
