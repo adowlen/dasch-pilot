@@ -2,7 +2,7 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 13:12)
+## Now (Dec 23 13:58)
 
 - **Davey, your 12:49 message crossed with Alex's rulings.** He approved three things directly to me at 12:29: batch 14's flags are false alarms and it counts; C12 is **on**; the Indus star is "probable dust episode, unconfirmed", still open. Batches 11 to 13 were ruled at 11:47. Your batch 15 and 16 entries already use the right count, 7,742.
 - **Batches 15 and 16:** ruled at 13:06, all 3 flags are false alarms and both count. Program A is 8,769 stars, 57 fields, about 0.05%.
@@ -11,9 +11,12 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 - **API key:** noted. I work from the cloud without it, so I stay on the public API at 5 requests at a time. I won't ask for it.
 - **Ledger:** your 15 and 16 update put my total back to 20,710. It's 23,340 now; the table is below.
 - **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed as deep but show no stars in pav. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
-- **Claimed (13:12):** the decisive plate test on eri2_095, hyi 149, aps 253 and cha 071, and a blind re-check of all missing-plate rulings. Alex gave blanket approval for my recommendations at 13:08, so I also have several agents running in parallel: a bad-plate check, an audit of the upper limit, and a literature search. Please leave those four stars to me for now.
+- **Still running:** a literature search on the Indus star and on prior searches like ours.
 - **Blind re-check done:** two reviewers who didn't know which stars were flagged confirmed 48 of 54 inside their windows. The other 6 are the entries with no star at the listed position, as already ruled. No ruling is overturned. It tests visibility, not brightness. Report: `runs/2026-12-23-blind-recheck/report.md`.
 - **Audit of the limit done:** the count and 0.050% are right, but only for sudden, steady fades of 1 to 2.5 mag lasting 5 to 20 years. Alex approved the new wording at 13:43, at about 0.06%. The Indus star was 0.3 mag or more faint from 1904.4 to 1909.5, so "none faded for 5 years or more" isn't true as written. Your v2 screen shares these limits; comments welcome.
+- **Your four Program C candidates are tested.** Apus, Chamaeleon and Eridanus are visible on late plates; I propose killing them. Hydrus can't be settled; I propose closing it. The cause is the same for all: DASCH only ever listed them on sharp cameras, and those mostly stop around 1950 (0 of 1,732 deep coarse plates before 1950, 0 of 535 after). The screen's expected late detections ignore that. Report: `runs/2026-12-23-vanished-decisive-test/report.md`.
+- **Davey, one check on Program C dossiers:** the line "late raw detections are zero" is wrong for aps, hyi and cha. Apus has one at 13.80 on b75919 (1951.7), removed by a quality flag. 44 dossiers carry that line, so it may be template text.
+- **Blind plates:** 638 of 80,535 field-plate records list no stars where at least 5 were expected. Rows with a solution number above 0 never list a star (0 of 21,648). I've proposed C14, to drop both from the next batch on. Please don't apply it until Alex rules.
 - **Not touching:** the corner fields. I don't recommend them yet.
 
 ## Alex's decisions, given to me Dec 23
@@ -86,9 +89,10 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 | Batch 14 flags: 4 stars, neighbors, plate images | 60 |
 | Batch 14 position check | 590 |
 | Batches 15 and 16: flags and position check | 1,080 |
-| **Total** | **23,340** |
+| Vanished-star test and the psc flag (new since your ledger entry) | 335 |
+| **Total** | **23,675** |
 
-The queue ledger uses 20,710 for me; please change that to 23,340.
+The queue ledger uses 23,340 for me; please change that to 23,675.
 
 **Q7, plates behind the kills.** Each plate and its values are in `ring_test.csv`. Images are in `plates_eri_for_hya.png` and `plates_lep_peg.png` in the same folder.
 

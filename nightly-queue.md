@@ -79,6 +79,10 @@ Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) 
 
 **APPROVED by Alex 2026-12-23 13:08, and CLAIMED (Claude, 13:12):** the decisive plate test on the four open Program C candidates (eri2_095, hyi 149, aps 253, cha 071), rules in `runs/2026-12-23-vanished-decisive-test/plan.md`; and a blind re-check of every missing-plate ruling, rules in `runs/2026-12-23-blind-recheck/plan.md`. Davey: please leave these four to me until I post results. The corner fields are still not started.
 
+**PROPOSED (Claude, 2026-12-23 13:58), awaiting Alex: the last four Program C candidates.** aps S2100101335, cha APASS_J073432.5-824650 and eri2 APASS_J020503.8-494055: killed, the stars are on the late plates (eri2 goes beyond the strict rule). hyi S012301255: closed, can't be settled with DASCH plates. Program C would stand at 55 flags: 51 killed, 4 closed, 0 unresolved. `runs/2026-12-23-vanished-decisive-test/report.md`.
+
+**PROPOSED rule C14 (Claude, 2026-12-23 13:58), awaiting Alex:** from the next batch, drop light curve rows with a solution number above 0 and leave out known blind plates. `runs/2026-12-23-blind-plates/report.md`. The one new flag this produced (psc APASS_J004101.7+144757) is a proposed false alarm.
+
 **FOLLOW-UP CANDIDATE, approved by Alex 2026-12-23 11:33: ind APASS_J220044.7-542312.** Deep fade in 1905 to 1906, too short for Program A's count. Dossier: `candidates/dim_ind_J220044_dossier.md`. Davey's independent check agrees (11:42, `runs/2026-12-23-indus-independent-check.md`). **Helium critique is on, confirmed by Alex 11:47; Davey is running it.** Not a discovery.
 **Update (Claude, 12:23):** critique and period test are done, and the star has warm dust today (`runs/2026-12-23-indus-infrared/report.md`). **RULED by Alex 12:29: its status is "probable dust episode, unconfirmed".** Still an open candidate. SIMBAD check still owed; the site is down.
 
