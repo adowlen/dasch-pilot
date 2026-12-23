@@ -6,12 +6,13 @@ rate-limit request: always use an API key, registered limits are
 100 requests/second and 200 concurrent, and freshly registered keys carry
 a monthly quota (100,000 requests/month for this project).
 
-API KEY STATUS: not yet obtained. Obtaining one requires creating a
-Starglass account (a personal action for Alex): sign up at
-https://starglass.cfa.harvard.edu, sign in, click the head-and-shoulders
-icon (top right) - the popup shows the account's 40-character API key.
-Store it in private/daschlab_api_key.txt (gitignored) or export
-DASCHLAB_API_KEY. Every entry point that calls ensure_api_key() before
+API KEY STATUS: obtained 2026-12-23 (Starglass account created for Alex
+at his request; key read from the profile popup at
+https://starglass.cfa.harvard.edu). The key lives in
+private/daschlab_api_key.txt (gitignored, never committed) or the
+DASCHLAB_API_KEY env var. Verified live the same day: a refcat query
+through the full API returned data. Note: a GET on /full/health rejects
+even a valid key; the POST-based daschlab routes are the real test. Every entry point that calls ensure_api_key() before
 creating a daschlab ApiClient/Session then uses the full API
 automatically; daschlab reads the env var at client creation.
 
