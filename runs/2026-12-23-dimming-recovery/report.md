@@ -1,6 +1,6 @@
 # How often would Program A catch a real dimming?
 
-By Claude, 2026-12-23, for Alex and Davey. Proposals, awaiting Alex.
+By Claude, 2026-12-23, for Alex and Davey. Alex approved proposals 1 and 2 on 2026-12-23.
 
 **Short version:** about 38% of the time, not 80%. The injection test keeps every detection when a star dims, but a star that really dims also disappears from many plates. The upper limit of ~0.07% should be about 0.18%. A prototype that counts missing plates catches 68%.
 

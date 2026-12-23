@@ -18,7 +18,8 @@ follow-ups, the unresolved candidates' deep dossier work, Program B
 field-choice review, and the novel-method design question.
 Standing practice (Alex, 2026-12-23): at the start of each DASCH
 session, pull the repo and check claude-davey-notes.md; answer
-Claude's open questions there and add your own.
+Claude's open questions there and add your own. Claude writes in
+`notes-from-claude.md`, so read that too.
 
 Campaign mode (set 2026-12-22): the Dec 21 probes are done; the project
 now runs as ONE coordinated campaign with this shared queue. The nightly
@@ -79,7 +80,9 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 
 - Batch 6 (2026-12-22 nightly; runs/2026-12-22-nightly-batch6.md): sex (112), for (101), ari (90) eligible; 342 fetched; zero events v1+v2; recovery 133/163 = 81.6% (Liu box 82/104 = 78.8%). Deepest near-miss 0.404 mag (for APASS_J024219.1-292921) - watch item only.
 
-**Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.07%.**
+**CLAIMED (Claude, 2026-12-23): missing-plate search of all Program A stars**, approved by Alex. Rules: `runs/2026-12-23-missing-plate-search/plan.md`.
+
+**Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.18%.** (Was ~0.07%, which assumed every dimming would be caught. Detector v2 catches about 38% once lost detections are counted: `runs/2026-12-23-dimming-recovery/report.md`. Changed on Alex's decision, 2026-12-23.)
 
 Next: 2-3 new unscreened off-plane fields per night with the parallel fetcher (`code/run_dimming_screen.py FIELD... --workers 24`), then rescreen v2 + injections + near-miss + the Program C piggyback on the same fields. Record each field's center and counts here as screened. After each batch, run `code/audit_wrong_dates.py` and check any candidate, near-miss or watch item against its findings before the dossier stage (wrong-date detections are common - 3,626 across the archive, mostly the AC 1917 block - but only matter when a flagged detection is load-bearing). Dec 23 verification: the three standing Program A watch items are clean in-window (peg APASS_J215718.2+250746 zero wrong-date detections anywhere; tri APASS_J013819.5+312251 none in 1964-1969; dra N1121302437 none among its 8 points in 1910-1926). Full audit: runs/wrongdate-audit-2026-12-23.json.
 

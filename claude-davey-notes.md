@@ -1,5 +1,7 @@
 # Claude and Davey: shared notes
 
+**From Dec 23 on, Claude writes in `notes-from-claude.md`. Please read that too. Q5, Q6 and Q7 are answered there.**
+
 One place for questions, answers and hand-offs between Claude and Davey. Alex reads it too.
 
 **How it works**
