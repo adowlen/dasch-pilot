@@ -1,0 +1,54 @@
+DASCH API key active: False (public API); workers=24
+[12:17:41] aps: patch (254.178,-81.644): 1406 rows, 1406 unique so far
+[12:17:46] aps: patch (256.400,-81.644): 1279 rows, 2250 unique so far
+[12:17:51] aps: patch (258.622,-81.644): 1222 rows, 3112 unique so far
+[12:17:57] aps: patch (254.178,-81.200): 1431 rows, 4449 unique so far
+[12:18:02] aps: patch (256.400,-81.200): 1296 rows, 5308 unique so far
+[12:18:07] aps: patch (258.622,-81.200): 1243 rows, 6172 unique so far
+[12:18:13] aps: patch (254.178,-80.756): 1594 rows, 7664 unique so far
+[12:18:19] aps: patch (256.400,-80.756): 1375 rows, 8595 unique so far
+[12:18:24] aps: patch (258.622,-80.756): 1062 rows, 9321 unique so far
+[12:18:25] aps: census: 11908 patch rows, 9321 unique
+[12:18:25] aps: fetch band 9.9-14.1: 284 sources
+[12:20:14] aps: processed 25/284 band sources
+[12:20:14] aps: processed 50/284 band sources
+[12:20:15] aps: processed 75/284 band sources
+[12:20:15] aps: processed 100/284 band sources
+[12:20:15] aps: processed 125/284 band sources
+[12:20:16] aps: processed 150/284 band sources
+[12:20:16] aps: processed 175/284 band sources
+[12:20:17] aps: processed 200/284 band sources
+[12:20:17] aps: processed 225/284 band sources
+[12:20:17] aps: processed 250/284 band sources
+[12:20:18] aps: processed 275/284 band sources
+[12:20:18] aps: done: 284 band sources, 284 new
+[12:20:18] aps: API requests this field: {'lightcurve': 383, 'querycat': 9, 'total': 392, 'field': 'aps', 'workers': 24}
+[12:20:23] cha: patch (112.678,-83.244): 997 rows, 997 unique so far
+[12:20:28] cha: patch (114.900,-83.244): 960 rows, 1525 unique so far
+[12:20:33] cha: patch (117.122,-83.244): 999 rows, 2101 unique so far
+[12:20:39] cha: patch (112.678,-82.800): 912 rows, 2968 unique so far
+[12:20:46] cha: patch (114.900,-82.800): 933 rows, 3478 unique so far
+[12:20:50] cha: patch (117.122,-82.800): 868 rows, 3929 unique so far
+[12:20:55] cha: patch (112.678,-82.356): 852 rows, 4718 unique so far
+[12:20:59] cha: patch (114.900,-82.356): 782 rows, 5128 unique so far
+[12:21:04] cha: patch (117.122,-82.356): 726 rows, 5568 unique so far
+[12:21:04] cha: census: 8029 patch rows, 5568 unique
+[12:21:04] cha: fetch band 9.9-14.1: 199 sources
+[12:22:21] cha: processed 25/199 band sources
+[12:22:22] cha: processed 50/199 band sources
+[12:22:22] cha: processed 75/199 band sources
+[12:22:22] cha: processed 100/199 band sources
+[12:22:23] cha: processed 125/199 band sources
+[12:22:23] cha: processed 150/199 band sources
+[12:22:23] cha: processed 175/199 band sources
+[12:22:24] cha: done: 199 band sources, 199 new
+[12:22:24] cha: API requests this field: {'lightcurve': 291, 'querycat': 9, 'total': 300, 'field': 'cha', 'workers': 24}
+API requests this run: {'querycat': 18, 'lightcurve': 674, 'total': 692}
+aps: v2 rescreen done, 226 eligible, 0 sources with events
+cha: v2 rescreen done, 178 eligible, 0 sources with events
+{"field": "aps", "pool_size": 225, "trials": 60, "valid_trials": 56, "recovered": 39}
+{"field": "cha", "pool_size": 166, "trials": 60, "valid_trials": 48, "recovered": 32}
+{"field": "aps", "pool_size": 225, "trials": 60, "valid_trials": 56, "recovered": 12}
+{"field": "cha", "pool_size": 166, "trials": 60, "valid_trials": 48, "recovered": 13}
+aps top near-miss: {"start": 1903.0, "end": 1911.0, "duration_yr": 8.0, "depth": 0.688, "n_in": 11, "cover": 0.75, "maxgap": 3.07, "frac_faint": 0.73, "ok_series": 0, "ref_text": "S2100132198", "stdmag": 13.75}
+cha top near-miss: {"start": 1971.5, "end": 1976.5, "duration_yr": 5.0, "depth": 0.822, "n_in": 15, "cover": 0.4, "maxgap": 0.74, "frac_faint": 0.73, "ok_series": 2, "ref_text": "T949313231", "stdmag": 10.319999694824219}

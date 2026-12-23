@@ -355,8 +355,18 @@
    "cutout": 28,
    "total": 1574,
    "basis": "counted: dimming 787 (per-field api_requests.json), vanished 750 (per-field), gate 21 + round2 7 cutout; pair-light ~9 estimated in the total"
+  },
+  {
+   "run": "2026-12-23-dimming-batch15 + vanished-batch15",
+   "total": 1719,
+   "basis": "counted from per-field api_requests.json; batch16 includes gate 22 + round2 cutouts + ~9 pair-light estimate"
+  },
+  {
+   "run": "2026-12-23-dimming-batch16 + vanished-batch16 + cutout-gate-batch16",
+   "total": 1279,
+   "basis": "counted from per-field api_requests.json; batch16 includes gate 22 + round2 cutouts + ~9 pair-light estimate"
   }
  ],
- "month_total_requests": 23048,
- "quota_fraction": 0.2305
+ "month_total_requests": 26046,
+ "quota_fraction": 0.2605
 }

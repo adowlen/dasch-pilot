@@ -1,0 +1,67 @@
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_aps_253`
+- Query target: `17:10:39.3 -81:04:27
+- Refcat: 1252 sources from `apass`
+- Exposures: 9340 relevant exposures
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_aps_253/cutouts/08661_am27929m0s0.fits`
+  van_aps_253 r2 plate am 27929 1950.4 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_aps_253/cutouts/08788_rb16942m0s0.fits`
+  van_aps_253 r2 plate rb 16942 1951.6 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_aps_253/cutouts/08714_am28007m0s0.fits`
+  van_aps_253 r2 plate am 28007 1950.6 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_aps_253/cutouts/08685_rb16695m0s0.fits`
+  van_aps_253 r2 plate rb 16695 1950.5 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_aps_253/cutouts/08691_am27970m0s0.fits`
+  van_aps_253 r2 plate am 27970 1950.5 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_aps_253/cutouts/08672_rb16677m0s0.fits`
+  van_aps_253 r2 plate rb 16677 1950.5 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_aps_253/cutouts/08747_am28089m0s0.fits`
+  van_aps_253 r2 plate am 28089 1950.8 -> ambiguous
+van_aps_253 combined: {'present': 0, 'absent': 3, 'n_plates': 9} SURVIVES - genuinely absent/faint on late deep plates
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_cha_071`
+- Query target: `7:34:32.5 -82:46:50
+- Refcat: 918 sources from `apass`
+- Exposures: 9277 relevant exposures
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_cha_071/cutouts/08541_rb16677m0s0.fits`
+  van_cha_071 r2 plate rb 16677 1950.5 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_cha_071/cutouts/08528_am27922m0s0.fits`
+  van_cha_071 r2 plate am 27922 1950.4 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_cha_071/cutouts/08466_rb16583m0s0.fits`
+  van_cha_071 r2 plate rb 16583 1950.1 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_cha_071/cutouts/08608_am28129m0s0.fits`
+  van_cha_071 r2 plate am 28129 1951.0 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_cha_071/cutouts/08523_rb16657m0s0.fits`
+  van_cha_071 r2 plate rb 16657 1950.4 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_cha_071/cutouts/08488_am27859m0s0.fits`
+  van_cha_071 r2 plate am 27859 1950.2 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch16/sessions/van_cha_071/cutouts/08612_rb16840m0s0.fits`
+  van_cha_071 r2 plate rb 16840 1951.0 -> ambiguous
+van_cha_071 combined: {'present': 0, 'absent': 5, 'n_plates': 13} SURVIVES - genuinely absent/faint on late deep plates
+API operation counts (round2): {'querycat': 0, 'lightcurve': 0, 'cutout': 14}

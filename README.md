@@ -93,6 +93,28 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-23 - Nightly screen: dimming batches 15-16 + Program C
+  piggyback (continuous mode, check-tier complete).** Full
+  reports: `runs/2026-12-23-nightly-batch15.md`,
+  `runs/2026-12-23-nightly-batch16.md`. Entirely far-south
+  fields oct, men, vol (batch 15) and aps, cha (batch 16):
+  coverage checks cleared on real fetched counts (census
+  4,060-9,321 unique sources at dec -73.8 to -82.8); 1,195
+  fetched, 1,031 eligible, zero dimming events under v1 and
+  v2. Missing-plate batch searches: 3 stars flagged, pending
+  viewing and ruling; the 1,031 eligible stay out of the
+  cumulative (7,742 stars / 52 fields / ~0.06%). All 11
+  Tier 2 check-tier fields are now resolved: umi, ret, col
+  skipped on spacing, 8 far-south fields screened (1,471
+  eligible, zero events). Program C piggyback: 3 flags, 1
+  killed at follow-up on cut 6, 2 UNRESOLVED after
+  adjudication (aps S2100101335, cha
+  APASS_J073432.5-824650: gates survive, Helium KILLs not
+  sustained on headline arithmetic, sustained on mundane
+  objections). Program C stands at 55 flags, 48 killed,
+  3 closed, 4 unresolved. December API total 26,046 of
+  100,000 (Davey pipeline; ~46,756 combined with Claude).
+
 - **2026-12-23 - Nightly screen: dimming batch 14 + Program C
   piggyback (continuous mode, check-tier extension).** Full
   report: `runs/2026-12-23-nightly-batch14.md`. Far-south

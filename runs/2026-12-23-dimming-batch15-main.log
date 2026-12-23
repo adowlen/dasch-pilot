@@ -1,0 +1,80 @@
+DASCH API key active: False (public API); workers=24
+[11:58:49] oct: patch (351.394,-77.644): 502 rows, 502 unique so far
+[11:58:54] oct: patch (353.400,-77.644): 480 rows, 933 unique so far
+[11:58:59] oct: patch (355.406,-77.644): 528 rows, 1411 unique so far
+[11:59:05] oct: patch (351.394,-77.200): 450 rows, 1827 unique so far
+[11:59:09] oct: patch (353.400,-77.200): 487 rows, 2273 unique so far
+[11:59:14] oct: patch (355.406,-77.200): 513 rows, 2732 unique so far
+[11:59:19] oct: patch (351.394,-76.756): 465 rows, 3163 unique so far
+[11:59:24] oct: patch (353.400,-76.756): 469 rows, 3590 unique so far
+[11:59:29] oct: patch (355.406,-76.756): 521 rows, 4060 unique so far
+[11:59:29] oct: census: 4415 patch rows, 4060 unique
+[11:59:29] oct: fetch band 9.9-14.1: 188 sources
+[12:00:48] oct: processed 25/188 band sources
+[12:00:48] oct: processed 50/188 band sources
+[12:00:48] oct: processed 75/188 band sources
+[12:00:49] oct: processed 100/188 band sources
+[12:00:49] oct: processed 125/188 band sources
+[12:00:50] oct: processed 150/188 band sources
+[12:00:50] oct: processed 175/188 band sources
+[12:00:50] oct: done: 188 band sources, 188 new
+[12:00:50] oct: API requests this field: {'querycat': 9, 'lightcurve': 253, 'total': 262, 'field': 'oct', 'workers': 24}
+[12:00:55] men: patch (54.497,-78.244): 614 rows, 614 unique so far
+[12:01:00] men: patch (56.600,-78.244): 542 rows, 1098 unique so far
+[12:01:05] men: patch (58.703,-78.244): 556 rows, 1604 unique so far
+[12:01:11] men: patch (54.497,-77.800): 558 rows, 2131 unique so far
+[12:01:16] men: patch (56.600,-77.800): 551 rows, 2633 unique so far
+[12:01:22] men: patch (58.703,-77.800): 575 rows, 3148 unique so far
+[12:01:27] men: patch (54.497,-77.356): 539 rows, 3647 unique so far
+[12:01:33] men: patch (56.600,-77.356): 515 rows, 4121 unique so far
+[12:01:39] men: patch (58.703,-77.356): 538 rows, 4622 unique so far
+[12:01:39] men: census: 4988 patch rows, 4622 unique
+[12:01:39] men: fetch band 9.9-14.1: 219 sources
+[12:03:17] men: processed 25/219 band sources
+[12:03:17] men: processed 50/219 band sources
+[12:03:18] men: processed 75/219 band sources
+[12:03:18] men: processed 100/219 band sources
+[12:03:18] men: processed 125/219 band sources
+[12:03:19] men: processed 150/219 band sources
+[12:03:19] men: processed 175/219 band sources
+[12:03:19] men: processed 200/219 band sources
+[12:03:19] men: done: 219 band sources, 219 new
+[12:03:19] men: API requests this field: {'lightcurve': 251, 'querycat': 9, 'total': 260, 'field': 'men', 'workers': 24}
+[12:03:25] vol: patch (100.207,-74.244): 842 rows, 842 unique so far
+[12:03:31] vol: patch (101.800,-74.244): 830 rows, 1599 unique so far
+[12:03:37] vol: patch (103.393,-74.244): 813 rows, 2346 unique so far
+[12:03:42] vol: patch (100.207,-73.800): 740 rows, 3056 unique so far
+[12:03:48] vol: patch (101.800,-73.800): 752 rows, 3730 unique so far
+[12:03:54] vol: patch (103.393,-73.800): 826 rows, 4472 unique so far
+[12:03:59] vol: patch (100.207,-73.356): 838 rows, 5259 unique so far
+[12:04:06] vol: patch (101.800,-73.356): 809 rows, 5996 unique so far
+[12:04:12] vol: patch (103.393,-73.356): 803 rows, 6723 unique so far
+[12:04:12] vol: census: 7253 patch rows, 6723 unique
+[12:04:12] vol: fetch band 9.9-14.1: 305 sources
+[12:07:26] vol: processed 25/305 band sources
+[12:07:26] vol: processed 50/305 band sources
+[12:07:27] vol: processed 75/305 band sources
+[12:07:27] vol: processed 100/305 band sources
+[12:07:27] vol: processed 125/305 band sources
+[12:07:28] vol: processed 150/305 band sources
+[12:07:28] vol: processed 175/305 band sources
+[12:07:28] vol: processed 200/305 band sources
+[12:07:28] vol: processed 225/305 band sources
+[12:07:29] vol: processed 250/305 band sources
+[12:07:29] vol: processed 275/305 band sources
+[12:07:29] vol: processed 300/305 band sources
+[12:07:29] vol: done: 305 band sources, 305 new
+[12:07:29] vol: API requests this field: {'lightcurve': 369, 'querycat': 9, 'total': 378, 'field': 'vol', 'workers': 24}
+API requests this run: {'querycat': 27, 'lightcurve': 873, 'total': 900}
+oct: v2 rescreen done, 163 eligible, 0 sources with events
+men: v2 rescreen done, 194 eligible, 0 sources with events
+vol: v2 rescreen done, 270 eligible, 0 sources with events
+{"field": "oct", "pool_size": 163, "trials": 60, "valid_trials": 54, "recovered": 44}
+{"field": "men", "pool_size": 194, "trials": 60, "valid_trials": 55, "recovered": 37}
+{"field": "vol", "pool_size": 268, "trials": 60, "valid_trials": 42, "recovered": 30}
+{"field": "oct", "pool_size": 163, "trials": 60, "valid_trials": 54, "recovered": 17}
+{"field": "men", "pool_size": 194, "trials": 60, "valid_trials": 55, "recovered": 14}
+{"field": "vol", "pool_size": 268, "trials": 60, "valid_trials": 42, "recovered": 13}
+oct top near-miss: {"start": 1952.5, "end": 1968.5, "duration_yr": 16.0, "depth": 1.052, "n_in": 21, "cover": 0.12, "maxgap": 0.7, "frac_faint": 0.9, "ok_series": 1, "ref_text": "S3101232590", "stdmag": 13.069999694824219}
+men top near-miss: {"start": 1952.5, "end": 1968.5, "duration_yr": 16.0, "depth": 0.606, "n_in": 14, "cover": 0.12, "maxgap": 0.92, "frac_faint": 0.64, "ok_series": 0, "ref_text": "T936703801", "stdmag": 10.850000381469727}
+vol top near-miss: {"start": 1951.5, "end": 1967.5, "duration_yr": 16.0, "depth": 0.804, "n_in": 11, "cover": 0.12, "maxgap": 0.77, "frac_faint": 0.73, "ok_series": 1, "ref_text": "T919012741", "stdmag": 11.5}

@@ -87,3 +87,11 @@ field cliff, cut 6) and were dossiered. VSX route failed
 unresolved).** December API total (Davey pipeline): 23,048 of
 100,000 (batch 14 added 1,574 counted: 787 dimming + 750 vanished
 + 28 gate cutouts + ~9 pair-light estimate).
+
+## Amendment (2026-12-23 12:29)
+
+RULED by Alex: all 4 missing-plate flags in this batch are false
+alarms, and batch 14 counts. With C12 applied (30 offset entries
+left out across the counted batches), Program A stands at 7,742
+stars in 52 fields, upper limit ~0.06%. Rulings:
+runs/2026-12-23-dimming-batch14/missing_plate_rulings.csv.

@@ -1,0 +1,16 @@
+{
+ "aps:S2100101335": {
+  "sep0": 0.88,
+  "G": 12.645684,
+  "pm_mas_yr": 54.6,
+  "disp_1950_2016_arcsec": 3.6,
+  "disp_lastdet_2016_arcsec": 3.6
+ },
+ "cha:APASS_J073432.5-824650": {
+  "sep0": 0.17,
+  "G": 11.392618,
+  "pm_mas_yr": 11.4,
+  "disp_1950_2016_arcsec": 0.8,
+  "disp_lastdet_2016_arcsec": 0.8
+ }
+}

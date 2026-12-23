@@ -1,0 +1,24 @@
+{
+  "critique_file": "/home/hatch/workspace/projects/dasch-pilot/candidates/van_aps_253_dossier.critique.md",
+  "model_version": "gemini-helium",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 3163,
+    "candidatesTokenCount": 8364,
+    "totalTokenCount": 63742,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3163
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 8364
+      }
+    ],
+    "thoughtsTokenCount": 52215,
+    "serviceTier": "standard"
+  }
+}

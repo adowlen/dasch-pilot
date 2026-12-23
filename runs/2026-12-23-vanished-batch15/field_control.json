@@ -1,0 +1,17 @@
+{
+ "oct": {
+  "n_screenable_early": 182,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.6752430205484
+ },
+ "men": {
+  "n_screenable_early": 209,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.6752406986302
+ },
+ "vol": {
+  "n_screenable_early": 284,
+  "frac_last_det_before_1950": 0.0035211267605633804,
+  "median_last_det": 1989.6752376013696
+ }
+}

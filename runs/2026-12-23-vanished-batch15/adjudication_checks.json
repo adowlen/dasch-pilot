@@ -1,0 +1,25 @@
+{
+ "vol:T919012751": {
+  "expected_late_det": 3.31,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.6,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.0035211267605633804,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "APASS_J065448.1-741641",
+    "sep_arcsec": 8.2,
+    "stdmag": 12.140000343322754
+   },
+   {
+    "ref_text": "T919012741",
+    "sep_arcsec": 13.6,
+    "stdmag": 11.5
+   }
+  ],
+  "cut6_fail": "brighter neighbor T919012741 at 13.6 arcsec (stdmag 11.50 vs 11.69) detected until 1989.7, after the flag's last detection 1943.1: src_033 flux-filing configuration",
+  "verdict": "HELD - cut 6 neighbor configuration"
+ }
+}

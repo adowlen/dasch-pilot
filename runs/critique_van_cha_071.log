@@ -1,0 +1,33 @@
+attempt failed (rc=1): Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini.py", line 113, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini.py", line 88, in main
+    with urllib.request.build_opener(NoRedirect()).open(request, timeout=900) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py"
+retrying once on the free tier...
+{
+  "critique_file": "/home/hatch/workspace/projects/dasch-pilot/candidates/van_cha_071_dossier.critique.md",
+  "model_version": "gemini-helium",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 3164,
+    "candidatesTokenCount": 7369,
+    "totalTokenCount": 57779,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3164
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7369
+      }
+    ],
+    "thoughtsTokenCount": 47246,
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "aps": {
+    "n_sources": 284,
+    "n_screenable_early": 251,
+    "total_rows": 1322166,
+    "status_counts": {
+      "screened_no_flag": 250,
+      "not_screenable": 33,
+      "candidate_vanished": 1
+    },
+    "candidates": [
+      "S2100101335"
+    ]
+  },
+  "cha": {
+    "n_sources": 199,
+    "n_screenable_early": 190,
+    "total_rows": 821639,
+    "status_counts": {
+      "screened_no_flag": 189,
+      "candidate_vanished": 1,
+      "not_screenable": 9
+    },
+    "candidates": [
+      "APASS_J073432.5-824650"
+    ]
+  }
+}

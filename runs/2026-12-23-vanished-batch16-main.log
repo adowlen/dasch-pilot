@@ -1,0 +1,11 @@
+[12:24:00] DASCH API key active: False; workers=24
+[12:24:02] aps: census 9321, band 284
+[12:25:25] aps: 284/284
+[12:25:25] aps: done, 284 sources
+[12:25:25] aps: API requests this field: {'lightcurve': 314, 'total': 314, 'field': 'aps', 'workers': 24}
+[12:25:25] aps: {"n_sources": 284, "n_screenable_early": 251, "total_rows": 1322166, "status_counts": {"screened_no_flag": 250, "not_screenable": 33, "candidate_vanished": 1}, "candidates": ["S2100101335"]}
+[12:25:26] cha: census 5568, band 199
+[12:26:22] cha: 199/199
+[12:26:22] cha: done, 199 sources
+[12:26:22] cha: API requests this field: {'lightcurve': 228, 'total': 228, 'field': 'cha', 'workers': 24}
+[12:26:22] cha: {"n_sources": 199, "n_screenable_early": 190, "total_rows": 821639, "status_counts": {"screened_no_flag": 189, "candidate_vanished": 1, "not_screenable": 9}, "candidates": ["APASS_J073432.5-824650"]}

@@ -1,0 +1,35 @@
+{
+  "oct": {
+    "n_sources": 188,
+    "n_screenable_early": 182,
+    "total_rows": 838376,
+    "status_counts": {
+      "screened_no_flag": 182,
+      "not_screenable": 6
+    },
+    "candidates": []
+  },
+  "men": {
+    "n_sources": 219,
+    "n_screenable_early": 209,
+    "total_rows": 914241,
+    "status_counts": {
+      "screened_no_flag": 209,
+      "not_screenable": 10
+    },
+    "candidates": []
+  },
+  "vol": {
+    "n_sources": 305,
+    "n_screenable_early": 284,
+    "total_rows": 1071057,
+    "status_counts": {
+      "screened_no_flag": 283,
+      "not_screenable": 21,
+      "candidate_vanished": 1
+    },
+    "candidates": [
+      "T919012751"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "aps": {
+  "n_screenable_early": 251,
+  "frac_last_det_before_1950": 0.00398406374501992,
+  "median_last_det": 1989.6751180931506
+ },
+ "cha": {
+  "n_screenable_early": 190,
+  "frac_last_det_before_1950": 0.005263157894736842,
+  "median_last_det": 1989.6752384575339
+ }
+}
