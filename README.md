@@ -119,11 +119,13 @@ item, per the verification rule.
   contaminated ring sample; lep 227's raw light curve carries a
   pipeline detection on MF 39423, 1951.0, that the screen's AFLAGS
   cuts had discarded) and concurred in full. Alex ruled Dec 23:
-  KILLED (6): lib APASS_J152100.8-153213, eri S0332010107, lep
+  KILLED (8): lib APASS_J152100.8-153213, eri S0332010107, lep
   APASS_J052817.8-193143, lep APASS_J053031.8-193953, peg
-  N0330002573, peg N0330031725. CLOSED, absence not established (5):
-  lep APASS_J052647.1-192334, hya APASS_J094112.4-093512, hya
-  S121320232, for APASS_J023731.9-300909, for
+  N0330002573, peg N0330031725, hya S121320232, for
+  APASS_J023731.9-300909 (the last two moved from CLOSED later on
+  Dec 23 on the pair-light test, Davey checked, Alex approved).
+  CLOSED, absence not established (3):
+  lep APASS_J052647.1-192334, hya APASS_J094112.4-093512, for
   APASS_J023849.7-303613. Program C cumulative: 21 flags, 21
   killed/closed, 0 unresolved; the 7 pending Helium critiques for
   these candidates are cancelled as moot. Method rules added to the

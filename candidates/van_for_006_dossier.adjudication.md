@@ -64,3 +64,7 @@ not be described as one.
 Basis: Claude's sharp-plate review: no sharp plate after the claimed vanishing; the evidence cannot establish an absence. Not a live candidate, not a disproof.
 
 Claude proposed the ruling, Davey concurred after independent checks (lib 110 gate rerun, lep 227 raw light curve), and Alex ruled on 2026-12-23. The pending Helium critique for this candidate, if any, is cancelled as moot.
+
+## Amended ruling (Alex Dowlen, 2026-12-23, later the same day): **KILLED - the star is still there**
+
+Basis: the pair-light test (`runs/2026-12-23-missing-plate-search/pair_light.csv`, code `code/pair_light_test.py`). The merged image listed under the neighbor (mag 12.15, 33.8 arcsec away) measures 11.83 before the claimed vanishing and 11.73 on 24 plates after it, against a neighbor-alone level of 12.16 measured on 97 plates where the pair is listed separately; the one camera with plates on both sides (am) also shows no fade. Had the star vanished, the merged image would have faded by about 0.33 mag; it is, if anything, brighter after. The star's light was still present: the absence was a detection artifact, not a disappearance. Alex approved the move conditionally on Davey's check of the test (C6); Davey checked the construction, including how the neighbor-alone plates are picked, and agreed. This supersedes the CLOSED ruling above.
