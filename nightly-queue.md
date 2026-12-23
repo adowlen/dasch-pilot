@@ -24,6 +24,8 @@ screen and any daytime session work this queue top to bottom, update it
 run log, and push text outputs to GitHub (adowlen/dasch-pilot) in
 batches of ~3 MB or less per push.
 
+Questions and hand-offs between Claude and Davey: `claude-davey-notes.md` (added 2026-12-23). Check it at the start of each session.
+
 ## Standing rules (every program)
 
 - DASCH standard cuts with detections-only rejection accounting; AFLAGS are 1-based (see pilot-design.md). Read bflags before flagging: blend/halo contamination (the V840 Cen 1916 family, refuted Dec 21) is invisible to AFLAGS cuts, so blend-flagged points must be cut or down-weighted.
