@@ -1,0 +1,18 @@
+[11:39:44] tuc: patch (-0.884,-60.244): 377 rows, 377 unique so far
+[11:39:48] tuc: patch (0.000,-60.244): 389 rows, 737 unique so far
+[11:39:52] tuc: patch (0.884,-60.244): 387 rows, 1100 unique so far
+[11:39:57] tuc: patch (-0.884,-59.800): 359 rows, 1439 unique so far
+[11:40:02] tuc: patch (0.000,-59.800): 388 rows, 1777 unique so far
+[11:40:08] tuc: patch (0.884,-59.800): 327 rows, 2070 unique so far
+[11:40:13] tuc: patch (-0.884,-59.356): 328 rows, 2380 unique so far
+[11:40:18] tuc: patch (0.000,-59.356): 353 rows, 2694 unique so far
+[11:40:23] tuc: patch (0.884,-59.356): 296 rows, 2962 unique so far
+[11:40:23] tuc: census: 3204 patch rows, 2962 unique
+[11:40:23] tuc: fetch band 9.9-14.1: 137 sources
+[11:41:06] tuc: processed 25/137 band sources
+[11:41:06] tuc: processed 50/137 band sources
+[11:41:07] tuc: processed 75/137 band sources
+[11:41:07] tuc: processed 100/137 band sources
+[11:41:07] tuc: processed 125/137 band sources
+[11:41:07] tuc: done: 137 band sources, 137 new
+[11:41:07] tuc: API requests this field: {'querycat': 9, 'lightcurve': 181, 'total': 190, 'field': 'tuc', 'workers': 24}
