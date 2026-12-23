@@ -1,0 +1,74 @@
+{
+ "hya2:APASS_J124435.6-250706": {
+  "expected_late_det": 19.35,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 1.0,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.023391812865497075,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "S2012203422",
+    "sep_arcsec": 14.0,
+    "stdmag": 17.399999618530273
+   }
+  ],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "hya2:APASS_J124544.7-243226": {
+  "expected_late_det": 20.35,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 2.4,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.023391812865497075,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "S20122037308",
+    "sep_arcsec": 14.5,
+    "stdmag": 17.399999618530273
+   }
+  ],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "hya2:APASS_J124552.5-245522": {
+  "expected_late_det": 16.99,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 2.1,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.023391812865497075,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "S20122033182",
+    "sep_arcsec": 13.1,
+    "stdmag": 17.260000228881836
+   }
+  ],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "hya2:APASS_J124719.4-254109": {
+  "expected_late_det": 12.89,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 2.6,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.023391812865497075,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "S2013003121",
+    "sep_arcsec": 9.6,
+    "stdmag": 13.300000190734863
+   }
+  ],
+  "cut6_fail": "brighter neighbor S2013003121 at 9.6 arcsec (stdmag 13.30 vs 14.02) detected until 1989.4, after the flag's last detection 1949.5: src_033 flux-filing configuration",
+  "verdict": "HELD - cut 6 neighbor configuration"
+ }
+}

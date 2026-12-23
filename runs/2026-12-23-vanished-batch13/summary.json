@@ -1,0 +1,19 @@
+{
+  "hya2": {
+    "n_sources": 194,
+    "n_screenable_early": 171,
+    "total_rows": 369771,
+    "status_counts": {
+      "screened_no_flag": 167,
+      "error": 4,
+      "candidate_vanished": 4,
+      "not_screenable": 19
+    },
+    "candidates": [
+      "APASS_J124435.6-250706",
+      "APASS_J124544.7-243226",
+      "APASS_J124552.5-245522",
+      "APASS_J124719.4-254109"
+    ]
+  }
+}

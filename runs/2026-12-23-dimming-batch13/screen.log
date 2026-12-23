@@ -1,0 +1,26 @@
+DASCH API key active: False (public API); workers=24
+[11:13:19] hya2: patch (190.809,-25.644): 527 rows, 527 unique so far
+[11:13:23] hya2: patch (191.300,-25.644): 531 rows, 1027 unique so far
+[11:13:28] hya2: patch (191.791,-25.644): 509 rows, 1509 unique so far
+[11:13:33] hya2: patch (190.809,-25.200): 551 rows, 2029 unique so far
+[11:13:38] hya2: patch (191.300,-25.200): 497 rows, 2466 unique so far
+[11:13:42] hya2: patch (191.791,-25.200): 519 rows, 2926 unique so far
+[11:13:47] hya2: patch (190.809,-24.756): 514 rows, 3397 unique so far
+[11:13:52] hya2: patch (191.300,-24.756): 479 rows, 3835 unique so far
+[11:13:56] hya2: patch (191.791,-24.756): 530 rows, 4313 unique so far
+[11:13:56] hya2: census: 4657 patch rows, 4313 unique
+[11:13:56] hya2: fetch band 9.9-14.1: 194 sources
+[11:14:52] hya2: processed 25/194 band sources
+[11:14:53] hya2: processed 50/194 band sources
+[11:14:53] hya2: processed 75/194 band sources
+[11:14:53] hya2: processed 100/194 band sources
+[11:14:53] hya2: processed 125/194 band sources
+[11:14:53] hya2: processed 150/194 band sources
+[11:14:53] hya2: processed 175/194 band sources
+[11:14:53] hya2: done: 194 band sources, 194 new
+[11:14:53] hya2: API requests this field: {'querycat': 9, 'lightcurve': 289, 'total': 298, 'field': 'hya2', 'workers': 24}
+API requests this run: {'querycat': 9, 'lightcurve': 289, 'total': 298}
+hya2: v2 rescreen done, 158 eligible, 0 sources with events
+{"field": "hya2", "pool_size": 155, "trials": 60, "valid_trials": 51, "recovered": 33}
+{"field": "hya2", "pool_size": 155, "trials": 60, "valid_trials": 51, "recovered": 13}
+hya2 top near-miss: {"start": 1937.0, "end": 1942.0, "duration_yr": 5.0, "depth": 0.564, "n_in": 159, "cover": 1.0, "maxgap": 0.75, "frac_faint": 0.67, "ok_series": 0, "ref_text": "APASS_J124437.4-250659", "stdmag": 12.829999923706055}

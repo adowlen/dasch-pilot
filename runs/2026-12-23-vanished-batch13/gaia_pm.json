@@ -1,0 +1,30 @@
+{
+ "hya2:APASS_J124435.6-250706": {
+  "sep0": 0.21,
+  "G": 12.156484,
+  "pm_mas_yr": 14.5,
+  "disp_1950_2016_arcsec": 1.0,
+  "disp_lastdet_2016_arcsec": 1.0
+ },
+ "hya2:APASS_J124544.7-243226": {
+  "sep0": 0.55,
+  "G": 12.624545,
+  "pm_mas_yr": 35.7,
+  "disp_1950_2016_arcsec": 2.4,
+  "disp_lastdet_2016_arcsec": 2.4
+ },
+ "hya2:APASS_J124552.5-245522": {
+  "sep0": 0.51,
+  "G": 12.798673,
+  "pm_mas_yr": 32.2,
+  "disp_1950_2016_arcsec": 2.1,
+  "disp_lastdet_2016_arcsec": 2.1
+ },
+ "hya2:APASS_J124719.4-254109": {
+  "sep0": 0.67,
+  "G": 12.922332,
+  "pm_mas_yr": 39.6,
+  "disp_1950_2016_arcsec": 2.6,
+  "disp_lastdet_2016_arcsec": 2.6
+ }
+}

@@ -1,0 +1,6 @@
+[11:15:37] DASCH API key active: False; workers=24
+[11:15:37] hya2: census 4313, band 194
+[11:16:34] hya2: 194/194
+[11:16:34] hya2: done, 194 sources
+[11:16:34] hya2: API requests this field: {'lightcurve': 299, 'total': 299, 'field': 'hya2', 'workers': 24}
+[11:16:34] hya2: {"n_sources": 194, "n_screenable_early": 171, "total_rows": 369771, "status_counts": {"screened_no_flag": 167, "error": 4, "candidate_vanished": 4, "not_screenable": 19}, "candidates": ["APASS_J124435.6-250706", "APASS_J124544.7-243226", "APASS_J124552.5-245522", "APASS_J124719.4-254109"]}
