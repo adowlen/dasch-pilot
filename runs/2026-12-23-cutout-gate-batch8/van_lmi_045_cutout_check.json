@@ -1,0 +1,4 @@
+{
+  "stem": "van_lmi_045",
+  "error": "InteractiveError('on-disk query target location (RA=163.604703, dec=26.137897000000002) does not agree with in-code location (RA=163.604703, dec=26.137897000000006)')"
+}

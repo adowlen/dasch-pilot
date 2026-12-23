@@ -1,0 +1,86 @@
+=== van_lmi_045 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_lmi_045`
+- Query target: `10:54:19.4 +26:07:58
+- Refcat: 192 sources from `apass`
+- Exposures: 15166 relevant exposures
+  van_lmi_045 plate rh 15523 1950.9 -> absent
+  van_lmi_045 plate dnb 626 1974.2 -> ambiguous
+  van_lmi_045 plate ac 42233 1952.3 -> absent
+Traceback (most recent call last):
+  File "/home/hatch/workspace/projects/dasch-pilot/code/check_vanished_cutouts_batch8.py", line 629, in main
+    res = run_candidate(stem)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projects/dasch-pilot/code/check_vanished_cutouts_batch8.py", line 579, in run_candidate
+    csess.select_target(ra_deg=best["ra"], dec_deg=best["dec"])
+  File "/home/hatch/workspace/projects/dasch-pilot/venv/lib/python3.12/site-packages/daschlab/__init__.py", line 440, in select_target
+    raise InteractiveError(
+daschlab.InteractiveError: on-disk query target location (RA=163.604703, dec=26.137897000000002) does not agree with in-code location (RA=163.604703, dec=26.137897000000006)
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_lmi_045_cmp`
+- Query target: `10:54:25.1 +26:08:16
+- Refcat: 193 sources from `apass`
+- Exposures: 15166 relevant exposures
+van_lmi_045 None [] ctrl: None
+=== van_lmi_132 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_lmi_132`
+- Query target: `10:57:47.2 +25:36:16
+- Refcat: 117 sources from `apass`
+- Exposures: 15083 relevant exposures
+  van_lmi_132 plate mc 36785 1950.3 -> ambiguous
+  van_lmi_132 plate dnb 626 1974.2 -> absent
+  van_lmi_132 plate ac 41951 1951.3 -> absent
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_lmi_132_cmp`
+- Query target: `10:58:01.1 +25:31:39
+- Refcat: 124 sources from `apass`
+- Exposures: 15049 relevant exposures
+van_lmi_132 SURVIVES - genuinely absent/faint on late deep plates ['ambiguous', 'absent', 'absent'] ctrl: present
+=== van_lmi_133 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_lmi_133`
+- Query target: `10:56:03.5 +25:41:44
+- Refcat: 160 sources from `apass`
+- Exposures: 15070 relevant exposures
+  van_lmi_133 plate dnb 626 1974.2 -> absent
+  van_lmi_133 plate ac 42233 1952.3 -> absent
+Traceback (most recent call last):
+  File "/home/hatch/workspace/projects/dasch-pilot/code/check_vanished_cutouts_batch8.py", line 629, in main
+    res = run_candidate(stem)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projects/dasch-pilot/code/check_vanished_cutouts_batch8.py", line 579, in run_candidate
+    csess.select_target(ra_deg=best["ra"], dec_deg=best["dec"])
+  File "/home/hatch/workspace/projects/dasch-pilot/venv/lib/python3.12/site-packages/daschlab/__init__.py", line 440, in select_target
+    raise InteractiveError(
+daschlab.InteractiveError: on-disk query target location (RA=164.081398, dec=25.758861999999997) does not agree with in-code location (RA=164.081398, dec=25.758861999999993)
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_lmi_133_cmp`
+- Query target: `10:56:19.5 +25:45:32
+- Refcat: 160 sources from `apass`
+- Exposures: 15108 relevant exposures
+van_lmi_133 None [] ctrl: None
+=== van_eri2_095 ===
+Opened DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_eri2_095`
+- Query target: `2:05:03.8 -49:40:55
+- Refcat: 244 sources from `apass`
+- Exposures: 4223 relevant exposures
+- Querying API ...
+- Fetched 1782 rows in 3 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_eri2_095/lightcurves/APASS_J020503.8-494055.ecsv`
+- Querying API ...
+- Fetched 1774 rows in 3 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_eri2_095/lightcurves/S03213325398.ecsv`
+- Querying API ...
+- Fetched 1779 rows in 3 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_eri2_095/lightcurves/S03213325810.ecsv`
+- Querying API ...
+- Fetched 1779 rows in 3 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_eri2_095/lightcurves/S03213325281.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_eri2_095/cutouts/03962_rb16773m1s0.fits`
+  van_eri2_095 plate rb 16773 1950.7 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_eri2_095/cutouts/04047_mf39750m0s0.fits`
+  van_eri2_095 plate mf 39750 1951.8 -> ambiguous
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_eri2_095/cutouts/04150_dsb00964m0s0.fits`
+  van_eri2_095 plate dsb 964 1982.7 -> absent
+- Querying API ...
+- Fetched 1399680 bytes in 10 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-23-cutout-gate-batch8/sessions/van_eri2_095/cutouts/00287_a03335m0s0.fits`
+van_eri2_095 SURVIVES - genuinely absent/faint on late deep plates ['absent', 'ambiguous', 'absent'] ctrl: present
+API operation counts: {'querycat': 10, 'lightcurve': 17, 'cutout': 16}

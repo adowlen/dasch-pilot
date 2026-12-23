@@ -93,6 +93,25 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-23 - Nightly screen: dimming batch 8 + Program C
+  piggyback (continuous mode).** Full report:
+  `runs/2026-12-23-nightly-batch8.md`. Three new Tier 1 off-plane
+  fields (lmi, psa, eri2): 393 fetched, 343 eligible, zero dimming
+  events under detector v1 and v2; injection recovery 70.6%.
+  Missing-plate batch search: 0 stars flagged, combined catch
+  rate 64.6% on 686 injections; the 343 eligible stay out of the
+  cumulative behind the ~0.10% limit until the flags are viewed
+  and ruled (standing rule). Program C piggyback: 4 vanished
+  flags - 3 in lmi KILLED by the pair-light test (merged light
+  unchanged after the claimed vanishing), and eri2
+  APASS_J020503.8-494055 UNRESOLVED after adjudication (gate
+  SURVIVES; Helium KILL not sustained on its headline claims,
+  sustained on weak statistics and the 8.05-mag neighbor 33.3
+  arcsec away; decisive next test is gate negative controls).
+  Cumulative Program C: 30 flags, 26 killed, 3 closed, 1
+  unresolved. December API total ~14,554 of 100,000 (Davey
+  pipeline; ~35,264 combined with Claude).
+
 - **2026-12-23 - Program B review (Claude).** DASCH alone recovers the
   period of 16 of 16 known Miras and the direction of 6 of 8 known
   period changes. Recommends moving Program B from blind fields to
@@ -395,7 +414,7 @@ item, per the verification rule.
   pipeline loads a key automatically when present
   (code/dasch_fetch.py). Registered limits: 100 requests/second, 200
   concurrent, 100,000 requests/month quota. December 2026 usage:
-  ~13,320 requests (Davey pipeline).
+  ~14,554 requests (Davey pipeline).
 - Fetching is parallel by default (--workers 24; ramp until the limit
   bites, then back off, per the maintainer's guidance).
 - Bulk downloads are the maintainer-endorsed route for archive-scale

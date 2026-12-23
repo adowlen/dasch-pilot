@@ -1,0 +1,24 @@
+{
+  "critique_file": "/home/hatch/workspace/projects/dasch-pilot/candidates/van_eri2_095_dossier.critique.md",
+  "model_version": "gemini-helium",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 3108,
+    "candidatesTokenCount": 7745,
+    "totalTokenCount": 62000,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3108
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7745
+      }
+    ],
+    "thoughtsTokenCount": 51147,
+    "serviceTier": "standard"
+  }
+}
