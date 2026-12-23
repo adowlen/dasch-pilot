@@ -120,6 +120,11 @@ FIELDS = {
     "crt": (170.0, -15.0, 3),
     "cap": (310.0, -20.0, 3),
     "lep": (82.0, -20.0, 3),
+    # batch 6 (2026-12-22 nightly): b = +44.6, -66.0, -40.0 deg; all
+    # >= 12 deg from any screened field center
+    "sex": (155.0, 0.0, 3),
+    "for": (40.0, -30.0, 3),
+    "ari": (45.0, 12.0, 3),
 }
 
 FETCH_LO, FETCH_HI = 9.9, 14.1

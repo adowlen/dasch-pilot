@@ -30,6 +30,7 @@ batches of ~3 MB or less per push.
 Free tier only; check each .gemini-response.json on disk before declaring a call failed; adjudicate in writing before reporting. The Gemini free-tier daily quota for gemini-helium is 20 requests/day and was exhausted on 2026-12-22 - retry after it resets.
 
 1. **The 11 unresolved vanished candidates** (below) - critiques come AFTER their plate cutouts, not before.
+2. **The 2 batch-6 vanished candidates** (for APASS_J023849.7-303613, cutout gate SURVIVES; for APASS_J023731.9-300909, gate INCONCLUSIVE after injection calibration) - cutouts DONE 2026-12-22 nightly, critiques attempted and BLOCKED the same night (HTTP 429, free-tier daily quota exhausted; both on-disk response files empty). Retry after the quota resets; dossiers in candidates/van_for_*.
 
 (cyg 167 (N0331100524) was here until 2026-12-22 evening: the retry landed (Helium, finish STOP) and the adjudication KILLED it with Helium concurrence - see Workstream 1. The deep-only reproduction did not rescue it: the deep subset was never freed of BAD_PLATE_QUALITY plates, and the faint extremes driving it all carry bit 8.)
 
@@ -56,7 +57,9 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 - Batch 4 (2026-12-22 campaign; runs/2026-12-22-campaign-phase.md): um2 (134), um3 (136), vi2 (99), peg (325), psc (108), aqr (248), hya (181), lib (145), cet (79), eri (139) eligible; 1,808 fetched; zero events v1+v2; recovery 428/533 = 80.3% (Liu box 271/343 = 79.0%). Deepest near-miss 0.80 mag (peg APASS_J215718.2+250746) - watch item only.
 - Batch 5 (2026-12-22 high-gear; runs/2026-12-22-dimming-batch5.md): tri (209), phe (105), cnc (246), crt (168), cap (254), lep (230) eligible; 1,388 fetched; recovery 247/305 = 81.0% (Liu box 158/196 = 80.6%). ONE detector event (lep T592410861, 1.087 mag, 1967.5-1975.5) KILLED on own data checks: a dsr/dsy series color term on a color-1.98 star (in-window dsb plate reads normal; 1982-84 same-night dsr/dsb split ~1.1 mag). New screen upgrade: series corroboration must be independent (no series-coverage confound); red sources need an in-window point from a baseline-consistent series. Deepest near-miss 0.964 mag (tri APASS_J013819.5+312251, 1964-1969) - watch item only.
 
-**Cumulative Program A: 4,031 eligible across 27 fields, 0 surviving events, Poisson 95% upper limit ~0.09%.**
+- Batch 6 (2026-12-22 nightly; runs/2026-12-22-nightly-batch6.md): sex (112), for (101), ari (90) eligible; 342 fetched; zero events v1+v2; recovery 133/163 = 81.6% (Liu box 82/104 = 78.8%). Deepest near-miss 0.404 mag (for APASS_J024219.1-292921) - watch item only.
+
+**Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.07%.**
 
 Next: 2-3 new unscreened off-plane fields per night with the parallel fetcher (`code/run_dimming_screen.py FIELD... --workers 24`), then rescreen v2 + injections + near-miss + the Program C piggyback on the same fields. Record each field's center and counts here as screened.
 
@@ -83,10 +86,15 @@ Batch 5 (2026-12-22 high-gear; runs/2026-12-22-dimming-batch5.md): 1,388 screene
 - KILLED: lep APASS_J053046.9-192500 - weak statistics (expected late detections 2.06; PM 59.2 mas/yr a partial contributor).
 - **UNRESOLVED - live candidates (3)**: lep APASS_J052647.1-192334 (50 deep opp), lep APASS_J052817.8-193143 (55), lep APASS_J053031.8-193953 (39). Dossiers + adjudications in candidates/van_lep_*. Caution: all four batch-5 flags cluster within ~1 deg in lep's southwest - not a field-wide cliff (1.6% end before 1950), but a corner-local coverage/extraction effect is not excluded; plate cutouts decide, before any critique (no critiques run on batch-5 flags yet).
 
-Cumulative Program C flags: 19 (10 killed/closed, 9 unresolved).
+Batch 6 (2026-12-22 nightly; runs/2026-12-22-nightly-batch6.md): 342 screened, 323 screenable-early, 2 flags, both in for, 0.53 deg apart (the lep corner-clustering caution repeats; field-wide cliff excluded at 1.9%):
+- **UNRESOLVED - live candidate**: for APASS_J023849.7-303613 (139 deep opp, 14.26 expected, last det 1949.0). Cutout gate round 1: SURVIVES (absent on am 28053 + rb 17026, mirror -1.4/-1.2 sigma; gate plates both 1950-52, a stated caution). VSX clean. Critique BLOCKED (429 quota).
+- **UNRESOLVED - live candidate**: for APASS_J023731.9-300909 (85 deep opp, 25.45 expected, last det 1949.7). Cutout gate rounds 1-2: INCONCLUSIVE (8 absent / 1 present / 3 ambiguous of 12; all sharp plates absent). The one present (dsb 952, 1982.6) was injection-calibrated non-probative (injected full-brightness stars read present at only 3/7 ring angles at the same neighbor radius; mirror 1.2-12.8 sigma by angle). Open question in the adjudication. VSX clean. Critique BLOCKED (429 quota).
+Dossiers + adjudications in candidates/van_for_*.
+
+Cumulative Program C flags: 21 (10 killed/closed, 11 unresolved).
 
 Screen upgrades in force: cut 6 checks EVERY refcat entry within 15 arcsec (especially brighter ones); dossiers reconcile early-window statistics (year <= 1935 scope) before quoting detection fractions; red sources (color >= ~2) need deep-plate corroboration; Gaia neighbor checks for LPV candidates (Workstream 1 rule) apply here too when a flag has a near neighbor.
 
 ## API usage ledger
 
-- 2026-12: ~10,948 requests total (~11% of the 100,000 monthly quota). Detail: runs/api-usage-2026-12.json. Batch 4 dimming 1,898 (cet/eri segment measured live: 240); vanished batch 4 1,808 (1,604 measured live); batch 5 dimming 1,460 (1,442 measured live + ~18 probe estimate); vanished batch 5 1,388 (measured live); cep LPV probe 92 (estimate); earlier runs reconstructed from stats files / labeled estimates.
+- 2026-12: 11,694 requests total (~12% of the 100,000 monthly quota). Detail: runs/api-usage-2026-12.json. Batch 4 dimming 1,898 (cet/eri segment measured live: 240); vanished batch 4 1,808 (1,604 measured live); batch 5 dimming 1,460 (1,442 measured live + ~18 probe estimate); vanished batch 5 1,388 (measured live); cep LPV probe 92 (estimate); batch 6 dimming 369, vanished batch 6 342, cutout gate batch 6 35 (all measured live); earlier runs reconstructed from stats files / labeled estimates.

@@ -93,6 +93,23 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-22 - Nightly screen: dimming batch 6 + Program C
+  piggyback.** Full report: `runs/2026-12-22-nightly-batch6.md`.
+  Three new off-plane fields (sex, for, ari): 342 fetched, 303
+  eligible, zero dimming events under detector v1 and v2;
+  injection recovery 81.6% (Liu box 78.8%); cumulative Program A
+  4,334 eligible, 30 fields, 0 surviving events, 95% upper limit
+  ~0.07%. Program C piggyback: 2 vanished flags, both in for -
+  APASS_J023849.7-303613 SURVIVES the plate-cutout gate (absent on
+  both late deep plates) and APASS_J023731.9-300909 is
+  INCONCLUSIVE after rounds 1-2 plus injection calibration (its
+  one present plate is non-probative; all sharp plates absent).
+  Both are UNRESOLVED live candidates with VSX clean; both Helium
+  critiques are BLOCKED by the exhausted free-tier daily quota
+  (HTTP 429) and join the pending queue (7 pending with cutouts
+  done). Cumulative Program C: 21 flags, 11 unresolved. December
+  API total 11,694 of 100,000.
+
 - **2026-12-22 - cyg 167 critique + Program B Cepheus probe.**
   Full report: `runs/2026-12-22-cep-probe.md`. The pending cyg 167
   Helium critique landed on the evening retry (verdict KILL) and the
@@ -311,7 +328,7 @@ item, per the verification rule.
   pipeline loads a key automatically when present
   (code/dasch_fetch.py). Registered limits: 100 requests/second, 200
   concurrent, 100,000 requests/month quota. December 2026 usage:
-  ~7,925 requests.
+  11,694 requests.
 - Fetching is parallel by default (--workers 24; ramp until the limit
   bites, then back off, per the maintainer's guidance).
 - Bulk downloads are the maintainer-endorsed route for archive-scale
