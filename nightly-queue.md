@@ -29,16 +29,17 @@ batches of ~3 MB or less per push.
 
 Free tier only; check each .gemini-response.json on disk before declaring a call failed; adjudicate in writing before reporting. The Gemini free-tier daily quota for gemini-helium is 20 requests/day and was exhausted on 2026-12-22 - retry after it resets.
 
-1. **cyg 167 (N0331100524)** - LPV candidate; dossier + campaign upgrades complete (candidates/lpv_cyg_167_new_lpv_dossier.md). Deep-only LS reproduces 311.4 d at FAP 3.3e-05, but the finalist rule fails. Critique blocked 2026-12-22 (HTTP 503 x2 rounds, then the daily 429). NOT cleared.
-2. **The 11 unresolved vanished candidates** (below) - critiques come AFTER their plate cutouts, not before.
+1. **The 11 unresolved vanished candidates** (below) - critiques come AFTER their plate cutouts, not before.
 
-## Workstream 1 - Cygnus LPV candidates (COMPLETE except cyg 167)
+(cyg 167 (N0331100524) was here until 2026-12-22 evening: the retry landed (Helium, finish STOP) and the adjudication KILLED it with Helium concurrence - see Workstream 1. The deep-only reproduction did not rescue it: the deep subset was never freed of BAD_PLATE_QUALITY plates, and the faint extremes driving it all carry bit 8.)
+
+## Workstream 1 - Cygnus LPV candidates (COMPLETE)
 
 All 18 dossiers, upgrade checks, and adjudications are in candidates/lpv_cyg_*. Full report: runs/2026-12-22-campaign-phase.md.
 
-- KILLED with Helium concurrence (4): cyg 181 N03311001107, cyg 492 N0331100515, cyg 30 N03311007179, cyg 1479 N033110015104. Decisive family: the 1953 j-series bad plates (same-night multi-mag contradictions; 10/10 extremes carry BAD_PLATE_QUALITY in three of them) plus finalist-rule collapse.
+- KILLED with Helium concurrence (5): cyg 181 N03311001107, cyg 492 N0331100515, cyg 30 N03311007179, cyg 1479 N033110015104, cyg 167 N0331100524. Decisive family: the 1953 j-series bad plates (same-night multi-mag contradictions; 10/10 extremes carry BAD_PLATE_QUALITY in three of them) plus finalist-rule collapse. cyg 167 (closed 2026-12-22 evening) added the same-night 2.7-2.9 mag j-series jumps and the deep-subset caveat: its deep-only reproduction (311.4 d, FAP 3.3e-05) concentrated the bit-8 faint extremes instead of excluding them, so deep-only reproduction counts only on the jointly clean (deep AND bits 8/24 removed) subset from now on.
 - KILLED on own data checks (13): cyg 1714, 172, 1068, 2137, 1981, 2101, 1420, 439, 80, 985, 1499, 185, 242 - every one fails the finalist rule and reproduces its period at no clean subset (deep-only peak absent, insignificant, or at a different/window-cluster period). For 1714 and 2137 the Dec 21 period-changer kills stand independently.
-- CRITIQUE BLOCKED (1): cyg 167 - see Pending critiques.
+- The Cygnus candidate list is CLOSED: 18 of 18 dead, none survives.
 
 Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) are screened and the Cygnus candidate list is closed. The next Program B step is to PROBE a new field; apply the finalist rule at screen time so artifact candidates die before dossier stage.
 
@@ -51,8 +52,9 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 - Batch 2 (2026-12-22 nightly): uma, boo, her (366 eligible; recovery 79%, Liu box 81%).
 - Batch 3 (2026-12-22 daytime): dra, lyn, cvn (446 eligible; recovery 82%, Liu box 86%). Watch item: dra N1121302437, 0.777 mag / 1910-1926.
 - Batch 4 (2026-12-22 campaign; runs/2026-12-22-campaign-phase.md): um2 (134), um3 (136), vi2 (99), peg (325), psc (108), aqr (248), hya (181), lib (145), cet (79), eri (139) eligible; 1,808 fetched; zero events v1+v2; recovery 428/533 = 80.3% (Liu box 271/343 = 79.0%). Deepest near-miss 0.80 mag (peg APASS_J215718.2+250746) - watch item only.
+- Batch 5 (2026-12-22 high-gear; runs/2026-12-22-dimming-batch5.md): tri (209), phe (105), cnc (246), crt (168), cap (254), lep (230) eligible; 1,388 fetched; recovery 247/305 = 81.0% (Liu box 158/196 = 80.6%). ONE detector event (lep T592410861, 1.087 mag, 1967.5-1975.5) KILLED on own data checks: a dsr/dsy series color term on a color-1.98 star (in-window dsb plate reads normal; 1982-84 same-night dsr/dsb split ~1.1 mag). New screen upgrade: series corroboration must be independent (no series-coverage confound); red sources need an in-window point from a baseline-consistent series. Deepest near-miss 0.964 mag (tri APASS_J013819.5+312251, 1964-1969) - watch item only.
 
-**Cumulative Program A: 2,819 eligible across 21 fields, 0 events, Poisson 95% upper limit ~0.13%.**
+**Cumulative Program A: 4,031 eligible across 27 fields, 0 surviving events, Poisson 95% upper limit ~0.09%.**
 
 Next: 2-3 new unscreened off-plane fields per night with the parallel fetcher (`code/run_dimming_screen.py FIELD... --workers 24`), then rescreen v2 + injections + near-miss + the Program C piggyback on the same fields. Record each field's center and counts here as screened.
 
@@ -70,8 +72,14 @@ Closed:
 
 Established for all 11: present in Gaia today at catalog brightness; absence not cut-manufactured; not a field-wide coverage cliff; PM too small. Open question: decades-long faint episode vs late-series extraction failure at these positions. NEXT STEP, before any critique: plate cutouts on 2-3 late deep plates per candidate, strongest (most deep opportunities) first - lib, peg N0330002573, hya J094112, hya J093932 first. Then Helium critique, then adjudication. They are candidates, not discoveries.
 
+Batch 5 (2026-12-22 high-gear; runs/2026-12-22-dimming-batch5.md): 1,388 screened, 1,305 screenable-early, 4 flags, all in lep:
+- KILLED: lep APASS_J053046.9-192500 - weak statistics (expected late detections 2.06; PM 59.2 mas/yr a partial contributor).
+- **UNRESOLVED - live candidates (3)**: lep APASS_J052647.1-192334 (50 deep opp), lep APASS_J052817.8-193143 (55), lep APASS_J053031.8-193953 (39). Dossiers + adjudications in candidates/van_lep_*. Caution: all four batch-5 flags cluster within ~1 deg in lep's southwest - not a field-wide cliff (1.6% end before 1950), but a corner-local coverage/extraction effect is not excluded; plate cutouts decide, before any critique (no critiques run on batch-5 flags yet).
+
+Cumulative Program C flags: 19 (5 killed, 14 unresolved).
+
 Screen upgrades in force: cut 6 checks EVERY refcat entry within 15 arcsec (especially brighter ones); dossiers reconcile early-window statistics (year <= 1935 scope) before quoting detection fractions; red sources (color >= ~2) need deep-plate corroboration; Gaia neighbor checks for LPV candidates (Workstream 1 rule) apply here too when a flag has a near neighbor.
 
 ## API usage ledger
 
-- 2026-12: ~7,925 requests total (~8% of the 100,000 monthly quota). Detail: runs/api-usage-2026-12.json. Batch 4 dimming 1,898 (cet/eri segment measured live: 240); vanished batch 4 1,808 (1,604 measured live); earlier runs reconstructed from stats files / labeled estimates.
+- 2026-12: ~10,773 requests total (~11% of the 100,000 monthly quota). Detail: runs/api-usage-2026-12.json. Batch 4 dimming 1,898 (cet/eri segment measured live: 240); vanished batch 4 1,808 (1,604 measured live); batch 5 dimming 1,460 (1,442 measured live + ~18 probe estimate); vanished batch 5 1,388 (measured live); earlier runs reconstructed from stats files / labeled estimates.

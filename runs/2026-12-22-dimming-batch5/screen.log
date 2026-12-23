@@ -1,0 +1,132 @@
+DASCH API key active: False (public API); workers=24
+[00:09:57] tri: patch (24.476,31.556): 439 rows, 439 unique so far
+[00:10:01] tri: patch (25.000,31.556): 421 rows, 841 unique so far
+[00:10:06] tri: patch (25.524,31.556): 484 rows, 1305 unique so far
+[00:10:11] tri: patch (24.476,32.000): 478 rows, 1761 unique so far
+[00:10:16] tri: patch (25.000,32.000): 466 rows, 2188 unique so far
+[00:10:21] tri: patch (25.524,32.000): 484 rows, 2623 unique so far
+[00:10:26] tri: patch (24.476,32.444): 482 rows, 3079 unique so far
+[00:10:31] tri: patch (25.000,32.444): 487 rows, 3512 unique so far
+[00:10:35] tri: patch (25.524,32.444): 468 rows, 3906 unique so far
+[00:10:35] tri: census: 4209 patch rows, 3906 unique
+[00:10:35] tri: fetch band 9.9-14.1: 242 sources
+[00:12:19] tri: processed 25/242 band sources
+[00:12:19] tri: processed 50/242 band sources
+[00:12:19] tri: processed 75/242 band sources
+[00:12:20] tri: processed 100/242 band sources
+[00:12:20] tri: processed 125/242 band sources
+[00:12:20] tri: processed 150/242 band sources
+[00:12:20] tri: processed 175/242 band sources
+[00:12:21] tri: processed 200/242 band sources
+[00:12:21] tri: processed 225/242 band sources
+[00:12:21] tri: done: 242 band sources, 242 new
+[00:12:21] tri: API requests this field: {'querycat': 9, 'lightcurve': 242, 'total': 251, 'field': 'tri', 'workers': 24}
+[00:12:25] phe: patch (14.336,-48.444): 253 rows, 253 unique so far
+[00:12:29] phe: patch (15.000,-48.444): 248 rows, 486 unique so far
+[00:12:34] phe: patch (15.664,-48.444): 227 rows, 698 unique so far
+[00:12:39] phe: patch (14.336,-48.000): 252 rows, 940 unique so far
+[00:12:43] phe: patch (15.000,-48.000): 273 rows, 1187 unique so far
+[00:12:48] phe: patch (15.664,-48.000): 270 rows, 1435 unique so far
+[00:12:52] phe: patch (14.336,-47.556): 271 rows, 1692 unique so far
+[00:12:56] phe: patch (15.000,-47.556): 254 rows, 1918 unique so far
+[00:13:01] phe: patch (15.664,-47.556): 230 rows, 2119 unique so far
+[00:13:01] phe: census: 2278 patch rows, 2119 unique
+[00:13:01] phe: fetch band 9.9-14.1: 117 sources
+[00:13:45] phe: processed 25/117 band sources
+[00:13:45] phe: processed 50/117 band sources
+[00:13:45] phe: processed 75/117 band sources
+[00:13:45] phe: processed 100/117 band sources
+[00:13:45] phe: done: 117 band sources, 117 new
+[00:13:45] phe: API requests this field: {'lightcurve': 117, 'querycat': 9, 'total': 126, 'field': 'phe', 'workers': 24}
+[00:13:50] cnc: patch (124.540,14.556): 530 rows, 530 unique so far
+[00:13:55] cnc: patch (125.000,14.556): 476 rows, 981 unique so far
+[00:14:00] cnc: patch (125.460,14.556): 478 rows, 1431 unique so far
+[00:14:05] cnc: patch (124.540,15.000): 538 rows, 1920 unique so far
+[00:14:09] cnc: patch (125.000,15.000): 499 rows, 2350 unique so far
+[00:14:14] cnc: patch (125.460,15.000): 453 rows, 2745 unique so far
+[00:14:19] cnc: patch (124.540,15.444): 523 rows, 3238 unique so far
+[00:14:24] cnc: patch (125.000,15.444): 524 rows, 3707 unique so far
+[00:14:29] cnc: patch (125.460,15.444): 549 rows, 4193 unique so far
+[00:14:29] cnc: census: 4570 patch rows, 4193 unique
+[00:14:29] cnc: fetch band 9.9-14.1: 265 sources
+[00:16:38] cnc: processed 25/265 band sources
+[00:16:38] cnc: processed 50/265 band sources
+[00:16:38] cnc: processed 75/265 band sources
+[00:16:39] cnc: processed 100/265 band sources
+[00:16:39] cnc: processed 125/265 band sources
+[00:16:39] cnc: processed 150/265 band sources
+[00:16:39] cnc: processed 175/265 band sources
+[00:16:40] cnc: processed 200/265 band sources
+[00:16:40] cnc: processed 225/265 band sources
+[00:16:40] cnc: processed 250/265 band sources
+[00:16:40] cnc: done: 265 band sources, 265 new
+[00:16:40] cnc: API requests this field: {'lightcurve': 265, 'querycat': 9, 'total': 274, 'field': 'cnc', 'workers': 24}
+[00:16:45] crt: patch (169.540,-15.444): 321 rows, 321 unique so far
+[00:16:50] crt: patch (170.000,-15.444): 309 rows, 606 unique so far
+[00:16:55] crt: patch (170.460,-15.444): 312 rows, 896 unique so far
+[00:17:00] crt: patch (169.540,-15.000): 333 rows, 1217 unique so far
+[00:17:04] crt: patch (170.000,-15.000): 328 rows, 1516 unique so far
+[00:17:10] crt: patch (170.460,-15.000): 344 rows, 1818 unique so far
+[00:17:15] crt: patch (169.540,-14.556): 332 rows, 2126 unique so far
+[00:17:20] crt: patch (170.000,-14.556): 361 rows, 2446 unique so far
+[00:17:24] crt: patch (170.460,-14.556): 338 rows, 2745 unique so far
+[00:17:24] crt: census: 2978 patch rows, 2745 unique
+[00:17:24] crt: fetch band 9.9-14.1: 188 sources
+[00:18:41] crt: processed 25/188 band sources
+[00:18:41] crt: processed 50/188 band sources
+[00:18:41] crt: processed 75/188 band sources
+[00:18:41] crt: processed 100/188 band sources
+[00:18:42] crt: processed 125/188 band sources
+[00:18:42] crt: processed 150/188 band sources
+[00:18:42] crt: processed 175/188 band sources
+[00:18:42] crt: done: 188 band sources, 188 new
+[00:18:42] crt: API requests this field: {'lightcurve': 188, 'querycat': 9, 'total': 197, 'field': 'crt', 'workers': 24}
+[00:18:48] cap: patch (309.527,-20.444): 972 rows, 972 unique so far
+[00:18:54] cap: patch (310.000,-20.444): 977 rows, 1886 unique so far
+[00:19:01] cap: patch (310.473,-20.444): 991 rows, 2805 unique so far
+[00:19:08] cap: patch (309.527,-20.000): 958 rows, 3703 unique so far
+[00:19:15] cap: patch (310.000,-20.000): 982 rows, 4575 unique so far
+[00:19:20] cap: patch (310.473,-20.000): 915 rows, 5377 unique so far
+[00:19:26] cap: patch (309.527,-19.556): 1045 rows, 6373 unique so far
+[00:19:32] cap: patch (310.000,-19.556): 991 rows, 7238 unique so far
+[00:19:38] cap: patch (310.473,-19.556): 928 rows, 8054 unique so far
+[00:19:38] cap: census: 8759 patch rows, 8054 unique
+[00:19:38] cap: fetch band 9.9-14.1: 309 sources
+[00:21:40] cap: processed 25/309 band sources
+[00:21:41] cap: processed 50/309 band sources
+[00:21:41] cap: processed 75/309 band sources
+[00:21:41] cap: processed 100/309 band sources
+[00:21:42] cap: processed 125/309 band sources
+[00:21:42] cap: processed 150/309 band sources
+[00:21:42] cap: processed 175/309 band sources
+[00:21:43] cap: processed 200/309 band sources
+[00:21:43] cap: processed 225/309 band sources
+[00:21:43] cap: processed 250/309 band sources
+[00:21:43] cap: processed 275/309 band sources
+[00:21:43] cap: processed 300/309 band sources
+[00:21:43] cap: done: 309 band sources, 309 new
+[00:21:43] cap: API requests this field: {'lightcurve': 309, 'querycat': 9, 'total': 318, 'field': 'cap', 'workers': 24}
+[00:21:48] lep: patch (81.527,-20.444): 484 rows, 484 unique so far
+[00:21:53] lep: patch (82.000,-20.444): 559 rows, 1012 unique so far
+[00:21:58] lep: patch (82.473,-20.444): 474 rows, 1463 unique so far
+[00:22:04] lep: patch (81.527,-20.000): 624 rows, 2051 unique so far
+[00:22:09] lep: patch (82.000,-20.000): 549 rows, 2521 unique so far
+[00:22:15] lep: patch (82.473,-20.000): 569 rows, 3023 unique so far
+[00:22:20] lep: patch (81.527,-19.556): 627 rows, 3612 unique so far
+[00:22:25] lep: patch (82.000,-19.556): 521 rows, 4082 unique so far
+[00:22:30] lep: patch (82.473,-19.556): 533 rows, 4561 unique so far
+[00:22:30] lep: census: 4940 patch rows, 4561 unique
+[00:22:30] lep: fetch band 9.9-14.1: 267 sources
+[00:24:12] lep: processed 25/267 band sources
+[00:24:12] lep: processed 50/267 band sources
+[00:24:12] lep: processed 75/267 band sources
+[00:24:12] lep: processed 100/267 band sources
+[00:24:13] lep: processed 125/267 band sources
+[00:24:13] lep: processed 150/267 band sources
+[00:24:13] lep: processed 175/267 band sources
+[00:24:13] lep: processed 200/267 band sources
+[00:24:14] lep: processed 225/267 band sources
+[00:24:14] lep: processed 250/267 band sources
+[00:24:14] lep: done: 267 band sources, 267 new
+[00:24:14] lep: API requests this field: {'lightcurve': 267, 'querycat': 9, 'total': 276, 'field': 'lep', 'workers': 24}
+API requests this run: {'querycat': 54, 'lightcurve': 1388, 'total': 1442}

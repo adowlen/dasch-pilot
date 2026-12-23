@@ -33,6 +33,15 @@ FIELDS = {
     "leo": (152.5, 11.9),
     "sgp": (13.4, -27.6),
     "uma": (165.0, 55.5),
+    # batch 5 candidates (2026-12-22 high-gear): b = -29.8, -69.1,
+    # +26.2, +42.4, -32.5, -27.0 deg; all >= 6.8 deg from any screened
+    # field center (fields span ~1.4 deg)
+    "tri": (25.0, 32.0),
+    "phe": (15.0, -48.0),
+    "cnc": (125.0, 15.0),
+    "crt": (170.0, -15.0),
+    "cap": (310.0, -20.0),
+    "lep": (82.0, -20.0),
 }
 
 

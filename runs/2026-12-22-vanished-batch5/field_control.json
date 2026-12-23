@@ -1,0 +1,32 @@
+{
+ "tri": {
+  "n_screenable_early": 222,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.9042059520548
+ },
+ "phe": {
+  "n_screenable_early": 111,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1990.7920631260279
+ },
+ "cnc": {
+  "n_screenable_early": 260,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.9161581698627
+ },
+ "crt": {
+  "n_screenable_early": 178,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.4940322794519
+ },
+ "cap": {
+  "n_screenable_early": 284,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.6669370506852
+ },
+ "lep": {
+  "n_screenable_early": 250,
+  "frac_last_det_before_1950": 0.016,
+  "median_last_det": 1989.1710001164383
+ }
+}

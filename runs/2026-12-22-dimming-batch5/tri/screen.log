@@ -1,0 +1,22 @@
+[00:09:57] tri: patch (24.476,31.556): 439 rows, 439 unique so far
+[00:10:01] tri: patch (25.000,31.556): 421 rows, 841 unique so far
+[00:10:06] tri: patch (25.524,31.556): 484 rows, 1305 unique so far
+[00:10:11] tri: patch (24.476,32.000): 478 rows, 1761 unique so far
+[00:10:16] tri: patch (25.000,32.000): 466 rows, 2188 unique so far
+[00:10:21] tri: patch (25.524,32.000): 484 rows, 2623 unique so far
+[00:10:26] tri: patch (24.476,32.444): 482 rows, 3079 unique so far
+[00:10:31] tri: patch (25.000,32.444): 487 rows, 3512 unique so far
+[00:10:35] tri: patch (25.524,32.444): 468 rows, 3906 unique so far
+[00:10:35] tri: census: 4209 patch rows, 3906 unique
+[00:10:35] tri: fetch band 9.9-14.1: 242 sources
+[00:12:19] tri: processed 25/242 band sources
+[00:12:19] tri: processed 50/242 band sources
+[00:12:19] tri: processed 75/242 band sources
+[00:12:20] tri: processed 100/242 band sources
+[00:12:20] tri: processed 125/242 band sources
+[00:12:20] tri: processed 150/242 band sources
+[00:12:20] tri: processed 175/242 band sources
+[00:12:21] tri: processed 200/242 band sources
+[00:12:21] tri: processed 225/242 band sources
+[00:12:21] tri: done: 242 band sources, 242 new
+[00:12:21] tri: API requests this field: {'querycat': 9, 'lightcurve': 242, 'total': 251, 'field': 'tri', 'workers': 24}

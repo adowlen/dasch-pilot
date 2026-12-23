@@ -1,0 +1,68 @@
+{
+  "tri": {
+    "n_sources": 242,
+    "n_screenable_early": 222,
+    "total_rows": 734589,
+    "status_counts": {
+      "screened_no_flag": 222,
+      "not_screenable": 20
+    },
+    "candidates": []
+  },
+  "phe": {
+    "n_sources": 117,
+    "n_screenable_early": 111,
+    "total_rows": 234328,
+    "status_counts": {
+      "screened_no_flag": 111,
+      "not_screenable": 6
+    },
+    "candidates": []
+  },
+  "cnc": {
+    "n_sources": 265,
+    "n_screenable_early": 260,
+    "total_rows": 943409,
+    "status_counts": {
+      "screened_no_flag": 260,
+      "not_screenable": 5
+    },
+    "candidates": []
+  },
+  "crt": {
+    "n_sources": 188,
+    "n_screenable_early": 178,
+    "total_rows": 459143,
+    "status_counts": {
+      "screened_no_flag": 178,
+      "not_screenable": 10
+    },
+    "candidates": []
+  },
+  "cap": {
+    "n_sources": 309,
+    "n_screenable_early": 284,
+    "total_rows": 738910,
+    "status_counts": {
+      "screened_no_flag": 284,
+      "not_screenable": 25
+    },
+    "candidates": []
+  },
+  "lep": {
+    "n_sources": 267,
+    "n_screenable_early": 250,
+    "total_rows": 489964,
+    "status_counts": {
+      "screened_no_flag": 246,
+      "not_screenable": 17,
+      "candidate_vanished": 4
+    },
+    "candidates": [
+      "APASS_J052647.1-192334",
+      "APASS_J052817.8-193143",
+      "APASS_J053031.8-193953",
+      "APASS_J053046.9-192500"
+    ]
+  }
+}

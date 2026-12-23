@@ -75,8 +75,24 @@
    "querycat": 0,
    "total": 1808,
    "basis": "1,604 measured live by the instrumented parallel fetcher (per-field api_requests.json) + 204 from the killed serial segment (um2 147 + um3 57, counted from stats.jsonl)"
+  },
+  {
+   "run": "2026-12-22-dimming-batch5",
+   "lightcurve": 1388,
+   "querycat": 72,
+   "total": 1460,
+   "measured_subset": 1442,
+   "basis": "1,442 measured live by the instrumented parallel fetcher (per-field api_requests.json: 1,388 lightcurve + 54 querycat) + ~18 ESTIMATE for the 6 probe_dimming_fields sessions (target + refcat + exposures each)"
+  },
+  {
+   "run": "2026-12-22-vanished-batch5 (Program C piggyback, parallel)",
+   "lightcurve": 1388,
+   "querycat": 0,
+   "total": 1388,
+   "measured_subset": 1388,
+   "basis": "measured live by the instrumented parallel fetcher (per-field api_requests.json)"
   }
  ],
- "month_total_requests": 7925,
- "quota_fraction": 0.0793
+ "month_total_requests": 10773,
+ "quota_fraction": 0.1077
 }

@@ -1,0 +1,56 @@
+{
+ "lep:APASS_J052647.1-192334": {
+  "expected_late_det": 13.55,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.7,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.016,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "lep:APASS_J052817.8-193143": {
+  "expected_late_det": 5.55,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.9,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.016,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "lep:APASS_J053031.8-193953": {
+  "expected_late_det": 12.19,
+  "weak_statistics": false,
+  "pm_disp_since_lastdet_arcsec": 0.7,
+  "pm_kill": false,
+  "pm_partial": false,
+  "field_frac_end_before_1950": 0.016,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [],
+  "cut6_fail": null,
+  "verdict": "SURVIVES - dossier"
+ },
+ "lep:APASS_J053046.9-192500": {
+  "expected_late_det": 2.06,
+  "weak_statistics": true,
+  "pm_disp_since_lastdet_arcsec": 4.5,
+  "pm_kill": false,
+  "pm_partial": true,
+  "field_frac_end_before_1950": 0.016,
+  "coverage_cliff": false,
+  "refcat_within_15arcsec": [
+   {
+    "ref_text": "S023133090",
+    "sep_arcsec": 14.5,
+    "stdmag": 15.479999542236328
+   }
+  ],
+  "cut6_fail": null,
+  "verdict": "KILLED - weak statistics"
+ }
+}

@@ -1,0 +1,25 @@
+[00:18:48] cap: patch (309.527,-20.444): 972 rows, 972 unique so far
+[00:18:54] cap: patch (310.000,-20.444): 977 rows, 1886 unique so far
+[00:19:01] cap: patch (310.473,-20.444): 991 rows, 2805 unique so far
+[00:19:08] cap: patch (309.527,-20.000): 958 rows, 3703 unique so far
+[00:19:15] cap: patch (310.000,-20.000): 982 rows, 4575 unique so far
+[00:19:20] cap: patch (310.473,-20.000): 915 rows, 5377 unique so far
+[00:19:26] cap: patch (309.527,-19.556): 1045 rows, 6373 unique so far
+[00:19:32] cap: patch (310.000,-19.556): 991 rows, 7238 unique so far
+[00:19:38] cap: patch (310.473,-19.556): 928 rows, 8054 unique so far
+[00:19:38] cap: census: 8759 patch rows, 8054 unique
+[00:19:38] cap: fetch band 9.9-14.1: 309 sources
+[00:21:40] cap: processed 25/309 band sources
+[00:21:41] cap: processed 50/309 band sources
+[00:21:41] cap: processed 75/309 band sources
+[00:21:41] cap: processed 100/309 band sources
+[00:21:42] cap: processed 125/309 band sources
+[00:21:42] cap: processed 150/309 band sources
+[00:21:42] cap: processed 175/309 band sources
+[00:21:43] cap: processed 200/309 band sources
+[00:21:43] cap: processed 225/309 band sources
+[00:21:43] cap: processed 250/309 band sources
+[00:21:43] cap: processed 275/309 band sources
+[00:21:43] cap: processed 300/309 band sources
+[00:21:43] cap: done: 309 band sources, 309 new
+[00:21:43] cap: API requests this field: {'lightcurve': 309, 'querycat': 9, 'total': 318, 'field': 'cap', 'workers': 24}

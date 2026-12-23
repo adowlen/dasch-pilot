@@ -1,0 +1,17 @@
+[00:12:25] phe: patch (14.336,-48.444): 253 rows, 253 unique so far
+[00:12:29] phe: patch (15.000,-48.444): 248 rows, 486 unique so far
+[00:12:34] phe: patch (15.664,-48.444): 227 rows, 698 unique so far
+[00:12:39] phe: patch (14.336,-48.000): 252 rows, 940 unique so far
+[00:12:43] phe: patch (15.000,-48.000): 273 rows, 1187 unique so far
+[00:12:48] phe: patch (15.664,-48.000): 270 rows, 1435 unique so far
+[00:12:52] phe: patch (14.336,-47.556): 271 rows, 1692 unique so far
+[00:12:56] phe: patch (15.000,-47.556): 254 rows, 1918 unique so far
+[00:13:01] phe: patch (15.664,-47.556): 230 rows, 2119 unique so far
+[00:13:01] phe: census: 2278 patch rows, 2119 unique
+[00:13:01] phe: fetch band 9.9-14.1: 117 sources
+[00:13:45] phe: processed 25/117 band sources
+[00:13:45] phe: processed 50/117 band sources
+[00:13:45] phe: processed 75/117 band sources
+[00:13:45] phe: processed 100/117 band sources
+[00:13:45] phe: done: 117 band sources, 117 new
+[00:13:45] phe: API requests this field: {'lightcurve': 117, 'querycat': 9, 'total': 126, 'field': 'phe', 'workers': 24}

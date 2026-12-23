@@ -35,7 +35,9 @@ import warnings
 warnings.filterwarnings("ignore")
 
 PROJECT = os.path.expanduser("~/workspace/projects/dasch-pilot")
-RUN_DIR = os.path.join(PROJECT, "runs", "2026-12-21-dimming-slice")
+RUN_DIR = os.environ.get(
+    "DASCH_RUN_DIR",
+    os.path.join(PROJECT, "runs", "2026-12-21-dimming-slice"))
 CAND_OUT = os.path.join(PROJECT, "candidates")
 os.makedirs(CAND_OUT, exist_ok=True)
 

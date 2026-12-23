@@ -1,0 +1,23 @@
+[00:21:48] lep: patch (81.527,-20.444): 484 rows, 484 unique so far
+[00:21:53] lep: patch (82.000,-20.444): 559 rows, 1012 unique so far
+[00:21:58] lep: patch (82.473,-20.444): 474 rows, 1463 unique so far
+[00:22:04] lep: patch (81.527,-20.000): 624 rows, 2051 unique so far
+[00:22:09] lep: patch (82.000,-20.000): 549 rows, 2521 unique so far
+[00:22:15] lep: patch (82.473,-20.000): 569 rows, 3023 unique so far
+[00:22:20] lep: patch (81.527,-19.556): 627 rows, 3612 unique so far
+[00:22:25] lep: patch (82.000,-19.556): 521 rows, 4082 unique so far
+[00:22:30] lep: patch (82.473,-19.556): 533 rows, 4561 unique so far
+[00:22:30] lep: census: 4940 patch rows, 4561 unique
+[00:22:30] lep: fetch band 9.9-14.1: 267 sources
+[00:24:12] lep: processed 25/267 band sources
+[00:24:12] lep: processed 50/267 band sources
+[00:24:12] lep: processed 75/267 band sources
+[00:24:12] lep: processed 100/267 band sources
+[00:24:13] lep: processed 125/267 band sources
+[00:24:13] lep: processed 150/267 band sources
+[00:24:13] lep: processed 175/267 band sources
+[00:24:13] lep: processed 200/267 band sources
+[00:24:14] lep: processed 225/267 band sources
+[00:24:14] lep: processed 250/267 band sources
+[00:24:14] lep: done: 267 band sources, 267 new
+[00:24:14] lep: API requests this field: {'lightcurve': 267, 'querycat': 9, 'total': 276, 'field': 'lep', 'workers': 24}

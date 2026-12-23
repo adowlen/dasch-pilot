@@ -1,0 +1,20 @@
+[00:16:45] crt: patch (169.540,-15.444): 321 rows, 321 unique so far
+[00:16:50] crt: patch (170.000,-15.444): 309 rows, 606 unique so far
+[00:16:55] crt: patch (170.460,-15.444): 312 rows, 896 unique so far
+[00:17:00] crt: patch (169.540,-15.000): 333 rows, 1217 unique so far
+[00:17:04] crt: patch (170.000,-15.000): 328 rows, 1516 unique so far
+[00:17:10] crt: patch (170.460,-15.000): 344 rows, 1818 unique so far
+[00:17:15] crt: patch (169.540,-14.556): 332 rows, 2126 unique so far
+[00:17:20] crt: patch (170.000,-14.556): 361 rows, 2446 unique so far
+[00:17:24] crt: patch (170.460,-14.556): 338 rows, 2745 unique so far
+[00:17:24] crt: census: 2978 patch rows, 2745 unique
+[00:17:24] crt: fetch band 9.9-14.1: 188 sources
+[00:18:41] crt: processed 25/188 band sources
+[00:18:41] crt: processed 50/188 band sources
+[00:18:41] crt: processed 75/188 band sources
+[00:18:41] crt: processed 100/188 band sources
+[00:18:42] crt: processed 125/188 band sources
+[00:18:42] crt: processed 150/188 band sources
+[00:18:42] crt: processed 175/188 band sources
+[00:18:42] crt: done: 188 band sources, 188 new
+[00:18:42] crt: API requests this field: {'lightcurve': 188, 'querycat': 9, 'total': 197, 'field': 'crt', 'workers': 24}

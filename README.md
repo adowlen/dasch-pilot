@@ -93,6 +93,25 @@ item, per the verification rule.
 
 ## Run log
 
+- **2026-12-22 - Dimming batch 5, high gear (Programs A + C).**
+  Full report: `runs/2026-12-22-dimming-batch5.md`. Six new
+  off-plane fields (tri, phe, cnc, crt, cap, lep): 1,388 fetched,
+  1,212 eligible; injection recovery 81.0% (Liu box 80.6%). The
+  campaign's first detector event (lep T592410861, 1.087 mag,
+  1967.5-1975.5) was KILLED on the project's own data checks: a
+  dsr/dsy plate-series color term on a color-1.98 star (an in-window
+  dsb plate reads normal; 1982-84 same-night dsr/dsb split ~1.1
+  mag), and a screen upgrade on series-coverage confounds was
+  recorded. Cumulative Program A: 4,031 eligible, 27 fields, 0
+  surviving events, 95% upper limit ~0.09%. Program C piggyback:
+  4 vanished flags, all in lep - 1 killed (weak statistics), 3
+  UNRESOLVED live candidates whose stars are present in Gaia today
+  but absent from DASCH plates after 1948-1950 (dossiers in
+  `candidates/van_lep_*`); all four cluster within ~1 deg, so a
+  corner-local coverage effect is an open caution and plate
+  cutouts are the next gate. December API total ~10,773 of the
+  100,000 monthly quota.
+
 - **2026-12-22 - Coordinated campaign phase (Workstreams 1 + 2).**
   Full report: `runs/2026-12-22-campaign-phase.md`; the queue file
   now runs in campaign mode. Workstream 1 finished the 18 Cygnus

@@ -1,0 +1,23 @@
+[00:13:50] cnc: patch (124.540,14.556): 530 rows, 530 unique so far
+[00:13:55] cnc: patch (125.000,14.556): 476 rows, 981 unique so far
+[00:14:00] cnc: patch (125.460,14.556): 478 rows, 1431 unique so far
+[00:14:05] cnc: patch (124.540,15.000): 538 rows, 1920 unique so far
+[00:14:09] cnc: patch (125.000,15.000): 499 rows, 2350 unique so far
+[00:14:14] cnc: patch (125.460,15.000): 453 rows, 2745 unique so far
+[00:14:19] cnc: patch (124.540,15.444): 523 rows, 3238 unique so far
+[00:14:24] cnc: patch (125.000,15.444): 524 rows, 3707 unique so far
+[00:14:29] cnc: patch (125.460,15.444): 549 rows, 4193 unique so far
+[00:14:29] cnc: census: 4570 patch rows, 4193 unique
+[00:14:29] cnc: fetch band 9.9-14.1: 265 sources
+[00:16:38] cnc: processed 25/265 band sources
+[00:16:38] cnc: processed 50/265 band sources
+[00:16:38] cnc: processed 75/265 band sources
+[00:16:39] cnc: processed 100/265 band sources
+[00:16:39] cnc: processed 125/265 band sources
+[00:16:39] cnc: processed 150/265 band sources
+[00:16:39] cnc: processed 175/265 band sources
+[00:16:40] cnc: processed 200/265 band sources
+[00:16:40] cnc: processed 225/265 band sources
+[00:16:40] cnc: processed 250/265 band sources
+[00:16:40] cnc: done: 265 band sources, 265 new
+[00:16:40] cnc: API requests this field: {'lightcurve': 265, 'querycat': 9, 'total': 274, 'field': 'cnc', 'workers': 24}
