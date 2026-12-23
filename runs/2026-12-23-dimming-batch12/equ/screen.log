@@ -1,0 +1,25 @@
+[10:55:30] equ: patch (318.255,3.356): 944 rows, 944 unique so far
+[10:55:36] equ: patch (318.700,3.356): 978 rows, 1864 unique so far
+[10:55:41] equ: patch (319.145,3.356): 911 rows, 2719 unique so far
+[10:55:47] equ: patch (318.255,3.800): 910 rows, 3575 unique so far
+[10:55:52] equ: patch (318.700,3.800): 871 rows, 4344 unique so far
+[10:55:57] equ: patch (319.145,3.800): 749 rows, 5018 unique so far
+[10:56:02] equ: patch (318.255,4.244): 902 rows, 5864 unique so far
+[10:56:08] equ: patch (318.700,4.244): 851 rows, 6615 unique so far
+[10:56:14] equ: patch (319.145,4.244): 838 rows, 7371 unique so far
+[10:56:14] equ: census: 7954 patch rows, 7371 unique
+[10:56:14] equ: fetch band 9.9-14.1: 308 sources
+[10:57:53] equ: processed 25/308 band sources
+[10:57:54] equ: processed 50/308 band sources
+[10:57:54] equ: processed 75/308 band sources
+[10:57:54] equ: processed 100/308 band sources
+[10:57:55] equ: processed 125/308 band sources
+[10:57:55] equ: processed 150/308 band sources
+[10:57:55] equ: processed 175/308 band sources
+[10:57:56] equ: processed 200/308 band sources
+[10:57:56] equ: processed 225/308 band sources
+[10:57:56] equ: processed 250/308 band sources
+[10:57:57] equ: processed 275/308 band sources
+[10:57:57] equ: processed 300/308 band sources
+[10:57:57] equ: done: 308 band sources, 308 new
+[10:57:57] equ: API requests this field: {'querycat': 9, 'lightcurve': 374, 'total': 383, 'field': 'equ', 'workers': 24}

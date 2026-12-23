@@ -1,0 +1,26 @@
+[10:53:02] tel: patch (301.821,-55.644): 958 rows, 958 unique so far
+[10:53:08] tel: patch (302.600,-55.644): 890 rows, 1782 unique so far
+[10:53:13] tel: patch (303.379,-55.644): 1004 rows, 2718 unique so far
+[10:53:19] tel: patch (301.821,-55.200): 1002 rows, 3667 unique so far
+[10:53:23] tel: patch (302.600,-55.200): 885 rows, 4455 unique so far
+[10:53:29] tel: patch (303.379,-55.200): 963 rows, 5312 unique so far
+[10:53:35] tel: patch (301.821,-54.756): 987 rows, 6222 unique so far
+[10:53:41] tel: patch (302.600,-54.756): 975 rows, 7101 unique so far
+[10:53:46] tel: patch (303.379,-54.756): 853 rows, 7851 unique so far
+[10:53:46] tel: census: 8517 patch rows, 7851 unique
+[10:53:46] tel: fetch band 9.9-14.1: 337 sources
+[10:55:23] tel: processed 25/337 band sources
+[10:55:23] tel: processed 50/337 band sources
+[10:55:23] tel: processed 75/337 band sources
+[10:55:23] tel: processed 100/337 band sources
+[10:55:24] tel: processed 125/337 band sources
+[10:55:24] tel: processed 150/337 band sources
+[10:55:24] tel: processed 175/337 band sources
+[10:55:24] tel: processed 200/337 band sources
+[10:55:24] tel: processed 225/337 band sources
+[10:55:25] tel: processed 250/337 band sources
+[10:55:25] tel: processed 275/337 band sources
+[10:55:25] tel: processed 300/337 band sources
+[10:55:25] tel: processed 325/337 band sources
+[10:55:25] tel: done: 337 band sources, 337 new
+[10:55:25] tel: API requests this field: {'querycat': 9, 'lightcurve': 401, 'total': 410, 'field': 'tel', 'workers': 24}

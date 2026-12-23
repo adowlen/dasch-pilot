@@ -1,0 +1,19 @@
+[10:50:41] cam: patch (179.397,77.356): 247 rows, 247 unique so far
+[10:50:46] cam: patch (181.500,77.356): 272 rows, 511 unique so far
+[10:50:51] cam: patch (183.603,77.356): 291 rows, 790 unique so far
+[10:50:55] cam: patch (179.397,77.800): 243 rows, 1019 unique so far
+[10:51:00] cam: patch (181.500,77.800): 256 rows, 1242 unique so far
+[10:51:04] cam: patch (183.603,77.800): 252 rows, 1450 unique so far
+[10:51:09] cam: patch (179.397,78.244): 238 rows, 1673 unique so far
+[10:51:14] cam: patch (181.500,78.244): 260 rows, 1901 unique so far
+[10:51:19] cam: patch (183.603,78.244): 272 rows, 2141 unique so far
+[10:51:19] cam: census: 2331 patch rows, 2141 unique
+[10:51:19] cam: fetch band 9.9-14.1: 161 sources
+[10:52:54] cam: processed 25/161 band sources
+[10:52:54] cam: processed 50/161 band sources
+[10:52:54] cam: processed 75/161 band sources
+[10:52:55] cam: processed 100/161 band sources
+[10:52:55] cam: processed 125/161 band sources
+[10:52:56] cam: processed 150/161 band sources
+[10:52:56] cam: done: 161 band sources, 161 new
+[10:52:56] cam: API requests this field: {'lightcurve': 166, 'querycat': 9, 'total': 175, 'field': 'cam', 'workers': 24}
