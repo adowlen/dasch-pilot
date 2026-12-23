@@ -1,0 +1,17 @@
+{
+ "lmi": {
+  "n_screenable_early": 126,
+  "frac_last_det_before_1950": 0.023809523809523808,
+  "median_last_det": 1989.4058212575342
+ },
+ "psa": {
+  "n_screenable_early": 128,
+  "frac_last_det_before_1950": 0.0,
+  "median_last_det": 1989.6673067931506
+ },
+ "eri2": {
+  "n_screenable_early": 117,
+  "frac_last_det_before_1950": 0.008547008547008548,
+  "median_last_det": 1989.6676662739724
+ }
+}

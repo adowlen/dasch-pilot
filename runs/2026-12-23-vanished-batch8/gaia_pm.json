@@ -1,0 +1,30 @@
+{
+ "lmi:APASS_J105419.4+260758": {
+  "sep0": 0.02,
+  "G": 12.157012,
+  "pm_mas_yr": 0.8,
+  "disp_1950_2016_arcsec": 0.1,
+  "disp_lastdet_2016_arcsec": 0.1
+ },
+ "lmi:N2011133116": {
+  "sep0": 0.32,
+  "G": 13.154575,
+  "pm_mas_yr": 17.9,
+  "disp_1950_2016_arcsec": 1.2,
+  "disp_lastdet_2016_arcsec": 1.2
+ },
+ "lmi:N201113397": {
+  "sep0": 0.15,
+  "G": 13.880067,
+  "pm_mas_yr": 9.9,
+  "disp_1950_2016_arcsec": 0.7,
+  "disp_lastdet_2016_arcsec": 0.7
+ },
+ "eri2:APASS_J020503.8-494055": {
+  "sep0": 0.79,
+  "G": 12.848992,
+  "pm_mas_yr": 50.4,
+  "disp_1950_2016_arcsec": 3.3,
+  "disp_lastdet_2016_arcsec": 3.9
+ }
+}

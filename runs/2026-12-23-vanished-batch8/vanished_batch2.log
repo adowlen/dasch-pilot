@@ -1,0 +1,16 @@
+[10:05:35] DASCH API key active: False; workers=24
+[10:05:35] lmi: census 1312, band 134
+[10:06:13] lmi: 134/134
+[10:06:13] lmi: done, 134 sources
+[10:06:13] lmi: API requests this field: {'lightcurve': 195, 'total': 195, 'field': 'lmi', 'workers': 24}
+[10:06:13] lmi: {"n_sources": 134, "n_screenable_early": 126, "total_rows": 383034, "status_counts": {"screened_no_flag": 123, "candidate_vanished": 3, "not_screenable": 7, "error": 1}, "candidates": ["APASS_J105419.4+260758", "N2011133116", "N201113397"]}
+[10:06:13] psa: census 2413, band 142
+[10:06:57] psa: 142/142
+[10:06:57] psa: done, 142 sources
+[10:06:57] psa: API requests this field: {'lightcurve': 191, 'total': 191, 'field': 'psa', 'workers': 24}
+[10:06:57] psa: {"n_sources": 142, "n_screenable_early": 128, "total_rows": 283070, "status_counts": {"screened_no_flag": 128, "not_screenable": 14}, "candidates": []}
+[10:06:57] eri2: census 1875, band 117
+[10:07:21] eri2: 117/117
+[10:07:21] eri2: done, 117 sources
+[10:07:21] eri2: API requests this field: {'lightcurve': 149, 'total': 149, 'field': 'eri2', 'workers': 24}
+[10:07:21] eri2: {"n_sources": 117, "n_screenable_early": 117, "total_rows": 220788, "status_counts": {"screened_no_flag": 116, "candidate_vanished": 1}, "candidates": ["APASS_J020503.8-494055"]}

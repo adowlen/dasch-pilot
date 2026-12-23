@@ -1,0 +1,18 @@
+[10:01:38] psa: patch (343.556,-35.644): 261 rows, 261 unique so far
+[10:01:43] psa: patch (344.100,-35.644): 290 rows, 537 unique so far
+[10:01:47] psa: patch (344.644,-35.644): 271 rows, 793 unique so far
+[10:01:52] psa: patch (343.556,-35.200): 334 rows, 1106 unique so far
+[10:01:56] psa: patch (344.100,-35.200): 308 rows, 1377 unique so far
+[10:02:01] psa: patch (344.644,-35.200): 283 rows, 1629 unique so far
+[10:02:05] psa: patch (343.556,-34.756): 326 rows, 1936 unique so far
+[10:02:10] psa: patch (344.100,-34.756): 269 rows, 2168 unique so far
+[10:02:15] psa: patch (344.644,-34.756): 275 rows, 2413 unique so far
+[10:02:15] psa: census: 2617 patch rows, 2413 unique
+[10:02:15] psa: fetch band 9.9-14.1: 142 sources
+[10:03:06] psa: processed 25/142 band sources
+[10:03:06] psa: processed 50/142 band sources
+[10:03:06] psa: processed 75/142 band sources
+[10:03:06] psa: processed 100/142 band sources
+[10:03:07] psa: processed 125/142 band sources
+[10:03:07] psa: done: 142 band sources, 142 new
+[10:03:07] psa: API requests this field: {'lightcurve': 225, 'querycat': 9, 'total': 234, 'field': 'psa', 'workers': 24}

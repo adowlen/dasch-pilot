@@ -1,0 +1,18 @@
+[10:00:11] lmi: patch (163.405,25.756): 169 rows, 169 unique so far
+[10:00:15] lmi: patch (163.900,25.756): 173 rows, 334 unique so far
+[10:00:20] lmi: patch (164.395,25.756): 149 rows, 472 unique so far
+[10:00:24] lmi: patch (163.405,26.200): 177 rows, 636 unique so far
+[10:00:29] lmi: patch (163.900,26.200): 132 rows, 759 unique so far
+[10:00:33] lmi: patch (164.395,26.200): 157 rows, 902 unique so far
+[10:00:37] lmi: patch (163.405,26.644): 148 rows, 1043 unique so far
+[10:00:41] lmi: patch (163.900,26.644): 154 rows, 1184 unique so far
+[10:00:46] lmi: patch (164.395,26.644): 152 rows, 1312 unique so far
+[10:00:46] lmi: census: 1411 patch rows, 1312 unique
+[10:00:46] lmi: fetch band 9.9-14.1: 134 sources
+[10:01:32] lmi: processed 25/134 band sources
+[10:01:32] lmi: processed 50/134 band sources
+[10:01:32] lmi: processed 75/134 band sources
+[10:01:33] lmi: processed 100/134 band sources
+[10:01:33] lmi: processed 125/134 band sources
+[10:01:33] lmi: done: 134 band sources, 134 new
+[10:01:33] lmi: API requests this field: {'querycat': 9, 'lightcurve': 193, 'total': 202, 'field': 'lmi', 'workers': 24}

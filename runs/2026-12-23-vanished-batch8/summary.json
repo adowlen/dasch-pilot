@@ -1,0 +1,40 @@
+{
+  "lmi": {
+    "n_sources": 134,
+    "n_screenable_early": 126,
+    "total_rows": 383034,
+    "status_counts": {
+      "screened_no_flag": 123,
+      "candidate_vanished": 3,
+      "not_screenable": 7,
+      "error": 1
+    },
+    "candidates": [
+      "APASS_J105419.4+260758",
+      "N2011133116",
+      "N201113397"
+    ]
+  },
+  "psa": {
+    "n_sources": 142,
+    "n_screenable_early": 128,
+    "total_rows": 283070,
+    "status_counts": {
+      "screened_no_flag": 128,
+      "not_screenable": 14
+    },
+    "candidates": []
+  },
+  "eri2": {
+    "n_sources": 117,
+    "n_screenable_early": 117,
+    "total_rows": 220788,
+    "status_counts": {
+      "screened_no_flag": 116,
+      "candidate_vanished": 1
+    },
+    "candidates": [
+      "APASS_J020503.8-494055"
+    ]
+  }
+}
