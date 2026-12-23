@@ -1,0 +1,19 @@
+[11:41:12] hyi: patch (22.916,-60.244): 290 rows, 290 unique so far
+[11:41:17] hyi: patch (23.800,-60.244): 313 rows, 582 unique so far
+[11:41:21] hyi: patch (24.684,-60.244): 294 rows, 855 unique so far
+[11:41:26] hyi: patch (22.916,-59.800): 297 rows, 1135 unique so far
+[11:41:31] hyi: patch (23.800,-59.800): 342 rows, 1430 unique so far
+[11:41:36] hyi: patch (24.684,-59.800): 314 rows, 1704 unique so far
+[11:41:41] hyi: patch (22.916,-59.356): 285 rows, 1971 unique so far
+[11:41:45] hyi: patch (23.800,-59.356): 290 rows, 2225 unique so far
+[11:41:50] hyi: patch (24.684,-59.356): 258 rows, 2458 unique so far
+[11:41:50] hyi: census: 2683 patch rows, 2458 unique
+[11:41:50] hyi: fetch band 9.9-14.1: 160 sources
+[11:42:45] hyi: processed 25/160 band sources
+[11:42:45] hyi: processed 50/160 band sources
+[11:42:46] hyi: processed 75/160 band sources
+[11:42:46] hyi: processed 100/160 band sources
+[11:42:46] hyi: processed 125/160 band sources
+[11:42:46] hyi: processed 150/160 band sources
+[11:42:46] hyi: done: 160 band sources, 160 new
+[11:42:46] hyi: API requests this field: {'querycat': 9, 'lightcurve': 257, 'total': 266, 'field': 'hyi', 'workers': 24}
