@@ -226,6 +226,9 @@ item, per the verification rule.
   unresolved. December API total ~14,554 of 100,000 (Davey
   pipeline; ~35,264 combined with Claude).
 
+- **2026-12-23 - Rulings by Alex (13:06).** Batches 15 and 16
+  counted, all 3 flags false alarms. Program A: 8,769 stars in 57
+  fields, no events, upper limit ~0.05%.
 - **2026-12-23 - Rulings by Alex (12:29).** Batch 14 counted, all 4
   flags false alarms. Offset catalog entries now skipped (C12,
   `data/offset-entries/`). Program A: 7,742 stars in 52 fields, upper
