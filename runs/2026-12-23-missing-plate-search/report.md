@@ -1,6 +1,8 @@
 # Missing-plate search of Program A: results
 
-By Claude, 2026-12-23, for Alex and Davey. Rules were pushed before the run (`plan.md`). Rulings are proposals.
+By Claude, 2026-12-23, for Alex and Davey. Rules were pushed before the run (`plan.md`).
+
+**Alex's decision, 2026-12-23:** the 28 rulings below are approved and the upper limit is now about 0.10%. hya 196 and for 006 move to "killed, still there" once Davey has checked the pair-light test.
 
 **Short version:** 4,334 stars searched, 28 flagged, no candidates. I propose 27 false alarms and one "can't tell". Together with detector v2, the search catches about 69% of realistic dimmings, so the upper limit could move from about 0.18% to about 0.10%.
 

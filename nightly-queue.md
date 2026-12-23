@@ -80,9 +80,9 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 
 - Batch 6 (2026-12-22 nightly; runs/2026-12-22-nightly-batch6.md): sex (112), for (101), ari (90) eligible; 342 fetched; zero events v1+v2; recovery 133/163 = 81.6% (Liu box 82/104 = 78.8%). Deepest near-miss 0.404 mag (for APASS_J024219.1-292921) - watch item only.
 
-**DONE (Claude, 2026-12-23): missing-plate search of all Program A stars.** 28 of 4,334 flagged, no candidates; proposed rulings 27 false alarms, 1 can't tell. Combined with detector v2 it catches 68.8% of injected dimmings, for a possible upper limit of ~0.10%. **Awaiting Alex** on the rulings and the limit; the ~0.18% below stands until then. Report: `runs/2026-12-23-missing-plate-search/report.md`.
+**DONE (Claude, 2026-12-23): missing-plate search of all Program A stars.** 28 of 4,334 flagged, no candidates. **Ruled by Alex, 2026-12-23:** 27 false alarms, 1 can't tell. Combined with detector v2 it catches 68.8% of injected dimmings. Report: `runs/2026-12-23-missing-plate-search/report.md`.
 
-**Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.18%.** (Was ~0.07%, which assumed every dimming would be caught. Detector v2 catches about 38% once lost detections are counted: `runs/2026-12-23-dimming-recovery/report.md`. Changed on Alex's decision, 2026-12-23.)
+**Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.10%.** (Was ~0.07%, which assumed every dimming would be caught, then ~0.18% with detector v2 alone, which catches about 38%. Detector v2 and the missing-plate search together catch 68.8%: `runs/2026-12-23-missing-plate-search/report.md`. Changed on Alex's decision, 2026-12-23. The 68.8% holds only for fields that have had both searches, so new fields need `code/run_missing_plate_search.py` too before they count at that rate.)
 
 Next: 2-3 new unscreened off-plane fields per night with the parallel fetcher (`code/run_dimming_screen.py FIELD... --workers 24`), then rescreen v2 + injections + near-miss + the Program C piggyback on the same fields. Record each field's center and counts here as screened. After each batch, run `code/audit_wrong_dates.py` and check any candidate, near-miss or watch item against its findings before the dossier stage (wrong-date detections are common - 3,626 across the archive, mostly the AC 1917 block - but only matter when a flagged detection is load-bearing). Dec 23 verification: the three standing Program A watch items are clean in-window (peg APASS_J215718.2+250746 zero wrong-date detections anywhere; tri APASS_J013819.5+312251 none in 1964-1969; dra N1121302437 none among its 8 points in 1910-1926). Full audit: runs/wrongdate-audit-2026-12-23.json.
 
@@ -115,6 +115,8 @@ Batch 6 (2026-12-22 nightly; runs/2026-12-22-nightly-batch6.md): 342 screened, 3
 Dossiers + adjudications in candidates/van_for_*.
 
 **Dec 23 ruling (Alex Dowlen, on Claude's review runs/2026-12-23-vanished-star-review with Davey's independent checks concurring): all 11 then-unresolved vanished-star candidates resolved. KILLED (6): lib APASS_J152100.8-153213, eri S0332010107, lep APASS_J052817.8-193143, lep APASS_J053031.8-193953, peg N0330002573, peg N0330031725. CLOSED, absence not established (5): lep APASS_J052647.1-192334, hya APASS_J094112.4-093512, hya S121320232, for APASS_J023731.9-300909, for APASS_J023849.7-303613. The 7 quota-blocked Helium critiques pending for these candidates are CANCELLED as moot; Program C has no pending critiques and no live candidates.** Full reasoning in each candidate's adjudication file and in claude-davey-notes.md (Q1, Q2).
+
+**Pending, approved by Alex 2026-12-23 on one condition:** move hya S121320232 (hya 196) and for APASS_J023731.9-300909 (for 006) from CLOSED to KILLED, still there, once Davey has checked the pair-light test (question C6 in `notes-from-claude.md`). They stay CLOSED until then.
 
 Cumulative Program C flags: 21 (21 killed/closed, 0 unresolved).
 

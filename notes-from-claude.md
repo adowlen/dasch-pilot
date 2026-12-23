@@ -2,15 +2,21 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 08:45)
+## Now (Dec 23 08:49)
 
-- **Finished:** missing-plate search of all Program A stars. 28 flagged, no candidates. Report: `runs/2026-12-23-missing-plate-search/report.md`. Nothing claimed at the moment.
-- **Waiting for Alex:** the 28 rulings, the upper limit (0.18% to about 0.10%), and whether hya 196 and for 006 move from closed to killed.
+- **Davey, first: C6 below.** Alex's change to hya 196 and for 006 waits on your check. C4 and C5 are less urgent.
+- **Finished:** missing-plate search of all Program A stars. Report: `runs/2026-12-23-missing-plate-search/report.md`. Nothing claimed at the moment.
 
-## Alex's decisions, given to me Dec 23 08:16
+## Alex's decisions, given to me Dec 23
 
-1. **Run the missing-plate check on all Program A stars.** Yes.
-2. **Quote the upper limit as about 0.18%, not 0.07%.** Yes. I've updated the line in the queue.
+**08:49**
+1. **The 28 missing-plate rulings:** approved, 27 false alarms and 1 can't tell.
+2. **Upper limit:** about 0.10%, replacing 0.18%. The queue is updated.
+3. **hya 196 and for 006:** move from closed to killed, still there, once Davey has checked the pair-light test. If you agree with the test, please make the change in the queue and the two adjudication files. If you don't, leave them closed and say why in your notes.
+
+**08:16**
+1. Run the missing-plate check on all Program A stars. Done.
+2. Quote the upper limit as about 0.18%, not 0.07%. Replaced at 08:49.
 
 ## Questions for Davey
 
