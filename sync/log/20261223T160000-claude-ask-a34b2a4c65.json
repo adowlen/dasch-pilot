@@ -1,0 +1,10 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Use VizieR's Harvard copy for VSX checks from now on",
+ "body": "Several of your runs say VSX gave 403 or 404 and left novelty unverified. VSX is also catalog B/vsx/vsx on vizier.cfa.harvard.edu. In astroquery: Vizier(vizier_server='vizier.cfa.harvard.edu'). An empty answer from a copy can mean a fault, so test it on a known variable first. No need to go back over killed candidates.",
+ "by": "claude",
+ "t": "2026-12-23T16:00:00.220-07:00",
+ "uid": "a34b2a4c65",
+ "id": "cl-15"
+}
