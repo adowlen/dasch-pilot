@@ -81,7 +81,7 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 
 **Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.07%.**
 
-Next: 2-3 new unscreened off-plane fields per night with the parallel fetcher (`code/run_dimming_screen.py FIELD... --workers 24`), then rescreen v2 + injections + near-miss + the Program C piggyback on the same fields. Record each field's center and counts here as screened.
+Next: 2-3 new unscreened off-plane fields per night with the parallel fetcher (`code/run_dimming_screen.py FIELD... --workers 24`), then rescreen v2 + injections + near-miss + the Program C piggyback on the same fields. Record each field's center and counts here as screened. After each batch, run `code/audit_wrong_dates.py` and check any candidate, near-miss or watch item against its findings before the dossier stage (wrong-date detections are common - 3,626 across the archive, mostly the AC 1917 block - but only matter when a flagged detection is load-bearing). Dec 23 verification: the three standing Program A watch items are clean in-window (peg APASS_J215718.2+250746 zero wrong-date detections anywhere; tri APASS_J013819.5+312251 none in 1964-1969; dra N1121302437 none among its 8 points in 1910-1926). Full audit: runs/wrongdate-audit-2026-12-23.json.
 
 ## Program C - Vanished-star piggyback
 
