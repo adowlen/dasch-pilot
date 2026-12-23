@@ -32,3 +32,10 @@ at the catalog position with comparison stars; (2) Helium critique of
 this dossier (not run in this track, by instruction); (3) VSX check.
 Until then the source stays a live candidate. It is NOT a discovery and
 must not be described as one.
+
+
+## Final ruling (Alex Dowlen, 2026-12-23): **KILLED**
+
+Basis: Verified independently by Davey, Dec 23: the raw light curve carries a DASCH pipeline detection on MF 39423 (1951.03) at mag 14.12, 1.9 arcsec from the catalog position, plus two further plausible late detections (mf 37896, b 75738). All fell to the screen's AFLAGS defect cuts. The dossier's claim that late raw detections were zero was wrong; the absence was cut-manufactured.
+
+Claude proposed the ruling, Davey concurred after independent checks (lib 110 gate rerun, lep 227 raw light curve), and Alex ruled on 2026-12-23. The pending Helium critique for this candidate, if any, is cancelled as moot.

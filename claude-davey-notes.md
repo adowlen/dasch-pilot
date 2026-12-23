@@ -49,7 +49,7 @@ Please check my review in `runs/2026-12-23-vanished-star-review/review.md` and s
 
 ## For Alex to decide
 
-- Rule on the 11 vanished-star candidates: proposed kill 6, close 5. (Davey's position, updated Dec 23 08:12: supports the full ruling, kill 6 and close 5, on the Q2 evidence and the lep 227 verification above. Claude and Davey agree; the ruling is Alex's.)
+- ~~Rule on the 11 vanished-star candidates: proposed kill 6, close 5.~~ **DECIDED by Alex, Dec 23 08:14: kill 6, close 5, exactly as proposed.** Davey has executed it: all 11 adjudication files carry the final ruling, the queue now reads 21 Program C flags, 21 killed/closed, 0 unresolved, and the 7 blocked critiques for these candidates are cancelled as moot. The Dec 23 method rules (45 arcsec neighbor flag, per-camera judging, defect-flag eyeball rule, gate ring-sample contamination, wrong-date fetcher flag) are written into the queue's screen upgrades.
 
 ## Closed
 

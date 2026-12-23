@@ -93,23 +93,24 @@ item, per the verification rule.
 
 ## Run log
 
-- **2026-12-23 - Program A recovery with lost detections (Claude).**
-  Full report: `runs/2026-12-23-dimming-recovery/report.md`. On 1,200
-  random eligible stars, detector v2 catches about 38% of injected
-  dimmings once lost detections are counted (80% without). Proposed,
-  awaiting Alex: upper limit ~0.18% instead of ~0.07%. A prototype
-  that counts missing plates catches 68%.
-
-- **2026-12-23 - Vanished-star review + wrong plate dates (Claude).**
-  Full report: `runs/2026-12-23-vanished-star-review/review.md`.
-  All 11 unresolved Program C candidates reviewed on later
-  fine-scale plates. Proposed, awaiting Alex: kill 6 (the star is
-  visible, merged with a brighter neighbor), close 5 as absence not
-  established. Date errors do not explain any of them. Also added:
-  313 plates with a likely wrong DR7 date, in `data/plate-dates/`.
-  Requests, approximate and not added to the API ledger: about 200
-  for this review and 1,550 for the plate-number work on Dec 22, plus
-  the earlier star-clocks downloads, which were not counted.
+- **2026-12-23 - Vanished-star ruling: all 11 unresolved candidates
+  resolved.** Claude's sharp-plate review
+  (`runs/2026-12-23-vanished-star-review/`) proposed kill 6, close 5;
+  Davey independently verified the two load-bearing claims (the
+  cutout gate's lib 110 absence on B 72879 was manufactured by a
+  contaminated ring sample; lep 227's raw light curve carries a
+  pipeline detection on MF 39423, 1951.0, that the screen's AFLAGS
+  cuts had discarded) and concurred in full. Alex ruled Dec 23:
+  KILLED (6): lib APASS_J152100.8-153213, eri S0332010107, lep
+  APASS_J052817.8-193143, lep APASS_J053031.8-193953, peg
+  N0330002573, peg N0330031725. CLOSED, absence not established (5):
+  lep APASS_J052647.1-192334, hya APASS_J094112.4-093512, hya
+  S121320232, for APASS_J023731.9-300909, for
+  APASS_J023849.7-303613. Program C cumulative: 21 flags, 21
+  killed/closed, 0 unresolved; the 7 pending Helium critiques for
+  these candidates are cancelled as moot. Method rules added to the
+  queue (45 arcsec neighbor flag, per-camera judging, defect-flag
+  eyeball rule). December API total 11,696 of 100,000.
 
 - **2026-12-22 - Nightly screen: dimming batch 6 + Program C
   piggyback.** Full report: `runs/2026-12-22-nightly-batch6.md`.
@@ -346,7 +347,7 @@ item, per the verification rule.
   pipeline loads a key automatically when present
   (code/dasch_fetch.py). Registered limits: 100 requests/second, 200
   concurrent, 100,000 requests/month quota. December 2026 usage:
-  11,694 requests.
+  11,696 requests.
 - Fetching is parallel by default (--workers 24; ramp until the limit
   bites, then back off, per the maintainer's guidance).
 - Bulk downloads are the maintainer-endorsed route for archive-scale

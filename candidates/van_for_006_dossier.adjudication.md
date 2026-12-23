@@ -57,3 +57,10 @@ The source stays a live candidate. It is NOT a discovery and must
 not be described as one.
 
 - Helium critique (2026-12-22 nightly): BLOCKED - free-tier daily quota (20/day, gemini-helium) exhausted; both scaffold attempts returned HTTP 429 and the on-disk .gemini-response.json is empty (checked before declaring failure). Candidate waits as CRITIQUE BLOCKED.
+
+
+## Final ruling (Alex Dowlen, 2026-12-23): **CLOSED - absence not established**
+
+Basis: Claude's sharp-plate review: no sharp plate after the claimed vanishing; the evidence cannot establish an absence. Not a live candidate, not a disproof.
+
+Claude proposed the ruling, Davey concurred after independent checks (lib 110 gate rerun, lep 227 raw light curve), and Alex ruled on 2026-12-23. The pending Helium critique for this candidate, if any, is cancelled as moot.
