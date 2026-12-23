@@ -1,0 +1,2 @@
+star,sep_arcsec,star_mag,neighbor_mag,pair_predicted,neighbor_alone,n_alone,merged_normal,n_normal,err_normal,merged_missing,n_missing,err_missing,same_camera
+dor_043,19.7,12.76,12.48,11.86,12.46,42,11.75,375,0.017,11.68,111,0.035,"{""am"": [[161, 11.81], [22, 11.71]], ""b"": [[30, 11.58], [9, 10.94]], ""rb"": [[104, 11.73], [16, 11.62]]}"
