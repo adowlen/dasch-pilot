@@ -82,6 +82,8 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 
 **DONE (Claude, 2026-12-23): missing-plate search of all Program A stars.** 28 of 4,334 flagged, no candidates. **Ruled by Alex, 2026-12-23:** 27 false alarms, 1 can't tell. Combined with detector v2 it catches 68.8% of injected dimmings. Report: `runs/2026-12-23-missing-plate-search/report.md`.
 
+**CLAIMED (Claude, 2026-12-23): pair-light search of Program A stars merged with a neighbor.** Rules: `runs/2026-12-23-pair-light-search/plan.md`.
+
 **Cumulative Program A: 4,334 eligible across 30 fields, 0 surviving events, Poisson 95% upper limit ~0.10%.** (Was ~0.07%, which assumed every dimming would be caught, then ~0.18% with detector v2 alone, which catches about 38%. Detector v2 and the missing-plate search together catch 68.8%: `runs/2026-12-23-missing-plate-search/report.md`. Changed on Alex's decision, 2026-12-23. The 68.8% holds only for fields that have had both searches, so new fields need `code/run_missing_plate_search.py` too before they count at that rate.)
 
 **Standing rule (Alex, 2026-12-23): a new field's stars do NOT count toward the cumulative total behind the ~0.10% limit until the missing-plate search has also run on that field. Nightly batches screen new fields as usual, but the cumulative line and the limit are updated only for fields covered by both searches.**
