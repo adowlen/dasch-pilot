@@ -1,0 +1,4 @@
+direction,field,star,median,cut,listed,expected,p,strays,stray_mags,motion,catalog_motion,under_neighbor_normal,flagged_far_at_star,explanation,nn_sep,nn_dmag
+vanished,lib,APASS_J152100.8-153213,10.69,1942.4,119,18.3,1.0625635133755007e-07,0,,0.042,0.041,0,5,blended with or in the glare of a neighbor; flagged detections removed by quality cuts,41.2,-1.6
+appeared,cha,APASS_J073850.3-831038,12.98,1905.0,1335,15.5,7.909051016189955e-06,0,,0.025,0.017,0,41,flagged detections removed by quality cuts,170.0,-0.4
+appeared,cha,APASS_J074330.0-830705,13.29,1906.9,1299,18.1,4.378579708768986e-06,0,,0.01,0.029,0,47,flagged detections removed by quality cuts,76.9,-2.7
