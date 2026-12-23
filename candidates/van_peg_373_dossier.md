@@ -107,3 +107,6 @@ Interferer geometry: nearest refcat neighbor APASS_J220232.9+251409 (stdmag 14.5
 | mc | 13171 | 1917.6 | 14.43 | ambiguous | no | 7 | 3.7 | (early control)
 
 **Gate verdict: SURVIVES (absent branch).** All 8 late deep plates read absent. The position is blended with two neighbors (stdmag 14.58 at 9.5 arcsec, stdmag 11.77 at 12.5 arcsec); the control plate (1917, star detected at 13.37) calibrates the blend, reading +3.7 sigma of mirror excess in the identical geometry, while every late plate reads <= 2 sigma - the target's contribution to the blend is gone. Witness stars prove plate sensitivity throughout.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 6 raw detections after 1946.8; every one is rejected by the standard quality cuts, so the accurate statement is that no late detection survives the cuts. (The latest: 1986.97, mag 12.15, dnb5575.) The generator template is fixed.

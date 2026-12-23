@@ -69,3 +69,6 @@ early relative to its field.
   429, limit 20, exhausted by the LPV critique rounds). Retry after the
   quota resets.
 - VSX check via vsx.aavso.org for known variability.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 6 raw detections after 1942.6 (this dossier's printed last-detection year), of which 1 survives the standard quality cuts: 1942.61, mag 12.44, bi668. Each surviving detection falls within 0.05 yr of the printed cutoff, at the last-detection epoch that the printed year rounds; the latest post-cut detection in the full record is 1942.61 (bi668), and no post-cut detection exists at any later date. The generator template is fixed.

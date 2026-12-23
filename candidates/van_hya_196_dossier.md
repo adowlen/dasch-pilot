@@ -102,3 +102,6 @@ Interferer geometry: nearest refcat neighbor S121320234 (stdmag 13.08) at 15.9 a
 | b | 31307 | 1903.0 | 15.49 | ambiguous | no | 13 | 3.9 | (early control)
 
 **Gate verdict: SURVIVES (absent branch).** Both late deep plates read absent (dsb 727: aperture signal 2.7 sigma, flat; rb 16659: mirror excess -0.2 sigma with witnesses at 8 sigma). The control plate is blend-limited (stdmag 13.1 neighbor at 16 arcsec; control mirror excess +3.9 sigma, aperture 12.8 sigma), so the calibration is weaker than for the other survivors, but the late plates' own witness stars prove sensitivity and the target position carries no excess over the neighbor's halo.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 11 raw detections after 1938.2; every one is rejected by the standard quality cuts, so the accurate statement is that no late detection survives the cuts. (The latest: 1989.42, mag 12.57, dsb2818.) The generator template is fixed.

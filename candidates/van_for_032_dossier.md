@@ -104,3 +104,6 @@ screenable sources end before 1950).
   the queue's standing order).
 - Any claim beyond candidate status: Alex's call, after critique
   adjudication.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 4 raw detections after 1949.0 (this dossier's printed last-detection year), of which 1 survives the standard quality cuts: 1949.01, mag 11.58, mf38012. Each surviving detection falls within 0.05 yr of the printed cutoff, at the last-detection epoch that the printed year rounds; the latest post-cut detection in the full record is 1949.01 (mf38012), and no post-cut detection exists at any later date. The generator template is fixed.

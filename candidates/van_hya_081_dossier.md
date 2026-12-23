@@ -124,3 +124,6 @@ Two calibration analyses were run after the gate (data: runs/2026-12-22-cutout-g
 2. **Per-series split.** The series that detected the star (a 9/10, b 17/21, i 17/17 pre-1950 deep rows) all end before 1950; the series carrying the post-1950 record (rb 7/134, rh 7/50 pre-1950) rarely detected it even when it was bright.
 
 Revised outcome: the absence is NOT established at image level. The light-curve record is fully explained by the series mix plus the halo blend, and the cutout gate is blind in this geometry. Closed at the gate (see the adjudication file); the star's true behavior in 1950-1989 is undetermined by DASCH data, and the candidate does not survive as a live candidate.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 21 raw detections after 1947.1 (this dossier's printed last-detection year), of which 1 survives the standard quality cuts: 1947.14, mag 13.39, rh14228. Each surviving detection falls within 0.05 yr of the printed cutoff, at the last-detection epoch that the printed year rounds; the latest post-cut detection in the full record is 1947.14 (rh14228), and no post-cut detection exists at any later date. The generator template is fixed.

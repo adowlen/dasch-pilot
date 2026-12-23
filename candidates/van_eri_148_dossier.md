@@ -102,3 +102,6 @@ Interferer geometry: nearest refcat neighbor APASS_J034154.3-251046 (stdmag 15.0
 | b | 68128 | 1942.9 | 15.79 | present | no | 15 | 7.3 | (early control)
 
 **Gate verdict: SURVIVES (absent branch).** mf 39414 and rb 17024 read absent (mirror excess 0.5 and -0.1 sigma, witnesses at 28 and 11 sigma); b 75708 reads ambiguous (broad flux at the position, mirror excess 2.7 sigma, no core). The control reads present (7.3 sigma). Only 25 deep opportunities exist for this candidate, the fewest of the eleven; the two clean plates are decisive against presence at catalog brightness.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 6 raw detections after 1948.9 (this dossier's printed last-detection year), of which 1 survives the standard quality cuts: 1948.91, mag 15.11, b74336. Each surviving detection falls within 0.05 yr of the printed cutoff, at the last-detection epoch that the printed year rounds; the latest post-cut detection in the full record is 1948.91 (b74336), and no post-cut detection exists at any later date. The generator template is fixed.

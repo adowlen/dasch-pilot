@@ -122,3 +122,6 @@ Interferer geometry: nearest refcat neighbor S121323110173 (stdmag 17.67) at 10.
 2. **Per-series split.** The fine series that detected the star (a 9/10, b 4/25, i 13/18 pre-1950 deep rows) end before 1950; rb, which carries much of the late record, extracted it only once in 128 pre-1950 deep rows - the LC silence alone would be weak evidence. The cutouts, not the LC, carry this candidate.
 
 Revised gate outcome: SURVIVES, with reduced confidence. The two round-1 "present" plates are a neighbor blend (adjudicated in the gate section); on the remaining plates the star shows no core anywhere, and the injection test shows a present star would still be caught a fair fraction of the time. Helium critique pending: two rounds of free-tier attempts on 2026-12-22 (initial + retry) all returned no complete response.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 14 raw detections after 1938.2; every one is rejected by the standard quality cuts, so the accurate statement is that no late detection survives the cuts. (The latest: 1988.93, mag 10.80, dnb6464.) The generator template is fixed.

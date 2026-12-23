@@ -76,3 +76,6 @@ early relative to its field.
 - Helium critique: not run for batch-7 flags (deferred by track
   instructions until after cutouts).
 - VSX check via vsx.aavso.org for known variability.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 13 raw detections after 1941.4; every one is rejected by the standard quality cuts, so the accurate statement is that no late detection survives the cuts. (The latest: 1981.38, mag 9.82, dnr1101.) The generator template is fixed.

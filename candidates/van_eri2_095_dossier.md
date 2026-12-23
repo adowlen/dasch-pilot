@@ -79,3 +79,6 @@ early relative to its field.
 ## Cutout gate addendum (2026-12-23, batch 8)
 
 Plate cutout gate (code/check_vanished_cutouts_batch8.py, runs/2026-12-23-cutout-gate-batch8): verdict SURVIVES - genuinely absent/faint on late deep plates; late plate classes [absent, ambiguous, absent], early control plate PRESENT. First gate attempt failed on a DASCH API 429 (Too Many Requests) before any plate was classified; the retry completed. Pair-light test against the nearest neighbor (T804508201, 33.3 arcsec, stdmag 8.05): INCONCLUSIVE - the neighbor has zero plates where it is listed alone and only 1 merged plate before the 1938.0 cutoff (merged 8.96 before, 8.95 on 15 plates after), so pair-light cannot settle presence for this geometry. VSX route returned HTTP 403 on 2026-12-23: novelty UNVERIFIED.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 2 raw detections after 1938.0; every one is rejected by the standard quality cuts, so the accurate statement is that no late detection survives the cuts. (Latest of them: 1939.32, mag 9.88, am19649; 1944.63, mag 11.96, bi1695.) The generator template is fixed.

@@ -101,3 +101,6 @@ Interferer geometry: nearest refcat neighbor APASS_J215808.4+253411 (stdmag 14.8
 | mc | 14199 | 1917.9 | 15.73 | present | no | 16 | 12.9 | (early control)
 
 **Gate verdict: SURVIVES (absent branch).** Both late deep plates read absent (mc 37104 at lim 17.4, rh 15489 at lim 16.1; mirror excesses -0.6 and -0.1 sigma with witnesses at 11-15 sigma). This is the reddest candidate (color 1.79); the queue's red-source rule requires deep-plate corroboration, and these are the deepest plates in its set - they show nothing. The control reads present (12.9 sigma).
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 10 raw detections after 1946.8; every one is rejected by the standard quality cuts, so the accurate statement is that no late detection survives the cuts. (The latest: 1988.47, mag 13.24, dnb6263.) The generator template is fixed.

@@ -108,3 +108,6 @@ Interferer geometry: nearest refcat neighbor S1213231126 (stdmag 14.63) at 4.8 a
 | a | 5778 | 1902.3 | 14.67 | ambiguous | no | 61 | 0.1 | (early control)
 
 **Gate verdict: DIES (cut-6 blend).** The cutouts cannot decide this candidate and were never going to: a brighter refcat star (S1213231125, stdmag 12.23) sits 5.7 arcsec away and a second entry (stdmag 14.63) at 4.8 arcsec - inside one DASCH image width. Every plate, including the early control, is a single blended image (control aperture signal 61 sigma is the blend, not the target). Per the queue's cut 6 (every refcat entry within 15 arcsec, especially brighter ones), the candidate's photometry was never separable; the flag is a blend artifact.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 10 raw detections after 1939.9 (this dossier's printed last-detection year), of which 1 survives the standard quality cuts: 1939.93, mag 13.38, rl2751. Each surviving detection falls within 0.05 yr of the printed cutoff, at the last-detection epoch that the printed year rounds; the latest post-cut detection in the full record is 1939.93 (rl2751), and no post-cut detection exists at any later date. The generator template is fixed.

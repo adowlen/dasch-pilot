@@ -105,3 +105,6 @@ Interferer geometry: nearest refcat neighbor APASS_J220036.9+245102 (stdmag 13.7
 | a | 2014 | 1896.6 | 14.61 | ambiguous | no | nan | nan | (early control)
 
 **Gate verdict: DIES (deblend artifact).** An equal-brightness refcat companion (APASS_J220036.9+245102, stdmag 13.7 vs the target's 13.80) sits 6 arcsec away - 4 px, inside one DASCH image on every plate. Flux IS present at the blend position on late plates (mc 40228, 1980: aperture signal 34.6 sigma with a peak at the position; dny 1360, 1967: peak at the position), so the pair never vanished; DASCH simply stopped filing flux under this entry after 1946.8. A deblend/catalog artifact of exactly the src_033 family. The candidate dies.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 4 raw detections after 1946.8; every one is rejected by the standard quality cuts, so the accurate statement is that no late detection survives the cuts. (Latest of them: 1950.56, mag 13.66, ac41679; 1952.79, mag 12.89, ac42421; 1966.56, mag 13.19, dnb12.) The generator template is fixed.

@@ -75,3 +75,6 @@ early relative to its field.
 - Helium critique: not run for batch-7 flags (deferred by track
   instructions until after cutouts).
 - VSX check via vsx.aavso.org for known variability.
+
+
+**Erratum (Davey, 2026-12-23):** the template sentence in this dossier claiming "late raw detections are zero" was never computed by the generator. A direct recount of the full lightcurve on 2026-12-23 finds 2 raw detections after 1949.3 (this dossier's printed last-detection year), of which 1 survives the standard quality cuts: 1949.34, mag 13.95, mf38271. Each surviving detection falls within 0.05 yr of the printed cutoff, at the last-detection epoch that the printed year rounds; the latest post-cut detection in the full record is 1949.34 (mf38271), and no post-cut detection exists at any later date. The generator template is fixed.
