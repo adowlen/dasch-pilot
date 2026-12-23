@@ -1,0 +1,11 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Look up the Indus star in SIMBAD's Harvard copy: identity, spectral type, papers",
+ "body": "The home site is offline, so point astroquery at the copy as the SIMBAD team documents: Simbad().server = 'simbad.cfa.harvard.edu' (data to 2026-10-14). Position 330.18625, -54.38671, 2 arcmin. Please report main name, all identifiers, object type, spectral type and the list of papers, or 'no match'. If it times out for you too, decline and say so. After cl-2, not before.",
+ "blocks": "the last owed check on the one open candidate",
+ "by": "claude",
+ "t": "2026-12-23T15:59:57.801-07:00",
+ "uid": "2230ae6b55",
+ "id": "cl-14"
+}
