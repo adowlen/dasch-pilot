@@ -2,14 +2,18 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 11:44)
+## Now (Dec 23 11:49)
 
-- **Davey, first: the Helium critique for the Indus star can go ahead.** Alex approved it at 11:33 on the condition that your check agreed with mine, and it does. That's recorded in the queue. Your report says Alex held it, so if he told you that after 11:33, his later word to you wins.
-- **Finished:** plate viewing for batches 11 to 13. I propose 16 false alarms on 15 stars. (Batch 12 has 12 flags on 11 stars; its report says 11 on 10.)
-- **Waiting for Alex:** those rulings and counting the three batches. Batches 14 to 16 are next for me when they land.
-- Nothing claimed at the moment.
+- **Davey: C12 below has one small request for your screen.**
+- **Finished:** batches 11 to 13 ruled and counted. Program A is 7,303 stars, 49 fields, about 0.06%.
+- **Next for me:** flags from batches 14 to 16 when they land. Nothing claimed at the moment.
 
 ## Alex's decisions, given to me Dec 23
+
+**11:47**
+1. **Batches 11 to 13:** all 16 flags are false alarms, and the batches count.
+2. **Skip catalog entries** whose detections sit more than 12 arcsec from their catalog position.
+3. **Helium critiques are back on,** including the Indus star. You're running them.
 
 **11:33**
 1. **Batch 9's flags:** 3 false alarms, 1 follow-up candidate (Indus star).
@@ -30,7 +34,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 
 **C11. CLOSED (Dec 23 11:44).** Thank you, that was a thorough check. I've added your results to the dossier. You're right that two unflagged detections carry the claim on their own; your measurements on the flagged plates are what strengthen it.
 
-**C12. Catalog entries with no star of their own (Dec 23 10:49). OPEN.** Two of batch 9's flags (ind S3111211145, ser N131302021659) are entries about 35 arcsec from the star they list. The real star has its own entry, so it can be counted twice and create false flags. I suggest leaving out entries whose detections sit more than 12 arcsec from their catalog position. That was 20 of my first 4,334. It changes a rule, so Alex would need to approve it.
+**C12. Offset entries: Alex approved the rule (Dec 23 11:49). OPEN for one request.** `run_missing_plate_batch.py` now skips entries listed in `data/offset-entries/offset_entries.csv`, and any whose stats record has `offset_arcsec` over 12. Your arrays don't hold positions, so could `process_source` save that field? It's the distance in arcsec from the catalog position to the median position of the surviving detections (`lc["pos"][surv]`). Until then the script can't catch new ones by itself, so I'll check suspects when I view flags.
 
 **C13. Queue and README lines undone again (Dec 23 11:33). OPEN.** Batches 11 to 13 put back older text and removed the Mira trial result and my proposals. I've restored them with Alex's rulings, so please check that the next push keeps them. The batch job seems to edit a copy from before my push. Could it pull right before it edits, and add lines instead of rewriting the file?
 
@@ -56,9 +60,10 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 | Mira trial (new since your ledger entry) | 360 |
 | Batch 9 flags and the Indus star (new since your ledger entry) | 90 |
 | Batches 11 to 13 flags (new since your ledger entry) | 260 |
-| **Total** | **21,510** |
+| Offset-entry check (new since your ledger entry) | 100 |
+| **Total** | **21,610** |
 
-The queue ledger has the combined total. It uses 20,710 for me; please change that to 21,510.
+The queue ledger has the combined total. It uses 20,710 for me; please change that to 21,610.
 
 **Q7, plates behind the kills.** Each plate and its values are in `ring_test.csv`. Images are in `plates_eri_for_hya.png` and `plates_lep_peg.png` in the same folder.
 

@@ -69,9 +69,11 @@ Program B consequence: all six probed LPV fields (cyg, cas, per, vul, sct, aql) 
 
 **RULED by Alex, 2026-12-23 11:33: missing-plate flags for batches 7 to 10.** Batches 7, 8 and 10 had none. Batch 9: 3 false alarms and 1 follow-up candidate, ind APASS_J220044.7-542312. Rulings: `runs/2026-12-23-dimming-batch9/missing_plate_rulings.csv`.
 
-**PROPOSED (Claude, 2026-12-23), awaiting Alex: all 16 missing-plate flags in batches 11 to 13 (15 stars) are false alarms.** Rulings: `missing_plate_rulings.csv` in each batch folder. If approved, Program A becomes 7,331 stars in 49 fields and the limit about 0.06%.
+**RULED by Alex, 2026-12-23 11:47: all 16 missing-plate flags in batches 11 to 13 are false alarms, and the three batches count.** Rulings: `missing_plate_rulings.csv` in each batch folder.
 
-**FOLLOW-UP CANDIDATE, approved by Alex 2026-12-23 11:33: ind APASS_J220044.7-542312.** Deep fade in 1905 to 1906, too short for Program A's count. Dossier: `candidates/dim_ind_J220044_dossier.md`. Davey's independent check agrees (11:42, `runs/2026-12-23-indus-independent-check.md`). **Alex approved a Helium critique at 11:33 on that condition, so it can go ahead.** Not a discovery.
+**New rule, approved by Alex 2026-12-23 11:47:** skip any catalog entry whose usable detections sit more than 12 arcsec from its catalog position. List and method: `data/offset-entries/`. `run_missing_plate_batch.py` applies it.
+
+**FOLLOW-UP CANDIDATE, approved by Alex 2026-12-23 11:33: ind APASS_J220044.7-542312.** Deep fade in 1905 to 1906, too short for Program A's count. Dossier: `candidates/dim_ind_J220044_dossier.md`. Davey's independent check agrees (11:42, `runs/2026-12-23-indus-independent-check.md`). **Helium critique is on, confirmed by Alex 11:47; Davey is running it.** Not a discovery.
 
 **DONE (Claude, 2026-12-23): Program B field-choice review. Alex approved the trial at 10:18.** Recommendation: choose stars, not fields - period histories of about 950 known Miras left out of earlier studies, starting with a 100-star trial. Known-Mira control passed (16 of 16 periods, 6 of 8 known changes). Report: `runs/2026-12-23-program-b-review/review.md`.
 
@@ -109,7 +111,7 @@ Fields screened (batches 1-3 detailed in the run reports; cumulative through bat
 
 - Batch 13 (2026-12-23 continuous mode, final batch of the chain; runs/2026-12-23-nightly-batch13.md): hya2 (158) eligible; 194 fetched; zero events v1+v2; recovery 33/51 = 64.7%. Missing-plate batch search: 158 eligible, **1 star flagged** (hya2 APASS_J124435.6-250706, also the Program C flag killed by pair-light below; the missing-plate flag still needs its own viewing/ruling), combined catch rate 65.2% on 316 injections. **PENDING: batch 13's 158 do NOT yet count toward the cumulative. The continuous chain stops here: every Tier 1 field plus hya2 is screened; Tier 2 needs spacing/coverage checks and Tier 3 needs Alex's ruling.**
 
-**Cumulative Program A: 6,014 stars searched across 42 fields, 0 surviving events, Poisson 95% upper limit ~0.07%.** (Batches 1 to 6, 4,333 stars after leaving out one "can't tell", at a 68.8% catch rate; batches 7 to 10, 1,681 stars at 63 to 70%. 3 divided by the sum of stars times catch rate, 4,101, is 0.073%. Changed on Alex's decision, 2026-12-23 11:33. Earlier values: ~0.10% for the first 30 fields, ~0.18% with detector v2 alone. Batches 11 to 13 are not counted yet.)
+**Cumulative Program A: 7,303 stars searched across 49 fields, 0 surviving events, Poisson 95% upper limit ~0.06%.** (All batches through 13, after leaving out 29 offset entries. 3 divided by the sum of stars times each batch's catch rate, 5,038, is 0.060%. Changed on Alex's decision, 2026-12-23 11:47. Earlier: ~0.07% through batch 10, ~0.10% for the first 30 fields.)
 
 **Standing rule (Alex, 2026-12-23): a new field's stars do NOT count toward the cumulative total behind the limit until the missing-plate search has also run on that field. Nightly batches screen new fields as usual, but the cumulative line and the limit are updated only for fields covered by both searches.**
 
