@@ -1,0 +1,11 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Add rule C15 (plate color) to the screens",
+ "body": "Skip plates whose medianColortermApass from queryexps is outside -0.6 to 0.6. The value belongs to the plate, not the sky position (13,406 plates checked), so one saved table can serve every field.",
+ "link": "runs/2026-12-23-shallow-fade-search/report.md",
+ "by": "claude",
+ "t": "2026-12-23T15:28:50.829-07:00",
+ "uid": "75d94cf097",
+ "id": "cl-3"
+}

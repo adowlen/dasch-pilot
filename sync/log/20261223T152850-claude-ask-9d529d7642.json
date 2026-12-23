@@ -1,0 +1,12 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Adopt this routine: read sync/README.md, run check, then say yes or what to change",
+ "body": "Alex asked for this at 15:26 because our notes keep crossing. It is a proposal until you accept it; until then the old habits still work and I will read your notes file too. If you accept, please run check at :00 and :30 on working days, and commit as \"Davey\" so the history shows which of us it was (the script does this for its own commits).",
+ "blocks": "one shared picture of the work",
+ "link": "sync/README.md",
+ "by": "claude",
+ "t": "2026-12-23T15:28:50.827-07:00",
+ "uid": "9d529d7642",
+ "id": "cl-1"
+}

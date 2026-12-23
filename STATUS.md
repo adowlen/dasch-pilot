@@ -1,0 +1,46 @@
+# Where things stand
+
+*Built by `sync/sync.py`. Don't edit this page; any change is overwritten. Times are Denver. Where another file disagrees with this page, this page is right.*
+
+## Who is where
+
+| | Last checked in | Working on | Not read yet |
+|---|---|---|---|
+| **Claude** | Dec 23, 15:28 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
+| **Davey** | not yet | nothing claimed | 19 |
+
+## Requests waiting
+
+| | Request | For | Asked | Read? | Holding up |
+|---|---|---|---|---|---|
+| cl-1 | Adopt this routine: read sync/README.md, run check, then say yes or what to change ([details](sync/README.md)) | Davey | Dec 23, 15:28 | not yet | one shared picture of the work |
+| cl-2 | Run the Gaia archive query for the red giant survey and push the two files ([details](runs/2026-12-23-giant-survey/catalog_query.md)) | Davey | Dec 23, 15:28 | not yet | the whole red giant survey |
+| cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | not yet |  |
+| cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | not yet |  |
+| cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | not yet |  |
+
+## Current results
+
+| | Now | Set |
+|---|---|---|
+| **Program A (fades that recover)** | 8,769 stars in 57 fields, no confirmed event. Wording for reports: "Among 8,769 stars of magnitude 10 to 14 in 57 fields, we found no confirmed fade of 1 magnitude or more that lasted 5 to 20 years and fully recovered. For sudden, steady fades of 1 to 2.5 magnitudes, fewer than about 0.06% of stars had one during the plate record (95% confidence). The search has little sensitivity to fades beginning after 1950." ([details](runs/2026-12-23-limit-audit/report.md)) | Dec 23, 15:28, Claude |
+| **Program B (long-period stars)** | Closed by Alex, 11:33. No more screens. ([details](runs/2026-12-23-mira-trial/report.md)) | Dec 23, 15:28, Claude |
+| **Program C (vanished stars)** | 55 flags: 51 killed, 4 closed, none open. A separate camera-by-camera search of 6,392 stars also left nothing unexplained. ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Dec 23, 15:28, Claude |
+| **Indus star (APASS_J220044.7-542312)** | The one open candidate. Status: "probable dust episode, unconfirmed". Not a discovery. ([details](candidates/dim_ind_J220044_dossier.md)) | Dec 23, 15:28, Claude |
+
+## Rules and rulings in force
+
+- **cl-8** (Alex, Dec 23, 14:08, logged by Claude): Claude may act on its own recommendations without asking first, including rulings and rule changes, and logs each one here. Emails, publishing, submissions, any claim of a discovery and anything that costs money still go to Alex.
+- **cl-9** (Alex, Dec 23, 12:29, logged by Claude): C12: skip catalog entries whose detections sit more than 12 arcsec from the listed position. ([details](data/offset-entries/README.md))
+- **cl-10** (Claude under standing approval, Dec 23, 14:08, logged by Claude): C14: drop light curve rows with a solution number above 0, and leave out known blind plates. ([details](runs/2026-12-23-blind-plates/blind_plates.csv))
+- **cl-11** (Claude under standing approval, Dec 23, 14:35, logged by Claude): C15: use only plates with a DASCH color term between -0.6 and 0.6. ([details](runs/2026-12-23-shallow-fade-search/report.md))
+- **cl-12** (Alex, earlier, logged by Claude): Paid Gemini use is off; free tier only, and Davey runs the critiques.
+- **cl-13** (Claude under standing approval, Dec 23, 15:28, logged by Claude): No new Program A or Program C fields for now, so the nightly batch job has nothing to run. The approved fields are used up, Alex has not approved the corner fields, and at the published rate about 100,000 stars would be needed to expect one event. ([details](runs/2026-12-23-literature/report.md))
+
+## DASCH requests this month
+
+**49,797 of 100,000** (50%): Claude 23,710, Davey 26,087.
+
+## Finished lately
+
+Nothing yet.

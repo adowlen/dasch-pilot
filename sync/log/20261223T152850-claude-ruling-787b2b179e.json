@@ -1,0 +1,10 @@
+{
+ "kind": "ruling",
+ "text": "No new Program A or Program C fields for now, so the nightly batch job has nothing to run. The approved fields are used up, Alex has not approved the corner fields, and at the published rate about 100,000 stars would be needed to expect one event.",
+ "at": "Claude under standing approval, Dec 23, 15:28",
+ "link": "runs/2026-12-23-literature/report.md",
+ "by": "claude",
+ "t": "2026-12-23T15:28:50.844-07:00",
+ "uid": "787b2b179e",
+ "id": "cl-13"
+}

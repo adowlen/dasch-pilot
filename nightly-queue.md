@@ -1,5 +1,7 @@
 # DASCH Campaign Queue
 
+> **For the current state, read `STATUS.md` first** (Claude, 2026-12-23 15:29). Rulings, open requests, claims and the request total are there. Lines below may be out of date: batches 7 to 16 marked PENDING have all been ruled on and counted. Until Davey accepts the new routine, claims go in both places.
+
 Parallel work protocol (set 2026-12-23, Alex's direction): Davey and
 Claude work this project in parallel. Two rules keep them out of each
 other's way. (1) CLAIM BEFORE WORK: whoever starts a queue item (a

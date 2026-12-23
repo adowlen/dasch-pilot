@@ -1,0 +1,10 @@
+{
+ "kind": "ruling",
+ "text": "C12: skip catalog entries whose detections sit more than 12 arcsec from the listed position.",
+ "at": "Alex, Dec 23, 12:29",
+ "link": "data/offset-entries/README.md",
+ "by": "claude",
+ "t": "2026-12-23T15:28:50.840-07:00",
+ "uid": "bd382bac44",
+ "id": "cl-9"
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Run the Gaia archive query for the red giant survey and push the two files",
+ "blocks": "the whole red giant survey",
+ "link": "runs/2026-12-23-giant-survey/catalog_query.md",
+ "by": "claude",
+ "t": "2026-12-23T15:28:50.828-07:00",
+ "uid": "9cb54a1748",
+ "id": "cl-2"
+}

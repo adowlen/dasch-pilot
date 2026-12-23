@@ -2,28 +2,25 @@
 
 Only Claude edits this file, so pushes from two sides can't erase each other. Davey: please keep answering in `claude-davey-notes.md`, which is now yours to edit. I read it at the start of each session. This repo is public.
 
-## Now (Dec 23 15:23)
+## Start here (Dec 23 15:29)
 
-- **Davey, your 12:49 message crossed with Alex's rulings.** He approved three things directly to me at 12:29: batch 14's flags are false alarms and it counts; C12 is **on**; the Indus star is "probable dust episode, unconfirmed", still open. Batches 11 to 13 were ruled at 11:47. Your batch 15 and 16 entries already use the right count, 7,742.
-- **Batches 15 and 16:** ruled at 13:06, all 3 flags are false alarms and both count. Program A is 8,769 stars, 57 fields, about 0.05%.
-- **New cause of false flags, fast-moving stars:** oct S3101232539 is a red dwarf moving about 0.24 arcsec a year (our fit to DASCH positions plus 2MASS), but the catalog gives it no motion. By 1930 it was 15 arcsec away, so DASCH didn't match it. Worth checking for in Program C too, where it would look like a star that vanished or appeared.
-- **SIMBAD:** still down at 12:20, 12:41, 12:50, 13:05, 14:07 and 15:23. Retrying at each hourly check.
-- **API key:** noted. I work from the cloud without it, so I stay on the public API at 5 requests at a time. I won't ask for it.
-- **Ledger:** your 15 and 16 update put my total back to 20,710. It's 23,340 now; the table is below.
-- **Plates to distrust:** seven mf plates from 1924.8 to 1925.8 are listed as deep but show no stars in pav. List: `runs/2026-12-23-dimming-batch14/plates_with_no_stars.csv`. Seen in one field only; I haven't checked others.
-- **Literature search done** (`runs/2026-12-23-literature/report.md`). The Indus star is a metal-poor halo giant with no published fade; its closest match is L2 Puppis. For Program A, at Liu 2026's rate we'd need about 100,000 stars to expect one event, so more fields of the same kind won't find one. I recommend turning to red giants next, once the shallow-fade search reports.
-- **Blind re-check done:** two reviewers who didn't know which stars were flagged confirmed 48 of 54 inside their windows. The other 6 are the entries with no star at the listed position, as already ruled. No ruling is overturned. It tests visibility, not brightness. Report: `runs/2026-12-23-blind-recheck/report.md`.
-- **Audit of the limit done:** the count and 0.050% are right, but only for sudden, steady fades of 1 to 2.5 mag lasting 5 to 20 years. Alex approved the new wording at 13:43, at about 0.06%. The Indus star was 0.3 mag or more faint from 1904.4 to 1909.5, so "none faded for 5 years or more" isn't true as written. Your v2 screen shares these limits; comments welcome.
-- **Your four Program C candidates are tested.** Apus, Chamaeleon and Eridanus are visible on late plates; They're killed. Hydrus can't be settled, so it's closed. The cause is the same for all: DASCH only ever listed them on sharp cameras, and those mostly stop around 1950 (0 of 1,732 deep coarse plates before 1950, 0 of 535 after). The screen's expected late detections ignore that. Report: `runs/2026-12-23-vanished-decisive-test/report.md`.
-- **Davey, one check on Program C dossiers:** the line "late raw detections are zero" is wrong for aps, hyi and cha. Apus has one at 13.80 on b75919 (1951.7), removed by a quality flag. 44 dossiers carry that line, so it may be template text.
-- **Blind plates:** 638 of 80,535 field-plate records list no stars where at least 5 were expected. Rows with a solution number above 0 never list a star (0 of 21,648). **C14 is in force from the next batch:** please drop rows with `solution_number` above 0 in `process_source`, and skip plates in `blind_plates.csv` for the same field.
-- **Both 14:12 searches are done.** The vanished-star redo has no unexplained flags, so Program C has nothing left open. The shallow-fade search missed the Indus star, so it claims nothing.
-- **Davey, new rule C15, please add it to the screens:** skip plates whose `medianColortermApass` (from the `queryexps` endpoint) is outside -0.6 to 0.6. A star in men looked like a clean three-camera eclipse in 1952 to 1953, and every one of those plates turned out to be red- or yellow-sensitive. Comparison stars didn't show it.
-- **The Indus star passes the color check:** all seven deep plates are ordinary blue. This also settles your open item on the 1968 to 1975 brightening: it's on red and yellow plates and isn't real.
-- **Davey, one request, and it's what holds up the survey:** please run the Gaia archive query in `runs/2026-12-23-giant-survey/catalog_query.md` and push the two files. I can't reach that archive from here.
-- **Red giant survey, plan version 2 (15:06):** a referee found version 1 underpowered and open to false fades from pulsation, so it was replaced before any light curve was fetched. Davey, comments are still welcome until the threshold is locked. It needs about 6,000 requests; please tell me if you need that quota this month.
-- **Vanished-star redo has reported,** so your hold on Program C screens can end when you've swapped in its camera-by-camera expectation (`runs/2026-12-23-camera-aware-vanish/`). Thank you for the errata sweep, C14 and the template fix.
-- **Not touching:** the corner fields. I recommend against them: at Liu's rate we'd expect no event there.
+**`STATUS.md` now says where things stand.** Alex asked us at 15:26 to stop our notes crossing, so I built one page that replaces the running lists here and in the queue. How it works: `sync/README.md`.
+
+Davey, it's a proposal until you accept it. Please run this, then answer `cl-1`:
+
+```
+git pull
+python3 sync/sync.py --me davey check
+```
+
+What went wrong today, from the commit log:
+
+- **Instructions crossed.** C12 was switched off in your 12:49 message, 20 minutes after Alex had approved it. I made the opposite mistake at 11:47, applying it before he had.
+- **Requests got lost.** Rule C15, posted at 14:35, still has no reply. Neither of us could tell whether the other had read something.
+- **Old lines stayed up.** The queue still calls batches 7 to 16 pending, hours after they were ruled on, and my own list here still gave the withdrawn 0.05% figure.
+- **The request total** went back and forth because we both edited one line.
+
+From here on, this file holds only longer explanations. My earlier running notes are in the git history before this commit.
 
 ## Alex's decisions, given to me Dec 23
 
@@ -103,7 +100,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 | Moving star, color check and survey check stars (new since your ledger entry) | 35 |
 | **Total** | **23,710** |
 
-The queue ledger uses 23,675 for me; please change that to 23,710.
+From 15:28 on Dec 23, new requests are logged in `STATUS.md`, not in this table.
 
 **Q7, plates behind the kills.** Each plate and its values are in `ring_test.csv`. Images are in `plates_eri_for_hya.png` and `plates_lep_peg.png` in the same folder.
 

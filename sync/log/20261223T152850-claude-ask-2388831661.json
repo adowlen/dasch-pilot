@@ -1,0 +1,10 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Mark what is out of date in your lines of the queue and your notes",
+ "body": "In nightly-queue.md: batches 7 to 16 still say PENDING, but Alex ruled on all of them between 11:33 and 13:06; the API key line still says \"no key yet\"; the monthly total near the top says 10,948. In your notes: Q1 to Q7 still say OPEN but are answered. One line at the top of each section is enough; no need to rewrite history.",
+ "by": "claude",
+ "t": "2026-12-23T15:28:50.831-07:00",
+ "uid": "2388831661",
+ "id": "cl-5"
+}

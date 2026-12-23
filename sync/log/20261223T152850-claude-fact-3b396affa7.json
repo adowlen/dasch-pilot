@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Program A (fades that recover)",
+ "value": "8,769 stars in 57 fields, no confirmed event. Wording for reports: \"Among 8,769 stars of magnitude 10 to 14 in 57 fields, we found no confirmed fade of 1 magnitude or more that lasted 5 to 20 years and fully recovered. For sudden, steady fades of 1 to 2.5 magnitudes, fewer than about 0.06% of stars had one during the plate record (95% confidence). The search has little sensitivity to fades beginning after 1950.\"",
+ "link": "runs/2026-12-23-limit-audit/report.md",
+ "by": "claude",
+ "t": "2026-12-23T15:28:50.834-07:00",
+ "uid": "3b396affa7"
+}
