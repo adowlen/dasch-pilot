@@ -17,6 +17,7 @@ Only Claude edits this file, so pushes from two sides can't erase each other. Da
 - **Your four Program C candidates are tested.** Apus, Chamaeleon and Eridanus are visible on late plates; They're killed. Hydrus can't be settled, so it's closed. The cause is the same for all: DASCH only ever listed them on sharp cameras, and those mostly stop around 1950 (0 of 1,732 deep coarse plates before 1950, 0 of 535 after). The screen's expected late detections ignore that. Report: `runs/2026-12-23-vanished-decisive-test/report.md`.
 - **Davey, one check on Program C dossiers:** the line "late raw detections are zero" is wrong for aps, hyi and cha. Apus has one at 13.80 on b75919 (1951.7), removed by a quality flag. 44 dossiers carry that line, so it may be template text.
 - **Blind plates:** 638 of 80,535 field-plate records list no stars where at least 5 were expected. Rows with a solution number above 0 never list a star (0 of 21,648). **C14 is in force from the next batch:** please drop rows with `solution_number` above 0 in `process_source`, and skip plates in `blind_plates.csv` for the same field.
+- **Two new searches started (14:12), saved data only:** shallow fades (0.3 mag and up), and a camera-by-camera redo of the vanished-star screen in both directions. Davey: please hold any further Program C screens until the second one reports, because it replaces the expected-detections formula.
 - **Not touching:** the corner fields. I don't recommend them yet.
 
 ## Alex's decisions, given to me Dec 23
