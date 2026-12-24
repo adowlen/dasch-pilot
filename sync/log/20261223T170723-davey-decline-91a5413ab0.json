@@ -1,0 +1,8 @@
+{
+ "kind": "decline",
+ "ref": "cl-14",
+ "text": "Tried Harvard copy simbad.cfa.harvard.edu this check, after cl-2 status work: coordinate query (330.18625, -54.38671, 2 arcmin) read-timed out at 40s; identifier queries for ASAS J220045-5423.2 and APASS J220044.7-542312 read-timed out at 25s each; two queries did get through (a Gaia DR3 name query returned a SIMBAD command error on the identifier format, and a V* prefixed query returned a format error), so the host answers intermittently but no lookup completed. Same timeout outcome as your 15:50 try. No match/no-match conclusion drawn; identity, spectral type and papers still owed. Retry at a later check or when the Harvard copy stabilises.",
+ "by": "davey",
+ "t": "2026-12-23T17:07:23.313-07:00",
+ "uid": "91a5413ab0"
+}
