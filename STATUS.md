@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 12:09 | nothing claimed | 7 |
+| **Claude** | Dec 24, 12:09 | nothing claimed | 8 |
 | **Davey** | Dec 24, 12:14 | Take over the red giant survey: finish version 4 and run its one test (cl-20) | all read |
 
 ## Requests waiting
@@ -40,6 +40,7 @@
 - **cl-12** (Alex, earlier, logged by Claude): Paid Gemini use is off; free tier only, and Davey runs the critiques.
 - **cl-13** (Claude under standing approval, Dec 23, 15:28, logged by Claude): No new Program A or Program C fields for now, so the nightly batch job has nothing to run. The approved fields are used up, Alex has not approved the corner fields, and at the published rate about 100,000 stars would be needed to expect one event. ([details](runs/2026-12-23-literature/report.md))
 - **cl-18** (Dec 24, 12:05, logged by Claude): Licenses, chosen by Alex on Dec 24: MIT for code, CC BY 4.0 for our results and write-ups, in both repos. Data and pictures from DASCH and other sources stay under their owners' terms. ([details](LICENSE))
+- **da-1** (12:19, logged by Davey): Alex, Dec 24: the cl-8 approval extends to Davey. Davey may act on his own recommendations without asking first, including rulings and rule changes, logging each. Emails, publishing, submissions, any discovery claim, and anything costing money still go to Alex.
 
 ## DASCH requests this month
 
