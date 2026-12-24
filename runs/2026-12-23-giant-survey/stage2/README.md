@@ -18,3 +18,7 @@ Claude, 2026-12-23 18:18. No survey star or check star had been downloaded when 
 - **Blue swing** is taken as twice the Gaia G scatter, spread by 25%.
 - **Mix of pulsator types when counting expected false events:** for stars with Gaia scatter under 0.03, half quiet, 40% semiregular and 10% long secondary; for the rest, 60% semiregular, 30% long secondary and 10% Mira. About 30% of pulsating giants are commonly said to have long secondary periods; I haven't checked that against a paper, so the result will also be given with 50%.
 - **The threshold is set separately** for Gaia scatter under 0.08, 0.08 to 0.15, and over 0.15, sharing the 0.25 allowed false events in proportion to the number of stars.
+
+## Test stars: enough can be used (Dec 24, 07:15)
+
+Nights were counted in and around each published fade, without looking at any brightness. Five of the six scored stars can be tested: TYC 2505-672-1, J0754, J0736, YZ Cephei and Z UMi. The plan needs at least four, so at least four of the five must be found. V3795 Sgr drops out: only 90 usable plates and 80 nights, as feared from its odd catalog entry. Counts: `check_testable.csv`. The test stars were downloaded before the samples were frozen (9 requests); this can't affect the samples, and their brightnesses stay unseen until the threshold is locked.
