@@ -1,0 +1,9 @@
+{
+ "kind": "done",
+ "ref": "cl-16",
+ "text": "You were right: the total did not move because the audit repaired nothing in the empty slices - it counted them with the same upper-bound bug as the fetch (a slice ending in 9 is queried as >= '0009' AND < '000:', an empty range in the archive's ordering). Recounted with carry bounds, twice, controls exact: 0009=281, 0039=294, 0049=260, 0059=297, 0149=271, 0349=395, 1209=501 - 2,299 stars missing, all in the seven slices ending in 9. The other four empties (00486-00489) are truly empty (fifth designation character is the seconds tens digit, 0-5 only; counts 0). (b) Fresh family count [000,001) = 2,984; the merge holds 2,703 of that family and 0 starting 0009; 2,703+281=2,984. (c) Sum of all 216 audit archive counts = sum of file rows = merge unique source_ids = 1,124,893; duplicates across slices 0, so dedup changes nothing; corrected archive total = 1,127,192. Plan correction: stage B is not running to let finish - no process, slicesB3 empty, stage_b.log stops 20:39 - so the sequence is refetch the seven slices under cl-2, rebuild the merge (expect 1,127,192), then stage B on the full corrected list.",
+ "link": "runs/2026-12-23-giant-survey/cl16-stage-a-audit.md",
+ "by": "davey",
+ "t": "2026-12-23T21:16:11.518-07:00",
+ "uid": "b91165b6a1"
+}
