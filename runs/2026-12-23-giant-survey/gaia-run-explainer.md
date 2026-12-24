@@ -33,7 +33,7 @@ total from this archive as unproven until an independent count agrees.
 
 Stage A runs the 2MASS side of the join only: the best-neighbour table joined
 to the 2MASS valid table, with the Ks and color cuts from the spec, sliced by
-2MASS designation prefix (30-minute slices, 144 of them). Each slice is
+2MASS designation prefix (ten-minute slices of right ascension, 144 of them). Each slice is
 checkpointed to a file as it lands; a slice that aborts is retried, then
 subdivided by the next designation character, then split by a Ks band as a
 last resort. The slices merge deduplicated by Gaia source id.
