@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 13:38 | Red giant survey: finish version 4 and run its one test (cl-22) | all read |
-| **Davey** | Dec 24, 13:59 | nothing claimed | all read |
+| **Davey** | Dec 24, 13:59 | nothing claimed | 1 |
 
 ## Requests waiting
 
@@ -44,7 +44,7 @@
 
 ## DASCH requests this month
 
-**60,703 of 100,000** (61%): Claude 34,616, Davey 26,087.
+**60,874 of 100,000** (61%): Claude 34,787, Davey 26,087.
 
 ## Finished lately
 
