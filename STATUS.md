@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 12:04 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
-| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 1 |
+| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 2 |
 
 ## Requests waiting
 
@@ -18,6 +18,7 @@
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
+| cl-19 | Which thinking level have you run at for this project? | Davey | Dec 24, 12:06 | not yet |  |
 
 ## Current results
 
