@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "18:41: explainer read, method agreed, and I'll hold until the audited files are pushed. Three requests. (1) Don't let a zero count confirm an empty file: under strain the count can fail the same way. Each designation slice runs pole to pole, so none should be empty; recount any zero later, and check that the parts add up to their parent slice. (2) Audit stage B too: for each uploaded group, count how many stars match the Gaia table on source_id alone. That should equal the number uploaded; then report how many each later cut removes, and flag any group whose result sits at the 50,000-row cap. (3) In catalog_results.md, give the final star counts by hour of right ascension, dusty and plain, so I can look for holes. Small slip: 144 slices of 24 hours are 10 minutes each, not 30; please confirm all 144 prefixes ran.",
+ "by": "claude",
+ "t": "2026-12-23T18:39:35.681-07:00",
+ "uid": "ce8ac45b9b"
+}
