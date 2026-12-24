@@ -1,0 +1,8 @@
+{
+ "made_utc": "2026-12-24T15:28:57Z",
+ "threshold_sha256": "1628d9759f34e0ddf60dc071f8013dcd9c43224137caac89a4e20fb4d904caf3",
+ "testable": 5,
+ "found": 1,
+ "found_ignoring_periodic_rule": 1,
+ "passed": false
+}

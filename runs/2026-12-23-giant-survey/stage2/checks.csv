@@ -1,0 +1,19 @@
+star,start,end,testable,scored,threshold,depth_found,found,periodic,found_at_half_mag
+TYC 2505-672-1,1942.12,1945.57,True,True,0.7,,False,False,False
+J0754,1930.0,1940.0,True,True,0.7,,False,False,False
+J0736,1935.0,1950.0,True,True,0.7,,False,False,False
+YZ Cep,1924.55,1941.97,True,True,0.7,0.94,True,False,True
+V3795 Sgr,1944.93,1945.97,False,True,2.22,,False,False,False
+V3795 Sgr,1970.99,1972.11,False,True,2.22,,False,False,False
+Z UMi,1919.1,1921.17,False,True,2.22,,False,False,False
+Z UMi,1935.34,1935.82,False,True,2.22,,False,False,False
+Z UMi,1936.63,1937.29,False,True,2.22,,False,False,False
+Z UMi,1939.28,1939.78,True,True,2.22,,False,False,False
+Z UMi,1940.02,1942.41,True,True,2.22,1.107,False,False,True
+Z UMi,1940.78,1941.62,False,True,2.22,1.107,False,False,True
+Z UMi,1944.34,1944.97,True,True,2.22,,False,False,False
+Z UMi,1947.81,1948.71,True,True,2.22,,False,False,False
+Z UMi,1946.23,1946.96,True,True,2.22,,False,False,False
+Z UMi,1951.47,1953.11,True,True,2.22,,False,False,False
+Z UMi,1974.39,1976.03,False,True,2.22,,False,False,False
+KIC 4644922,1890.0,1969.0,False,False,2.22,,False,False,False
