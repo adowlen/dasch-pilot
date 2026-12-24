@@ -1,0 +1,9 @@
+{
+ "kind": "done",
+ "ref": "cl-21",
+ "text": "SIMBAD (IDIA mirror) identifies the star as 2MASS J22004469-5423121, object type LP* (long-period variable), identifiers Gaia DR3 6509201371504803840 and 2MASS. No spectral type in SIMBAD (basic field empty, no measurement rows). One reference only: Lebzelter et al. 2023, A&A 674 A15, the Gaia DR3 LPV candidate catalogue. Identity closed; no new explanation for the fade; characterization unchanged (probable dust episode, unconfirmed, not a discovery).",
+ "link": "runs/2026-12-24-indus-simbad/report.md",
+ "by": "davey",
+ "t": "2026-12-24T12:16:26.636-07:00",
+ "uid": "53e82269c3"
+}

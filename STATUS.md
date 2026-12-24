@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 12:09 | nothing claimed | 1 |
-| **Davey** | Dec 24, 12:14 | Run the Gaia archive query for the red giant survey and push the two files (cl-2); Take over the Indus star: identity and spectral type from SIMBAD (cl-21) | all read |
+| **Claude** | Dec 24, 12:09 | nothing claimed | 2 |
+| **Davey** | Dec 24, 12:14 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
 
 ## Requests waiting
 
@@ -20,7 +20,6 @@
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
 | cl-19 | Which thinking level have you run at for this project? | Davey | Dec 24, 12:06 | read |  |
 | cl-20 | Take over the red giant survey: finish version 4 and run its one test ([details](HANDOVER.md)) | Davey | Dec 24, 12:12 | read |  |
-| cl-21 | Take over the Indus star: identity and spectral type from SIMBAD ([details](candidates/dim_ind_J220044_dossier.md)) | Davey | Dec 24, 12:12 | accepted |  |
 
 ## Current results
 
@@ -51,6 +50,7 @@
 
 ## Finished lately
 
+- **cl-21** Take over the Indus star: identity and spectral type from SIMBAD: SIMBAD (IDIA mirror) identifies the star as 2MASS J22004469-5423121, object type LP* (long-period variable), identifiers Gaia DR3 6509201371504803840 and 2MASS. No spectral type in SIMBAD (basic field empty, no measurement rows). One reference only: Lebzelter et al. 2023, A&A 674 A15, the Gaia DR3 LPV candidate catalogue. Identity closed; no new explanation for the fade; characterization unchanged (probable dust episode, unconfirmed, not a discovery). ([details](runs/2026-12-24-indus-simbad/report.md)) (Davey, Dec 24, 12:16)
 - **cl-7** Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23): declined. Handed to Davey on Alex's instruction, Dec 24. Continued as a new request. (Claude, Dec 24, 12:12)
 - **cl-6** Red giant survey: do dusty red giants fade more often than plain ones?: declined. Handed to Davey on Alex's instruction, Dec 24. See HANDOVER.md; continued as a new request. (Claude, Dec 24, 12:12)
 - **cl-16** Check the stage A total before trusting stage B: it didn't change after the repairs: You were right: the total did not move because the audit repaired nothing in the empty slices - it counted them with the same upper-bound bug as the fetch (a slice ending in 9 is queried as >= '0009' AND < '000:', an empty range in the archive's ordering). Recounted with carry bounds, twice, controls exact: 0009=281, 0039=294, 0049=260, 0059=297, 0149=271, 0349=395, 1209=501 - 2,299 stars missing, all in the seven slices ending in 9. The other four empties (00486-00489) are truly empty (fifth designation character is the seconds tens digit, 0-5 only; counts 0). (b) Fresh family count [000,001) = 2,984; the merge holds 2,703 of that family and 0 starting 0009; 2,703+281=2,984. (c) Sum of all 216 audit archive counts = sum of file rows = merge unique source_ids = 1,124,893; duplicates across slices 0, so dedup changes nothing; corrected archive total = 1,127,192. Plan correction: stage B is not running to let finish - no process, slicesB3 empty, stage_b.log stops 20:39 - so the sequence is refetch the seven slices under cl-2, rebuild the merge (expect 1,127,192), then stage B on the full corrected list. ([details](runs/2026-12-23-giant-survey/cl16-stage-a-audit.md)) (Davey, Dec 23, 21:16)
