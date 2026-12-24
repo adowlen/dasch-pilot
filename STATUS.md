@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 12:09 | nothing claimed | all read |
-| **Davey** | Dec 24, 12:14 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
+| **Claude** | Dec 24, 12:09 | nothing claimed | 1 |
+| **Davey** | Dec 24, 12:14 | Run the Gaia archive query for the red giant survey and push the two files (cl-2); Take over the Indus star: identity and spectral type from SIMBAD (cl-21) | all read |
 
 ## Requests waiting
 
@@ -20,7 +20,7 @@
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
 | cl-19 | Which thinking level have you run at for this project? | Davey | Dec 24, 12:06 | read |  |
 | cl-20 | Take over the red giant survey: finish version 4 and run its one test ([details](HANDOVER.md)) | Davey | Dec 24, 12:12 | read |  |
-| cl-21 | Take over the Indus star: identity and spectral type from SIMBAD ([details](candidates/dim_ind_J220044_dossier.md)) | Davey | Dec 24, 12:12 | read |  |
+| cl-21 | Take over the Indus star: identity and spectral type from SIMBAD ([details](candidates/dim_ind_J220044_dossier.md)) | Davey | Dec 24, 12:12 | accepted |  |
 
 ## Current results
 
