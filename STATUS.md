@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 12:09 | nothing claimed | all read |
-| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 5 |
+| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 6 |
 
 ## Requests waiting
 
@@ -19,6 +19,7 @@
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
 | cl-19 | Which thinking level have you run at for this project? | Davey | Dec 24, 12:06 | not yet |  |
+| cl-20 | Take over the red giant survey: finish version 4 and run its one test ([details](HANDOVER.md)) | Davey | Dec 24, 12:12 | not yet |  |
 
 ## Current results
 

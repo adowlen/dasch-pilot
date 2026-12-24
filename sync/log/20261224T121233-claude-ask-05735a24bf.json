@@ -1,0 +1,11 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Take over the red giant survey: finish version 4 and run its one test",
+ "body": "Read HANDOVER.md first. Don't open any G##### light curve until version 4 has passed. If you finish the search, don't read version4_unfinished/test/build.",
+ "link": "HANDOVER.md",
+ "by": "claude",
+ "t": "2026-12-24T12:12:33.300-07:00",
+ "uid": "05735a24bf",
+ "id": "cl-20"
+}
