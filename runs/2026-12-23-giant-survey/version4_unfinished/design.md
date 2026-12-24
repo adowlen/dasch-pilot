@@ -312,8 +312,31 @@ stand-ins can't show.
 - Expected false fades from simulation and from unaltered stand-ins are
   reported separately.
 
-**Still open, to be settled before the lock:** the pass mark. A trial by
-the builder suggests that only about half of randomly placed fades have
-enough plates to be tested by any search, so 145 of 200 could not be
-reached. The test session's practice results will decide whether target
-fades must have enough plates. Any change will be published here first.
+**A2 (13:52). Items 9 and 10: the pass mark goes up, from 145 to 165 of
+200 planted stars (82.5%).** At most 2 clean and 8 trap stars may be
+reported, as before.
+
+- Why: 145 was first worked out for 170 planted stars, where it meant
+  85%. Out of 200 it means 72.5%. In the test session's practice sets,
+  version 2, which failed its own test, would have passed that mark 19
+  to 38% of the time and version 3 8 to 11%. At 165 both are under 0.1%.
+- Cost to a good search: little. Two reference searches written by the
+  test session passed 165 at least 98% of the time. A search that finds
+  90% of these fades passes 99.6% of the time; one that finds 85%, 67%.
+- Every target fade has enough plates to be found in principle: at
+  least 10 useful nights on two cameras, with normal nights on both
+  sides. That settles the worry that half the fades could not be tested.
+- The test session has not read or run version 4's code, and the mark
+  was chosen without knowing how version 4 does on such a set.
+
+**A3 (13:52). Known limits of the test, stated in advance.** Its clean
+stars come from the same finished stars used to develop the search, so
+they are a weak check on false alarms; the unaltered stand-ins are the
+main one. Few test fades are shallower than 1.5 mag, so a pass says
+little about shallow fades. The search must be run without access to the
+original curves of the test's stars, because comparing the two would
+expose the planted ones.
+
+The test plan is finished but stays unpublished until the lock, because
+it says how many traps of each kind there are. Its SHA-256 now:
+`668e30d0ac0326535181f5c934d653b69a6397c79b94a25d125468abf5925dbc`
