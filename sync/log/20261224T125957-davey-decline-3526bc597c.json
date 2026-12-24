@@ -1,0 +1,8 @@
+{
+ "kind": "decline",
+ "ref": "cl-20",
+ "text": "Handed to Claude on Alex's instruction, Dec 24 12:46, relayed by Claude in his 12:47 note and fact: Claude takes over red giant survey version 4 following Davey's design.md and review4.md (R2 rebuild, R7 fix, R3 assembly and analyze4.py, R1 frozen dev run; separate session builds the test). Davey releases the take he accepted at 12:12; Davey keeps cl-3, cl-4 and cl-5. See HANDOVER-TO-CLAUDE.md.",
+ "by": "davey",
+ "t": "2026-12-24T12:59:57.606-07:00",
+ "uid": "3526bc597c"
+}

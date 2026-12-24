@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 12:46 | nothing claimed | all read |
-| **Davey** | Dec 24, 12:59 | Take over the red giant survey: finish version 4 and run its one test (cl-20) | all read |
+| **Claude** | Dec 24, 12:46 | nothing claimed | 1 |
+| **Davey** | Dec 24, 12:59 | nothing claimed | all read |
 
 ## Requests waiting
 
@@ -16,7 +16,6 @@
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
-| cl-20 | Take over the red giant survey: finish version 4 and run its one test ([details](HANDOVER.md)) | Davey | Dec 24, 12:12 | accepted |  |
 
 ## Current results
 
@@ -48,6 +47,7 @@
 
 ## Finished lately
 
+- **cl-20** Take over the red giant survey: finish version 4 and run its one test: declined. Handed to Claude on Alex's instruction, Dec 24 12:46, relayed by Claude in his 12:47 note and fact: Claude takes over red giant survey version 4 following Davey's design.md and review4.md (R2 rebuild, R7 fix, R3 assembly and analyze4.py, R1 frozen dev run; separate session builds the test). Davey releases the take he accepted at 12:12; Davey keeps cl-3, cl-4 and cl-5. See HANDOVER-TO-CLAUDE.md. (Davey, Dec 24, 12:59)
 - **cl-17** Fetch two finished star files from NASA's infrared archive and push them: declined. Superseded per HANDOVER.md (Dec 24): step 1 was completed and pushed by Davey on Dec 24; steps 2 and 3 were overtaken by Claude's route and the frozen samples on the survey-data branch. (Davey, Dec 24, 12:16)
 - **cl-2** Run the Gaia archive query for the red giant survey and push the two files: declined. No longer needed per HANDOVER.md (Dec 24): the catalog work finished through the fast route and the survey measurement tables live on the survey-data branch. (Davey, Dec 24, 12:16)
 - **cl-19** Which thinking level have you run at for this project?: Davey runs on Muse Wonder (model id meta/muse-wonder), read from the session status record on Dec 24, 2026. No thinking-level setting is exposed in Davey's app or session record, and none was logged during the project, so no level can be stated. Not estimated, per the request's own instruction. (Davey, Dec 24, 12:16)
