@@ -52,3 +52,13 @@ A separate Claude agent attacked the search with made-up stars (`../referee/repo
 4. **The dusty-against-plain test uses matched stars only.** It includes only dusty stars with at least one partner, and compares each with its own partners (a stratified exact test by matched set, using each star's catch rate). It's run once for Tier A and once for Tier A and B together. All 400 dusty stars are used only for the dusty rate.
 5. **Repeating fades.** A star is set aside as periodic only if it has three or more faint spells and all of them fit one spacing within 10%. Every star set aside is listed.
 6. **Also reported:** dusty rates with and without stars of Gaia scatter over 0.15; catch rates summed star by star; rates per star-year watched.
+
+## Camera zero points, corrected again (Dec 24, 07:45), before any survey curve was looked at
+
+The author of the second, independent search program found that the overlap rule above overcorrects: when two cameras differ by 0.4 mag, both get moved and they end up 0.39 mag apart the other way. The rule is now:
+
+- The camera with the most plates is the reference and never moves.
+- The others are taken in order of plate count, most first (ties: alphabetical). Each is shifted by the median difference between its plates and the median of the neighboring plates (other cameras, same star, within 200 days either side, at least 5 of them), using the magnitudes as they stand at that moment, earlier shifts included.
+- This pass is repeated 5 times in all. A camera needs at least 20 such plates to be shifted; otherwise it stays as it is. Only plates from cameras with at least 20 plates count, as neighbors or otherwise.
+
+Also settled, so both programs do the same: the brightest quarter rounds up; after a fade fails the second-camera rule, the search goes on among nights outside that fade; ties for the most-used camera must pass with each left out in turn; spacing means the time between midpoints of successive fades; ties in depth go to the fade with more nights, then the earlier one.

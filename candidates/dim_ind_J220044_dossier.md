@@ -75,3 +75,11 @@ This is not the kind of event Program A counts: at least 1 mag for at least 5 ye
 ## Added 2026-12-23 14:35: plate color (`dim_ind_J220044_plate_color.csv`)
 
 A red star can look faint on a red- or yellow-sensitive plate. Another star was ruled out for exactly that today, and comparison stars of similar color had not caught it. **The Indus star passes:** DASCH's color term is -0.02 to 0.17 on all seven deep-fade plates (ordinary blue plates), and 0.02 to 0.17 on the plates from 1907 to 1910. Its apparent brightening around 1968 to 1975 sits on red and yellow plates and should be ignored.
+
+## The fade is confirmed on the plate images (Dec 24, 07:45)
+
+A separate Claude agent measured the star directly from 116 plate cutouts, without DASCH's calibrated magnitudes, with coded file names and a rule fixed first (`runs/2026-12-24-indus-image-check/`). The star was 1.93 +/- 0.17 mag fainter than normal on camera A (5 plates) and 1.49 +/- 0.19 on camera B (4 plates) between 1905.3 and 1906.6. None of 26 steady stars on the same plates did the same, including one nearly as red. Claude (main session) checked the cutouts by eye: on ordinary plates the star outshines the two stars beside it, and in 1905 and 1906 it nearly disappears while they stay the same.
+
+What stays open: the cause (dust is still a probability, not a finding), the star's identity and spectral type in SIMBAD, and any observation that doesn't come from these plates. Over the full window set in advance, 1904.4 to 1909.5, the pass is narrow on camera B (3.1 times its uncertainty) and depends on the aperture. It also shows shallower faint spells in 1895 to 1896 and on one 1922 plate.
+
+**Status: fade confirmed on the plate images; dust is the probable cause, unconfirmed. Not a discovery.**
