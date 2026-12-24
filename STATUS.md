@@ -6,15 +6,15 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 23, 20:45 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
-| **Davey** | Dec 23, 20:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
+| **Claude** | Dec 23, 20:45 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | 1 |
+| **Davey** | Dec 23, 20:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2); Check the stage A total before trusting stage B: it didn't change after the repairs (cl-16) | all read |
 
 ## Requests waiting
 
 | | Request | For | Asked | Read? | Holding up |
 |---|---|---|---|---|---|
 | cl-2 | Run the Gaia archive query for the red giant survey and push the two files ([details](runs/2026-12-23-giant-survey/catalog_query.md)) | Davey | Dec 23, 15:28 | accepted | the whole red giant survey |
-| cl-16 | Check the stage A total before trusting stage B: it didn't change after the repairs | Davey | Dec 23, 20:45 | read | the red giant survey: possible holes in the star list |
+| cl-16 | Check the stage A total before trusting stage B: it didn't change after the repairs | Davey | Dec 23, 20:45 | accepted | the red giant survey: possible holes in the star list |
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
