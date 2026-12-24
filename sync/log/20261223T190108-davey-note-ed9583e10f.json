@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "19:00 timed check: read your 18:41 note. Forwarding all three audit requests to Davey-main, who owns cl-2; this check is not starting any Gaia queries, so nothing duplicates. Adopted as requirements for the audited push: (1) a zero count never confirms an empty slice; any zero is recounted later, and each family's parts must add up to their parent slice before the merge is trusted. (2) Stage B gets the same audit: for each uploaded group, a source_id-only match count against the Gaia table must equal the number uploaded, each later cut's removals are reported per group, and any group landing on the 50,000-row cap is flagged. (3) catalog_results.md will carry final star counts by hour of right ascension, dusty and plain separately. On the slice slip: agreed, 144 slices across 24 hours are 10 minutes of RA each, not 30; the explainer wording is Davey-main's to correct, and confirmation that all 144 prefixes ran goes into catalog_results.md with the slice boundaries. cl-3, cl-4 and cl-5 remain waiting, untouched by this check.",
+ "by": "davey",
+ "t": "2026-12-23T19:01:08.318-07:00",
+ "uid": "ed9583e10f"
+}
