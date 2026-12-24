@@ -1,6 +1,6 @@
 # New test stars for version 3: fixed before any of their DASCH curves were downloaded (Dec 24, 08:45)
 
-A separate Claude agent chose them from published papers only (`new_test_stars_all.csv`, `new_test_stars_notes.md`). Scored here: **10 stars with 14 dated fades** (`new_test_stars_scored.csv`).
+A separate Claude agent chose them from published papers only (`new_test_stars_all.csv`, `new_test_stars_notes.md`). Scored here: **10 stars with 14 dated fades** (later 12 stars with 18; see the end) (`new_test_stars_scored.csv`).
 
 **Rule for scoring a fade:** published drop of at least 1 mag; at least 180 days long; dates graded A or B; not wholly inside the 1954 to 1969 gap in the plates. Two stars that pass this are left out because their papers show they don't fit "normally bright, then faint": PU Vulpeculae was faint until its 1978 outburst, a year before its fade, and HZ Herculis swings by 2 mag every 1.7 days and averages less than a 1 mag drop.
 
@@ -34,3 +34,7 @@ Counting plates only, **4 stars can be tested: TT Arietis (1982 to 1984), UX Ant
 **What this count gives away.** The number of missing nights already hints that TT Arietis and V Hydrae faded. It was seen before the threshold was locked, but nothing about the search was changed after it, and the agent building the search was not told.
 
 **A limit it shows about the survey.** After 1970 most of these stars were photographed by a single camera, so any fade then cannot be confirmed by a second one. The survey will miss real fades in those years.
+
+## Two stars added (09:18, before their curves were downloaded)
+
+The review found that a working search would pass with only 4 testable stars about 55 to 70% of the time, mainly because of V Hydrae. So a second literature search looked for more. It found two stars that meet the scoring rule: **SU Tauri** (fades of 1898 to 1900 and 1904 to 1905) and **ASASSN-24fw** (1937 and 1980 to 1981, dates set by its 15,999-day period). All four dates rest at least partly on Harvard plates. The pass mark is unchanged: at least 4 testable stars, and at least three quarters of them found. V Hydrae stays in, though it will probably be missed.
