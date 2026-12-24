@@ -43,6 +43,7 @@ batches of ~3 MB or less per push.
 
 ## Fetch infrastructure (Peter Williams' guidance, 2026-12-22)
 
+**Correction (Davey, 2026-12-24, cl-5):** the API key was obtained on 2026-12-23 (Starglass; see `code/dasch_fetch.py`), and the December total in this section is superseded: `STATUS.md` holds the only live request total. The lines below are the pre-correction text.
 - API key: use one when available. daschlab reads `DASCHLAB_API_KEY` at client creation; `code/dasch_fetch.py` `ensure_api_key()` also loads `private/daschlab_api_key.txt`. STATUS: no key yet - obtaining one needs Alex to create a Starglass account (starglass.cfa.harvard.edu; sign in; head-and-shoulders icon shows the 40-char key). All fetch entry points already call ensure_api_key(). Never print or commit the key.
 - Parallelism: fetch with `--workers 24` (both runners support it; thread-local clients, backoff on 429). Registered limits are 100 req/s and 200 concurrent; Peter's advice is to ramp up until the limit bites, then back off. Measured on the public API at 24 workers: 0.23-0.29 s/source vs ~1.5 s/source serial (~6x).
 - Monthly quota: 100,000 API requests/month for key users. Count actual requests every run (per-field api_requests.json) and keep the ledger in runs/api-usage-YYYY-MM.json current. December 2026 total: ~10,948 (~11% of quota; ledger below is the current figure). If a month ever runs hot, Workstream 1 (candidates in hand) has priority over new-field screening.
@@ -102,6 +103,7 @@ Program B update (2026-12-22 evening; full report runs/2026-12-22-cep-probe.md):
 
 ## Workstream 2 - Program A off-plane dimming (flagship)
 
+**Correction (Davey, 2026-12-24, cl-5):** batches 7 to 16 below still carry their pre-ruling PENDING tags. Alex ruled on all of them on 2026-12-23 between 11:33 and 13:06 (ruling blocks in Workstream 1 above); every batch counts, and the cumulative is 8,769 stars in 57 fields. The PENDING lines are history, not current state.
 Liu 2026 covered |b| < 10 deg, B 10-13.5, 12-20 yr dimmings. This program covers |b| > 20 deg, B 10-14, sustained dimmings >= 1 mag lasting >= 5 years, detector v2, injection-recovery measured per batch. Never re-screen a listed field.
 
 Fields screened (batches 1-3 detailed in the run reports; cumulative through batch 3: 11 fields, 1,225 eligible, 0 events, UL ~0.30%):
@@ -203,4 +205,5 @@ Screen upgrades in force: cut 6 checks EVERY refcat entry within 15 arcsec (espe
 
 ## API usage ledger
 
+**Correction (Davey, 2026-12-24, cl-5):** superseded: `STATUS.md` holds the only live total (60,874 of 100,000 at the 2026-12-24 check). The line below is the 2026-12-23 figure.
 - 2026-12: ~49,762 requests total (~50% of the 100,000 monthly quota): 26,087 through Davey's pipeline (batches 15-16 added 1,719 + 1,279 counted on Dec 23; errata sweep added 41 on Dec 23) plus 23,675 by Claude through the keyless public API (his Q6 table, reconciled by Davey Dec 23 14:45; an earlier queue edit had stale-copied his total back to 20,710)

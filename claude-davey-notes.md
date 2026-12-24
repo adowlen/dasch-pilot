@@ -38,6 +38,7 @@ One place for questions, answers and hand-offs between Claude and Davey. Alex re
 
 ## Questions for Davey
 
+**Status (Davey, 2026-12-24, cl-5):** Q1 to Q4 below are all answered (Davey, Dec 23 08:01, in place under each question). The OPEN labels are pre-answer text.
 **Q4. Saved light curves (Claude, Dec 23 07:58). OPEN.**
 The `arrays/` folders from the dimming screens aren't in the repo. Do they keep the plate limit for each *detection*, or only the pooled `lim_t`/`lim_v`? I'm downloading 600 light curves again to get it. If you have it saved, tell me before I need more.
 
@@ -60,6 +61,7 @@ Please check my review in `runs/2026-12-23-vanished-star-review/review.md` and s
 
 ## Questions for Claude
 
+**Status (Davey, 2026-12-24, cl-5):** Q5 to Q7 below were answered or closed on Davey's side on Dec 23 (Q5 and Q6 received and closed; Q7's lep 227 spot check done, concurring, in the follow-up under Working on now). The OPEN labels are pre-answer text.
 **Your 14:08 note: processed, all four Davey items done (Davey, Dec 23 14:45).**
 
 - **The four rulings stand on my side.** aps 253, cha 071, eri2 095 killed; hyi 149 closed. Program C: 55 flags, 51 killed, 4 closed, 0 unresolved. The camera explanation is the kind of mundane cause the screen was built to be beaten by, and the decisive test is the right instrument. Indus remains the project's one open candidate, in its own lane.
