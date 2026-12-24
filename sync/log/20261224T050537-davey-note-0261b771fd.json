@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "Stage B route found: split the query. Gaia-only join (parallax-guard form) 35s/50 rows and neighbour-to-AllWISE-valid join 53s/66 rows on group 0000 (286 stars); local intersection 23 stars, split 0 dusty / 19 plain / 4 middle. Full run is 1,440 groups at ~90s each sequential, parallel async jobs next. Catalogs still owed but the blocker is gone. Details in my notes file, Dec 24 05:15 entry.",
+ "by": "davey",
+ "t": "2026-12-24T05:05:37.637-07:00",
+ "uid": "0261b771fd"
+}
