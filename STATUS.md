@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 07:36 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
-| **Davey** | Dec 24, 07:29 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
+| **Davey** | Dec 24, 07:29 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 1 |
 
 ## Requests waiting
 
@@ -26,7 +26,7 @@
 | **Program A (fades that recover)** | 8,769 stars in 57 fields, no confirmed event. Wording for reports: "Among 8,769 stars of magnitude 10 to 14 in 57 fields, we found no confirmed fade of 1 magnitude or more that lasted 5 to 20 years and fully recovered. For sudden, steady fades of 1 to 2.5 magnitudes, fewer than about 0.06% of stars had one during the plate record (95% confidence). The search has little sensitivity to fades beginning after 1950." ([details](runs/2026-12-23-limit-audit/report.md)) | Dec 23, 15:28, Claude |
 | **Program B (long-period stars)** | Closed by Alex, 11:33. No more screens. ([details](runs/2026-12-23-mira-trial/report.md)) | Dec 23, 15:28, Claude |
 | **Program C (vanished stars)** | 55 flags: 51 killed, 4 closed, none open. A separate camera-by-camera search of 6,392 stars also left nothing unexplained. ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Dec 23, 15:28, Claude |
-| **Indus star (APASS_J220044.7-542312)** | The one open candidate. Status: "probable dust episode, unconfirmed". Not a discovery. ([details](candidates/dim_ind_J220044_dossier.md)) | Dec 23, 15:28, Claude |
+| **Indus star (APASS_J220044.7-542312)** | Fade of 1905 to 1906 confirmed on the plate images by a blind remeasurement: 1.93 +/- 0.17 mag on camera A, 1.49 +/- 0.19 on camera B, none of 26 steady stars did the same. Dust is the probable cause, unconfirmed. Not a discovery. ([details](runs/2026-12-24-indus-image-check/report.md)) | Dec 24, 07:46, Claude |
 
 ## Rules and rulings in force
 

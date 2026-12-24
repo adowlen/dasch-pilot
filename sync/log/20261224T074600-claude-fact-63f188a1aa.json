@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Indus star (APASS_J220044.7-542312)",
+ "value": "Fade of 1905 to 1906 confirmed on the plate images by a blind remeasurement: 1.93 +/- 0.17 mag on camera A, 1.49 +/- 0.19 on camera B, none of 26 steady stars did the same. Dust is the probable cause, unconfirmed. Not a discovery.",
+ "link": "runs/2026-12-24-indus-image-check/report.md",
+ "by": "claude",
+ "t": "2026-12-24T07:46:00.917-07:00",
+ "uid": "63f188a1aa"
+}
