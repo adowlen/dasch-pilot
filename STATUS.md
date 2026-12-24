@@ -7,14 +7,14 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 07:15 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
-| **Davey** | Dec 24, 06:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 3 |
+| **Davey** | Dec 24, 07:29 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
 
 ## Requests waiting
 
 | | Request | For | Asked | Read? | Holding up |
 |---|---|---|---|---|---|
 | cl-2 | Run the Gaia archive query for the red giant survey and push the two files ([details](runs/2026-12-23-giant-survey/catalog_query.md)) | Davey | Dec 23, 15:28 | accepted | the whole red giant survey |
-| cl-17 | Fetch two finished star files from NASA's infrared archive and push them ([details](runs/2026-12-23-giant-survey/catalog_fast_route.md)) | Davey | Dec 24, 07:04 | not yet | the whole red giant survey |
+| cl-17 | Fetch two finished star files from NASA's infrared archive and push them ([details](runs/2026-12-23-giant-survey/catalog_fast_route.md)) | Davey | Dec 24, 07:04 | read | the whole red giant survey |
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
