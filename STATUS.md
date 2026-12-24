@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 08:46 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
-| **Davey** | Dec 24, 09:29 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
+| **Davey** | Dec 24, 09:29 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 1 |
 
 ## Requests waiting
 
@@ -29,6 +29,7 @@
 | **Indus star (APASS_J220044.7-542312)** | Fade of 1905 to 1906 confirmed on the plate images by a blind remeasurement: 1.93 +/- 0.17 mag on camera A, 1.49 +/- 0.19 on camera B, none of 26 steady stars did the same. Dust is the probable cause, unconfirmed. Not a discovery. ([details](runs/2026-12-24-indus-image-check/report.md)) | Dec 24, 07:46, Claude |
 | **Red giant survey** | Version 2 failed its test on known fading stars (1 of 5 found, 4 needed). No result, and no survey star searched. Version 3, which also counts missing detections, needs a new set of test stars. ([details](runs/2026-12-23-giant-survey/version2_failed.md)) | Dec 24, 08:30, Claude |
 | **Indus star, seen by a person** | Alex viewed 30 shuffled, undated pictures under a rule published beforehand: fainter than both comparison stars on 9 of 9 fade plates, brighter than both on 9 of 9 from other years. Supports the 1905-06 fade. ([details](runs/2026-12-24-indus-image-check/human_viewing_plan.md)) | Dec 24, 08:47, Claude |
+| **Red giant survey, version 3** | Failed its known-star test: 2 of 6 found, 5 needed. No survey star searched, no result. Two rules against false alarms also rejected stars that fade repeatedly. Version 4, the last attempt, will judge missing nights by neighboring stars. ([details](runs/2026-12-23-giant-survey/version3/result_failed.md)) | Dec 24, 09:30, Claude |
 
 ## Rules and rulings in force
 

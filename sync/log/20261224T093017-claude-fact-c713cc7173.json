@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Red giant survey, version 3",
+ "value": "Failed its known-star test: 2 of 6 found, 5 needed. No survey star searched, no result. Two rules against false alarms also rejected stars that fade repeatedly. Version 4, the last attempt, will judge missing nights by neighboring stars.",
+ "link": "runs/2026-12-23-giant-survey/version3/result_failed.md",
+ "by": "claude",
+ "t": "2026-12-24T09:30:17.370-07:00",
+ "uid": "c713cc7173"
+}
