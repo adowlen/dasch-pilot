@@ -38,3 +38,14 @@ Counting plates only, **4 stars can be tested: TT Arietis (1982 to 1984), UX Ant
 ## Two stars added (09:18, before their curves were downloaded)
 
 The review found that a working search would pass with only 4 testable stars about 55 to 70% of the time, mainly because of V Hydrae. So a second literature search looked for more. It found two stars that meet the scoring rule: **SU Tauri** (fades of 1898 to 1900 and 1904 to 1905) and **ASASSN-24fw** (1937 and 1980 to 1981, dates set by its 15,999-day period). All four dates rest at least partly on Harvard plates. The pass mark is unchanged: at least 4 testable stars, and at least three quarters of them found. V Hydrae stays in, though it will probably be missed.
+
+**Counted 09:19, plates only.** Both added stars can be tested, on all four fades:
+
+| star | years | nights inside | cameras | before | after |
+|---|---|---|---|---|---|
+| SU Tau | 1898.96–1900.12 | 22 | 4 | 35 | 1509 |
+| SU Tau | 1904.70–1905.66 | 40 | 2 | 138 | 1388 |
+| ASASSN-24fw | 1937.10–1937.79 | 8 | 5 | 143 | 237 |
+| ASASSN-24fw | 1980.90–1981.60 | 5 | 2 | 328 | 55 |
+
+That makes **6 testable stars, so 5 must be found.** With V Hydrae likely to be missed, all of the other five are needed. Loosening the mark now, after plates had been counted, would weaken the test, so it stays. The literature gives day-level dates for the added stars; they were converted to decimal years. SU Tauri's rough published position was replaced by its catalog position.

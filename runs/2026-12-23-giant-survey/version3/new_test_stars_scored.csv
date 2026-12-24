@@ -13,7 +13,7 @@ V Hya,162.90525,-21.25009,1924.5,1926.5,"3-3.5 (visual, typical of cycle)","B: y
 V Hya,162.90525,-21.25009,1942.5,1943.5,"3-3.5 (visual, typical of cycle)","B: years only +-0.5; likely only the core, typical dimming about 5 yr"
 XX Oph,265.9854,-6.2691,1950.26,1950.81,1.4 (visual),"B: +-0.3 yr; 200 d length marked uncertain, poorly sampled"
 MV Lyr,286.81788,44.01882,1979.71,1989.46,4-5,A dates Sep 1979-Jun 1989; ENDS AFTER 1985 and near the end of the plates
-SU Tau,87.2667,19.0717,1898-12-15,1900-02-15,>=5,A
-SU Tau,87.2667,19.0717,1904-09-15,1905-08-31,>=1.5,A
-ASASSN-24fw,106.3291,6.2054,1937-02-06,1937-10-18,"4.12 (g, 2024-25 event); >=1.2 seen on last 1937 ingress plate",B
-ASASSN-24fw,106.3291,6.2054,1980-11-26,1981-08-07,"4.12 (g, 2024-25 event)",B
+SU Tau,87.26546,19.07279,1898.96,1900.12,>=5,A
+SU Tau,87.26546,19.07279,1904.7,1905.66,>=1.5,A
+ASASSN-24fw,106.3291,6.2054,1937.1,1937.79,"4.12 (g, 2024-25 event); >=1.2 seen on last 1937 ingress plate",B
+ASASSN-24fw,106.3291,6.2054,1980.9,1981.6,"4.12 (g, 2024-25 event)",B
