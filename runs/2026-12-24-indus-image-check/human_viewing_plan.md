@@ -7,3 +7,19 @@ Until now every judgment about a plate image in this project was made by an AI m
 **Limits.** He had already seen a labeled picture of 20 Indus plates that morning, 7 of them from the fade, so the test isn't perfectly blind; turning and flipping the pictures is meant to reduce that. The control star's pictures cover a wider patch of sky and can be told apart from the others.
 
 SHA-256 of the answer key: `99fe3bd5c2380ef47eb11b61eb886bdf1d4524233a759995ea457c00ad301cab`
+
+# Result (Dec 24, 08:48): supports the fade
+
+Alex Dowlen judged all 30 pictures. The key's hash matches the one above.
+
+| pictures | brighter than both | in between | fainter than both | not visible |
+|---|---|---|---|---|
+| Indus star, 1905–06 (9) | 0 | 0 | **9** | 0 |
+| Indus star, other years (9) | **9** | 0 | 0 | 0 |
+| Control star, same 1905–06 plates (9) | 4 | 5 | 0 | 0 |
+
+The rule needed at least 7, at most 2 and at most 2. He gave 9, 0 and 0. All three repeated pictures got the same answer both times. If his answers had nothing to do with the dates, splitting the 18 pictures of the star this cleanly would happen about once in 48,620 tries.
+
+This is one person's viewing of one star, and he had seen a labeled sheet of its plates earlier that morning. It shows that the star looks fainter on those plates to a human eye. It doesn't say why it faded.
+
+Files: `human_viewing_key.csv`, `human_viewing_answers.csv` (B brighter, S in between, F fainter).

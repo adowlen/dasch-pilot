@@ -83,3 +83,5 @@ A separate Claude agent measured the star directly from 116 plate cutouts, witho
 What stays open: the cause (dust is still a probability, not a finding), the star's identity and spectral type in SIMBAD, and any observation that doesn't come from these plates. Over the full window set in advance, 1904.4 to 1909.5, the pass is narrow on camera B (3.1 times its uncertainty) and depends on the aperture. It also shows shallower faint spells in 1895 to 1896 and on one 1922 plate.
 
 **Status: fade confirmed on the plate images; dust is the probable cause, unconfirmed. Not a discovery.**
+
+**Seen by a person (Dec 24):** Alex Dowlen, viewing 30 shuffled, undated pictures under a rule published beforehand, marked the star fainter than both comparison stars on 9 of 9 fade plates and brighter than both on 9 of 9 plates from other years ([details](../runs/2026-12-24-indus-image-check/human_viewing_plan.md)). The status is unchanged.
