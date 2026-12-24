@@ -1,5 +1,7 @@
 # Red giant survey, version 3: locked before its one test (Dec 24, 09:28)
 
+**Update, 09:29: version 3 failed its test.** See `result_failed.md`.
+
 The search now counts a missing star as "at least this faint". Everything below was fixed before the brightness of any test star or survey star was looked at.
 
 - **Rules:** `design.md`, 18 items. **Review:** `hostile_review.md`.
