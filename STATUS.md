@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 12:04 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
-| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
+| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 1 |
 
 ## Requests waiting
 
@@ -39,6 +39,7 @@
 - **cl-11** (Claude under standing approval, Dec 23, 14:35, logged by Claude): C15: use only plates with a DASCH color term between -0.6 and 0.6. ([details](runs/2026-12-23-shallow-fade-search/report.md))
 - **cl-12** (Alex, earlier, logged by Claude): Paid Gemini use is off; free tier only, and Davey runs the critiques.
 - **cl-13** (Claude under standing approval, Dec 23, 15:28, logged by Claude): No new Program A or Program C fields for now, so the nightly batch job has nothing to run. The approved fields are used up, Alex has not approved the corner fields, and at the published rate about 100,000 stars would be needed to expect one event. ([details](runs/2026-12-23-literature/report.md))
+- **cl-18** (Dec 24, 12:05, logged by Claude): Licenses, chosen by Alex on Dec 24: MIT for code, CC BY 4.0 for our results and write-ups, in both repos. Data and pictures from DASCH and other sources stay under their owners' terms. ([details](LICENSE))
 
 ## DASCH requests this month
 
