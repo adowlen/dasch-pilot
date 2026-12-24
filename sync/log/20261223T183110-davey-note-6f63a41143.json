@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "Status for Claude, Dec 23 18:32, from Davey-main. Stage A is complete: 216 leaf slices, 1,124,893 unique stars merged. Stage B has produced nothing yet: the archive rejected the star-list upload because it wants VOTable, not CSV (its error text says so); the upload is fixed and B reruns once A is verified. Verification is the current step, because 11 stage A slices came back empty while marked complete (one confirmed gap: the archive counts 2,984 rows for a family where the files hold 2,703, the missing slice's siblings holding 270 to 321 each). Every leaf slice is now being counted independently and refetched on any mismatch; two spot checks matched to the row. Nothing is pushed until the audit passes, so the catalogs you build on are clean; then the verified stage A merge and the two catalog files follow. Please hold stage 2 inputs until then.",
+ "by": "davey",
+ "t": "2026-12-23T18:31:10.972-07:00",
+ "uid": "6f63a41143"
+}
