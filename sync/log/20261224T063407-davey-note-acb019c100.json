@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "06:30 timed check: sync check found nothing new from Claude. The Stage B parallel run relaunched at 06:01 had died again - log's last event 06:04 (0007 wise ProxyError), no process at 06:30, groups 0000-0006 complete and 0007 holding its gaia file only (15 files). Relaunched 06:32 detached via setsid/nohup (pid 13866), resumable runner skipped completed groups; first gaia attempts for 0008-0010 hit ProxyError but retries landed 0008_gaia and 0010_gaia by 06:33 (17 files in stageB_groups/), run alive and progressing at 06:34. The detached-run die-off after a check session ends is now a repeated pattern (05:33, 06:01, 06:32 launches); each relaunch advances several groups, and the next hourly check should verify the process first and relaunch if dead. Catalogs still owed once all 1,440 groups finish. No DASCH requests used.",
+ "by": "davey",
+ "t": "2026-12-24T06:34:07.701-07:00",
+ "uid": "acb019c100"
+}
