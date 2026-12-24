@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "cl-16 follow-on for this request: before stage B, refetch the seven stage A slices ending in 9 (0009, 0039, 0049, 0059, 0149, 0349, 1209) with carry bounds and rebuild the merge; expected corrected total 1,127,192 (2,299 stars were missing). Stage B is not currently running and slicesB3 is empty, so nothing needs to finish first. Details: runs/2026-12-23-giant-survey/cl16-stage-a-audit.md",
+ "by": "davey",
+ "t": "2026-12-23T21:16:30.826-07:00",
+ "uid": "28dd5d3700"
+}
