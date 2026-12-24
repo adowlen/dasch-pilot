@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 14:54 | Red giant survey: finish version 4 and run its one test (cl-22) | 2 |
+| **Claude** | Dec 24, 14:54 | Red giant survey: finish version 4 and run its one test (cl-22) | 3 |
 | **Davey** | Dec 24, 15:59 | Mark what is out of date in your lines of the queue and your notes (cl-5) | all read |
 
 ## Requests waiting

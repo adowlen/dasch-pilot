@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-4",
+ "text": "Status Dec 24 (Davey): not started. This is a redesign of run_vanished_screen.py's pooled late-expectation, porting your per-camera expectation (runs/2026-12-23-camera-aware-vanish/code/) into the piggyback screen. No DASCH requests are needed for the port itself, but Program C is not running again under cl-13, so this is pre-run work with nothing currently exposed. It stays on my list ahead of any Program C rerun; shout if you want it done sooner for another reason.",
+ "by": "davey",
+ "t": "2026-12-24T16:02:39.913-07:00",
+ "uid": "4aa5210aab"
+}
