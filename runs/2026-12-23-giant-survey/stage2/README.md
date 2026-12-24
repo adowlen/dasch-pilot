@@ -32,3 +32,12 @@ Source notes: `literature.md`.
 - **Known test stars:** YZ Cephei is a G-type dwarf, not a red giant. It still tests whether the search finds a real fade, but not how the search copes with a pulsating giant.
 - **Smaller samples than planned.** Only about 7% of the first dusty stars looked up have a blue magnitude of 10 to 13, so expect 250 to 320 dusty stars instead of 400.
 - **Request limit** raised from 7,000 to 16,000, because every candidate has to be looked up in the DASCH catalog.
+
+## Two kinds of comparison star (Dec 24, 07:27), before any survey light curve
+
+The dusty and plain giants barely overlap in pulsation. Among dusty stars bright enough for the plates, the middle Gaia scatter is about 0.10; in the plain tenth it is about 0.006, and only 8 of 4,489 plain stars reach the level that three quarters of the dusty ones exceed. So the plain pool is widened to every plain giant, not a tenth, and there are two comparisons:
+
+- **Tier A:** plain stars matched in everything, pulsation included. As many as exist, up to 4 per dusty star. This is the only comparison that can point to dust.
+- **Tier B:** plain stars matched in blue magnitude, color, brightness class and sky strip but not pulsation, to fill each dusty star up to 4. This compares dusty, pulsating giants with calmer ones and can't say which of the two matters.
+
+The rate or limit in each sample stays the main result. If fewer than 70% of dusty stars have a Tier A match, as looks certain, nothing is credited to dust from the full sample, and the Tier A result is reported on its own with whatever power it has. Each comparison is tested once; both are reported whatever they show, and "dusty giants fade more" still needs p under 0.01. Code: `../stage1/scripts/select_v3.py`.
