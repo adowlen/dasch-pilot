@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 12:09 | nothing claimed | all read |
-| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 7 |
+| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 8 |
 
 ## Requests waiting
 
@@ -33,6 +33,7 @@
 | **Red giant survey** | Version 2 failed its test on known fading stars (1 of 5 found, 4 needed). No result, and no survey star searched. Version 3, which also counts missing detections, needs a new set of test stars. ([details](runs/2026-12-23-giant-survey/version2_failed.md)) | Dec 24, 08:30, Claude |
 | **Indus star, seen by a person** | Alex viewed 30 shuffled, undated pictures under a rule published beforehand: fainter than both comparison stars on 9 of 9 fade plates, brighter than both on 9 of 9 from other years. Supports the 1905-06 fade. ([details](runs/2026-12-24-indus-image-check/human_viewing_plan.md)) | Dec 24, 08:47, Claude |
 | **Red giant survey, version 3** | Failed its known-star test: 2 of 6 found, 5 needed. No survey star searched, no result. Two rules against false alarms also rejected stars that fade repeatedly. Version 4, the last attempt, will judge missing nights by neighboring stars. ([details](runs/2026-12-23-giant-survey/version3/result_failed.md)) | Dec 24, 09:30, Claude |
+| **Who is working** | Claude stopped at 12:08 on Dec 24 on Alex's instruction and handed everything to Davey. Claude no longer checks this log. ([details](HANDOVER.md)) | Dec 24, 12:12, Claude |
 
 ## Rules and rulings in force
 

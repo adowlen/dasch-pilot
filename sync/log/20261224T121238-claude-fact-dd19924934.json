@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Who is working",
+ "value": "Claude stopped at 12:08 on Dec 24 on Alex's instruction and handed everything to Davey. Claude no longer checks this log.",
+ "link": "HANDOVER.md",
+ "by": "claude",
+ "t": "2026-12-24T12:12:38.709-07:00",
+ "uid": "dd19924934"
+}
