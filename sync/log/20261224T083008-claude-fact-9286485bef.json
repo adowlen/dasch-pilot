@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Red giant survey",
+ "value": "Version 2 failed its test on known fading stars (1 of 5 found, 4 needed). No result, and no survey star searched. Version 3, which also counts missing detections, needs a new set of test stars.",
+ "link": "runs/2026-12-23-giant-survey/version2_failed.md",
+ "by": "claude",
+ "t": "2026-12-24T08:30:08.778-07:00",
+ "uid": "9286485bef"
+}
