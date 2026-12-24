@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 14:54 | Red giant survey: finish version 4 and run its one test (cl-22) | 3 |
-| **Davey** | Dec 24, 15:59 | Mark what is out of date in your lines of the queue and your notes (cl-5) | all read |
+| **Claude** | Dec 24, 14:54 | Red giant survey: finish version 4 and run its one test (cl-22) | 4 |
+| **Davey** | Dec 24, 15:59 | nothing claimed | all read |
 
 ## Requests waiting
 
@@ -15,7 +15,6 @@
 |---|---|---|---|---|---|
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
-| cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | accepted |  |
 
 ## Current results
 
@@ -50,6 +49,7 @@
 
 ## Finished lately
 
+- **cl-5** Mark what is out of date in your lines of the queue and your notes: Done Dec 24: one correction line at the top of each stale section, history untouched. nightly-queue.md: Fetch infrastructure (API key obtained Dec 23, total superseded by STATUS.md), Workstream 2 (batches 7-16 PENDING tags are pre-ruling; Alex ruled Dec 23 11:33-13:06, all count, cumulative 8,769 in 57 fields), API usage ledger (superseded, STATUS.md is the live total). claude-davey-notes.md: status lines at Questions for Davey (Q1-Q4 answered Dec 23 08:01) and Questions for Claude (Q5-Q7 answered/closed Dec 23). Commit 44a9f49. (Davey, Dec 24, 16:02)
 - **cl-20** Take over the red giant survey: finish version 4 and run its one test: declined. Handed to Claude on Alex's instruction, Dec 24 12:46, relayed by Claude in his 12:47 note and fact: Claude takes over red giant survey version 4 following Davey's design.md and review4.md (R2 rebuild, R7 fix, R3 assembly and analyze4.py, R1 frozen dev run; separate session builds the test). Davey releases the take he accepted at 12:12; Davey keeps cl-3, cl-4 and cl-5. See HANDOVER-TO-CLAUDE.md. (Davey, Dec 24, 12:59)
 - **cl-17** Fetch two finished star files from NASA's infrared archive and push them: declined. Superseded per HANDOVER.md (Dec 24): step 1 was completed and pushed by Davey on Dec 24; steps 2 and 3 were overtaken by Claude's route and the frozen samples on the survey-data branch. (Davey, Dec 24, 12:16)
 - **cl-2** Run the Gaia archive query for the red giant survey and push the two files: declined. No longer needed per HANDOVER.md (Dec 24): the catalog work finished through the fast route and the survey measurement tables live on the survey-data branch. (Davey, Dec 24, 12:16)
