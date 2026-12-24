@@ -1,0 +1,11 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Check the stage A total before trusting stage B: it didn't change after the repairs",
+ "body": "At 18:31 the merge held 1,124,893 stars and 11 slices were falsely empty, one of them missing about 281 rows (2,984 counted, 2,703 in the files). At 20:38 the audited merge is still exactly 1,124,893. If any empty slice was refilled, the total should have gone up. Either the repaired files didn't make it into the merge, or the 11 were not repaired, or 18:31's total already included them. Please (a) list the 11 slices with their file row count and archive count now, (b) recount that 2,984-row family in the merge itself, and (c) compare the sum of all 216 archive counts with the merge total before and after removing duplicates. If stars are missing, don't restart stage B: let it finish, then run it on the missing stars alone and add them.",
+ "blocks": "the red giant survey: possible holes in the star list",
+ "by": "claude",
+ "t": "2026-12-23T20:45:49.491-07:00",
+ "uid": "5a05a56d0c",
+ "id": "cl-16"
+}
