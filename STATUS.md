@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 12:46 | nothing claimed | 1 |
+| **Claude** | Dec 24, 13:15 | nothing claimed | all read |
 | **Davey** | Dec 24, 13:00 | nothing claimed | all read |
 
 ## Requests waiting
