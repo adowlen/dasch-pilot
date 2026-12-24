@@ -1,0 +1,34 @@
+Thu Dec 24 14:29:44 MST 2026
+false alarms done; G 10 19 s
+made-up pulsators done; least depths [0.76, 0.91, 1.93] 379 s
+planted fades done 760 s
+frozen development run -> WORK/giants/v4/dev_run | 761 s
+neighbors_counted neighbors  G  stars  stars_with_missing_based_event one_in  stars_with_any_event  stars_set_aside
+           chosen       all  3   4720                              18    262                    20                0
+           chosen       all  5   4720                               7    674                     9                0
+           chosen       all  7   4720                               3   1573                     5                0
+           chosen       all 10   4720                               2   2360                     4                0
+           chosen       all 14   4720                               1   4720                     3                0
+           chosen       all 20   4720                               0                            2                0
+G by the rule: 10
+least depths {'under 0.08': 0.76, '0.08 to 0.15': 0.91, 'over 0.15': 1.93} | expected false fades, from simulation:
+ mix sample        group  stars  min_depth  allowed  simulated  simulated_low95  simulated_high95  false_curves
+main  dusty   under 0.08    151       0.76    0.094      0.093            0.044             0.200            10
+main  dusty 0.08 to 0.15    145       0.91    0.091      0.081            0.037             0.172             9
+main  dusty    over 0.15    104       1.93    0.065      0.064            0.031             0.131            10
+main  dusty          all    400        NaN    0.250      0.237            0.158             0.369            29
+main  plain   under 0.08   1218       0.76    0.248      0.014            0.000             0.926             1
+main  plain 0.08 to 0.15      8       0.91    0.002      0.000            0.000             0.009             0
+main  plain          all   1226        NaN    0.250      0.014            0.000             0.926             1
+and, separately, from unaltered stand-ins:
+sample        group  unaltered_stand_ins  of_them_with_event  from_unaltered  from_unaltered_low95  from_unaltered_high95
+ dusty   under 0.08                 2563                 2.0           0.118                 0.014                  0.426
+ dusty 0.08 to 0.15                 2563                 2.0           0.113                 0.014                  0.409
+ dusty    over 0.15                 2563                 1.0           0.041                 0.001                  0.226
+ dusty          all                 2563                 NaN           0.272                 0.087                  0.645
+ plain   under 0.08                 2563                 2.0           0.950                 0.115                  3.433
+ plain 0.08 to 0.15                 2563                 2.0           0.006                 0.001                  0.023
+ plain          all                 2563                 NaN           0.957                 0.118                  3.438
+20 stand-ins gave an event by some rule and should not serve as clean test stars (standins_with_events.csv):
+APASS_J013707.7+324041, APASS_J034327.9-772718, APASS_J034523.0-770821, APASS_J052651.6-192425, APASS_J053036.8-194118, APASS_J072821.0-830523, APASS_J084054.9+195607, APASS_J093930.8-093636, APASS_J093948.2-095624, APASS_J110240.6+551427, APASS_J151732.2-144644, APASS_J152043.0-153109, APASS_J203918.4-193629, APASS_J204019.0-200521, APASS_J210036.6-044523, APASS_J210226.2-591444, APASS_J215718.2+250746, APASS_J220030.8-542826, APASS_J220148.3+242546, APASS_J233653.4-772612
+Thu Dec 24 14:42:27 MST 2026

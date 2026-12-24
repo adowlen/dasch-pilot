@@ -1,0 +1,184 @@
+{
+ "kind": "frozen development run",
+ "started_utc": "2026-12-24T21:29:46Z",
+ "reason": null,
+ "starts_and_trials": [
+  {
+   "started_utc": "2026-12-24T20:12:04Z",
+   "kind": "trial",
+   "N": 200,
+   "code_sha256": "fad2136fcd9845bb501cb1ecb2fbe3243e25ca53738647edb3dc2392c5dd83a5",
+   "reason": "development; entered afterwards from trials/dev_201203/provenance.json"
+  },
+  {
+   "started_utc": "2026-12-24T20:53:44Z",
+   "kind": "trial",
+   "N": 100,
+   "code_sha256": "0197fcb5b9b4190142d191ac342d5e8177d5e1a6d9b6bf115bd4d436498a5b35",
+   "reason": "development; entered afterwards from trials/dev_205343/provenance.json"
+  },
+  {
+   "started_utc": "2026-12-24T21:06:42Z",
+   "kind": "trial",
+   "N": 60,
+   "code_sha256": "d56bf65000c127ece2db178be37fd831166fa9b41d71b82683d0b73939a8b655",
+   "reason": "development; entered afterwards from trials/dev_210638/provenance.json"
+  },
+  {
+   "started_utc": "2026-12-24T21:29:46Z",
+   "kind": "frozen",
+   "N": null,
+   "code_sha256": "8462cb79e6883439d30ccb92b99b2ed8eeb3f44e213198d8bced7099e4e79248",
+   "reason": null
+  }
+ ],
+ "ended_utc": "2026-12-24T21:42:27Z",
+ "seconds": 761,
+ "stars": 4720,
+ "searched": 4720,
+ "stars_planted": 1831,
+ "planted_rich": 1500,
+ "ladder": [
+  3,
+  5,
+  7,
+  10,
+  14,
+  20
+ ],
+ "allowed": "1 star in 1600",
+ "G_by_rule": 10,
+ "G_used": 10,
+ "least_depths": {
+  "main": [
+   0.76,
+   0.91,
+   1.93
+  ],
+  "lsp30": [
+   0.7,
+   0.74,
+   1.58
+  ],
+  "lsp50": [
+   0.73,
+   0.82,
+   1.82
+  ],
+  "ratio25": [
+   1.04,
+   1.3,
+   2.11
+  ]
+ },
+ "curves": {
+  "high": {
+   "long secondary": 51172,
+   "mira": 12964,
+   "quiet": 5268,
+   "semiregular": 13935
+  },
+  "measured": {
+   "long secondary": 51172,
+   "mira": 12964,
+   "quiet": 5268,
+   "semiregular": 13935
+  }
+ },
+ "seed": 20261224,
+ "model_sha256": "0084aa0b20069a3c70a3dbbeaa3690a82e01be3dbe18105e9cae853067c44e24",
+ "stand_sha256": "cd66102e7374223b6a8b41cc94c11b413fef42041e229398bf80db3da6e858fe",
+ "rule_data_sha256": {
+  "colors": "cd294d048fbe6c15425a15da9e09b8aa0049a59dd5228dadb09daacd7e149407",
+  "wrong_dates": "123feeca366ef59be3ffc88e1a018344a924c6a8c9ef519d768c15c25f788ac1",
+  "blind_plates": "449dee6ae7ea887c8c126ac1b33cad153029483f9f9db5e6db7b6df60226814b",
+  "census": "0e579e5f905b4f21160d4cbe180ba5a2e36489506f5dc62d19c4369076d2ae59"
+ },
+ "survey_catalog_sha256": {
+  "survey_stars": "8c4741291631555d299933fafe2856c3d33f6a4afa4a6ad008d600e215734c4e",
+  "survey_key": "13ac4a752a70a8a7053eac8f88139c3611ba80a1fd163459feab5f623f54274d",
+  "ratio": "fb9ed1daedffde16628cd3c3606a06a87adc0c5a336d7bf054662bb5c978bf58"
+ },
+ "code_sha256": {
+  "analyze4.py": "8033e30cd88b5c946954f4e24e265dce7fbd3b97fd0866b71be88dd56cc32c57",
+  "api.py": "96762709d53be09a056cfefc020a7f2e16eb7330fa322fc8e76578b7222aa04a",
+  "circles.py": "9ec23de8a27aa3af25d0abe6ba2bc375117d85759b344f0fd1d08550f7a20800",
+  "colors4.py": "3bd272fee9c8710dabc1438afe2d2aa587aae074bfba60f90f309d67c34fa0bf",
+  "conf.py": "a0d4e8ffba2ea71cdfc94d9a3b377f7f7dd70dc29e70fda35dfcfafd4cd6cc2c",
+  "config.json": "a5a9836bf990aa73fd09add24c2bf290f1a4e564c1be2287f5e34721e0ed85b2",
+  "depths4.py": "5d2a1f5ac9ae9d1a7f0079b65f9cbc41a2c84c5d901c4dd2843618b2a7466e7b",
+  "fade.c": "881bf45f5e8603a5e9e4b04eaef4503d74d99acd43f04d48a9145c43a3f0b98e",
+  "fade.py": "f19082562b8142a1cd073ce080de7828146b6aaefb8fc6b07772f265a0193774",
+  "fade3.c": "b933adfe4f88550259fdf4809df124241aff5a2b8e25b2df9e6e18e59b2c16a8",
+  "fade3.py": "c18d494931f0c6b3c0fdf058f684120dcc1a8f09e85937b377761118f08eb362",
+  "fade4.c": "7e963f80e9f83f8fb50e2e876575b34fb9b3100df9e984bd95ac97bd7f45d286",
+  "fade4.py": "be77229d2c1bbf18ca23aa3690e2918e6dc05fb04f463e49508dc2ebe9346c32",
+  "fetch4.py": "3b846964b10cbd4f1e051e2d838c22b3caaec33937ab915651ff31891e15a371",
+  "guard.py": "09d96fb2888b5ed281fe1fa8cebb03edd0864a72416cc69e97aa7fd46a611251",
+  "measure.py": "d4c931b38a4ef45f534f905e81d1a5a2ad96a47d6215212de2bf7f36e1e6baae",
+  "missmodel.py": "474a591233baf565b0e7451b8db878eae15cb2b300fa86e81c4bf7f8e5a9c7e3",
+  "neighbors4.py": "1b660fb93e17e71801418c97b85b814bb32c673c45087f0ad1460680b80aeaa6",
+  "patterns.json": "837cde3cd1e39bdc7b96accae36eb381b628efc9c53e60e6e2e0c3791e04d1ac",
+  "selftest.py": "44236875733e12bdbb73749ede6c70363791e33ded746ae21c609f151b3c59ce",
+  "slow4.py": "715b9b798154026ba986af5be6c67528a7435ddfa7501628ed54e5b86b37e455",
+  "standins.py": "328bab670f21de10b7a17f0ef2981067ddd954d9295d2281a4aaea5490e59aca"
+ },
+ "so_sha256": {
+  "fade.c": "0e873bbe7128366e4953e861f4c93ce617192ecbc2405371ac7fc4aa17328e2b",
+  "fade3.c": "216203f67c0e6a7463c44fc073161d36f75d62ecddcee7bd5d8a50aab220ad9c",
+  "fade4.c": "824596565a0247077c5cc1537d18987fbf7ea9ed819ebb16bfea7c4af9c60786"
+ },
+ "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+ "flags": [
+  "-O3",
+  "-mpopcnt",
+  "-ffp-contract=off",
+  "-shared",
+  "-fPIC"
+ ],
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "chosen_neighbors": {
+  "0": 143,
+  "1": 13,
+  "2": 16,
+  "3": 28,
+  "4": 20,
+  "5": 35,
+  "6": 34,
+  "7": 42,
+  "8": 36,
+  "9": 46,
+  "10": 4307
+ },
+ "serving_neighbors": {
+  "0": 143,
+  "1": 13,
+  "2": 16,
+  "3": 28,
+  "4": 20,
+  "5": 35,
+  "6": 34,
+  "7": 44,
+  "8": 48,
+  "9": 86,
+  "10": 4253
+ },
+ "outputs_sha256": {
+  "events.csv": "1ab18cc61afc9f08501b8573c75f4de665b0fcc6db28efef5e48c9ea0c7af0e1",
+  "stars.csv": "7a757be16dfd9797910ab5bf33b9ae7afdb08296a270a501cc457febe3824737",
+  "false_alarms.csv": "9bbb0e5f601835d52a6f8d1a9e6d6afbcd18c9e6f681766f4a95bd26c4ba41c5",
+  "events_2years.csv": "72af4b1386a0f52c9a764c90e15a79dffbb71364d3d45deec8030ed2fb41e7de",
+  "simulated.csv.gz": "5cc919cfbedf93805a352d6692caddb7eae38dac904dd5eeb7f1f66d78adfc03",
+  "expected_simulated.csv": "95110dbac59565bba1738b8aaef54f503b5e652a1305b42fa04a732c8a3f3eb8",
+  "expected_unaltered.csv": "60935c24858ef35b4afcef7ac1ffa6a0f57e488e45323030794a2cccc41e324d",
+  "single.csv.gz": "2179ac9babd77699a812847e344d2a4d35b82a12b9a055f5eef0cd946041a6a6",
+  "repeated.csv.gz": "00d70c3caae43652cce625612cba85c01cf16cf1cd676f46d46994a3202fea39",
+  "catch_single.csv": "26ec8f631af71b94e32f355bb4d85f861eb622818bd50b171d01b57cbdd939fa",
+  "catch_repeated.csv": "fd4bde28095359e639cd9b5376080e768600991efeaeedf77f7c11217bdbcf76",
+  "variable.csv.gz": "3e99e36f114bfe3c1df931cd79671a85f8734b3a9b2a34a281ac05a72dee9bba",
+  "catch_variable.csv": "e65a6453d4993688c508126e4c7304cf78e60e0713a844d9851fdf4b0051bca8",
+  "standins_with_events.csv": "1b351ab900d4e0fc0bcdf9be45bdd2b548c6adc976e85f44e324d98c561e443d"
+ }
+}
