@@ -41,3 +41,14 @@ The dusty and plain giants barely overlap in pulsation. Among dusty stars bright
 - **Tier B:** plain stars matched in blue magnitude, color, brightness class and sky strip but not pulsation, to fill each dusty star up to 4. This compares dusty, pulsating giants with calmer ones and can't say which of the two matters.
 
 The rate or limit in each sample stays the main result. If fewer than 70% of dusty stars have a Tier A match, as looks certain, nothing is credited to dust from the full sample, and the Tier A result is reported on its own with whatever power it has. Each comparison is tested once; both are reported whatever they show, and "dusty giants fade more" still needs p under 0.01. Code: `../stage1/scripts/select_v3.py`.
+
+## Fixes after a hostile review of the code (Dec 24, 07:34), before any survey light curve
+
+A separate Claude agent attacked the search with made-up stars (`../referee/report_code.md`). All four must-fix items are adopted. **These rules replace anything above that conflicts.** In particular, the camera rule above was wrong: it can invent fades, not only hide them. It gave a false fade in about half of made-up stars that changed brightness for good.
+
+1. **Camera zero points come from overlaps.** A plate counts if the same star has at least 5 plates from other cameras within 200 days. A camera with at least 20 such plates is shifted by the median difference between its plates and the median of those neighbors. A camera with fewer is left unshifted, and still used if it has at least 20 plates. All shifts are measured on the original magnitudes. The survey stars' camera offsets are reported, without looking at curves, before the threshold is locked.
+2. **A second camera must agree.** Among the plates inside a fade, leave out the most-used camera. The median of the rest must be fainter than the star's normal level by at least half the fade's depth. A fade that fails is discarded and the search goes on elsewhere in the star.
+3. **Long slow cycles.** For Gaia scatter of 0.08 or more, only fades of at least 2 years count, in both samples. At least 50,000 curves of the long-secondary type are simulated in total.
+4. **The dusty-against-plain test uses matched stars only.** It includes only dusty stars with at least one partner, and compares each with its own partners (a stratified exact test by matched set, using each star's catch rate). It's run once for Tier A and once for Tier A and B together. All 400 dusty stars are used only for the dusty rate.
+5. **Repeating fades.** A star is set aside as periodic only if it has three or more faint spells and all of them fit one spacing within 10%. Every star set aside is listed.
+6. **Also reported:** dusty rates with and without stars of Gaia scatter over 0.15; catch rates summed star by star; rates per star-year watched.
