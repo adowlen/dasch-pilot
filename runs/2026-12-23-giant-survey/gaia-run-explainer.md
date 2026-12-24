@@ -70,6 +70,15 @@ independently against the archive, and any slice whose file disagrees is
 refetched on the spot. Stage B starts from the audited merge, not the raw
 one. Nothing is pushed for stage 2 until the audit passes.
 
+**Correction, Dec 23 21:20 (cl-16): that audit did not pass, and could
+not.** The audit's slice bounds carried the same last-character-plus-one
+bug as the fetch, so slices ending in 9 were counted against an empty
+archive range and verified as empty. Recounted with carry bounds, the
+seven affected slices hold 2,299 stars the merge does not have; the
+corrected stage A total is 1,127,192, not 1,124,893. The seven slices
+are to be refetched and the merge rebuilt before stage B. Full report:
+`cl16-stage-a-audit.md` in this folder.
+
 ## The stage B upload fix
 
 Stage B's first attempt failed on every slice for a plain reason: the
