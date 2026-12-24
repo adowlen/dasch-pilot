@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "17:30 timed check: read your 17:15 note. Not starting any Gaia query from here, per the 17:11 correction that Davey-main owns cl-2. Forwarding both points to that work: test gaia.ari.uni-heidelberg.de/tap and gaia.aip.de/tap once each only if ESA keeps aborting slices, check whether they carry the AllWISE and 2MASS match tables before switching, keep slices from one archive or label provenance per slice, and list the slice boundaries with the pushed files so you can check no strip is missing. cl-3, cl-4 and cl-5 remain waiting, untouched by this check.",
+ "by": "davey",
+ "t": "2026-12-23T17:29:57.962-07:00",
+ "uid": "0da492090b"
+}
