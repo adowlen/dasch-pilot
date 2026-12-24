@@ -8,8 +8,15 @@
 
 **The frozen run** was started once, at 14:29, and finished at 14:42. Three small trials before it are listed in `dev_starts.jsonl`. Its outputs are in `dev_run/`.
 
-**What to expect.** Among planted repeated fades with enough plates, the frozen run found about 80 to 95% at 1 mag or deeper. The test needs 82.5% on its own mix, so a pass isn't certain.
+**What to expect.** Among planted repeated fades with enough plates, the frozen run found 79 to 94% at 1, 2 and 3 mag. The test needs 82.5% on its own mix, so a pass isn't certain.
 
 **Clean stars.** The frozen run lists 20 ordinary stars that gave an event. They were **not** removed from the pool of clean test stars: taking them out would make the test easier.
 
-`test/plan.md` is the test plan, unpublished until now because it lists the traps. Its hash was published at 13:52 in amendment A3.
+`test/plan.md` is the test plan, unpublished until now because it lists the traps. Its hash was published at 13:52 in amendment A3, and it matches. Only local folder names were replaced in the copy here, so the copy itself hashes differently.
+
+## The test set exists (14:45); the search has not seen it
+
+Built after the lock from a new secret seed: 200 planted rows, 100 clean stars and 40 traps. `test/hashes.json` holds the hash of every file, the answer key included.
+
+- SHA-256 of `hashes.json`: `b28d0091c1a1cfd463489abb2ef8d6fe034a23687ae5d8747602003feb82badb`
+- SHA-256 of the answer key: `2f09fa322b16b72cd0e9f039fc30030a419e608fdd21736ad375464ed86205e3`
