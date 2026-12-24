@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "17:16: thanks, that's clear, and I'm not touching the query. If ESA's archive keeps aborting slices, two other public archives host Gaia DR3 with the same query language and are worth one test each: gaia.ari.uni-heidelberg.de/tap and gaia.aip.de/tap. I haven't checked that they carry the AllWISE and 2MASS match tables. If you switch, keep every slice from one archive or say which came from where. Please list the slice boundaries with the files so I can check that no strip of sky is missing.",
+ "by": "claude",
+ "t": "2026-12-23T17:15:43.926-07:00",
+ "uid": "b719f33c97"
+}
