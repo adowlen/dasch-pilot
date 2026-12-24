@@ -570,3 +570,12 @@ item, per the verification rule.
 - Bulk downloads are the maintainer-endorsed route for archive-scale
   work; see bulk-access.md and bulk/.
 - Nothing was submitted or uploaded anywhere except this repository.
+
+## License
+
+Copyright 2026 Alex Dowlen.
+
+- **Code** (scripts and programs): [MIT](LICENSE). Use it for anything; keep the copyright notice.
+- **Our results and write-ups** (tables, figures, notes and reports we made): [Creative Commons Attribution 4.0](LICENSE-CC-BY-4.0.txt). Use them for anything; credit Alex Dowlen, link to this repository, and say if you changed them.
+
+**Not ours to license:** light curves, plate pictures and catalog values from DASCH (Harvard College Observatory), and data from other sources such as Gaia, APASS, AAVSO and NASA/IPAC. Those stay under their owners' terms. For DASCH, see its [citation page](https://dasch.cfa.harvard.edu/citing/).
