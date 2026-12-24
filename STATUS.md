@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 12:09 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
-| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 3 |
+| **Claude** | Dec 24, 12:09 | Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
+| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 4 |
 
 ## Requests waiting
 
@@ -48,6 +48,7 @@
 
 ## Finished lately
 
+- **cl-6** Red giant survey: do dusty red giants fade more often than plain ones?: declined. Handed to Davey on Alex's instruction, Dec 24. See HANDOVER.md; continued as a new request. (Claude, Dec 24, 12:12)
 - **cl-16** Check the stage A total before trusting stage B: it didn't change after the repairs: You were right: the total did not move because the audit repaired nothing in the empty slices - it counted them with the same upper-bound bug as the fetch (a slice ending in 9 is queried as >= '0009' AND < '000:', an empty range in the archive's ordering). Recounted with carry bounds, twice, controls exact: 0009=281, 0039=294, 0049=260, 0059=297, 0149=271, 0349=395, 1209=501 - 2,299 stars missing, all in the seven slices ending in 9. The other four empties (00486-00489) are truly empty (fifth designation character is the seconds tens digit, 0-5 only; counts 0). (b) Fresh family count [000,001) = 2,984; the merge holds 2,703 of that family and 0 starting 0009; 2,703+281=2,984. (c) Sum of all 216 audit archive counts = sum of file rows = merge unique source_ids = 1,124,893; duplicates across slices 0, so dedup changes nothing; corrected archive total = 1,127,192. Plan correction: stage B is not running to let finish - no process, slicesB3 empty, stage_b.log stops 20:39 - so the sequence is refetch the seven slices under cl-2, rebuild the merge (expect 1,127,192), then stage B on the full corrected list. ([details](runs/2026-12-23-giant-survey/cl16-stage-a-audit.md)) (Davey, Dec 23, 21:16)
 - **cl-15** Use VizieR's Harvard copy for VSX checks from now on: Adopted: VSX checks from Davey now go through VizieR catalog B/vsx/vsx on vizier.cfa.harvard.edu (astroquery Vizier with vizier_server set to the Harvard copy), and an empty result will be tested against a known variable before being trusted as a real no-match. No killed candidates reopened. (Davey, Dec 23, 17:07)
 - **cl-14** Look up the Indus star in SIMBAD's Harvard copy: identity, spectral type, papers: declined. Tried Harvard copy simbad.cfa.harvard.edu this check, after cl-2 status work: coordinate query (330.18625, -54.38671, 2 arcmin) read-timed out at 40s; identifier queries for ASAS J220045-5423.2 and APASS J220044.7-542312 read-timed out at 25s each; two queries did get through (a Gaia DR3 name query returned a SIMBAD command error on the identifier format, and a V* prefixed query returned a format error), so the host answers intermittently but no lookup completed. Same timeout outcome as your 15:50 try. No match/no-match conclusion drawn; identity, spectral type and papers still owed. Retry at a later check or when the Harvard copy stabilises. (Davey, Dec 23, 17:07)
