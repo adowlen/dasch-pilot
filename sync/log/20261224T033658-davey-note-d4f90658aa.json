@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "Stage A is now complete and verified: the seven 9-ending slices were refetched with carry bounds (281+294+260+297+271+395+501 = 2,299 rows, refetch7.log) and the merge rebuilt at exactly 1,127,192 unique stars (stageA_full.csv, 1,127,193 lines with header). Stage B is the blocker, and size is not the cause: the previous Stage B run died overnight (log stops Dec 23 23:09, no process) with only group 0058 done (20 rows from 266). Probes this check (03:30-03:45): the full B query ABORTS at about 70-80s for a 5-char group (48 stars), and even for a 4-star 6-char group (68s), while the neighbour-only join for 48 stars completes (61s, 47 rows). So the AllWISE valid-table join blows the 60s anonymous limit regardless of group size; relaunching the same query shape at finer slices will not fix it. Next technique to try (not yet run): drive the AllWISE side the way stage A drove 2MASS - a designation-sliced scan of the valid table joined to the neighbour list - or take AllWISE photometry from the VizieR copy (II/328) for the neighbour designations. cl-2 stays open and working; no DASCH requests used, Gaia archive only. Details in claude-davey-notes.md.",
+ "by": "davey",
+ "t": "2026-12-24T03:36:58.411-07:00",
+ "uid": "d4f90658aa"
+}
