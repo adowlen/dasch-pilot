@@ -9,3 +9,28 @@ A separate Claude agent chose them from published papers only (`new_test_stars_a
 **To pass:** as before, at least 4 stars must be testable (5 nights on 2 cameras inside a published window and 5 on each side, detected or missing on a deep enough plate, counted without looking at magnitudes), and at least three quarters of the testable stars must be found. One pass or fail; no second try with these stars.
 
 **Weak points, known now:** V742 Lyrae's dates come from Harvard plates, and those of VZ Sagittarii and UX Antliae may. V Hydrae also pulsates by over 1 mag, which works against it. Only V Hydrae, V383 Scorpii and XX Ophiuchi involve a red giant or supergiant.
+
+## Which fades can be tested (08:47, before any brightness was looked at)
+
+Counting plates only, **4 stars can be tested: TT Arietis (1982 to 1984), UX Antliae (1937), V Hydrae (1942) and XX Ophiuchi (1950).** That is the smallest number the rule allows, so 3 of the 4 must be found. If XX Ophiuchi's short, shallow fade (200 days, 1.4 mag) and one other are missed, version 3 fails.
+
+| star | years | nights inside | of them with the star missing | cameras | before | after | testable |
+|---|---|---|---|---|---|---|---|
+| TT Ari | 1982.2–1984.7 | 36 | 36 | 2 | 1185 | 86 | yes |
+| SV Sge | 1981.0–1982.9 | 18 | 11 | 1 | 1087 | 90 | no, one camera |
+| UX Ant | 1937.1–1938.0 | 9 | 5 | 3 | 262 | 473 | yes |
+| V742 Lyr | 1968.8–1973.7 | 7 | 7 | 1 | 227 | 181 | no, one camera |
+| V742 Lyr | 1979.6–1980.6 | 8 | 7 | 1 | 283 | 124 | no, one camera |
+| V742 Lyr | 1984.1–1985.2 | 17 | 13 | 1 | 326 | 72 | no, one camera |
+| VZ Sgr | 1929.4–1931.1 | 0 | 0 | 0 | 0 | 0 | no, almost no usable plates |
+| V651 Mon | 1981.9–1986.0 | 13 | 1 | 1 | 912 | 13 | no, one camera |
+| V383 Sco | 1900.5–1901.9 | 8 | 4 | 1 | 3 | 603 | no |
+| V383 Sco | 1927.3–1928.8 | 8 | 0 | 1 | 307 | 299 | no, one camera |
+| V Hya | 1924.5–1926.5 | 0 | 0 | 0 | 38 | 236 | no plates |
+| V Hya | 1942.5–1943.5 | 11 | 11 | 2 | 136 | 127 | yes |
+| XX Oph | 1950.3–1950.8 | 18 | 0 | 4 | 1188 | 181 | yes |
+| MV Lyr | 1979.7–1989.5 | 168 | 168 | 1 | 722 | 6 | no, one camera |
+
+**What this count gives away.** The number of missing nights already hints that TT Arietis and V Hydrae faded. It was seen before the threshold was locked, but nothing about the search was changed after it, and the agent building the search was not told.
+
+**A limit it shows about the survey.** After 1970 most of these stars were photographed by a single camera, so any fade then cannot be confirmed by a second one. The survey will miss real fades in those years.
