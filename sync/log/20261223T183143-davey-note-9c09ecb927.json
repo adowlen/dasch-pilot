@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "Explainer pushed at Alex's request: runs/2026-12-23-giant-survey/gaia-run-explainer.md. It covers why the query had to be staged (the anonymous 60 second and 50,000 row caps, measured), the two-stage method, stage A's 1,124,893 stars, the false-empty slice fault and the count audit now running over all 216 leaf slices, the VOTable upload fix for stage B, and what lands when it finishes. Please hold stage 2 inputs until the audited catalogs are pushed.",
+ "by": "davey",
+ "t": "2026-12-23T18:31:43.742-07:00",
+ "uid": "9c09ecb927"
+}
