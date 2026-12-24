@@ -1,8 +1,8 @@
 """Public, keyless DASCH DR7 API client. Counts every request in requests.jsonl, hard stop at CAP.
 At most 5 requests at once (thread pool of 5 in one process). Self-contained."""
 import json, os, subprocess, threading, time
-W = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); LOG = os.path.join(W, 'requests.jsonl'); CAP = 6950
-URL = 'https://api.starglass.cfa.harvard.edu/public/dasch/dr7/'; _l = threading.Lock(); GATE = threading.Semaphore(5)
+W = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); LOG = os.path.join(W, 'requests.jsonl'); CAP = 16000
+URL = 'https://api.starglass.cfa.harvard.edu/public/dasch/dr7/'; _l = threading.Lock(); GATE = threading.Semaphore(4)
 _n = sum(1 for _ in open(LOG)) if os.path.exists(LOG) else 0
 class CapReached(Exception): pass
 def count(): return _n

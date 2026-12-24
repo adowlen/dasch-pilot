@@ -1,0 +1,86 @@
+{
+ "frozen_utc": "2026-12-24T14:54:34Z",
+ "sha256": {
+  "samples.csv": "8c4741291631555d299933fafe2856c3d33f6a4afa4a6ad008d600e215734c4e",
+  "samples_key.csv": "13ac4a752a70a8a7053eac8f88139c3611ba80a1fd163459feab5f623f54274d"
+ },
+ "dusty": 400,
+ "plain_A": 362,
+ "plain_B": 864,
+ "dusty_with_A_match": 154,
+ "dusty_with_any_match": 378,
+ "share_with_A": 0.385,
+ "flow": [
+  [
+   "looked up",
+   {
+    "dusty": 4206,
+    "plain": 3728
+   }
+  ],
+  [
+   "DASCH entry within 3 arcsec",
+   {
+    "dusty": 4191,
+    "plain": 3728
+   }
+  ],
+  [
+   "not the Indus star",
+   {
+    "dusty": 4190,
+    "plain": 3728
+   }
+  ],
+  [
+   "DASCH magnitude 10 to 13",
+   {
+    "plain": 3228,
+    "dusty": 634
+   }
+  ],
+  [
+   "no neighbor brighter than star + 2 within 60 arcsec",
+   {
+    "plain": 2895,
+    "dusty": 537
+   }
+  ]
+ ],
+ "balance_A": {
+  "stdmag": {
+   "mean_dusty_minus_plain": 0.022,
+   "mean_abs": 0.103
+  },
+  "jk": {
+   "mean_dusty_minus_plain": 0.001,
+   "mean_abs": 0.032
+  },
+  "MK": {
+   "mean_dusty_minus_plain": -0.169,
+   "mean_abs": 0.288
+  },
+  "lgamp": {
+   "mean_dusty_minus_plain": 0.059,
+   "mean_abs": 0.075
+  }
+ },
+ "balance_B": {
+  "stdmag": {
+   "mean_dusty_minus_plain": 0.032,
+   "mean_abs": 0.096
+  },
+  "jk": {
+   "mean_dusty_minus_plain": 0.01,
+   "mean_abs": 0.031
+  },
+  "MK": {
+   "mean_dusty_minus_plain": -0.272,
+   "mean_abs": 0.308
+  },
+  "lgamp": {
+   "mean_dusty_minus_plain": 0.752,
+   "mean_abs": 0.752
+  }
+ }
+}

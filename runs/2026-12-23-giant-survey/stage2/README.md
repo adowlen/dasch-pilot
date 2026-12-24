@@ -62,3 +62,17 @@ The author of the second, independent search program found that the overlap rule
 - This pass is repeated 5 times in all. A camera needs at least 20 such plates to be shifted; otherwise it stays as it is. Only plates from cameras with at least 20 plates count, as neighbors or otherwise.
 
 Also settled, so both programs do the same: the brightest quarter rounds up; after a fade fails the second-camera rule, the search goes on among nights outside that fade; ties for the most-used camera must pass with each left out in turn; spacing means the time between midpoints of successive fades; ties in depth go to the fade with more nights, then the earlier one.
+
+## Samples frozen (Dec 24, 07:54)
+
+`frozen/samples.csv`, with the group of each star in `frozen/samples_key.csv`; hashes and counts in `frozen/freeze.json`.
+
+| Group | Stars |
+|---|---|
+| Dusty | 400, drawn at random from 537 usable |
+| Plain, Tier A (matched in pulsation too) | 362, partners to 154 of the dusty stars |
+| Plain, Tier B (matched in everything else) | 864 |
+
+378 of the 400 dusty stars have at least one partner. Within Tier A the groups agree closely: dusty minus plain is 0.02 in blue magnitude, 0.00 in color, -0.17 in absolute K and 0.06 dex in Gaia scatter. In Tier B the dusty stars vary about 5.6 times as much (0.75 dex).
+
+The 154 is 39%, under the 70% set in the plan, so nothing found in the full sample can be credited to dust; only the Tier A comparison can speak to that. The dusty list was frozen first (07:39) and its light curves downloaded while the plain list was still being built. The plain list was chosen from catalog values only, and no curve had been opened.
