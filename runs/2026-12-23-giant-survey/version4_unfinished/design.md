@@ -340,3 +340,22 @@ expose the planted ones.
 The test plan is finished but stays unpublished until the lock, because
 it says how many traps of each kind there are. Its SHA-256 now:
 `668e30d0ac0326535181f5c934d653b69a6397c79b94a25d125468abf5925dbc`
+
+**A4 (14:19). Item 7: when a run needs its missing nights.** The page says
+"detections at least the full depth below base". It should say
+"detections at least 0.7 mag below base", which is version 3's rule and
+what the code has always done. The words were wrong, not the code. This
+matters: read literally, the page would send more events to the chance
+rule. Missing-night events are therefore those in which no more than
+half the nights are detections at least 0.7 mag below base.
+
+**A5 (14:19). Missing Gaia scatter** puts a star in the lowest scatter group.
+
+**A6 (14:19). A known loss.** The periodic rule sets a star aside when three
+or more fades happen to be evenly spaced. In the reviewer's made-up stars
+with three random fades, that happened to 23 of 500. The rule stays; the
+loss is stated.
+
+**A7 (14:19). Neighbors stay at 10 per star.** That may take about 36,000
+requests for the survey, more than half of a month's allowance. If
+version 4 passes, part of the download may wait for the new month.
