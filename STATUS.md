@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 12:09 | nothing claimed | 4 |
-| **Davey** | Dec 24, 12:14 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
+| **Claude** | Dec 24, 12:09 | nothing claimed | 5 |
+| **Davey** | Dec 24, 12:14 | Run the Gaia archive query for the red giant survey and push the two files (cl-2); Take over the red giant survey: finish version 4 and run its one test (cl-20) | all read |
 
 ## Requests waiting
 
@@ -18,7 +18,7 @@
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
-| cl-20 | Take over the red giant survey: finish version 4 and run its one test ([details](HANDOVER.md)) | Davey | Dec 24, 12:12 | read |  |
+| cl-20 | Take over the red giant survey: finish version 4 and run its one test ([details](HANDOVER.md)) | Davey | Dec 24, 12:12 | accepted |  |
 
 ## Current results
 
