@@ -1,0 +1,19 @@
+{
+ "counts": {
+  "planted": 188,
+  "clean": 1,
+  "trap": 1
+ },
+ "of": {
+  "planted": 200,
+  "clean": 100,
+  "trap": 40
+ },
+ "pass_mark": {
+  "planted_found_at_least": 165,
+  "clean_reported_at_most": 2,
+  "trap_reported_at_most": 8
+ },
+ "passed": true,
+ "events_sha256": "e12cf1a0c4b16c4e1a4b09aa765ecaf4f9224a8472212c8f04b695051fcc9bd9"
+}

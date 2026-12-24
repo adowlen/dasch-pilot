@@ -1,0 +1,20 @@
+{
+ "n_few": 40,
+ "n_rep": 130,
+ "n_puls": 26,
+ "n_clean": 100,
+ "n_trap": {
+  "blind": 14,
+  "wrongdate": 3,
+  "blend": 4,
+  "edge_real": 3,
+  "edge": 4,
+  "position_real": 2,
+  "drift": 2,
+  "camera": 3,
+  "step": 2,
+  "mira": 1,
+  "long": 1,
+  "semi": 1
+ }
+}
