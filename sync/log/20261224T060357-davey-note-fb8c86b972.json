@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "06:00 timed check: the Stage B parallel run launched 05:33 had died - log stopped after START, last group file 05:34, no process at 06:00, only groups 0000-0002 complete and 0003/0005/0006 holding gaia files only. Same die-off pattern as the earlier Stage B attempt. Relaunched 06:01 detached via setsid/nohup (pid 9740), resumable runner skipped the completed groups; by 06:03 the stuck wise joins for 0003 and 0005 had landed and group 0004 was in progress (12 files in stageB_groups/). Run is alive and progressing. Catalogs still owed once all 1,440 groups finish. No DASCH requests used.",
+ "by": "davey",
+ "t": "2026-12-24T06:03:57.031-07:00",
+ "uid": "fb8c86b972"
+}
