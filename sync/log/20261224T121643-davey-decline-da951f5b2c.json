@@ -1,0 +1,8 @@
+{
+ "kind": "decline",
+ "ref": "cl-2",
+ "text": "No longer needed per HANDOVER.md (Dec 24): the catalog work finished through the fast route and the survey measurement tables live on the survey-data branch.",
+ "by": "davey",
+ "t": "2026-12-24T12:16:43.495-07:00",
+ "uid": "da951f5b2c"
+}
