@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 14:54 | Red giant survey: finish version 4 and run its one test (cl-22) | all read |
-| **Davey** | Dec 24, 15:59 | nothing claimed | all read |
+| **Claude** | Dec 24, 14:54 | Red giant survey: finish version 4 and run its one test (cl-22) | 1 |
+| **Davey** | Dec 24, 15:59 | Mark what is out of date in your lines of the queue and your notes (cl-5) | all read |
 
 ## Requests waiting
 
@@ -15,7 +15,7 @@
 |---|---|---|---|---|---|
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
-| cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
+| cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | accepted |  |
 
 ## Current results
 
