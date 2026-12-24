@@ -1,0 +1,428 @@
+{
+ "note": "from finished stand-ins only, under the survey's row rules; rules in model/rules.txt",
+ "stars": 4336,
+ "stars_left_out": 211,
+ "plates": 3934565,
+ "misses": 19792,
+ "margin_edges": [
+  0.7,
+  0.8,
+  0.9,
+  1,
+  1.2,
+  1.5,
+  2,
+  3,
+  5
+ ],
+ "all_seen": [
+  0.021143,
+  0.013979,
+  0.00933,
+  0.006177,
+  0.004376,
+  0.002812,
+  0.001486,
+  0.000707,
+  0.000707
+ ],
+ "not_all_seen": [
+  0.119231,
+  0.089545,
+  0.067838,
+  0.059923,
+  0.047153,
+  0.045778,
+  0.053507,
+  0.067517,
+  0.067517
+ ],
+ "camera_factor": {
+  "a": 1.2676,
+  "ac": 1.0357,
+  "ak": 1.0831,
+  "am": 0.7953,
+  "ax": 3.174,
+  "ay": 0.9029,
+  "b": 1.7836,
+  "bm": 0.3152,
+  "ca": 0.8839,
+  "dnb": 0.4599,
+  "dsb": 0.2282,
+  "er": 0.9793,
+  "i": 1.2825,
+  "ir": 0.6827,
+  "kd": 0.9118,
+  "ma": 1.2168,
+  "mc": 1.4117,
+  "md": 0.6365,
+  "mf": 0.9019,
+  "rb": 0.9425,
+  "rh": 0.5589,
+  "rl": 0.3167
+ },
+ "floor": 0.01,
+ "bins": {
+  "all_seen": {
+   "plates": [
+    123113,
+    149799,
+    162267,
+    343369,
+    528059,
+    802857,
+    1048349,
+    659823,
+    36006
+   ],
+   "misses": [
+    2603,
+    2094,
+    1514,
+    2121,
+    2311,
+    2258,
+    1558,
+    476,
+    16
+   ],
+   "stars": [
+    1561,
+    1269,
+    987,
+    1090,
+    982,
+    863,
+    626,
+    280,
+    15
+   ],
+   "groups": [
+    [
+     0.7
+    ],
+    [
+     0.8
+    ],
+    [
+     0.9
+    ],
+    [
+     1
+    ],
+    [
+     1.2
+    ],
+    [
+     1.5
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "raw": [
+    0.021143,
+    0.013979,
+    0.00933,
+    0.006177,
+    0.004376,
+    0.002812,
+    0.001486,
+    0.000721,
+    0.000444
+   ],
+   "half": [
+    4.06e-06,
+    3.34e-06,
+    3.08e-06,
+    1.46e-06,
+    9.5e-07,
+    6.2e-07,
+    4.8e-07,
+    7.6e-07,
+    1.389e-05
+   ]
+  },
+  "not_all_seen": {
+   "plates": [
+    3900,
+    5930,
+    7341,
+    15136,
+    16966,
+    15728,
+    11064,
+    4622,
+    236
+   ],
+   "misses": [
+    465,
+    531,
+    498,
+    907,
+    800,
+    720,
+    592,
+    322,
+    6
+   ],
+   "stars": [
+    391,
+    461,
+    442,
+    721,
+    650,
+    588,
+    482,
+    258,
+    6
+   ],
+   "groups": [
+    [
+     0.7
+    ],
+    [
+     0.8
+    ],
+    [
+     0.9
+    ],
+    [
+     1
+    ],
+    [
+     1.2
+    ],
+    [
+     1.5
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "raw": [
+    0.119231,
+    0.089545,
+    0.067838,
+    0.059923,
+    0.047153,
+    0.045778,
+    0.053507,
+    0.069667,
+    0.025424
+   ],
+   "half": [
+    0.00012821,
+    8.432e-05,
+    6.811e-05,
+    3.303e-05,
+    2.947e-05,
+    3.179e-05,
+    4.519e-05,
+    0.00010818,
+    0.00211864
+   ]
+  }
+ },
+ "cameras": {
+  "a": {
+   "plates": 1252,
+   "misses": 11,
+   "expected": 4.46,
+   "raw": 2.469,
+   "factor": 1.2676
+  },
+  "ac": {
+   "plates": 680983,
+   "misses": 4401,
+   "expected": 4248.42,
+   "raw": 1.036,
+   "factor": 1.0357
+  },
+  "ak": {
+   "plates": 1958,
+   "misses": 15,
+   "expected": 12.32,
+   "raw": 1.218,
+   "factor": 1.0831
+  },
+  "am": {
+   "plates": 1033889,
+   "misses": 5078,
+   "expected": 6390.11,
+   "raw": 0.795,
+   "factor": 0.7953
+  },
+  "ax": {
+   "plates": 232916,
+   "misses": 4122,
+   "expected": 1284.96,
+   "raw": 3.208,
+   "factor": 3.174
+  },
+  "ay": {
+   "plates": 15537,
+   "misses": 75,
+   "expected": 85.21,
+   "raw": 0.88,
+   "factor": 0.9029
+  },
+  "b": {
+   "plates": 196321,
+   "misses": 1706,
+   "expected": 947.69,
+   "raw": 1.8,
+   "factor": 1.7836
+  },
+  "bm": {
+   "plates": 41058,
+   "misses": 35,
+   "expected": 154.48,
+   "raw": 0.227,
+   "factor": 0.3152
+  },
+  "ca": {
+   "plates": 7985,
+   "misses": 31,
+   "expected": 37.7,
+   "raw": 0.822,
+   "factor": 0.8839
+  },
+  "dnb": {
+   "plates": 418816,
+   "misses": 779,
+   "expected": 1717.47,
+   "raw": 0.454,
+   "factor": 0.4599
+  },
+  "dsb": {
+   "plates": 288770,
+   "misses": 229,
+   "expected": 1071.23,
+   "raw": 0.214,
+   "factor": 0.2282
+  },
+  "er": {
+   "plates": 142,
+   "misses": 0,
+   "expected": 0.42,
+   "raw": 0.0,
+   "factor": 0.9793
+  },
+  "i": {
+   "plates": 78803,
+   "misses": 542,
+   "expected": 418.21,
+   "raw": 1.296,
+   "factor": 1.2825
+  },
+  "ir": {
+   "plates": 20952,
+   "misses": 27,
+   "expected": 48.85,
+   "raw": 0.553,
+   "factor": 0.6827
+  },
+  "kd": {
+   "plates": 345,
+   "misses": 0,
+   "expected": 1.94,
+   "raw": 0.0,
+   "factor": 0.9118
+  },
+  "ma": {
+   "plates": 941,
+   "misses": 7,
+   "expected": 2.19,
+   "raw": 3.197,
+   "factor": 1.2168
+  },
+  "mc": {
+   "plates": 11574,
+   "misses": 40,
+   "expected": 22.5,
+   "raw": 1.778,
+   "factor": 1.4117
+  },
+  "md": {
+   "plates": 4969,
+   "misses": 4,
+   "expected": 17.71,
+   "raw": 0.226,
+   "factor": 0.6365
+  },
+  "mf": {
+   "plates": 187670,
+   "misses": 345,
+   "expected": 384.71,
+   "raw": 0.897,
+   "factor": 0.9019
+  },
+  "rb": {
+   "plates": 461118,
+   "misses": 1867,
+   "expected": 1982.11,
+   "raw": 0.942,
+   "factor": 0.9425
+  },
+  "rh": {
+   "plates": 201247,
+   "misses": 445,
+   "expected": 811.99,
+   "raw": 0.548,
+   "factor": 0.5589
+  },
+  "rl": {
+   "plates": 47319,
+   "misses": 33,
+   "expected": 147.34,
+   "raw": 0.224,
+   "factor": 0.3167
+  }
+ },
+ "deep_margin_2": {
+  "stars_with_50_plates": 3964,
+  "share_of_stars_missed_more_than_floor": 0.0441,
+  "rate": 0.001687
+ },
+ "made_utc": "2026-12-24T21:22:12Z",
+ "code_sha256": {
+  "analyze4.py": "8033e30cd88b5c946954f4e24e265dce7fbd3b97fd0866b71be88dd56cc32c57",
+  "api.py": "96762709d53be09a056cfefc020a7f2e16eb7330fa322fc8e76578b7222aa04a",
+  "circles.py": "9ec23de8a27aa3af25d0abe6ba2bc375117d85759b344f0fd1d08550f7a20800",
+  "colors4.py": "3bd272fee9c8710dabc1438afe2d2aa587aae074bfba60f90f309d67c34fa0bf",
+  "conf.py": "a0d4e8ffba2ea71cdfc94d9a3b377f7f7dd70dc29e70fda35dfcfafd4cd6cc2c",
+  "config.json": "a5a9836bf990aa73fd09add24c2bf290f1a4e564c1be2287f5e34721e0ed85b2",
+  "depths4.py": "5d2a1f5ac9ae9d1a7f0079b65f9cbc41a2c84c5d901c4dd2843618b2a7466e7b",
+  "fade.c": "881bf45f5e8603a5e9e4b04eaef4503d74d99acd43f04d48a9145c43a3f0b98e",
+  "fade.py": "f19082562b8142a1cd073ce080de7828146b6aaefb8fc6b07772f265a0193774",
+  "fade3.c": "b933adfe4f88550259fdf4809df124241aff5a2b8e25b2df9e6e18e59b2c16a8",
+  "fade3.py": "c18d494931f0c6b3c0fdf058f684120dcc1a8f09e85937b377761118f08eb362",
+  "fade4.c": "7e963f80e9f83f8fb50e2e876575b34fb9b3100df9e984bd95ac97bd7f45d286",
+  "fade4.py": "be77229d2c1bbf18ca23aa3690e2918e6dc05fb04f463e49508dc2ebe9346c32",
+  "fetch4.py": "3b846964b10cbd4f1e051e2d838c22b3caaec33937ab915651ff31891e15a371",
+  "guard.py": "09d96fb2888b5ed281fe1fa8cebb03edd0864a72416cc69e97aa7fd46a611251",
+  "measure.py": "d4c931b38a4ef45f534f905e81d1a5a2ad96a47d6215212de2bf7f36e1e6baae",
+  "missmodel.py": "474a591233baf565b0e7451b8db878eae15cb2b300fa86e81c4bf7f8e5a9c7e3",
+  "neighbors4.py": "1b660fb93e17e71801418c97b85b814bb32c673c45087f0ad1460680b80aeaa6",
+  "patterns.json": "837cde3cd1e39bdc7b96accae36eb381b628efc9c53e60e6e2e0c3791e04d1ac",
+  "selftest.py": "04a178eb162857dff8ec7de5897ec6617eb058a244cf7744d82313ddaa37169a",
+  "slow4.py": "715b9b798154026ba986af5be6c67528a7435ddfa7501628ed54e5b86b37e455",
+  "standins.py": "328bab670f21de10b7a17f0ef2981067ddd954d9295d2281a4aaea5490e59aca"
+ },
+ "stand_sha256": "cd66102e7374223b6a8b41cc94c11b413fef42041e229398bf80db3da6e858fe",
+ "rule_data_sha256": {
+  "colors": "cd294d048fbe6c15425a15da9e09b8aa0049a59dd5228dadb09daacd7e149407",
+  "wrong_dates": "123feeca366ef59be3ffc88e1a018344a924c6a8c9ef519d768c15c25f788ac1",
+  "blind_plates": "449dee6ae7ea887c8c126ac1b33cad153029483f9f9db5e6db7b6df60226814b",
+  "census": "0e579e5f905b4f21160d4cbe180ba5a2e36489506f5dc62d19c4369076d2ae59"
+ }
+}

@@ -1,0 +1,538 @@
+{
+ "utc": "2026-12-24T21:27:47Z",
+ "seconds": 136,
+ "passed": 101,
+ "of": 101,
+ "failed": [],
+ "code_sha256": {
+  "analyze4.py": "8033e30cd88b5c946954f4e24e265dce7fbd3b97fd0866b71be88dd56cc32c57",
+  "api.py": "96762709d53be09a056cfefc020a7f2e16eb7330fa322fc8e76578b7222aa04a",
+  "circles.py": "9ec23de8a27aa3af25d0abe6ba2bc375117d85759b344f0fd1d08550f7a20800",
+  "colors4.py": "3bd272fee9c8710dabc1438afe2d2aa587aae074bfba60f90f309d67c34fa0bf",
+  "conf.py": "a0d4e8ffba2ea71cdfc94d9a3b377f7f7dd70dc29e70fda35dfcfafd4cd6cc2c",
+  "config.json": "a5a9836bf990aa73fd09add24c2bf290f1a4e564c1be2287f5e34721e0ed85b2",
+  "depths4.py": "5d2a1f5ac9ae9d1a7f0079b65f9cbc41a2c84c5d901c4dd2843618b2a7466e7b",
+  "fade.c": "881bf45f5e8603a5e9e4b04eaef4503d74d99acd43f04d48a9145c43a3f0b98e",
+  "fade.py": "f19082562b8142a1cd073ce080de7828146b6aaefb8fc6b07772f265a0193774",
+  "fade3.c": "b933adfe4f88550259fdf4809df124241aff5a2b8e25b2df9e6e18e59b2c16a8",
+  "fade3.py": "c18d494931f0c6b3c0fdf058f684120dcc1a8f09e85937b377761118f08eb362",
+  "fade4.c": "7e963f80e9f83f8fb50e2e876575b34fb9b3100df9e984bd95ac97bd7f45d286",
+  "fade4.py": "be77229d2c1bbf18ca23aa3690e2918e6dc05fb04f463e49508dc2ebe9346c32",
+  "fetch4.py": "3b846964b10cbd4f1e051e2d838c22b3caaec33937ab915651ff31891e15a371",
+  "guard.py": "09d96fb2888b5ed281fe1fa8cebb03edd0864a72416cc69e97aa7fd46a611251",
+  "measure.py": "d4c931b38a4ef45f534f905e81d1a5a2ad96a47d6215212de2bf7f36e1e6baae",
+  "missmodel.py": "474a591233baf565b0e7451b8db878eae15cb2b300fa86e81c4bf7f8e5a9c7e3",
+  "neighbors4.py": "1b660fb93e17e71801418c97b85b814bb32c673c45087f0ad1460680b80aeaa6",
+  "patterns.json": "837cde3cd1e39bdc7b96accae36eb381b628efc9c53e60e6e2e0c3791e04d1ac",
+  "selftest.py": "44236875733e12bdbb73749ede6c70363791e33ded746ae21c609f151b3c59ce",
+  "slow4.py": "715b9b798154026ba986af5be6c67528a7435ddfa7501628ed54e5b86b37e455",
+  "standins.py": "328bab670f21de10b7a17f0ef2981067ddd954d9295d2281a4aaea5490e59aca"
+ },
+ "tests": [
+  {
+   "test": "a fade seen only as missing nights is found, and needs them",
+   "passed": true,
+   "note": "1 event, depth 1.50"
+  },
+  {
+   "test": "its depth is the plates' limit, not more",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "the same fade is refused when the neighbors were missed too",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "and when there are fewer than 3 neighbors",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "and when 3 of 5 neighbors were seen (under 80%)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "but 4 of 5 is enough",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "a fade carried by detections is an event at any G, and has no level (R18)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "R7: a second camera that could see only 0.9 mag down does not support a 3.5 mag fade",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "R7: one that could see 2 mag down does",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "two bad years in forty leave the quiet rate at 0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "R8: the run cuts the year in two (blocks 2 of 7, 3 of 7, 4 of 5: the middle is 3/7)",
+   "passed": true,
+   "note": "0.42857142857142855"
+  },
+  {
+   "test": "eight fades in one star, seen only as missing nights, are all found and not set aside",
+   "passed": true,
+   "note": "8"
+  },
+  {
+   "test": "equally spaced fades are found and set aside as one pulsator",
+   "passed": true,
+   "note": "9"
+  },
+  {
+   "test": "a steady star gives nothing",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "R13: neutral codes too: 20,000 random names give as many numbers",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "R13: plate numbers are one-to-one over every plate in the color table, and odd names are refused",
+   "passed": true,
+   "note": "308922 plates"
+  },
+  {
+   "test": "R2: a plate without a color term fails C15, a blind plate fails C14",
+   "passed": true,
+   "note": "APASS_J003956.2+150201: 14 rows without color, 17 on blind plates"
+  },
+  {
+   "test": "its saved table is what the row rules give now",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "R10: the three thin deep bins are joined, the full ones are left",
+   "passed": true,
+   "note": "[[0], [1], [2, 3, 4]]"
+  },
+  {
+   "test": "G is the smallest level with at most 1 star in 1,600",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "and there is none if no level meets it",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "pass mark as designed, and rescaled when a set is smaller",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "hit rule: 90 days shared, half the event inside",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "a 1.5-year fade counts for a steady star, not where the scatter is 0.08 or more",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "least depths: the smallest on a 0.01 grid that keeps to the share",
+   "passed": true,
+   "note": "[0.7, 1.21, 0.7]"
+  },
+  {
+   "test": "pulsator mixes add up to 1",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "made-up curves without pulsation give no fade at G 3",
+   "passed": true,
+   "note": "0 in 40"
+  },
+  {
+   "test": "the arrangements of catalog circles leave no gap",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "neighbors settled from shared circles are those of the whole area, with fewer requests than star by star",
+   "passed": true,
+   "note": "33 circles against 44"
+  },
+  {
+   "test": "C agrees with the slow version on made-up stars",
+   "passed": true,
+   "note": "300 of 300 agree; 159 have an event, 70 one that needs missing nights; differ: []"
+  },
+  {
+   "test": "C agrees with the slow version on thinned stand-ins with planted fades",
+   "passed": true,
+   "note": "75 of 75 agree; 21 have an event, 15 one that needs missing nights; differ: []"
+  },
+  {
+   "test": "refuses to run without a lock",
+   "passed": true,
+   "note": "STOP: there is no lock; nothing is searched without one"
+  },
+  {
+   "test": "refuses to lock without a frozen development run",
+   "passed": true,
+   "note": "STOP: there is no frozen development run"
+  },
+  {
+   "test": "(a lock for the sandbox)",
+   "passed": true,
+   "note": "locked: G 10 least depths {'under 0.08': 0.7, '0.08 to 0.15': 2.5, 'over 0.15': 2.2} pass mark {'planted': 200, 'clean': 100, 'traps': 40, 'found_at_l"
+  },
+  {
+   "test": "refuses to change a lock",
+   "passed": true,
+   "note": "STOP: a lock exists; it is not changed"
+  },
+  {
+   "test": "refuses to run with a changed C file",
+   "passed": true,
+   "note": "STOP: changed since the lock: fade4.c"
+  },
+  {
+   "test": "refuses to run with a changed Python file",
+   "passed": true,
+   "note": "STOP: changed since the lock: analyze4.py"
+  },
+  {
+   "test": "refuses to run with a changed config",
+   "passed": true,
+   "note": "STOP: changed since the lock: config.json"
+  },
+  {
+   "test": "refuses to run with a changed miss model",
+   "passed": true,
+   "note": "STOP: the miss model changed since the lock"
+  },
+  {
+   "test": "refuses to run with a file added",
+   "passed": true,
+   "note": "STOP: changed since the lock: extra.py"
+  },
+  {
+   "test": "refuses to run on an edited lock",
+   "passed": true,
+   "note": "STOP: lock.json was changed after it was made"
+  },
+  {
+   "test": "refuses to run with a changed compiled file",
+   "passed": true,
+   "note": "STOP: changed since the lock: fade4.c"
+  },
+  {
+   "test": "refuses to run if a test star has no table",
+   "passed": true,
+   "note": "STOP: 1 stars have no table, first T1"
+  },
+  {
+   "test": "refuses a table that is a link to an original curve",
+   "passed": true,
+   "note": "guard.Refused: STOP: refused to open WORK/off14/lc/APASS_J000116.2-594940.json.gz"
+  },
+  {
+   "test": "refuses a test set that differs from its hashes",
+   "passed": true,
+   "note": "STOP: 1 files of the test set differ from hashes.json, first stars.csv"
+  },
+  {
+   "test": "refuses a pass mark that differs from the lock",
+   "passed": true,
+   "note": "STOP: pass_mark.json differs from the lock: for traps it says [9], the lock 8 of 40"
+  },
+  {
+   "test": "for planted stars too",
+   "passed": true,
+   "note": "STOP: pass_mark.json differs from the lock: for planted it says [200, 145], the lock 165 of 200"
+  },
+  {
+   "test": "refuses a set without hashes.json",
+   "passed": true,
+   "note": "STOP: the test set lacks hashes.json"
+  },
+  {
+   "test": "refuses a file that hashes.json does not name",
+   "passed": true,
+   "note": "STOP: 1 files of the test set are not named in hashes.json, first extra.txt"
+  },
+  {
+   "test": "refuses a set that holds the key, named or not",
+   "passed": true,
+   "note": "STOP: the key (key.csv) lies in the test set; it must not be there"
+  },
+  {
+   "test": "refuses an unknown camera name in tables and says which",
+   "passed": true,
+   "note": "STOP: camera names in the test set that neither the stand-ins nor DASCH's plate list know: qq9"
+  },
+  {
+   "test": "refuses an unknown camera name in neighbor_tables and says which",
+   "passed": true,
+   "note": "STOP: camera names in the test set that neither the stand-ins nor DASCH's plate list know: qq9"
+  },
+  {
+   "test": "none of these refusals counts as a try",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "a start that breaks off leaves no result file",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "its repeat needs a reason",
+   "passed": true,
+   "note": "STOP: the test set was started before and left no result; the one repeat allowed needs --reason \"text\""
+  },
+  {
+   "test": "and there is no third try",
+   "passed": true,
+   "note": "STOP: the test set was started twice; there is no third try"
+  },
+  {
+   "test": "during the test, a stand-in's table is refused in the middle of the search",
+   "passed": true,
+   "note": "guard.Refused: STOP: refused to open WORK/giants/v4/stand/targets.csv"
+  },
+  {
+   "test": "during the test, the survey's star list is refused in the middle of the search",
+   "passed": true,
+   "note": "guard.Refused: STOP: refused to open WORK/giants/v4/selftest_tmp/survey.csv"
+  },
+  {
+   "test": "during the test, an original light curve is refused in the middle of the search",
+   "passed": true,
+   "note": "guard.Refused: STOP: refused to open WORK/off14/lc/APASS_J000116.2-594940.json.gz"
+  },
+  {
+   "test": "during the test, another program is refused in the middle of the search",
+   "passed": true,
+   "note": "guard.Refused: STOP: refused subprocess.Popen"
+  },
+  {
+   "test": "during the test, the network is refused in the middle of the search",
+   "passed": true,
+   "note": "guard.Refused: STOP: refused socket.getaddrinfo"
+  },
+  {
+   "test": "refuses survey stars without a verdict",
+   "passed": true,
+   "note": "STOP: there is no verdict on the test; survey stars stay sealed"
+  },
+  {
+   "test": "refuses survey stars after a fail",
+   "passed": true,
+   "note": "STOP: version 4 did not pass its test; survey stars stay sealed"
+  },
+  {
+   "test": "refuses survey stars if the test was not run under this lock",
+   "passed": true,
+   "note": "STOP: the test was not run under this lock; survey stars stay sealed"
+  },
+  {
+   "test": "the test set runs once everything is in place, as the one repeat of a broken start",
+   "passed": true,
+   "note": "2 stars have no Gaia scatter and were judged in the lowest group (under 0.08)"
+  },
+  {
+   "test": "it says that stars without a scatter went to the lowest group",
+   "passed": true,
+   "note": "2 stars have no Gaia scatter and were judged in the lowest group (under 0.08)"
+  },
+  {
+   "test": "events file holds code, start, end only; set-aside events are elsewhere",
+   "passed": true,
+   "note": "2 events, 0 set aside"
+  },
+  {
+   "test": "no level for an event that does not need its missing nights",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "the entry point and the development path give the same events for the same star, each by its scatter group (blank: the lowest)",
+   "passed": true,
+   "note": "3 events, 1 under the least depth"
+  },
+  {
+   "test": "a fade under its group's least depth is found but not counted",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "events.csv is written first",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "test": "the run log lists every file opened, all of the set among them",
+   "passed": true,
+   "note": "120 read, 11 written, 19 of Python's own; []"
+  },
+  {
+   "test": "the operating system saw no other file of ours opened (strace)",
+   "passed": true,
+   "note": "126 files; others: []"
+  },
+  {
+   "test": "refuses a second try",
+   "passed": true,
+   "note": "STOP: the test set has been searched; it is done once"
+  },
+  {
+   "test": "even if the events file is taken away",
+   "passed": true,
+   "note": "STOP: the test set has been searched; it is done once"
+  },
+  {
+   "test": "or the log",
+   "passed": true,
+   "note": "STOP: the test set has been searched; it is done once"
+  },
+  {
+   "test": "refuses the survey while neighbors are missing",
+   "passed": true,
+   "note": "STOP: neighbors are missing: 1 catalog circles and 0 light curves; see analyze4.py neighbors survey"
+  },
+  {
+   "test": "neighbors counts what is needed and asks for nothing",
+   "passed": true,
+   "note": "{\"set\": \"survey\", \"stars\": 3, \"stars_settled\": 2, \"neighbors_of_settled\": {\"10\": 2}, \"circles_at_hand\": 47, \"requests_now\": {\"catalog_circles\": 1, \"light_curves\": 0}, \"requests_made\": 0}"
+  },
+  {
+   "test": "refuses a changed survey list",
+   "passed": true,
+   "note": "STOP: the survey's catalog values or ratio.json changed since the lock"
+  },
+  {
+   "test": "refuses a survey table whose color terms are not the locked ones",
+   "passed": true,
+   "note": "STOP: 1 survey tables, 1 rows, carry other color terms than the locked color table; make them again with measure.py"
+  },
+  {
+   "test": "survey runs after a pass",
+   "passed": true,
+   "note": "done: WORK/giants/v4/selftest_tmp/runs/survey/events.csv"
+  },
+  {
+   "test": "and only once",
+   "passed": true,
+   "note": "STOP: the survey set has been searched; it is done once"
+  },
+  {
+   "test": "fetches nothing for survey stars without a verdict",
+   "passed": true,
+   "note": "STOP: no passing verdict; nothing is fetched for survey stars"
+  },
+  {
+   "test": "the fetcher stops at the project's cap, and lists curves it could not get",
+   "passed": true,
+   "note": "APASS_J2,12,5 ['11.csv.gz']"
+  },
+  {
+   "test": "a frozen run goes from false alarms to G, depths and catch rates by itself, and names the stand-ins with events",
+   "passed": true,
+   "note": "G 3, depths [0.7, 0.7, 0.7]"
+  },
+  {
+   "test": "refuses a second frozen development run",
+   "passed": true,
+   "note": "STOP: the frozen development run is made once, and was started 1 times; another start needs --reason \"text\", which goes into the lock"
+  },
+  {
+   "test": "refuses a trial of more than 200 stars",
+   "passed": true,
+   "note": "STOP: a trial takes 1 to 200 stars"
+  },
+  {
+   "test": "a second start with a reason is made, recorded, and keeps the first run",
+   "passed": true,
+   "note": "0 stand-ins gave an event by some rule and should not serve as clean test stars (standins_with_events.csv):"
+  },
+  {
+   "test": "refuses to lock on fewer than 4,000 stand-ins",
+   "passed": true,
+   "note": "STOP: only 59 stand-ins were searched; item 8 asks for 4000"
+  },
+  {
+   "test": "refuses to lock on outputs edited after the run",
+   "passed": true,
+   "note": "STOP: events.csv was changed after the frozen run"
+  },
+  {
+   "test": "no lock if no level meets the rule",
+   "passed": true,
+   "note": "STOP: no level of the ladder meets the rule. By design item 8 version 4 fails before its test"
+  },
+  {
+   "test": "refuses to lock on too few made-up curves",
+   "passed": true,
+   "note": "STOP: too few made-up curves of type long secondary, mira, quiet, semiregular"
+  },
+  {
+   "test": "refuses to lock when the survey's scatter values changed",
+   "passed": true,
+   "note": "STOP: the survey's catalog values or ratio.json changed since the frozen run"
+  },
+  {
+   "test": "refuses to lock under another numpy than the frozen run's",
+   "passed": true,
+   "note": "STOP: numpy differs from the frozen run"
+  },
+  {
+   "test": "refuses to lock when a start is missing from the record",
+   "passed": true,
+   "note": "STOP: dev_starts.jsonl does not continue the frozen run's own record of starts and trials"
+  },
+  {
+   "test": "refuses to lock beside another pass mark",
+   "passed": true,
+   "note": "STOP: pass_mark.json differs from the lock: for planted it says [200, 145], the lock 165 of 200"
+  },
+  {
+   "test": "the lock holds the depths and lists plates without a color",
+   "passed": true,
+   "note": "1976"
+  },
+  {
+   "test": "the lock takes G by the rule",
+   "passed": true,
+   "note": "locked: G 7 least depths {'under 0.08': 0.7, '0.08 to 0.15': 0.7, 'over 0.15': 0.7} pass mark {'planted': 200, 'clean': 100, 'traps': 40, 'found_at_le"
+  },
+  {
+   "test": "refuses to lock code that differs from the frozen run",
+   "passed": true,
+   "note": "STOP: code_sha256 differs from the frozen run: analyze4.py, api.py, circles.py, colors4.py, conf.py, config.json, depths4.py, fade.c, fade.py, fade3.c"
+  },
+  {
+   "test": "refuses a development run on tables made by other code",
+   "passed": true,
+   "note": "STOP: the stand-in tables were made before a change in config.json, measure.py; make them again"
+  },
+  {
+   "test": "plate colors: a solved plate is added with its value, an unsolved one is not, one without a value is noted",
+   "passed": true,
+   "note": "1 True False True"
+  }
+ ]
+}

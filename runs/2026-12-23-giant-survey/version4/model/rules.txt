@@ -1,0 +1,16 @@
+Written 2026-12-24T19:58:01Z
+
+Rules for the miss model of version 4, settling review findings R6, R10 and R11.
+
+Counting. One line per star and plate: a vetted plate whose limit is at least 0.7 mag fainter than the star's normal level. Missed means no row of the plate shows the star. If a plate has several rows, the smallest margin is used.
+Stand-ins missed on 10% or more of their vetted plates are left out (design item 4).
+
+R6, floor. The floor stays at 0.01, because design item 4 fixes it. It is not a measured rate of the deepest plates; it allows for what the counts can't show: misses of one star bunch in time and differ from star to star,
+while the chance rule adds up nights as if they were independent. The model file publishes, for each bin, the measured rate and the rate that half a miss over the bin's plates would give, and the share of stand-ins whose own
+rate on plates with a margin of 2 mag or more is above 0.01, so that a reader can judge the choice.
+
+R10, thin bins. Each column (all neighbors seen; not all seen) is read from the deepest margin to the shallowest. A bin is joined to the next shallower one until the group holds at least 100 misses from at least 30 different
+stars. A remainder at the shallow end joins the last full group. Every bin of a group gets the group's rate, misses over plates. A rate from 100 misses is known to about 10%, so nothing further is smoothed, and a rise that remains
+is taken as real.
+
+R11, cameras. A camera's factor is (misses + 20) / (expected + 20), where expected adds up the table's rates over the camera's plates. This pulls a camera with few expected misses toward 1. A camera never seen in the stand-ins gets 1.

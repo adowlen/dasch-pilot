@@ -1,0 +1,19 @@
+{
+ "v4": "WORK/giants/v4",
+ "colors": "WORK/giants/v4/rule_data/plate_colors.csv.gz",
+ "wrong_dates": "WORK/giants/v4/rule_data/wrong_dates.csv",
+ "blind_plates": "WORK/giants/v4/rule_data/blind_plates.csv",
+ "census_glob": "WORK/giants/v4/rule_data/census/*/*/census.json",
+ "standin_root": "/home/claude",
+ "standin_folders": ["dimall", "dim", "dim2", "off", "off14", "off15", "b9", "b11", "b12", "b13", "b14", "b15", "b16"],
+ "standin_catalog": "WORK/camvanish/cache/catalog.pkl",
+ "exclude_lists": ["WORK/giants/samples.csv", "WORK/giants/check_ids.csv", "WORK/giants/v3/new_entries.csv", "WORK/giants/v3/new_entries2.csv"],
+ "exclude_extra": [["RX Pup", 123.55000, -41.70833], ["HZ Her", 254.45763, 35.34239], ["V1223 Sgr", 283.75963, -31.16389]],
+ "test_set": "WORK/giants/v4test/set",
+ "tables": "WORK/giants/tables",
+ "survey_stars": "WORK/giants/samples.csv",
+ "survey_key": "WORK/giants/samples_key.csv",
+ "ratio": "WORK/giants/ratio.json",
+ "survey_freeze": "WORK/giants/freeze.json",
+ "verdict": "WORK/giants/v4test/verdict.json"
+}

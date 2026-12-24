@@ -1,0 +1,3 @@
+{"started_utc": "2026-12-24T20:12:04Z", "kind": "trial", "N": 200, "code_sha256": "fad2136fcd9845bb501cb1ecb2fbe3243e25ca53738647edb3dc2392c5dd83a5", "reason": "development; entered afterwards from trials/dev_201203/provenance.json"}
+{"started_utc": "2026-12-24T20:53:44Z", "kind": "trial", "N": 100, "code_sha256": "0197fcb5b9b4190142d191ac342d5e8177d5e1a6d9b6bf115bd4d436498a5b35", "reason": "development; entered afterwards from trials/dev_205343/provenance.json"}
+{"started_utc": "2026-12-24T21:06:42Z", "kind": "trial", "N": 60, "code_sha256": "d56bf65000c127ece2db178be37fd831166fa9b41d71b82683d0b73939a8b655", "reason": "development; entered afterwards from trials/dev_210638/provenance.json"}
