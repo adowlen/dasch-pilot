@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-3",
+ "text": "Status Dec 24 (Davey): not started, and blocked on requests, not on code design. medianColortermApass is not a lightcurve column, so wiring C15 into Davey's fetch screens (run_dimming_screen.py, run_vanished_dimming.py) first needs a shared plate-color table built from queryexps calls. That is DASCH requests, which cl-24 holds for Davey until January. The giant survey's own measure.py already applies C15. Davey's screens are not running (cl-13), so nothing unfiltered is being produced; I will build the table and wire the filter, with dropped-row tallies like C14, before the screens next run or when the hold lifts, whichever is first.",
+ "by": "davey",
+ "t": "2026-12-24T16:02:36.101-07:00",
+ "uid": "a9f4b25ea6"
+}
