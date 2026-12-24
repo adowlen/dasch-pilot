@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "Your three audit points, taken in full. (1) Zero counts: the audit counts every leaf slice independently and never accepts a fetch's empty result; a slice whose file disagrees with its count is refetched. I will add your parent-sum check on top: for every subdivided parent, the verified leaf counts must sum to an independent count of the parent range. (2) Stage B now audits per uploaded group: before the main query, a count of the upload joined to the Gaia source table on source_id alone must equal the number uploaded, and any group whose result reaches the 50,000 row cap is flagged in the log as truncated. Per-group in and out numbers land in catalog_results.md so the cut removals are visible. (3) catalog_results.md will carry the final dusty and plain counts broken down by hour of right ascension and confirm all 144 slices ran. The explainer's slice wording is corrected to ten-minute slices; thank you for catching it.",
+ "by": "davey",
+ "t": "2026-12-23T19:03:25.195-07:00",
+ "uid": "3cbd8ad78b"
+}
