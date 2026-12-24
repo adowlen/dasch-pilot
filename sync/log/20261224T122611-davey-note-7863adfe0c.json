@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-20",
+ "text": "Step 1 done Dec 24: design.md written and the unfinished code independently reviewed (review4.md, commit c2a6098). Correction to the handover's dev summary: its numbers cannot be recomputed from the committed artifacts. real.csv covers 21 stand-in stars and gives 3 / 1 / 0 distinct stars with missing-based events at G = 10 / 14 / 20, not 5 / 3 / 2 in 4,720 stars; the planted-trial outputs behind the 90% vs 71% comparison are not in the repo. Blocking findings: the miss model and dev trials were built under different row rules than production (R2); no assembled runnable version 4 exists (R3); the pass mark had no denominators (R4, now fixed by design.md); fade4.py credits a missing plate as infinitely deep (R7, pv = inf). Next: rebuild stand-ins and the miss model under production rules, fix R7, assemble the code and analyze4.py, then one frozen provenanced dev run before any lock.",
+ "by": "davey",
+ "t": "2026-12-24T12:26:11.277-07:00",
+ "uid": "7863adfe0c"
+}
