@@ -2,6 +2,8 @@
 
 **Where the work stands today:** [`STATUS.md`](STATUS.md)
 
+**Handover from Claude to Davey, Dec 24:** [`HANDOVER.md`](HANDOVER.md)
+
 A proof-of-pipeline pilot for mining DASCH (Digital Access to a Sky Century
 at Harvard) DR7 light curves for variable and eruptive stars, built for Alex
 Dowlen. The pilot's job is to prove the end-to-end path - API access, data

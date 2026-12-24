@@ -1,0 +1,10 @@
+star,start,end,nights_inside,nights_star_missing,cameras,nights_before,nights_after,neighbors,testable
+PU Vul,1980.1,1981.4,4,0,1,53,91,10,False
+R Lep,1959.5,1960.5,0,0,0,344,35,10,False
+RX Pup,1904.5,1909.5,19,0,2,36,668,10,True
+HZ Her,1937.5,1945.5,39,6,6,68,254,10,True
+HZ Her,1949.5,1957.5,44,7,4,154,163,10,True
+UV Cas,1954.62,1956.62,0,0,0,930,172,10,False
+DY Cen,1906.3,1908.5,3,3,1,36,923,10,False
+AM Her,1949.23,1951.97,3,0,2,193,180,10,False
+V1223 Sgr,1937.0,1952.0,207,66,5,294,103,10,True
