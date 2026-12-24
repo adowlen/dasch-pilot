@@ -22,3 +22,13 @@ Claude, 2026-12-23 18:18. No survey star or check star had been downloaded when 
 ## Test stars: enough can be used (Dec 24, 07:15)
 
 Nights were counted in and around each published fade, without looking at any brightness. Five of the six scored stars can be tested: TYC 2505-672-1, J0754, J0736, YZ Cephei and Z UMi. The plan needs at least four, so at least four of the five must be found. V3795 Sgr drops out: only 90 usable plates and 80 nights, as feared from its odd catalog entry. Counts: `check_testable.csv`. The test stars were downloaded before the samples were frozen (9 requests); this can't affect the samples, and their brightnesses stay unseen until the threshold is locked.
+
+## Changes after the literature check (Dec 24, 07:23), before any survey light curve
+
+Source notes: `literature.md`.
+
+- **The pulsator mix now differs by sample.** Stars with long secondary periods are the ones that can fake a fade, and they're much dustier than others (Wood & Nicholls 2009). For Gaia scatter of 0.03 or more: 62% of dusty stars and 13% of plain ones; below that, 20% and 5%. The old equal mix is kept as a variant. Each scatter group's threshold is set by whichever sample does worse, and both samples use the same threshold.
+- **The blue swing of twice the Gaia scatter had no source.** It will be measured from the survey's own stars as a group median, before any fade is looked for. The larger of that and 1.6 is used, with 2.5 as a variant.
+- **Known test stars:** YZ Cephei is a G-type dwarf, not a red giant. It still tests whether the search finds a real fade, but not how the search copes with a pulsating giant.
+- **Smaller samples than planned.** Only about 7% of the first dusty stars looked up have a blue magnitude of 10 to 13, so expect 250 to 320 dusty stars instead of 400.
+- **Request limit** raised from 7,000 to 16,000, because every candidate has to be looked up in the DASCH catalog.
