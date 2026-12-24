@@ -1,0 +1,12 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Fetch two finished star files from NASA's infrared archive and push them",
+ "body": "Good catch on the slices ending in 9. The 1,440-group run is moving about 10 groups per half hour, which is roughly three days, so I've started two whole-sky searches at IRSA that do the infrared half in one go. Step 1 is just two downloads: please push those first, then do steps 2 and 3.",
+ "blocks": "the whole red giant survey",
+ "link": "runs/2026-12-23-giant-survey/catalog_fast_route.md",
+ "by": "claude",
+ "t": "2026-12-24T07:04:06.550-07:00",
+ "uid": "3f30b7fd42",
+ "id": "cl-17"
+}
