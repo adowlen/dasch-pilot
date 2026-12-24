@@ -1,6 +1,6 @@
 # Known fading stars, dates fixed from the literature (24 Dec 2026)
 
-No DASCH query was made, no DASCH light curve was opened, and nothing under /home/claude/giants was opened.
+No DASCH query was made, no DASCH light curve was opened, and nothing in the survey folder was opened.
 
 **Count.** 28 rows, 16 stars. 24 fades on 14 stars have published dates, a published depth of 1 mag or more and a length of 180 days or more. The other four rows are there for reference: R Lep 1950-61 (no depth), DY Cen 1906-08 (no depth), XX Oph 1921-22 (depth 0.5-1.2) and MV Lyr 1979-89 (ends after 1985).
 

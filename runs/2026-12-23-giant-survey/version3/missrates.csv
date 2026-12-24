@@ -1,0 +1,14 @@
+sample,group,stars,camera_nights,missing,share,stars_over_10_percent_missing,stars_under_20_camera_nights
+dusty with A partner,under 0.08,125,106824,3265,0.0306,4,0
+dusty with A partner,0.08 to 0.15,29,27435,893,0.0325,0,0
+dusty with A partner,all,154,134259,4158,0.031,4,0
+plain A,under 0.08,354,310155,7675,0.0247,7,1
+plain A,0.08 to 0.15,8,6740,333,0.0494,1,0
+plain A,all,362,316895,8008,0.0253,8,1
+dusty with any partner,under 0.08,147,128652,3689,0.0287,5,0
+dusty with any partner,0.08 to 0.15,136,124326,3855,0.031,2,0
+dusty with any partner,over 0.15,95,80372,14107,0.1755,34,2
+dusty with any partner,all,378,333350,21651,0.0649,41,2
+plain A+B,under 0.08,1218,1127934,26097,0.0231,16,1
+plain A+B,0.08 to 0.15,8,6740,333,0.0494,1,0
+plain A+B,all,1226,1134674,26430,0.0233,17,1
