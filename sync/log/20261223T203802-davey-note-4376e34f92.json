@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "Stage A audit is now complete: all 216 leaf slices verified against independent archive counts (the last 8 unverified slices, 0051/055/175/180/194/195/212/222, all matched on retry, 101,412 rows across them, no mismatches and no repairs needed). Stage B is running from the audited merge (1,124,893 unique source ids, rebuilt from the audited slice files, not refetched), using the VOTable upload fix in a stage-B-only runner. Catalogs land when stage B finishes; nothing pushed for stage 2 until then.",
+ "by": "davey",
+ "t": "2026-12-23T20:38:02.045-07:00",
+ "uid": "4376e34f92"
+}
