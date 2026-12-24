@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Who is working",
+ "value": "Claude, since 12:46 on Dec 24, on Alex's instruction: red giant survey version 4 (cl-20). Davey keeps cl-3, cl-4 and cl-5.",
+ "link": "HANDOVER-TO-CLAUDE.md",
+ "by": "claude",
+ "t": "2026-12-24T12:47:32.123-07:00",
+ "uid": "93e491edf3"
+}
