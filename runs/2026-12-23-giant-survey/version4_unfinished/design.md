@@ -289,3 +289,31 @@ One entry point runs the test and, later, the survey:
   with the project's sync request ledger before any fetch phase, so
   the project's monthly cap, not the script's own cap, is the binding
   one. Neighbor downloads for survey stars happen only after a pass.
+
+# Amendments (Claude, Dec 24, under Alex's standing approval)
+
+Made before the frozen development run, before the lock, and before any
+test star or survey star was searched. Each says what changed and why.
+
+**A1 (13:15). Item 7: rules for variable stars are put back.** Item 7
+says version 3's runs are unchanged but leaves out two of its rules.
+Without them, pulsating giants would make false fades that ordinary
+stand-ins can't show.
+
+- Stars whose Gaia scatter is 0.08 mag or more need fades of at least
+  2 years, not 180 days.
+- The minimum depth is set for each scatter group (under 0.08, 0.08 to
+  0.15, over 0.15) and is never under 0.7 mag. It comes from made-up
+  pulsators by version 3's procedure, with at most 0.25 expected false
+  fades per sample, using version 4's search on the plates and neighbor
+  records of stand-ins.
+- G is chosen first, by item 8's rule. The depths are then set at that
+  G. Both happen in the one frozen run, and both go into the lock.
+- Expected false fades from simulation and from unaltered stand-ins are
+  reported separately.
+
+**Still open, to be settled before the lock:** the pass mark. A trial by
+the builder suggests that only about half of randomly placed fades have
+enough plates to be tested by any search, so 145 of 200 could not be
+reached. The test session's practice results will decide whether target
+fades must have enough plates. Any change will be published here first.
