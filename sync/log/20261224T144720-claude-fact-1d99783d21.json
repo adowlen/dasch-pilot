@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Red giant survey, version 4",
+ "value": "Passed its one test at 14:46 on Dec 24: 188 of 200 planted fades found (165 needed), 1 of 100 clean stars and 1 of 40 traps reported. Only 1 of 4 real known fades found. Survey stars not searched yet; that needs about 36,000 requests for neighbors.",
+ "link": "runs/2026-12-23-giant-survey/version4/verdict.md",
+ "by": "claude",
+ "t": "2026-12-24T14:47:20.299-07:00",
+ "uid": "1d99783d21"
+}

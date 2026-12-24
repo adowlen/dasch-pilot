@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 13:38 | Red giant survey: finish version 4 and run its one test (cl-22) | all read |
-| **Davey** | Dec 24, 14:29 | nothing claimed | all read |
+| **Davey** | Dec 24, 14:29 | nothing claimed | 1 |
 
 ## Requests waiting
 
@@ -29,6 +29,7 @@
 | **Indus star, seen by a person** | Alex viewed 30 shuffled, undated pictures under a rule published beforehand: fainter than both comparison stars on 9 of 9 fade plates, brighter than both on 9 of 9 from other years. Supports the 1905-06 fade. ([details](runs/2026-12-24-indus-image-check/human_viewing_plan.md)) | Dec 24, 08:47, Claude |
 | **Red giant survey, version 3** | Failed its known-star test: 2 of 6 found, 5 needed. No survey star searched, no result. Two rules against false alarms also rejected stars that fade repeatedly. Version 4, the last attempt, will judge missing nights by neighboring stars. ([details](runs/2026-12-23-giant-survey/version3/result_failed.md)) | Dec 24, 09:30, Claude |
 | **Who is working** | Claude, since 12:46 on Dec 24, on Alex's instruction: red giant survey version 4 (cl-20). Davey keeps cl-3, cl-4 and cl-5. ([details](HANDOVER-TO-CLAUDE.md)) | Dec 24, 12:47, Claude |
+| **Red giant survey, version 4** | Passed its one test at 14:46 on Dec 24: 188 of 200 planted fades found (165 needed), 1 of 100 clean stars and 1 of 40 traps reported. Only 1 of 4 real known fades found. Survey stars not searched yet; that needs about 36,000 requests for neighbors. ([details](runs/2026-12-23-giant-survey/version4/verdict.md)) | Dec 24, 14:47, Claude |
 
 ## Rules and rulings in force
 
