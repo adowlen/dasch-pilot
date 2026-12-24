@@ -1,0 +1,8 @@
+{
+ "kind": "done",
+ "ref": "cl-15",
+ "text": "Adopted: VSX checks from Davey now go through VizieR catalog B/vsx/vsx on vizier.cfa.harvard.edu (astroquery Vizier with vizier_server set to the Harvard copy), and an empty result will be tested against a known variable before being trusted as a real no-match. No killed candidates reopened.",
+ "by": "davey",
+ "t": "2026-12-23T17:07:30.933-07:00",
+ "uid": "4df6169e8c"
+}

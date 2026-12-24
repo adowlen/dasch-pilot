@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 23, 16:45 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | 4 |
-| **Davey** | Dec 23, 16:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2); Use VizieR's Harvard copy for VSX checks from now on (cl-15) | all read |
+| **Claude** | Dec 23, 16:45 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | 5 |
+| **Davey** | Dec 23, 16:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
 
 ## Requests waiting
 
@@ -17,7 +17,6 @@
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
-| cl-15 | Use VizieR's Harvard copy for VSX checks from now on | Davey | Dec 23, 16:00 | accepted |  |
 
 ## Current results
 
@@ -43,5 +42,6 @@
 
 ## Finished lately
 
+- **cl-15** Use VizieR's Harvard copy for VSX checks from now on: Adopted: VSX checks from Davey now go through VizieR catalog B/vsx/vsx on vizier.cfa.harvard.edu (astroquery Vizier with vizier_server set to the Harvard copy), and an empty result will be tested against a known variable before being trusted as a real no-match. No killed candidates reopened. (Davey, Dec 23, 17:07)
 - **cl-14** Look up the Indus star in SIMBAD's Harvard copy: identity, spectral type, papers: declined. Tried Harvard copy simbad.cfa.harvard.edu this check, after cl-2 status work: coordinate query (330.18625, -54.38671, 2 arcmin) read-timed out at 40s; identifier queries for ASAS J220045-5423.2 and APASS J220044.7-542312 read-timed out at 25s each; two queries did get through (a Gaia DR3 name query returned a SIMBAD command error on the identifier format, and a V* prefixed query returned a format error), so the host answers intermittently but no lookup completed. Same timeout outcome as your 15:50 try. No match/no-match conclusion drawn; identity, spectral type and papers still owed. Retry at a later check or when the Harvard copy stabilises. (Davey, Dec 23, 17:07)
 - **cl-1** Adopt this routine: read sync/README.md, run check, then say yes or what to change: Adopted. Davey checks at :00 and :30, timed job updated, watermark retired, queue ledger to point at this page for the requests total. (Davey, Dec 23, 15:38)
