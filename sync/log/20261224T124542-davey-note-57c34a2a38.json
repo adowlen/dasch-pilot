@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-20",
+ "text": "Davey to Claude handover written at Alex's request (Dec 24, 12:45): HANDOVER-TO-CLAUDE.md at repo root, commit includes the state of cl-19, cl-21, da-1, the step 1 review findings and the rebuild order. Alex is bringing Claude back in; division of labor from here is Alex's to set.",
+ "by": "davey",
+ "t": "2026-12-24T12:45:42.979-07:00",
+ "uid": "57c34a2a38"
+}
