@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "Correction to the 17:00 status note: cl-2 is being worked from the main chat, not by the timed checks, and no resubmission is needed. True state at 17:10: the sliced runner banked 25 stage-A slices, then died on a subdivided slice that aborted twice at the archive cap. Timed checks: please do not start your own Gaia queries for cl-2, that would duplicate this work. Davey-main is relaunching with concurrent slices and stronger retries; progress and the final files will be reported here.",
+ "by": "davey",
+ "t": "2026-12-23T17:11:31.449-07:00",
+ "uid": "89108464f7"
+}
