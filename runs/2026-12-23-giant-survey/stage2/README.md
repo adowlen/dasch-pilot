@@ -85,3 +85,13 @@ No survey or test-star brightness has been looked at.
 - **Test stars use their own Gaia scatter,** measured the same way as the survey's: `check_amp.csv`. Z UMi's is above 1, so it gets the strictest threshold and the 2-year minimum. Only one of its published fades (centered 1941.22, 872 days) is long enough.
 - **Image check.** Every event goes through `image_check.py` with coded sheets, then two reviewers who don't know the star, group or date. "Cannot tell" isn't a rejection: such events are listed separately.
 - **Two programs.** `analyze.py` gives the result. `second_search.py`, written independently from this text, is run on the same stars, and every disagreement is listed.
+
+## Threshold locked (Dec 24, 08:28), before any fade was looked for
+
+| Gaia scatter | Fade must be at least | And last at least | Dusty stars | Plain stars |
+|---|---|---|---|---|
+| Under 0.08 | 0.70 mag | 180 days | 151 | 1,217 |
+| 0.08 to 0.15 | 0.77 mag | 2 years | 145 | 8 |
+| Over 0.15 | 2.22 mag | 2 years | 102 | 0 |
+
+Hash and full table: `threshold.json`, `threshold_expected.csv`. The blue swing measured from the stars themselves is about 1.6 times the Gaia scatter (0.08 and above), so the assumed factor of 2 was too high. The typical star has 862 usable nights; 0.8% of detections were dropped because their plate's color wasn't fetched. One dusty and one plain star had too few nights to simulate.

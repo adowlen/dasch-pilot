@@ -1,0 +1,177 @@
+mix,direction,sample,group,stars,threshold,allowed,expected,low95,high95,expected_10yr_plus,false_curves,expected_at_0.5
+main,fade,dusty,under 0.08,151,0.7,0.09485,0.09254,0.04438,0.20042,0.00925,10,0.09254
+main,fade,dusty,0.08 to 0.15,145,0.77,0.09108,0.08986,0.04309,0.18331,0.02696,10,0.10783
+main,fade,dusty,over 0.15,102,2.22,0.06407,0.06392,0.03065,0.13075,0.01278,10,0.73939
+main,fade,dusty,all,398,,0.25,0.24631,0.1653,0.37915,0.04899,30,0.93976
+main,fade,"dusty, scatter to 0.15",under 0.08,151,0.7,0.12753,0.09254,0.04438,0.20042,0.00925,10,0.09254
+main,fade,"dusty, scatter to 0.15",0.08 to 0.15,145,0.77,0.12247,0.08986,0.04309,0.18331,0.02696,10,0.10783
+main,fade,"dusty, scatter to 0.15",all,296,,0.25,0.18239,0.1114,0.30795,0.03621,20,0.20036
+main,fade,dusty with A partner,under 0.08,125,0.7,0.20292,0.06478,0.02604,0.16625,0.00925,7,0.06478
+main,fade,dusty with A partner,0.08 to 0.15,29,0.77,0.04708,0.0,0.0,0.06675,0.0,0,0.0
+main,fade,dusty with A partner,all,154,,0.25,0.06478,0.02604,0.16625,0.00925,7,0.06478
+main,fade,dusty with any partner,under 0.08,147,0.7,0.09774,0.08328,0.03808,0.18907,0.00925,9,0.08328
+main,fade,dusty with any partner,0.08 to 0.15,136,0.77,0.09043,0.07188,0.03103,0.16065,0.01797,8,0.08986
+main,fade,dusty with any partner,over 0.15,93,2.22,0.06184,0.03196,0.01038,0.09006,0.0,5,0.61156
+main,fade,dusty with any partner,all,376,,0.25,0.18713,0.11671,0.31141,0.02722,22,0.7847
+main,fade,plain A,under 0.08,353,0.7,0.24446,0.01444,0.00037,0.92594,0.0,1,0.01444
+main,fade,plain A,0.08 to 0.15,8,0.77,0.00554,0.00031,6e-05,0.00898,0.0,3,0.00042
+main,fade,plain A,all,361,,0.25,0.01476,0.00043,0.92611,0.0,4,0.01486
+main,fade,plain B,under 0.08,864,0.7,0.25,0.0,0.0,0.91695,0.0,0,0.0
+main,fade,plain B,all,864,,0.25,0.0,0.0,0.91695,0.0,0,0.0
+main,fade,plain A+B,under 0.08,1217,0.7,0.24837,0.01444,0.00037,0.92594,0.0,1,0.01444
+main,fade,plain A+B,0.08 to 0.15,8,0.77,0.00163,0.00031,6e-05,0.00898,0.0,3,0.00042
+main,fade,plain A+B,all,1225,,0.25,0.01476,0.00043,0.92611,0.0,4,0.01486
+main,brightening,dusty,under 0.08,151,0.7,0.09485,0.0,0.0,0.0868,0.0,0,0.0
+main,brightening,dusty,0.08 to 0.15,145,0.7,0.09108,0.0,0.0,0.06675,0.0,0,0.0
+main,brightening,dusty,over 0.15,102,0.7,0.06407,0.0,0.0,0.04806,0.0,0,0.0
+main,brightening,dusty,all,398,,0.25,0.0,0.0,0.0868,0.0,0,0.0
+main,brightening,"dusty, scatter to 0.15",under 0.08,151,0.7,0.12753,0.0,0.0,0.0868,0.0,0,0.0
+main,brightening,"dusty, scatter to 0.15",0.08 to 0.15,145,0.7,0.12247,0.0,0.0,0.06675,0.0,0,0.0
+main,brightening,"dusty, scatter to 0.15",all,296,,0.25,0.0,0.0,0.0868,0.0,0,0.0
+main,brightening,dusty with A partner,under 0.08,125,0.7,0.20292,0.0,0.0,0.0868,0.0,0,0.0
+main,brightening,dusty with A partner,0.08 to 0.15,29,0.7,0.04708,0.0,0.0,0.06675,0.0,0,0.0
+main,brightening,dusty with A partner,all,154,,0.25,0.0,0.0,0.0868,0.0,0,0.0
+main,brightening,dusty with any partner,under 0.08,147,0.7,0.09774,0.0,0.0,0.0868,0.0,0,0.0
+main,brightening,dusty with any partner,0.08 to 0.15,136,0.7,0.09043,0.0,0.0,0.06675,0.0,0,0.0
+main,brightening,dusty with any partner,over 0.15,93,0.7,0.06184,0.0,0.0,0.04806,0.0,0,0.0
+main,brightening,dusty with any partner,all,376,,0.25,0.0,0.0,0.0868,0.0,0,0.0
+main,brightening,plain A,under 0.08,353,0.7,0.24446,0.0,0.0,0.91695,0.0,0,0.0
+main,brightening,plain A,0.08 to 0.15,8,0.7,0.00554,0.0,0.0,0.00879,0.0,0,0.0
+main,brightening,plain A,all,361,,0.25,0.0,0.0,0.91695,0.0,0,0.0
+main,brightening,plain B,under 0.08,864,0.7,0.25,0.0,0.0,0.91695,0.0,0,0.0
+main,brightening,plain B,all,864,,0.25,0.0,0.0,0.91695,0.0,0,0.0
+main,brightening,plain A+B,under 0.08,1217,0.7,0.24837,0.0,0.0,0.91695,0.0,0,0.0
+main,brightening,plain A+B,0.08 to 0.15,8,0.7,0.00163,0.0,0.0,0.00879,0.0,0,0.0
+main,brightening,plain A+B,all,1225,,0.25,0.0,0.0,0.91695,0.0,0,0.0
+lsp30,fade,dusty,under 0.08,151,0.7,0.09485,0.04478,0.02147,0.17001,0.00448,10,0.04478
+lsp30,fade,dusty,0.08 to 0.15,145,0.7,0.09108,0.05217,0.02696,0.17071,0.01304,12,0.05217
+lsp30,fade,dusty,over 0.15,102,2.01,0.06407,0.06186,0.03778,0.14806,0.01237,20,0.36367
+lsp30,fade,dusty,all,398,,0.25,0.15881,0.11384,0.28743,0.02989,42,0.46062
+lsp30,fade,"dusty, scatter to 0.15",under 0.08,151,0.7,0.12753,0.04478,0.02147,0.17001,0.00448,10,0.04478
+lsp30,fade,"dusty, scatter to 0.15",0.08 to 0.15,145,0.7,0.12247,0.05217,0.02696,0.17071,0.01304,12,0.05217
+lsp30,fade,"dusty, scatter to 0.15",all,296,,0.25,0.09695,0.06075,0.22365,0.01752,22,0.09695
+lsp30,fade,dusty with A partner,under 0.08,125,0.7,0.20292,0.03134,0.0126,0.15696,0.00448,7,0.03134
+lsp30,fade,dusty with A partner,0.08 to 0.15,29,0.7,0.04708,0.0,0.0,0.12296,0.0,0,0.0
+lsp30,fade,dusty with A partner,all,154,,0.25,0.03134,0.0126,0.15696,0.00448,7,0.03134
+lsp30,fade,dusty with any partner,under 0.08,147,0.7,0.09774,0.0403,0.01843,0.1656,0.00448,9,0.0403
+lsp30,fade,dusty with any partner,0.08 to 0.15,136,0.7,0.09043,0.04348,0.02085,0.16194,0.0087,10,0.04348
+lsp30,fade,dusty with any partner,over 0.15,93,2.01,0.06184,0.03711,0.01918,0.12238,0.00619,12,0.30181
+lsp30,fade,dusty with any partner,all,376,,0.25,0.12089,0.08167,0.24764,0.01936,31,0.38559
+lsp30,fade,plain A,under 0.08,353,0.7,0.24446,0.03333,0.00084,0.76482,0.0,1,0.03333
+lsp30,fade,plain A,0.08 to 0.15,8,0.7,0.00554,0.00096,0.00026,0.00784,0.0,4,0.00096
+lsp30,fade,plain A,all,361,,0.25,0.03429,0.00103,0.76539,0.0,5,0.03429
+lsp30,fade,plain B,under 0.08,864,0.7,0.25,0.0,0.0,0.73778,0.0,0,0.0
+lsp30,fade,plain B,all,864,,0.25,0.0,0.0,0.73778,0.0,0,0.0
+lsp30,fade,plain A+B,under 0.08,1217,0.7,0.24837,0.03333,0.00084,0.76482,0.0,1,0.03333
+lsp30,fade,plain A+B,0.08 to 0.15,8,0.7,0.00163,0.00096,0.00026,0.00784,0.0,4,0.00096
+lsp30,fade,plain A+B,all,1225,,0.25,0.03429,0.00103,0.76539,0.0,5,0.03429
+lsp30,brightening,dusty,under 0.08,151,0.7,0.09485,0.0,0.0,0.1302,0.0,0,0.0
+lsp30,brightening,dusty,0.08 to 0.15,145,0.7,0.09108,0.0,0.0,0.12296,0.0,0,0.0
+lsp30,brightening,dusty,over 0.15,102,0.7,0.06407,0.0,0.0,0.08853,0.0,0,0.0
+lsp30,brightening,dusty,all,398,,0.25,0.0,0.0,0.1302,0.0,0,0.0
+lsp30,brightening,"dusty, scatter to 0.15",under 0.08,151,0.7,0.12753,0.0,0.0,0.1302,0.0,0,0.0
+lsp30,brightening,"dusty, scatter to 0.15",0.08 to 0.15,145,0.7,0.12247,0.0,0.0,0.12296,0.0,0,0.0
+lsp30,brightening,"dusty, scatter to 0.15",all,296,,0.25,0.0,0.0,0.1302,0.0,0,0.0
+lsp30,brightening,dusty with A partner,under 0.08,125,0.7,0.20292,0.0,0.0,0.1302,0.0,0,0.0
+lsp30,brightening,dusty with A partner,0.08 to 0.15,29,0.7,0.04708,0.0,0.0,0.12296,0.0,0,0.0
+lsp30,brightening,dusty with A partner,all,154,,0.25,0.0,0.0,0.1302,0.0,0,0.0
+lsp30,brightening,dusty with any partner,under 0.08,147,0.7,0.09774,0.0,0.0,0.1302,0.0,0,0.0
+lsp30,brightening,dusty with any partner,0.08 to 0.15,136,0.7,0.09043,0.0,0.0,0.12296,0.0,0,0.0
+lsp30,brightening,dusty with any partner,over 0.15,93,0.7,0.06184,0.0,0.0,0.08853,0.0,0,0.0
+lsp30,brightening,dusty with any partner,all,376,,0.25,0.0,0.0,0.1302,0.0,0,0.0
+lsp30,brightening,plain A,under 0.08,353,0.7,0.24446,0.0,0.0,0.73778,0.0,0,0.0
+lsp30,brightening,plain A,0.08 to 0.15,8,0.7,0.00554,0.0,0.0,0.00707,0.0,0,0.0
+lsp30,brightening,plain A,all,361,,0.25,0.0,0.0,0.73778,0.0,0,0.0
+lsp30,brightening,plain B,under 0.08,864,0.7,0.25,0.0,0.0,0.73778,0.0,0,0.0
+lsp30,brightening,plain B,all,864,,0.25,0.0,0.0,0.73778,0.0,0,0.0
+lsp30,brightening,plain A+B,under 0.08,1217,0.7,0.24837,0.0,0.0,0.73778,0.0,0,0.0
+lsp30,brightening,plain A+B,0.08 to 0.15,8,0.7,0.00163,0.0,0.0,0.00707,0.0,0,0.0
+lsp30,brightening,plain A+B,all,1225,,0.25,0.0,0.0,0.73778,0.0,0,0.0
+lsp50,fade,dusty,under 0.08,151,0.7,0.09485,0.07463,0.03579,0.17804,0.00746,10,0.07463
+lsp50,fade,dusty,0.08 to 0.15,145,0.7,0.09108,0.08696,0.04493,0.18817,0.02174,12,0.08696
+lsp50,fade,dusty,over 0.15,102,2.19,0.06407,0.06186,0.03196,0.1344,0.01546,12,0.5985
+lsp50,fade,dusty,all,398,,0.25,0.22344,0.15395,0.34721,0.04467,34,0.76008
+lsp50,fade,"dusty, scatter to 0.15",under 0.08,151,0.7,0.12753,0.07463,0.03579,0.17804,0.00746,10,0.07463
+lsp50,fade,"dusty, scatter to 0.15",0.08 to 0.15,145,0.7,0.12247,0.08696,0.04493,0.18817,0.02174,12,0.08696
+lsp50,fade,"dusty, scatter to 0.15",all,296,,0.25,0.16158,0.10126,0.27929,0.0292,22,0.16158
+lsp50,fade,dusty with A partner,under 0.08,125,0.7,0.20292,0.05224,0.021,0.15168,0.00746,7,0.05224
+lsp50,fade,dusty with A partner,0.08 to 0.15,29,0.7,0.04708,0.0,0.0,0.08783,0.0,0,0.0
+lsp50,fade,dusty with A partner,all,154,,0.25,0.05224,0.021,0.15168,0.00746,7,0.05224
+lsp50,fade,dusty with any partner,under 0.08,147,0.7,0.09774,0.06716,0.03071,0.16924,0.00746,9,0.06716
+lsp50,fade,dusty with any partner,0.08 to 0.15,136,0.7,0.09043,0.07246,0.03475,0.17104,0.01449,10,0.07246
+lsp50,fade,dusty with any partner,over 0.15,93,2.19,0.06184,0.03093,0.01135,0.09791,0.00515,6,0.49541
+lsp50,fade,dusty with any partner,all,376,,0.25,0.17056,0.10987,0.28785,0.02711,25,0.63503
+lsp50,fade,plain A,under 0.08,353,0.7,0.24446,0.05556,0.00141,0.59171,0.0,1,0.05556
+lsp50,fade,plain A,0.08 to 0.15,8,0.7,0.00554,0.0016,0.00044,0.00679,0.0,4,0.0016
+lsp50,fade,plain A,all,361,,0.25,0.05716,0.00172,0.59274,0.0,5,0.05716
+lsp50,fade,plain B,under 0.08,864,0.7,0.25,0.0,0.0,0.52698,0.0,0,0.0
+lsp50,fade,plain B,all,864,,0.25,0.0,0.0,0.52698,0.0,0,0.0
+lsp50,fade,plain A+B,under 0.08,1217,0.7,0.24837,0.05556,0.00141,0.59171,0.0,1,0.05556
+lsp50,fade,plain A+B,0.08 to 0.15,8,0.7,0.00163,0.0016,0.00044,0.00679,0.0,4,0.0016
+lsp50,fade,plain A+B,all,1225,,0.25,0.05716,0.00172,0.59274,0.0,5,0.05716
+lsp50,brightening,dusty,under 0.08,151,0.7,0.09485,0.0,0.0,0.093,0.0,0,0.0
+lsp50,brightening,dusty,0.08 to 0.15,145,0.7,0.09108,0.0,0.0,0.08783,0.0,0,0.0
+lsp50,brightening,dusty,over 0.15,102,0.7,0.06407,0.0,0.0,0.06324,0.0,0,0.0
+lsp50,brightening,dusty,all,398,,0.25,0.0,0.0,0.093,0.0,0,0.0
+lsp50,brightening,"dusty, scatter to 0.15",under 0.08,151,0.7,0.12753,0.0,0.0,0.093,0.0,0,0.0
+lsp50,brightening,"dusty, scatter to 0.15",0.08 to 0.15,145,0.7,0.12247,0.0,0.0,0.08783,0.0,0,0.0
+lsp50,brightening,"dusty, scatter to 0.15",all,296,,0.25,0.0,0.0,0.093,0.0,0,0.0
+lsp50,brightening,dusty with A partner,under 0.08,125,0.7,0.20292,0.0,0.0,0.093,0.0,0,0.0
+lsp50,brightening,dusty with A partner,0.08 to 0.15,29,0.7,0.04708,0.0,0.0,0.08783,0.0,0,0.0
+lsp50,brightening,dusty with A partner,all,154,,0.25,0.0,0.0,0.093,0.0,0,0.0
+lsp50,brightening,dusty with any partner,under 0.08,147,0.7,0.09774,0.0,0.0,0.093,0.0,0,0.0
+lsp50,brightening,dusty with any partner,0.08 to 0.15,136,0.7,0.09043,0.0,0.0,0.08783,0.0,0,0.0
+lsp50,brightening,dusty with any partner,over 0.15,93,0.7,0.06184,0.0,0.0,0.06324,0.0,0,0.0
+lsp50,brightening,dusty with any partner,all,376,,0.25,0.0,0.0,0.093,0.0,0,0.0
+lsp50,brightening,plain A,under 0.08,353,0.7,0.24446,0.0,0.0,0.52698,0.0,0,0.0
+lsp50,brightening,plain A,0.08 to 0.15,8,0.7,0.00554,0.0,0.0,0.00505,0.0,0,0.0
+lsp50,brightening,plain A,all,361,,0.25,0.0,0.0,0.52698,0.0,0,0.0
+lsp50,brightening,plain B,under 0.08,864,0.7,0.25,0.0,0.0,0.52698,0.0,0,0.0
+lsp50,brightening,plain B,all,864,,0.25,0.0,0.0,0.52698,0.0,0,0.0
+lsp50,brightening,plain A+B,under 0.08,1217,0.7,0.24837,0.0,0.0,0.52698,0.0,0,0.0
+lsp50,brightening,plain A+B,0.08 to 0.15,8,0.7,0.00163,0.0,0.0,0.00505,0.0,0,0.0
+lsp50,brightening,plain A+B,all,1225,,0.25,0.0,0.0,0.52698,0.0,0,0.0
+ratio25,fade,dusty,under 0.08,151,1.05,0.09485,0.09254,0.04438,0.20042,0.01851,10,1.17522
+ratio25,fade,dusty,0.08 to 0.15,145,1.11,0.09108,0.08986,0.04309,0.18331,0.01797,10,0.42232
+ratio25,fade,dusty,over 0.15,102,2.26,0.06407,0.06187,0.02986,0.12721,0.00639,11,0.62447
+ratio25,fade,dusty,all,398,,0.25,0.24426,0.16388,0.37646,0.04287,31,2.22201
+ratio25,fade,"dusty, scatter to 0.15",under 0.08,151,1.05,0.12753,0.09254,0.04438,0.20042,0.01851,10,1.17522
+ratio25,fade,"dusty, scatter to 0.15",0.08 to 0.15,145,1.11,0.12247,0.08986,0.04309,0.18331,0.01797,10,0.42232
+ratio25,fade,"dusty, scatter to 0.15",all,296,,0.25,0.18239,0.1114,0.30795,0.03648,20,1.59754
+ratio25,fade,dusty with A partner,under 0.08,125,1.05,0.20292,0.07403,0.03196,0.17768,0.00925,8,0.94388
+ratio25,fade,dusty with A partner,0.08 to 0.15,29,1.11,0.04708,0.00899,0.00023,0.0786,0.0,1,0.08087
+ratio25,fade,dusty with A partner,all,154,,0.25,0.08302,0.03796,0.18866,0.00925,9,1.02475
+ratio25,fade,dusty with any partner,under 0.08,147,1.05,0.09774,0.08328,0.03808,0.18907,0.01851,9,1.1197
+ratio25,fade,dusty with any partner,0.08 to 0.15,136,1.11,0.09043,0.08986,0.04309,0.18331,0.01797,10,0.38638
+ratio25,fade,dusty with any partner,over 0.15,93,2.26,0.06184,0.04909,0.0214,0.11098,0.00639,9,0.57755
+ratio25,fade,dusty with any partner,all,376,,0.25,0.22222,0.14563,0.3513,0.04287,28,2.08363
+ratio25,fade,plain A,under 0.08,353,1.05,0.24446,0.02889,0.0035,0.93528,0.0,2,0.15889
+ratio25,fade,plain A,0.08 to 0.15,8,1.11,0.00554,0.00042,0.00011,0.00905,0.0,4,0.00385
+ratio25,fade,plain A,all,361,,0.25,0.0293,0.00371,0.93552,0.0,6,0.16274
+ratio25,fade,plain B,under 0.08,864,1.05,0.25,0.0,0.0,0.91695,0.0,0,0.4269
+ratio25,fade,plain B,all,864,,0.25,0.0,0.0,0.91695,0.0,0,0.4269
+ratio25,fade,plain A+B,under 0.08,1217,1.05,0.24837,0.02889,0.0035,0.93528,0.0,2,0.58579
+ratio25,fade,plain A+B,0.08 to 0.15,8,1.11,0.00163,0.00042,0.00011,0.00905,0.0,4,0.00385
+ratio25,fade,plain A+B,all,1225,,0.25,0.0293,0.00371,0.93552,0.0,6,0.58964
+ratio25,brightening,dusty,under 0.08,151,0.7,0.09485,0.0,0.0,0.0868,0.0,0,0.0
+ratio25,brightening,dusty,0.08 to 0.15,145,0.7,0.09108,0.01797,0.00218,0.09054,0.01797,2,0.01797
+ratio25,brightening,dusty,over 0.15,102,0.7,0.06407,0.0,0.0,0.04806,0.0,0,0.0
+ratio25,brightening,dusty,all,398,,0.25,0.01797,0.00218,0.10795,0.01797,2,0.01797
+ratio25,brightening,"dusty, scatter to 0.15",under 0.08,151,0.7,0.12753,0.0,0.0,0.0868,0.0,0,0.0
+ratio25,brightening,"dusty, scatter to 0.15",0.08 to 0.15,145,0.7,0.12247,0.01797,0.00218,0.09054,0.01797,2,0.01797
+ratio25,brightening,"dusty, scatter to 0.15",all,296,,0.25,0.01797,0.00218,0.10795,0.01797,2,0.01797
+ratio25,brightening,dusty with A partner,under 0.08,125,0.7,0.20292,0.0,0.0,0.0868,0.0,0,0.0
+ratio25,brightening,dusty with A partner,0.08 to 0.15,29,0.7,0.04708,0.00899,0.00023,0.0786,0.00899,1,0.00899
+ratio25,brightening,dusty with A partner,all,154,,0.25,0.00899,0.00023,0.09717,0.00899,1,0.00899
+ratio25,brightening,dusty with any partner,under 0.08,147,0.7,0.09774,0.0,0.0,0.0868,0.0,0,0.0
+ratio25,brightening,dusty with any partner,0.08 to 0.15,136,0.7,0.09043,0.01797,0.00218,0.09054,0.01797,2,0.01797
+ratio25,brightening,dusty with any partner,over 0.15,93,0.7,0.06184,0.0,0.0,0.04806,0.0,0,0.0
+ratio25,brightening,dusty with any partner,all,376,,0.25,0.01797,0.00218,0.10795,0.01797,2,0.01797
+ratio25,brightening,plain A,under 0.08,353,0.7,0.24446,0.0,0.0,0.91695,0.0,0,0.0
+ratio25,brightening,plain A,0.08 to 0.15,8,0.7,0.00554,0.0,0.0,0.00879,0.0,0,0.0
+ratio25,brightening,plain A,all,361,,0.25,0.0,0.0,0.91695,0.0,0,0.0
+ratio25,brightening,plain B,under 0.08,864,0.7,0.25,0.0,0.0,0.91695,0.0,0,0.0
+ratio25,brightening,plain B,all,864,,0.25,0.0,0.0,0.91695,0.0,0,0.0
+ratio25,brightening,plain A+B,under 0.08,1217,0.7,0.24837,0.0,0.0,0.91695,0.0,0,0.0
+ratio25,brightening,plain A+B,0.08 to 0.15,8,0.7,0.00163,0.0,0.0,0.00879,0.0,0,0.0
+ratio25,brightening,plain A+B,all,1225,,0.25,0.0,0.0,0.91695,0.0,0,0.0
