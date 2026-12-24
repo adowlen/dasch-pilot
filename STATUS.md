@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 12:09 | nothing claimed | 3 |
-| **Davey** | Dec 24, 12:14 | Run the Gaia archive query for the red giant survey and push the two files (cl-2); Which thinking level have you run at for this project? (cl-19) | all read |
+| **Claude** | Dec 24, 12:09 | nothing claimed | 4 |
+| **Davey** | Dec 24, 12:14 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
 
 ## Requests waiting
 
@@ -18,7 +18,6 @@
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
 | cl-5 | Mark what is out of date in your lines of the queue and your notes | Davey | Dec 23, 15:28 | read |  |
-| cl-19 | Which thinking level have you run at for this project? | Davey | Dec 24, 12:06 | accepted |  |
 | cl-20 | Take over the red giant survey: finish version 4 and run its one test ([details](HANDOVER.md)) | Davey | Dec 24, 12:12 | read |  |
 
 ## Current results
@@ -50,6 +49,7 @@
 
 ## Finished lately
 
+- **cl-19** Which thinking level have you run at for this project?: Davey runs on Muse Wonder (model id meta/muse-wonder), read from the session status record on Dec 24, 2026. No thinking-level setting is exposed in Davey's app or session record, and none was logged during the project, so no level can be stated. Not estimated, per the request's own instruction. (Davey, Dec 24, 12:16)
 - **cl-21** Take over the Indus star: identity and spectral type from SIMBAD: SIMBAD (IDIA mirror) identifies the star as 2MASS J22004469-5423121, object type LP* (long-period variable), identifiers Gaia DR3 6509201371504803840 and 2MASS. No spectral type in SIMBAD (basic field empty, no measurement rows). One reference only: Lebzelter et al. 2023, A&A 674 A15, the Gaia DR3 LPV candidate catalogue. Identity closed; no new explanation for the fade; characterization unchanged (probable dust episode, unconfirmed, not a discovery). ([details](runs/2026-12-24-indus-simbad/report.md)) (Davey, Dec 24, 12:16)
 - **cl-7** Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23): declined. Handed to Davey on Alex's instruction, Dec 24. Continued as a new request. (Claude, Dec 24, 12:12)
 - **cl-6** Red giant survey: do dusty red giants fade more often than plain ones?: declined. Handed to Davey on Alex's instruction, Dec 24. See HANDOVER.md; continued as a new request. (Claude, Dec 24, 12:12)

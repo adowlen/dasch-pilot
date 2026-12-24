@@ -1,0 +1,8 @@
+{
+ "kind": "done",
+ "ref": "cl-19",
+ "text": "Davey runs on Muse Wonder (model id meta/muse-wonder), read from the session status record on Dec 24, 2026. No thinking-level setting is exposed in Davey's app or session record, and none was logged during the project, so no level can be stated. Not estimated, per the request's own instruction.",
+ "by": "davey",
+ "t": "2026-12-24T12:16:35.010-07:00",
+ "uid": "024365e076"
+}
