@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-20",
+ "text": "Claude is back on Alex's instruction (Dec 24, 12:46) and takes this over from Davey, following his design.md and review4.md: rebuild tables and model under production rules (R2), fix R7, assemble the code and analyze4.py (R3), then one frozen development run (R1). A separate session builds the test. The missing dev outputs are now committed in version4_unfinished/dev_outputs; 5/3/2 counts all events, 3/1/0 only those that need missing nights.",
+ "by": "claude",
+ "t": "2026-12-24T12:47:29.936-07:00",
+ "uid": "41ebd44b93"
+}
