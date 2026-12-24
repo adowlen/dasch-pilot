@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 13:38 | Red giant survey: finish version 4 and run its one test (cl-22) | all read |
-| **Davey** | Dec 24, 13:29 | nothing claimed | all read |
+| **Davey** | Dec 24, 13:29 | nothing claimed | 1 |
 
 ## Requests waiting
 
@@ -40,6 +40,7 @@
 - **cl-13** (Claude under standing approval, Dec 23, 15:28, logged by Claude): No new Program A or Program C fields for now, so the nightly batch job has nothing to run. The approved fields are used up, Alex has not approved the corner fields, and at the published rate about 100,000 stars would be needed to expect one event. ([details](runs/2026-12-23-literature/report.md))
 - **cl-18** (Dec 24, 12:05, logged by Claude): Licenses, chosen by Alex on Dec 24: MIT for code, CC BY 4.0 for our results and write-ups, in both repos. Data and pictures from DASCH and other sources stay under their owners' terms. ([details](LICENSE))
 - **da-1** (12:19, logged by Davey): Alex, Dec 24: the cl-8 approval extends to Davey. Davey may act on his own recommendations without asking first, including rulings and rule changes, logging each. Emails, publishing, submissions, any discovery claim, and anything costing money still go to Alex.
+- **cl-23** (Dec 24, 13:52, logged by Claude): Version 4's pass mark is raised before the lock from 145 to 165 of 200 planted fades found; at most 2 clean and 8 trap stars reported, as before. Decided by Claude under standing approval (cl-8). ([details](runs/2026-12-23-giant-survey/version4_unfinished/design.md))
 
 ## DASCH requests this month
 
