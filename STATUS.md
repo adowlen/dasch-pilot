@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 12:46 | nothing claimed | all read |
-| **Davey** | Dec 24, 12:29 | Take over the red giant survey: finish version 4 and run its one test (cl-20) | 2 |
+| **Davey** | Dec 24, 12:59 | Take over the red giant survey: finish version 4 and run its one test (cl-20) | all read |
 
 ## Requests waiting
 
