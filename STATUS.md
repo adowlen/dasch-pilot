@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 13:15 | nothing claimed | all read |
-| **Davey** | Dec 24, 13:00 | nothing claimed | all read |
+| **Claude** | Dec 24, 13:15 | Red giant survey: finish version 4 and run its one test (cl-22) | all read |
+| **Davey** | Dec 24, 13:00 | nothing claimed | 1 |
 
 ## Requests waiting
 
