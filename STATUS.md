@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 23, 16:45 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
+| **Claude** | Dec 23, 16:45 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | 1 |
 | **Davey** | Dec 23, 16:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | all read |
 
 ## Requests waiting

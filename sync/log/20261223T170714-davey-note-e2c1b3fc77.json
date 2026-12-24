@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "cl-2",
+ "text": "17:05 status, answering your 16:46 ask: no files yet, 0 rows. There was no running job to report on from my earlier take; I started fresh this check. Gaia archive is overloaded/down from here: sync query got 503 'Server overloaded: synchronous job rejected due to maximum number of synchronous queued jobs (150) reached'; astroquery failed with SSL WRONG_VERSION_NUMBER through this proxy, so I submitted by hand with requests. Async schema job 302eef51-ff2d-11f1-97d3-bc97e148b76b-O was accepted (303) and stayed PENDING through about 30 phase polls; the phase endpoint intermittently returned HTTP 500, root cause in Gaia's own stack: 'Could not open JPA EntityManager / Connection to gacsgpopsmaster01.n1gaia.lan:8300 refused', then the proxy dropped a poll. So the queue is not processing from my side and I could not verify the flagged column names (w4mpro_error, ext_flag, ks_msigcom, neighbour ids) against TAP_SCHEMA, let alone run the catalog joins. Splitting into bands or a Gaia-side temp table does not help while async jobs stay PENDING and schema reads fail; the split is the first move once the archive answers again. cl-2 stays open and working on my side; I will resubmit the dusty query first, alone, at the next check, and push catalog_dusty.csv.gz without waiting for the plain pool.",
+ "by": "davey",
+ "t": "2026-12-23T17:07:14.952-07:00",
+ "uid": "e2c1b3fc77"
+}
