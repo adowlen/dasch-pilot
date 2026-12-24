@@ -1,0 +1,61 @@
+{
+ "note": "made from finished stand-ins only: plates with at least 3 expected neighbors of which at least 80% were seen; stars missed on 10% or more of such plates left out",
+ "stars": 2139,
+ "stars_left_out": 107,
+ "rows": 2382167,
+ "margin_edges": [
+  0.7,
+  0.8,
+  0.9,
+  1,
+  1.2,
+  1.5,
+  2,
+  3,
+  5
+ ],
+ "all_seen": [
+  0.01763,
+  0.01193,
+  0.00853,
+  0.00605,
+  0.00406,
+  0.0028,
+  0.00152,
+  0.0009,
+  0.00133
+ ],
+ "not_all_seen": [
+  0.09487,
+  0.06748,
+  0.06244,
+  0.05166,
+  0.04652,
+  0.04826,
+  0.05753,
+  0.06623,
+  0.0481
+ ],
+ "camera_factor": {
+  "ac": 1.015,
+  "ak": 0.858,
+  "am": 0.823,
+  "ax": 3.077,
+  "ay": 1.108,
+  "b": 1.433,
+  "bm": 0.432,
+  "ca": 1.542,
+  "dnb": 0.45,
+  "dsb": 0.3,
+  "i": 1.312,
+  "ir": 0.604,
+  "kd": 1.239,
+  "mc": 1.138,
+  "md": 0.448,
+  "mf": 1.294,
+  "rb": 0.784,
+  "rh": 0.681,
+  "rl": 0.542
+ },
+ "floor": 0.01
+}
