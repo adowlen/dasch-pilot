@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 24, 12:09 | Red giant survey: do dusty red giants fade more often than plain ones? (cl-6); Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23) (cl-7) | all read |
-| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 2 |
+| **Davey** | Dec 24, 11:59 | Run the Gaia archive query for the red giant survey and push the two files (cl-2) | 3 |
 
 ## Requests waiting
 
@@ -44,7 +44,7 @@
 
 ## DASCH requests this month
 
-**60,611 of 100,000** (61%): Claude 34,524, Davey 26,087.
+**60,703 of 100,000** (61%): Claude 34,616, Davey 26,087.
 
 ## Finished lately
 
