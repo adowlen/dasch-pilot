@@ -76,3 +76,12 @@ Also settled, so both programs do the same: the brightest quarter rounds up; aft
 378 of the 400 dusty stars have at least one partner. Within Tier A the groups agree closely: dusty minus plain is 0.02 in blue magnitude, 0.00 in color, -0.17 in absolute K and 0.06 dex in Gaia scatter. In Tier B the dusty stars vary about 5.6 times as much (0.75 dex).
 
 The 154 is 39%, under the 70% set in the plan, so nothing found in the full sample can be credited to dust; only the Tier A comparison can speak to that. The dusty list was frozen first (07:39) and its light curves downloaded while the plain list was still being built. The plain list was chosen from catalog values only, and no curve had been opened.
+
+## Settled before the threshold is locked (Dec 24, 08:07)
+
+No survey or test-star brightness has been looked at.
+
+- **The shallowest fade that counts is now 0.7 mag, not 0.5.** On 940 stars from earlier, finished searches, the final code reported two fades, 0.63 and 0.64 mag deep. At that rate about 3 false alarms would be expected among these 1,626 stars, and the pulsator simulation can't see them. At 0.7 mag there were none in 940, which still allows up to about 5 in 1,626 at 95% confidence, so every event must also pass the image check. The search catches few 0.5 mag fades anyway.
+- **Test stars use their own Gaia scatter,** measured the same way as the survey's: `check_amp.csv`. Z UMi's is above 1, so it gets the strictest threshold and the 2-year minimum. Only one of its published fades (centered 1941.22, 872 days) is long enough.
+- **Image check.** Every event goes through `image_check.py` with coded sheets, then two reviewers who don't know the star, group or date. "Cannot tell" isn't a rejection: such events are listed separately.
+- **Two programs.** `analyze.py` gives the result. `second_search.py`, written independently from this text, is run on the same stars, and every disagreement is listed.

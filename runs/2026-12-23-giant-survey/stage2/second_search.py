@@ -1,5 +1,6 @@
 """Second, independent fade search, written only from the plan (version 2) and the stage-2 rules,
-including "Fixes after a hostile review of the code" (items 1, 2, 3 and 5).
+including "Fixes after a hostile review of the code" (items 2, 3 and 5)
+and "Camera zero points, corrected again".
 It exists to be compared with the first program, so it shares no code with it and was written without reading it.
 
   python3 -I second_search.py search   --samples samples.csv --tables tables --key samples_key.csv --out events2.csv
@@ -10,12 +11,11 @@ It exists to be compared with the first program, so it shares no code with it an
   python3 -I second_search.py selftest
 
 HOW THE PLAN WAS READ (each can be changed on the command line where a flag is named)
- R1  Camera = the series column. A camera with under 20 ok plates is dropped. Its plates still serve as neighbors of other
-     cameras' plates in R2 (--neighbors used: they don't).
- R2  A plate "counts" if at least 5 ok plates of other cameras lie within 200 days of it, before or after, 200 included.
-     Its difference = its magnitude - the plain median of ALL those neighbors. A camera with 20 or more counting plates is
-     shifted by minus the median of its differences; otherwise it stays unshifted. One pass, all from the original
-     magnitudes, every camera at once. (So two cameras that differ by D each move by D, and end up differing by -D.)
+ R1  Camera = the series column. A camera with under 20 ok plates is dropped first and takes no part in anything.
+ R2  The camera with most plates (ties: alphabetical) never moves. The others, most plates first (ties: alphabetical), are
+     each moved by minus the median of (plate - plain median of its neighbors); neighbors = plates of all other kept
+     cameras within 200 days, 200 included, at least 5 of them. A camera with under 20 plates that have neighbors stays
+     put, but still serves as a neighbor. Magnitudes are updated after each camera; 5 passes through the list.
  R3  Night = the night column. Its magnitude is the plain median of its shifted plates, all cameras together (mean of the
      middle two when even). Its time is the mean jd of its plates. It counts for every camera that contributed to it.
  R4  Run = consecutive usable nights. Length = last night's time - first night's time, 180 days to 25 x 365.25 days,
@@ -36,20 +36,21 @@ HOW THE PLAN WAS READ (each can be changed on the command line where a flag is n
      10% of the mean spacing. A gap of two cycles doesn't fit. The star is flagged in both outputs, not deleted.
  R15 Second camera: of the plates on the run's nights (shifted magnitudes, plates not nights), the camera with most plates
      is left out; median of the rest - base must be >= depth / 2. If cameras tie for most, it must hold leaving out each.
- R16 A fade failing R15 is discarded, and "elsewhere" means runs sharing no night with it (--after-fail next: any other
-     run, overlapping ones too). It doesn't use up one of the 8.
+ R16 A fade failing R15 is discarded, and the search goes on among runs that share no night with it. A run may not jump
+     over it. It doesn't use up one of the 8.
  R13 Planted fade: a flat drop added to every ok plate inside a window [t, t + length]; t uniform so the window fits
      between the first and last ok plate; plates then fainter than their own limit are lost; zero points and nights are
      then made again. A star whose record is shorter than the window counts as a miss.
  R14 Caught = any reported fade (up to 8) shares time with the window (loose), or shares at least half of the longer of
      the two (strict). Both are given, and also how often the unplanted star already has a fade there.
 
-All magnitudes are held as whole numbers of 1/32000 mag, so medians, MADs and limits are exact, with no rounding slack."""
+Magnitudes are whole numbers of 2^-20 thousandths. Each camera shift is rounded to 2^-16 of a thousandth (repeated halving
+would otherwise never end); every median, MAD and limit after that is exact, with no rounding slack."""
 import argparse, glob, gzip, io, json, os, sys, time
 import numpy as np, pandas as pd
 from numba import njit
 
-U = 32000                     # integer units per magnitude: thousandths, with room to halve five times
+U, FINE = 1000 << 20, 16      # integer units per magnitude; shifts are rounded to multiples of FINE
 YEAR, DAYS_MIN, DAYS_MAX = 365.25, 180.0, 25 * 365.25
 DEPTHS, LENGTHS = (.5, 1., 2.), (.5, 1., 3., 8., 15.)
 KEEP = 8
@@ -66,31 +67,41 @@ def imedian(v):
 
 
 @njit(cache=True)
-def _differences(jd, m, cam, ref):
-    """plate - median of neighbors, for plates sorted by time; ok = has 5 neighbors"""
-    n = len(m); d = np.zeros(n, np.int64); ok = np.zeros(n, np.bool_); lo = hi = 0
+def _align(jd, m, cam, turn):
+    """Moves cameras in place; plates sorted by time, turn = cameras in order, reference first. Returns counting plates."""
+    n = len(m); lo = np.zeros(n, np.int64); hi = np.zeros(n, np.int64); a = b = 0; count = np.zeros(len(turn), np.int64); d = np.empty(n, np.int64); v = np.empty(n, np.int64)
     for p in range(n):
-        while jd[p] - jd[lo] > 200.0: lo += 1
-        while hi < n and jd[hi] - jd[p] <= 200.0: hi += 1
-        v = np.array([m[q] for q in range(lo, hi) if cam[q] != cam[p] and ref[q]], np.int64); k = len(v)
-        if k >= 5: v.sort(); ok[p] = True; d[p] = m[p] - (v[(k - 1) // 2] + v[k // 2]) // 2
-    return d, ok
+        while jd[p] - jd[a] > 200.0: a += 1
+        while b < n and jd[b] - jd[p] <= 200.0: b += 1
+        lo[p] = a; hi[p] = b
+    for sweep in range(5):
+        for t in range(1, len(turn)):
+            c = turn[t]; g = 0
+            for p in range(n):
+                if cam[p] != c: continue
+                k = 0
+                for q in range(lo[p], hi[p]):
+                    if cam[q] != c: v[k] = m[q]; k += 1
+                if k < 5: continue
+                w = np.sort(v[:k]); d[g] = m[p] - (w[(k - 1) // 2] + w[k // 2]) // 2; g += 1
+            count[t] = g
+            if g < 20: continue
+            w = np.sort(d[:g]); shift = ((w[(g - 1) // 2] + w[g // 2]) // 2 + FINE // 2) // FINE * FINE
+            for p in range(n):
+                if cam[p] == c: m[p] -= shift
+    return count
 
 
-def build_nights(t, neighbors='all', cameras=None):
+def build_nights(t, cameras=None):
     """t: usable rows with jd, night, series, mag. Returns T night time, X integer magnitude, B camera bit mask, and
     F first plate of each night, M plate magnitude, C plate camera."""
-    t = t[t.mag.notna()].sort_values('jd', kind='stable'); z = np.empty(0, np.int64); none = (np.empty(0), z, z.astype(np.uint64), z, z, z)
+    t = t[t.mag.notna()].sort_values('jd', kind='stable'); z = np.empty(0, np.int64); none = (np.empty(0), z, z.astype(np.uint64), z, z, z); t = t[t.groupby('series').series.transform('size') >= 20]
     if not len(t): return none
-    cam, names = pd.factorize(t.series.astype(str), sort=True); cam = cam.astype(np.int64); n = np.bincount(cam, minlength=len(names)); used = n >= 20
+    cam, names = pd.factorize(t.series.astype(str), sort=True); cam = cam.astype(np.int64); n = np.bincount(cam); turn = np.argsort(-n, kind='stable')
     if len(names) > 64: raise ValueError('more than 64 cameras')
-    m = np.rint(t.mag.values * 1000).astype(np.int64) * (U // 1000); jd, night = t.jd.values.astype(float), t.night.values.astype(np.int64)
-    d, ok = _differences(jd, m, cam, np.ones(len(m), bool) if neighbors == 'all' else used[cam]); m = m.copy()
-    for c in np.flatnonzero(used):
-        k = (cam == c) & ok; move = -imedian(d[k]) if k.sum() >= 20 else 0; m[cam == c] += move
-        if cameras is not None: cameras.append(dict(series=names[c], plates=int(n[c]), counting=int(k.sum()), shift=move / U if k.sum() >= 20 else np.nan))
-    k = used[cam]; m, jd, night, cam = m[k], jd[k], night[k], cam[k]
-    if not len(m): return none
+    raw = np.rint(t.mag.values * 1000).astype(np.int64) * (U // 1000); m = raw.copy(); jd, night = t.jd.values.astype(float), t.night.values.astype(np.int64); count = _align(jd, m, cam, turn)
+    if cameras is not None:
+        for q, c in enumerate(turn): cameras.append(dict(series=names[c], plates=int(n[c]), counting=int(count[q]), reference=q == 0, shift=(m - raw)[cam == c][0] / U if q == 0 or count[q] >= 20 else np.nan))
     o = np.lexsort((m, night)); m, jd, night, cam = m[o], jd[o], night[o], cam[o]
     first = np.flatnonzero(np.r_[True, night[1:] != night[:-1]]); size = np.diff(np.r_[first, len(m)])
     s = m[first + (size - 1) // 2] + m[first + size // 2]; assert (s % 2 == 0).all()
@@ -122,7 +133,7 @@ def _kth_out(tree, top, k):           # same for nights outside; ranks past the 
 @njit(cache=True)
 def _search(T, X, B, S, order, rank, min_depth, qmode, one_sided, min_days):
     """Every allowed run (i, j, depth). S = X sorted, order/rank = positions."""
-    n = len(X); q25 = 8000; out = []
+    n = len(X); q25 = U // 4; out = []
     if n < 15: return out
     size = 1
     while size <= n: size *= 2
@@ -193,15 +204,13 @@ def _second_camera(X, F, M, C, i, j, depth):
     return True
 
 
-def pick(N, runs, after_fail='block', keep=KEEP):
+def pick(N, runs, keep=KEEP):
     """deepest first, no shared nights, each confirmed by a second camera; returns the fades and how many were discarded"""
     got = []; bad = 0; r = runs[np.lexsort((runs[:, 0], -(runs[:, 1] - runs[:, 0]), -runs[:, 2]))]
     while len(r) and len(got) < keep:
         i, j, d = r[0]
         if _second_camera(N[1], *N[3:], i, j, d): got.append((int(i), int(j)))
-        else:
-            bad += 1
-            if after_fail == 'next': r = r[1:]; continue
+        else: bad += 1
         r = r[(r[:, 1] < i) | (r[:, 0] > j)]
     return got, bad
 
@@ -238,7 +247,7 @@ def run_search(a):
     t0 = time.time(); E, Q = [], []; opt = (a.min_depth, QM[a.quarter], a.one_sided_flanks)
     Z = []
     for code, amp in codes_with_tables(a)[['code', 'amp_']].itertuples(index=False):
-        g = load(a.tables, code); cams = []; N = build_nights(g, a.neighbors, cams); T, X, B = N[:3]; r = allowed(N, *opt, least_days(amp)); p, bad = pick(N, r, a.after_fail); per = periodic(T, p); Z += [dict(code=code, **c) for c in cams]
+        g = load(a.tables, code); cams = []; N = build_nights(g, cams); T, X, B = N[:3]; r = allowed(N, *opt, least_days(amp)); p, bad = pick(N, r); per = periodic(T, p); Z += [dict(code=code, **c) for c in cams]
         Q.append(dict(code=code, amp=amp, plates=len(g), nights=len(X), allowed_runs=len(r), one_camera_discards=bad, fades=len(p), periodic=per))
         for k, (i, j) in enumerate(p): E.append(dict(code=code, order=k + 1, **describe(T, X, B, i, j, opt[1]), periodic=per))
     E = pd.DataFrame(E, columns=['code', 'order', 'start', 'end', 'depth', 'nights', 'base', 'scatter', 'cameras', 'quarter', 'before', 'after', 'start_jd', 'end_jd', 'years', 'periodic']); Q = pd.DataFrame(Q); E.to_csv(a.out, index=False)
@@ -264,14 +273,14 @@ def run_plant(a):
     c0 = time.time(); S = codes_with_tables(a); opt = (a.min_depth, QM[a.quarter], a.one_sided_flanks); out = []
     for code, amp in S[['code', 'amp_']].itertuples(index=False):
         g = load(a.tables, code); rng = np.random.default_rng([a.seed, *code.encode()])
-        N = build_nights(g, a.neighbors); T0 = N[0]; p0 = pick(N, allowed(N, *opt, least_days(amp)), a.after_fail)[0]
+        N = build_nights(g); T0 = N[0]; p0 = pick(N, allowed(N, *opt, least_days(amp)))[0]
         for depth in a.depths:
             for yrs in a.lengths:
                 for rep in range(a.reps):
                     u = rng.random(); room = np.ptp(g.jd.values) - yrs * YEAR if len(g) else -1; q = dict(code=code, depth=depth, years=yrs, rep=rep, caught=False, strict=False, already=False, start=np.nan)
                     if room >= 0:
-                        t0 = g.jd.min() + u * room; t1 = t0 + yrs * YEAR; N = build_nights(plant(g, t0, yrs * YEAR, depth), a.neighbors)
-                        q['caught'], q['strict'] = shares(N[0], pick(N, allowed(N, *opt, least_days(amp)), a.after_fail)[0], t0, t1); q['already'] = shares(T0, p0, t0, t1)[0]; q['start'] = round(float(to_year(t0)), 4)
+                        t0 = g.jd.min() + u * room; t1 = t0 + yrs * YEAR; N = build_nights(plant(g, t0, yrs * YEAR, depth))
+                        q['caught'], q['strict'] = shares(N[0], pick(N, allowed(N, *opt, least_days(amp)))[0], t0, t1); q['already'] = shares(T0, p0, t0, t1)[0]; q['start'] = round(float(to_year(t0)), 4)
                     out.append(q)
     D = pd.DataFrame(out)
     if a.by: D = D.merge(S[['code', *a.by]], on='code')
@@ -329,20 +338,22 @@ def run_standin(a):
 
 
 # ---------------------------------------------------------------- tests on made-up curves
-def slow(rows, neighbors='all', min_depth=.5, qmode=0, one_sided=False, min_days=180, after_fail='block'):
+def slow(rows, min_depth=.5, qmode=0, one_sided=False, min_days=180):
     """The definition written out with exact fractions, from raw rows to final fades. Shares nothing with the fast code."""
     from fractions import Fraction as Fr
     def med(v): v = sorted(v); n = len(v); return v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2
-    rows = [(jd, nt, s, Fr(round(m * 1000), 1000)) for jd, nt, s, m in rows]; cams = {r[2]: sum(q[2] == r[2] for q in rows) for r in rows}; shift = {}
-    for c in cams:
+    rows = [[jd, nt, s, Fr(round(m * 1000), 1000)] for jd, nt, s, m in rows]; size = {r[2]: sum(q[2] == r[2] for q in rows) for r in rows}
+    rows = [r for r in rows if size[r[2]] >= 20]; turn = sorted({r[2] for r in rows}, key=lambda c: (-size[c], c))
+    for c in turn[1:] * 5:
         dif = []
         for r in rows:
-            near = [q[3] for q in rows if q[2] != c and abs(q[0] - r[0]) <= 200 and (neighbors == 'all' or cams[q[2]] >= 20)]
+            near = [q[3] for q in rows if q[2] != c and abs(q[0] - r[0]) <= 200]
             if r[2] == c and len(near) >= 5: dif.append(r[3] - med(near))
-        shift[c] = med(dif) if len(dif) >= 20 else 0
+        if len(dif) >= 20:
+            move = Fr((med(dif) * 1000 * 2**16 + Fr(1, 2)).__floor__(), 1000 * 2**16)
+            for r in rows: r[3] -= move * (r[2] == c)
     by = {}
-    for jd, nt, s, m in rows:
-        if cams[s] >= 20: by.setdefault(nt, []).append((jd, s, m - shift[s]))
+    for jd, nt, s, m in rows: by.setdefault(nt, []).append((jd, s, m))
     N = [(sum(p[0] for p in v) / len(v), med([p[2] for p in v]), v) for _, v in sorted(by.items())]; out = []; lim, half = Fr(1, 4), Fr(str(min_depth)); normal = {}
     for i in range(len(N)):
         for j in range(i, len(N)):
@@ -357,7 +368,7 @@ def slow(rows, neighbors='all', min_depth=.5, qmode=0, one_sided=False, min_days
         good = all(med([p[2] for p in pl if p[1] != c]) - normal[i, j] >= depth / 2 for c in set(names) if names.count(c) == most)
         if good: got.append((i, j))
         else: bad += 1
-        if good or after_fail == 'block': left = [r for r in left if r[1] < i or r[0] > j]
+        left = [r for r in left if r[1] < i or r[0] > j]
     return out, got, bad
 
 
@@ -365,13 +376,13 @@ def run_selftest(a):
     from fractions import Fraction as Fr
     rng = np.random.default_rng(a.seed); t0 = time.time(); hit = runs = fails = moved = 0
     for c in range(a.n or 300):
-        n = int(rng.integers(60, 110)); span = rng.choice([1500, 3000, 9000]); jd = np.sort(rng.uniform(2.42e6, 2.42e6 + span, n)); k = rng.random(n) < .25; jd[1:][k[1:]] = np.floor(jd[:-1][k[1:]]) + .3; jd = np.sort(jd)
+        n = int(rng.integers(60, 130)); span = rng.choice([1500, 3000, 9000]); jd = np.sort(rng.uniform(2.42e6, 2.42e6 + span, n)); k = rng.random(n) < .25; jd[1:][k[1:]] = np.floor(jd[:-1][k[1:]]) + .3; jd = np.sort(jd)
         step = rng.choice([.001, .05, .25]); m = np.round((11 + rng.choice([.05, .1, .3]) * rng.standard_normal(n)) / step) * step; s = rng.choice(['a', 'b', 'c', 'mc'], n, p=[.4, .3, .2, .1]); off = dict(zip(['a', 'b', 'c', 'mc'], rng.choice([0, 0, .2, .4], 4))); m += [off[q] for q in s]
         for _ in range(int(rng.integers(0, 4))): u = jd[0] + rng.random() * span; one = rng.random() < .3; m[(jd > u) & (jd < u + rng.uniform(.07, .35) * span) & ((s == 'a') | (not one))] += rng.choice([.5, .75, 1, 2, -1])
-        d = pd.DataFrame(dict(jd=jd, night=np.floor(jd).astype(int), series=s, mag=np.round(m, 3))); opt = dict(min_depth=float(rng.choice([.5, .5, .7])), qmode=int(rng.integers(3)), one_sided=bool(rng.random() < .25), min_days=float(rng.choice([180, 180, 730.5]))); nb, af = str(rng.choice(['all', 'used'])), str(rng.choice(['block', 'next']))
-        want, chosen, bad = slow(d.values.tolist(), nb, after_fail=af, **opt); Z = []; N = build_nights(d, nb, Z); got = allowed(N, **opt)
+        d = pd.DataFrame(dict(jd=jd, night=np.floor(jd).astype(int), series=s, mag=np.round(m, 3))); opt = dict(min_depth=float(rng.choice([.5, .5, .7])), qmode=int(rng.integers(3)), one_sided=bool(rng.random() < .25), min_days=float(rng.choice([180, 180, 730.5])))
+        want, chosen, bad = slow(d.values.tolist(), **opt); Z = []; N = build_nights(d, Z); got = allowed(N, **opt)
         assert sorted((int(i), int(j), Fr(int(x), U)) for i, j, x in got) == sorted(want), f'case {c}: fast and slow differ'
-        assert pick(N, got, af) == (chosen, bad), f'case {c}: chosen fades differ'; hit += bool(chosen); runs += len(want); fails += bad > 0; moved += any(z['shift'] == z['shift'] for z in Z)
+        assert pick(N, got) == (chosen, bad), f'case {c}: chosen fades differ'; hit += bool(chosen); runs += len(want); fails += bad > 0; moved += sum(z['shift'] == z['shift'] for z in Z) > 1
     print(f'brute force: {a.n or 300} made-up stars, all identical; {moved} had shifted cameras, {hit} had fades ({runs} allowed runs), {fails} had a fade discarded by the second-camera rule; {time.time() - t0:.0f} s')
     A = pd.DataFrame(dict(code=['p', 'p', 'q', 'r', 's'], start=[1900., 1920, 1930, 1940, 1950], end=[1905., 1922, 1931, 1945, 1951], depth=[1., .6, .7, .8, .9], nights=[9, 8, 7, 6, 5]))
     C = A.copy(); C.loc[2, 'depth'] = .9; C.loc[3, 'end'] = 1943; C.loc[4, 'code'] = 't'; jd = C.assign(start=(C.start - 2000) * YEAR + 2451545, end=(C.end - 2000) * YEAR + 2451545); jd.to_csv('/dev/shm/_second_search_test.csv', index=False)
@@ -385,7 +396,7 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__.split('\n')[0]); sub = p.add_subparsers(dest='mode', required=True)
     for name in ('search', 'plant'):
         q = sub.add_parser(name); q.add_argument('--samples', required=True); q.add_argument('--tables', required=True); q.add_argument('--out', required=True); q.add_argument('--n', type=int, default=0, help='only the first n stars')
-        q.add_argument('--min-depth', type=float, default=.5); q.add_argument('--quarter', choices=list(QM), default='ceil'); q.add_argument('--key', help='file with columns code, amp'); q.add_argument('--neighbors', choices=['all', 'used'], default='all'); q.add_argument('--after-fail', choices=['block', 'next'], default='block'); q.add_argument('--one-sided-flanks', action='store_true')
+        q.add_argument('--min-depth', type=float, default=.5); q.add_argument('--quarter', choices=list(QM), default='ceil'); q.add_argument('--key', help='file with columns code, amp'); q.add_argument('--one-sided-flanks', action='store_true')
         if name == 'search': q.add_argument('--stars-out'); q.add_argument('--cameras-out')
         else: q.add_argument('--reps', type=int, default=1); q.add_argument('--seed', type=int, default=1); q.add_argument('--depths', type=float, nargs='+', default=DEPTHS); q.add_argument('--lengths', type=float, nargs='+', default=LENGTHS); q.add_argument('--by', nargs='+', help='columns of samples.csv to split the catch rate by')
     q = sub.add_parser('compare'); q.add_argument('here'); q.add_argument('there'); q.add_argument('--stars'); q.add_argument('--out'); q.add_argument('--days', type=float, default=2); q.add_argument('--dmag', type=float, default=.005); q.add_argument('--show', type=int, default=40)
