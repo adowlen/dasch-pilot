@@ -1,0 +1,20 @@
+# Stage 2 code, written before any survey data
+
+Claude, 2026-12-23 18:18. No survey star or check star had been downloaded when this was written. The tests use made-up brightness curves placed at the plate dates of 120 stars from earlier, finished searches.
+
+## Test results
+
+- **The search is exact.** It matches a plain slow version on 150 of 150 made-up stars, 88 of which had a fade.
+- **Catch rate for planted fades of 1 mag:** 21%, 30%, 44%, 64% and 70% for fades of 0.5, 1, 3, 8 and 15 years. That averages 46%, close to the 45% the plan assumed. At 0.5 mag it is only 8 to 16%, so this survey says little about shallow fades. At 2 mag it is 11 to 54%, lower than at 1 mag, probably because the star drops below the plate limit and is lost. The survey's stars may differ.
+- **Which pulsators fake a fade:** only stars with a long secondary period (250 to 1,800 days) and a large swing. With Gaia scatter of 0.08 to 0.15, 6% of them show a false fade of 0.5 mag; above 0.15, 13% do. None of the quiet, semiregular or Mira curves did. This is before the rule that sets aside equally spaced repeats, and with only a few hundred curves per type.
+
+**What that means:** the threshold will probably have to rise above 0.5 mag for the most variable stars. If so, the survey can only speak about deeper fades in those stars, and the report has to say that.
+
+## Choices the plan left open, fixed now
+
+- **Brightest quarter:** its median must be 0.25 mag fainter than the star's normal level.
+- **Camera zero points:** each camera is shifted so its median matches the star's overall median. A camera used almost only during a fade would hide it; that makes the search miss fades, not invent them.
+- **A night** is the median of its plates.
+- **Blue swing** is taken as twice the Gaia G scatter, spread by 25%.
+- **Mix of pulsator types when counting expected false events:** for stars with Gaia scatter under 0.03, half quiet, 40% semiregular and 10% long secondary; for the rest, 60% semiregular, 30% long secondary and 10% Mira. About 30% of pulsating giants are commonly said to have long secondary periods; I haven't checked that against a paper, so the result will also be given with 50%.
+- **The threshold is set separately** for Gaia scatter under 0.08, 0.08 to 0.15, and over 0.15, sharing the 0.25 allowed false events in proportion to the number of stars.

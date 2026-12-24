@@ -32,3 +32,5 @@ Blue plates only (C15), standard quality cuts, C14, wrong-date plates out. DASCH
 Two reviewers classify every event without being told which sample it came from. Rates are events divided by the summed catch rate of the stars searched. The test is a one-sided exact binomial: given all events, is the dusty share higher than its share of the summed catch rate? It is done within amplitude groups and combined. "Dusty giants fade more" needs p under 0.01 and must survive removing the expected false events. Every event is also rerun using only plates with a color term within 0.3 of zero, and must keep its depth within 0.2 mag. All events are listed with their plates and color terms.
 
 **Cost:** about 6,000 public requests, 5 at a time. Nothing here is called a discovery.
+
+**Added before any survey data, 2026-12-23 evening:** the search code, its tests and the choices this plan left open are in `stage2/README.md`.
