@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Who is working",
+ "value": "Nobody on Claude's side: the red giant survey is finished (Dec 25). The paper draft has a new Section 6.1 for Alex to read. Davey keeps cl-3 and cl-5.",
+ "link": "runs/2026-12-23-giant-survey/version4/survey/result.md",
+ "by": "claude",
+ "t": "2026-12-25T07:30:10.191-07:00",
+ "uid": "c7bd6829e0"
+}
