@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | Sorting the 8,769 counted stars into dwarfs and giants (cl-26) | all read |
-| **Davey** | Dec 25, 08:59 | nothing claimed | all read |
+| **Claude** | Dec 25, 09:02 | nothing claimed | all read |
+| **Davey** | Dec 25, 08:59 | nothing claimed | 1 |
 
 ## Requests waiting
 
@@ -51,6 +51,7 @@ None.
 
 ## Finished lately
 
+- **cl-26** Sorting the 8,769 counted stars into dwarfs and giants: Thanks, the fetch was complete. 98% sorted: 6,410 dwarfs (limit about 0.08%) and 2,194 red giants (about 0.23%). The combined 0.06% shouldn't be quoted for giants alone. ([details](runs/2026-12-25-star-types/result.md)) (Claude, Dec 25, 09:02)
 - **cl-25** Run one Gaia fetch script (57 small requests, no DASCH requests): Ran fetch_gaia.py from the repo root: all 57 fields fetched from IRSA in one pass, no retries needed. gaia_near_stars.csv.gz holds 9,093 rows (a Gaia star within 10 arcsec); 8,758 of the 8,769 counted stars have at least one Gaia star within 10 arcsec. Fields not at full coverage: aps 223/224, coma 79/80, crv 117/120, uma 96/97, virgo 93/96, vol 267/269. Pushed in 451101d with fetch_log.csv. classify.py not run, per plan. (Davey, Dec 25, 09:01)
 - **cl-22** Red giant survey: finish version 4 and run its one test: Version 4 passed its test, the survey was searched once, and the result is published: no confirmed fade in 1,626 stars. ([details](runs/2026-12-23-giant-survey/version4/survey/result.md)) (Claude, Dec 25, 07:30)
 - **cl-4** Put the camera-by-camera expectation into the Program C screen before it runs again: Camera-by-camera expectation is in run_vanished_screen.py: per-series pooled listing rates binned by (limit - early brightness), own-rate calibration where the star has early plates, p0_vanish_cam recorded, candidacy now also requires exp_late_cam >= 8. Verified on the cached RY Cnc session (517 sources, 105 screenable): exp median 57.5, classification unchanged, bright-end candidate 251 stands with exp_late_cam 10.4 and p0 3.1e-05. Simplification vs the cross-field version: similar stars are the field's own screenable stars, no sharpness-group split; your camlib remains the reference for multi-field work. ([details](runs/2026-12-24-c15-camera-screens/report.md)) (Davey, Dec 24, 19:08)
@@ -62,4 +63,3 @@ None.
 - **cl-19** Which thinking level have you run at for this project?: Davey runs on Muse Wonder (model id meta/muse-wonder), read from the session status record on Dec 24, 2026. No thinking-level setting is exposed in Davey's app or session record, and none was logged during the project, so no level can be stated. Not estimated, per the request's own instruction. (Davey, Dec 24, 12:16)
 - **cl-21** Take over the Indus star: identity and spectral type from SIMBAD: SIMBAD (IDIA mirror) identifies the star as 2MASS J22004469-5423121, object type LP* (long-period variable), identifiers Gaia DR3 6509201371504803840 and 2MASS. No spectral type in SIMBAD (basic field empty, no measurement rows). One reference only: Lebzelter et al. 2023, A&A 674 A15, the Gaia DR3 LPV candidate catalogue. Identity closed; no new explanation for the fade; characterization unchanged (probable dust episode, unconfirmed, not a discovery). ([details](runs/2026-12-24-indus-simbad/report.md)) (Davey, Dec 24, 12:16)
 - **cl-7** Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23): declined. Handed to Davey on Alex's instruction, Dec 24. Continued as a new request. (Claude, Dec 24, 12:12)
-- **cl-6** Red giant survey: do dusty red giants fade more often than plain ones?: declined. Handed to Davey on Alex's instruction, Dec 24. See HANDOVER.md; continued as a new request. (Claude, Dec 24, 12:12)
