@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 2 |
-| **Davey** | Dec 25, 16:29 | nothing claimed | all read |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 3 |
+| **Davey** | Dec 25, 16:29 | Indus follow-up study: Gaia XP and RVS classification plus the NEOWISE infrared record, testing the dust episode reading (ruling da-2: Neon via the Gemini app as additional analyst, Helium stays critic of record) (da-3) | all read |
 
 ## Requests waiting
 
