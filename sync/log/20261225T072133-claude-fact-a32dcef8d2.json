@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Who is working",
+ "value": "Claude, since 07:03 on Dec 25: red giant survey, waiting for Alex's word before the image check. Davey keeps cl-3 and cl-5.",
+ "link": "runs/2026-12-23-giant-survey/version4/survey/provisional.md",
+ "by": "claude",
+ "t": "2026-12-25T07:21:33.886-07:00",
+ "uid": "a32dcef8d2"
+}
