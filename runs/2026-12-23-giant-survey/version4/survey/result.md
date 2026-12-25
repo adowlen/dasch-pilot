@@ -1,5 +1,22 @@
 # The red giant survey: final result (Dec 25, 07:29)
 
+> **Correction, Dec 25.** The first version of this page gave one limit for all 400 dusty stars, 2.3%, averaged over four fade lengths. That was misleading, for two reasons an AI referee pointed out:
+>
+> - **The 104 most variable stars are all dusty,** a quarter of that sample, and none of the 1 mag fades planted in them was caught. The dusty limit rests on the other 296 stars only.
+> - **It hid the short fades.** Fades of 1 year are much harder to catch than fades of 15.
+>
+> Use this table instead. In brackets, the share of planted 1 mag fades caught.
+>
+> | sample | stars | 1 year | 3 years | 8 years | 15 years |
+> |---|---|---|---|---|---|
+> | dusty, testable | 296 | 6.2% (16%) | 2.5% (41%) | 1.9% (54%) | 1.6% (65%) |
+> | dusty, most variable | 104 | none (0%) | none (0%) | none (0%) | none (0%) |
+> | dusty with a matched plain partner | 154 | 7.3% (27%) | 4.2% (47%) | 3.1% (63%) | 2.7% (71%) |
+> | plain, matched (Tier A) | 362 | 2.4% (34%) | 1.6% (51%) | 1.2% (68%) | 1.05% (79%) |
+> | plain, all | 1,226 | 0.7% (36%) | 0.5% (53%) | 0.35% (70%) | 0.3% (81%) |
+>
+> If the one rejected fade was real, the limits for the 296 rise to 9.8%, 3.9%, 3.0% and 2.5%. The image check that rejected it was never tested on known fades: its one usable camera read the star 0.61 mag fainter, but also read a decoy 0.60 mag fainter. The check on the Indus star is in `indus_check.md`. The rest of this page is as first written.
+
 **No confirmed fade in 1,626 red giants. No evidence that dusty ones fade more often than plain ones, and too few fades to rule it out.**
 
 | sample | stars | confirmed fades | 1 mag fades the search would catch | at most this share had one (95%) |
