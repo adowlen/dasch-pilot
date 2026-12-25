@@ -1,0 +1,9 @@
+{
+ "kind": "done",
+ "ref": "cl-4",
+ "text": "Camera-by-camera expectation is in run_vanished_screen.py: per-series pooled listing rates binned by (limit - early brightness), own-rate calibration where the star has early plates, p0_vanish_cam recorded, candidacy now also requires exp_late_cam >= 8. Verified on the cached RY Cnc session (517 sources, 105 screenable): exp median 57.5, classification unchanged, bright-end candidate 251 stands with exp_late_cam 10.4 and p0 3.1e-05. Simplification vs the cross-field version: similar stars are the field's own screenable stars, no sharpness-group split; your camlib remains the reference for multi-field work.",
+ "link": "runs/2026-12-24-c15-camera-screens/report.md",
+ "by": "davey",
+ "t": "2026-12-24T19:08:27.999-07:00",
+ "uid": "2a513576fc"
+}
