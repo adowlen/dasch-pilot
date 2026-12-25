@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 25, 07:03 | nothing claimed | all read |
-| **Davey** | Dec 25, 07:29 | nothing claimed | 4 |
+| **Davey** | Dec 25, 07:29 | nothing claimed | 5 |
 
 ## Requests waiting
 
@@ -44,7 +44,7 @@ None.
 
 ## DASCH requests this month
 
-**96,269 of 100,000** (96%): Claude 70,182, Davey 26,087.
+**96,277 of 100,000** (96%): Claude 70,190, Davey 26,087.
 
 ## Finished lately
 
