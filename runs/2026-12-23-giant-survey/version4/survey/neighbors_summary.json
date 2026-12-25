@@ -1,0 +1,18 @@
+{
+ "set": "survey",
+ "stars": 1626,
+ "stars_settled": 1626,
+ "neighbors_of_settled": {
+  "0": 9,
+  "5": 1,
+  "8": 2,
+  "9": 5,
+  "10": 1609
+ },
+ "circles_at_hand": 19327,
+ "requests_now": {
+  "catalog_circles": 0,
+  "light_curves": 0
+ },
+ "requests_made": 0
+}
