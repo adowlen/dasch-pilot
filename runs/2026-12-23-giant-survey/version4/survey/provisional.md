@@ -1,5 +1,7 @@
 # The survey search: provisional result (Dec 25, 07:21)
 
+**Superseded by the final result in `result.md`:** the one fade was rejected by the image check.
+
 **One fade counts, in 1,626 stars.** Star G15991, 1987.22 to 1987.88, 1.03 mag, 6 nights, all detections. It has not been checked on the plate images, and its group (dusty or plain) has not been looked up. About one false alarm was expected across the survey (0.24 + 0.27 among dusty stars, 0.01 + 0.96 among plain ones), so one fade is what no real fades at all would look like.
 
 Three more fades were found but fall short of the minimum depth for their stars. None was set aside as periodic.

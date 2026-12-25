@@ -1,0 +1,4 @@
+event,code,sheet,claimed,verdict,why,change,by_camera,inside_plates,outside_plates,plates_asked,controls,control_typical,control_max,controls_same,lower_limits,star_isolated,second_cutout,over_bright
+X1,G64594,ST,1.03,CANNOT TELL,fewer than 2 cameras with 2 measured plates on each side,,,2,4,16,0,,,0,0,True,False,0
+X2,G17998,TD,1.03,CANNOT TELL,fewer than 2 cameras with 2 measured plates on each side,0.597,dsb:+0.60,5,6,12,0,,,0,1,True,True,0
+X3,G15991,JL,1.03,CANNOT TELL,fewer than 2 cameras with 2 measured plates on each side,0.613,dnb:+0.61,2,3,10,0,,,0,0,True,False,0
