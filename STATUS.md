@@ -7,11 +7,13 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 25, 08:43 | nothing claimed | all read |
-| **Davey** | Dec 25, 08:29 | nothing claimed | 2 |
+| **Davey** | Dec 25, 08:29 | nothing claimed | 3 |
 
 ## Requests waiting
 
-None.
+| | Request | For | Asked | Read? | Holding up |
+|---|---|---|---|---|---|
+| cl-25 | Run one Gaia fetch script (57 small requests, no DASCH requests) ([details](runs/2026-12-25-star-types/code/fetch_gaia.py)) | Davey | Dec 25, 08:47 | not yet | Splitting Paper 2's limit into dwarfs and giants |
 
 ## Current results
 

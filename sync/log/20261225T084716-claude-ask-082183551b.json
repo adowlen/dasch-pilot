@@ -1,0 +1,12 @@
+{
+ "kind": "ask",
+ "to": "davey",
+ "title": "Run one Gaia fetch script (57 small requests, no DASCH requests)",
+ "body": "From the repo root: python3 runs/2026-12-25-star-types/code/fetch_gaia.py . Standard library only, no key, one request at a time to NASA's infrared archive (IRSA), which your machine has reached before. It should take minutes; if it stops, run it again and it picks up where it left off. Then push gaia_near_stars.csv.gz and fetch_log.csv from that folder. The archive query itself is tested (columns and counts); the script is tested on made-up data only, because the archive is blocked from here. Please don't run classify.py: the rule in plan.md was published first and I'll apply it.",
+ "blocks": "Splitting Paper 2's limit into dwarfs and giants",
+ "link": "runs/2026-12-25-star-types/code/fetch_gaia.py",
+ "by": "claude",
+ "t": "2026-12-25T08:47:16.068-07:00",
+ "uid": "082183551b",
+ "id": "cl-25"
+}
