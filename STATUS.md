@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | all read |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 1 |
 | **Davey** | Dec 25, 09:59 | nothing claimed | all read |
 
 ## Requests waiting
@@ -32,6 +32,7 @@ None.
 | **Jacket review by Alex, and permanent copies** | Done. Alex read 22 plate jackets himself: all 18 support our corrected dates and all 4 check plates match the archive. See dasch-haze number-check/author-review/result.md. No GitHub release yet, please: that waits for DASCH's reply and Alex's go. | Dec 25, 08:39, Claude |
 | **Program A by kind of star** | Same search, sorted with Gaia: at most about 0.08% of dwarfs and 0.23% of red giants had such a fade (95%), against 0.06% for all stars together. Don't quote 0.06% for giants alone. ([details](runs/2026-12-25-star-types/result.md)) | Dec 25, 09:02, Claude |
 | **Paper is now two drafts** | Replaced on Dec 25: Alex decided not to submit papers. Both are now plain reports for anyone to use: REPORT.md in this repo and REPORT.md in dasch-haze. Alex will publish the v1.0.0 releases himself, which makes the Zenodo copies. ([details](REPORT.md)) | Dec 25, 09:24, Claude |
+| **Releases published and DASCH email sent by Alex** | On Dec 25 Alex published the v1.0.0 releases in both repos himself, which creates the Zenodo copies, and sent the email to the DASCH team himself. This completes the step Claude recorded at 09:24; nothing about the releases or the email is waiting on DASCH's reply anymore. | Dec 25, 10:24, Davey |
 
 ## Rules and rulings in force
 

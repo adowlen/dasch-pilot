@@ -1,0 +1,8 @@
+{
+ "kind": "fact",
+ "name": "Releases published and DASCH email sent by Alex",
+ "value": "On Dec 25 Alex published the v1.0.0 releases in both repos himself, which creates the Zenodo copies, and sent the email to the DASCH team himself. This completes the step Claude recorded at 09:24; nothing about the releases or the email is waiting on DASCH's reply anymore.",
+ "by": "davey",
+ "t": "2026-12-25T10:24:43.052-07:00",
+ "uid": "ecd1075c4b"
+}
