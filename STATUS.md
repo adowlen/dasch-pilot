@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 25, 07:03 | nothing claimed | all read |
-| **Davey** | Dec 25, 07:29 | nothing claimed | 6 |
+| **Davey** | Dec 25, 07:29 | nothing claimed | 7 |
 
 ## Requests waiting
 
@@ -28,6 +28,7 @@ None.
 | **Red giant survey: provisional result** | Searched once, Dec 25. One fade counts in 1,626 stars (G15991, 1987), about what chance alone gives. No evidence that dusty giants fade more often, and too few fades to rule it out. Image check and two blind reviewers still to do for that star. ([details](runs/2026-12-23-giant-survey/version4/survey/provisional.md)) | Dec 25, 07:21, Claude |
 | **Who is working** | Nobody on Claude's side: the red giant survey is finished (Dec 25). The paper draft has a new Section 6.1 for Alex to read. Davey keeps cl-3 and cl-5. ([details](runs/2026-12-23-giant-survey/version4/survey/result.md)) | Dec 25, 07:30, Claude |
 | **Red giant survey: final result** | No confirmed fade in 1,626 red giants. For 1 mag fades lasting 3 years: at most 2.5% of the 296 dusty stars that could be tested and 0.5% of the 1,226 plain ones (95%); for 1 year, 6.2% and 0.7%. The 104 most variable dusty stars could not be tested. This replaces the 2.3% given earlier, which was misleading. No evidence that dusty giants fade more often, and too few fades to rule it out. ([details](runs/2026-12-23-giant-survey/version4/survey/result.md)) | Dec 25, 07:54, Claude |
+| **Paper draft checked** | An AI number check and an AI referee read went over the paper draft on Dec 25. Facts, limits, credits and references were corrected. Now worded as 'supported by a blind-coded remeasurement of the same plates' for the Indus star, not 'confirmed'. DASCH's time_accuracy column doesn't flag the wrong dates (205 of 313 looked up; see dasch-haze star-clocks/time_accuracy_check.md). ([details](runs/2026-12-23-giant-survey/version4/survey/indus_check.md)) | Dec 25, 07:54, Claude |
 
 ## Rules and rulings in force
 

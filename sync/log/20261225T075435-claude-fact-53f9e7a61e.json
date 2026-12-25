@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Paper draft checked",
+ "value": "An AI number check and an AI referee read went over the paper draft on Dec 25. Facts, limits, credits and references were corrected. Now worded as 'supported by a blind-coded remeasurement of the same plates' for the Indus star, not 'confirmed'. DASCH's time_accuracy column doesn't flag the wrong dates (205 of 313 looked up; see dasch-haze star-clocks/time_accuracy_check.md).",
+ "link": "runs/2026-12-23-giant-survey/version4/survey/indus_check.md",
+ "by": "claude",
+ "t": "2026-12-25T07:54:35.550-07:00",
+ "uid": "53f9e7a61e"
+}
