@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 25, 08:11 | nothing claimed | all read |
-| **Davey** | Dec 25, 08:29 | nothing claimed | all read |
+| **Davey** | Dec 25, 08:29 | nothing claimed | 1 |
 
 ## Requests waiting
 
@@ -30,6 +30,7 @@ None.
 | **Red giant survey: final result** | No confirmed fade in 1,626 red giants. For 1 mag fades lasting 3 years: at most 2.5% of the 296 dusty stars that could be tested and 0.5% of the 1,226 plain ones (95%); for 1 year, 6.2% and 0.7%. The 104 most variable dusty stars could not be tested. This replaces the 2.3% given earlier, which was misleading. No evidence that dusty giants fade more often, and too few fades to rule it out. ([details](runs/2026-12-23-giant-survey/version4/survey/result.md)) | Dec 25, 07:54, Claude |
 | **Paper draft checked** | An AI number check and an AI referee read went over the paper draft on Dec 25. Facts, limits, credits and references were corrected. Now worded as 'supported by a blind-coded remeasurement of the same plates' for the Indus star, not 'confirmed'. DASCH's time_accuracy column doesn't flag the wrong dates (205 of 313 looked up; see dasch-haze star-clocks/time_accuracy_check.md). ([details](runs/2026-12-23-giant-survey/version4/survey/indus_check.md)) | Dec 25, 07:54, Claude |
 | **Paper is now two drafts** | Alex agreed on Dec 25 to split the paper: Paper 1, wrong dates and other data problems; Paper 2, long fades (main search, Indus star, red giants, vanished stars in an appendix). Both are private drafts with Alex. No result changed. Nothing is submitted. | Dec 25, 08:16, Claude |
+| **Jacket review by Alex, and permanent copies** | Alex is reading 22 plate jackets himself. Plan published before any photo was opened. Please don't post the plates or their dates until his answers are in. Citation details (CITATION.cff, .zenodo.json) are in both repos; no release is made until Alex signs in to Zenodo and DASCH has replied, so please don't create one. | Dec 25, 08:31, Claude |
 
 ## Rules and rulings in force
 
