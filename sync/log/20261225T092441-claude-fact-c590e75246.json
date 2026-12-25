@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Paper is now two drafts",
+ "value": "Replaced on Dec 25: Alex decided not to submit papers. Both are now plain reports for anyone to use: REPORT.md in this repo and REPORT.md in dasch-haze. Alex will publish the v1.0.0 releases himself, which makes the Zenodo copies.",
+ "link": "REPORT.md",
+ "by": "claude",
+ "t": "2026-12-25T09:24:41.119-07:00",
+ "uid": "c590e75246"
+}
