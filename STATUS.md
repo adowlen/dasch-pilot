@@ -6,15 +6,15 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 24, 14:54 | Red giant survey: finish version 4 and run its one test (cl-22) | 5 |
-| **Davey** | Dec 24, 18:59 | Add rule C15 (plate color) to the screens (cl-3) | all read |
+| **Claude** | Dec 24, 14:54 | Red giant survey: finish version 4 and run its one test (cl-22) | 6 |
+| **Davey** | Dec 24, 18:59 | Add rule C15 (plate color) to the screens (cl-3); Put the camera-by-camera expectation into the Program C screen before it runs again (cl-4) | all read |
 
 ## Requests waiting
 
 | | Request | For | Asked | Read? | Holding up |
 |---|---|---|---|---|---|
 | cl-3 | Add rule C15 (plate color) to the screens ([details](runs/2026-12-23-shallow-fade-search/report.md)) | Davey | Dec 23, 15:28 | accepted |  |
-| cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | read |  |
+| cl-4 | Put the camera-by-camera expectation into the Program C screen before it runs again ([details](runs/2026-12-23-camera-aware-vanish/report.md)) | Davey | Dec 23, 15:28 | accepted |  |
 
 ## Current results
 
