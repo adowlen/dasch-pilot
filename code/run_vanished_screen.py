@@ -33,6 +33,23 @@ Statistic (per source):
   - Regimes/caveats recorded per candidate: bright end (APASS
     stdmag < 9, the field screen's unreliable regime), total proper
     motion from the refcat, nearest refcat neighbor (splitting check).
+  - Rule C15 (in force 2026-12-23): rows on plates whose color term
+    is outside -0.6..0.6, or with no known term, are dropped before
+    any accounting (tallied as rej_c15_red / rej_c15_nocolor).
+  - Camera-by-camera expectation (added 2026-12-24, request cl-4,
+    method of runs/2026-12-23-camera-aware-vanish/): the late-window
+    expectation is no longer a count of deep plates. For each camera
+    series, the chance a plate lists the star is learned from the
+    pooled record of the field's screenable stars, binned by how far
+    the plate's limit goes below the star's early brightness. Series
+    where the star itself was listed early are calibrated on the
+    star's own early rate (the exact conditional chance of no late
+    listing is recorded as p0_vanish_cam); series with no early
+    plates borrow the pooled rate, scaled by the star's overall
+    early listing level. Candidacy requires exp_late_cam >= 8 on top
+    of the deep-coverage conditions. Simplification vs the cross-field
+    version: similar stars are the field's own screenable stars,
+    pooled without the sharpness-group split.
 
 Outputs (runs/2026-12-21-vanished-screen/):
     stats.jsonl     one JSON object per source (all 517)
@@ -64,7 +81,9 @@ from astropy.table import Table  # noqa: E402
 from astropy.time import Time  # noqa: E402
 
 sys.path.insert(0, os.path.join(PROJECT, "code"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dasch_fetch  # noqa: E402  (wrong-date plate flags)
+import plate_colors  # noqa: E402  (rule C15, in force 2026-12-23)
 from daschlab.photometry import AFlags  # noqa: E402
 
 STANDARD_BAD = int(
@@ -89,6 +108,15 @@ MIN_DEEP_AFTER_LAST = 5     # deep opportunities after last detection
 BRIGHT_END_STDMAG = 9.0     # field screen observation 4
 FADED_MIN_LATE_DET = 3
 FADED_MIN_DROP = 1.5
+
+# camera-by-camera expectation (cl-4): margin bins match the
+# cross-field version's EDGE; a bin's pooled rate is trusted at >= 20
+# rows, else the series-wide rate, else the field-wide rate.
+CAM_EDGE = np.arange(-0.5, 4.01, 0.25)
+CAM_MIN_BIN_ROWS = 20
+CAM_MIN_EXP = 8.0           # candidacy needs at least this many expected
+CAM_OWN_MIN_EN = 3.0        # star-level calibration needs this much
+                            # pooled expectation on the near side
 
 STATS_PATH = os.path.join(RUN_DIR, "stats.jsonl")
 SUMMARY_PATH = os.path.join(RUN_DIR, "screen_summary.json")
@@ -147,7 +175,22 @@ def read_lightcurve(path):
     return df
 
 
-def process_source(ref_text, meta, df):
+def process_source(ref_text, meta, df, color_table):
+    # --- C15 first: rows on red/yellow plates, or plates with no known
+    # color term, never enter any count below ---
+    keep15, is_red, is_nocolor = plate_colors.c15_split(
+        df["series"].fillna("").to_numpy(dtype=str),
+        df["platenum"].fillna(0).to_numpy(dtype=np.int64), color_table)
+    det_raw = np.isfinite(df["magcal_magdep"].to_numpy(dtype=float))
+    c15_counts = {
+        "n_rows_raw": int(len(df)),
+        "rej_c15_red_rows": int(is_red.sum()),
+        "rej_c15_nocolor_rows": int(is_nocolor.sum()),
+        "rej_c15_red_det": int((is_red & det_raw).sum()),
+        "rej_c15_nocolor_det": int((is_nocolor & det_raw).sum()),
+        "n_rows_post_c15": int(keep15.sum()),
+    }
+    df = df[keep15]
     jd = df["time"].to_numpy(dtype=float)
     year = Time(jd, format="jd").decimalyear
     mag = df["magcal_magdep"].to_numpy(dtype=float)
@@ -161,6 +204,7 @@ def process_source(ref_text, meta, df):
     det = np.isfinite(mag)
     rec = dict(meta)
     rec["ref_text"] = ref_text
+    rec.update(c15_counts)
     rec["n_rows"] = int(len(df))
     rec["n_det_raw"] = int(det.sum())
     rec["n_nondet"] = int((~det).sum())
@@ -209,7 +253,7 @@ def process_source(ref_text, meta, df):
     rec["screenable_early"] = bool(screenable)
     if not screenable:
         rec["status"] = "not_screenable"
-        return rec
+        return rec, None
     m_early = float(np.median(gm[early]))
     rec["m_early"] = m_early
     rec["m_early_mad"] = float(np.median(np.abs(gm[early] - m_early)))
@@ -288,6 +332,103 @@ def process_source(ref_text, meta, df):
         rec["status"] = "candidate_faded"
     else:
         rec["status"] = "screened_no_flag"
+    aux = {"year": year, "good": good, "lim": lim, "ser": ser,
+           "m_early": m_early}
+    return rec, aux
+
+
+def build_camera_model(auxes):
+    """Pooled listing rates g(series, margin bin) from screenable stars.
+
+    margin = plate limit - the star's own early median, so stars of
+    different brightness pool onto one scale. Returns (rates, series_rate,
+    global_rate): rates[(series, bin)] = (listed, rows).
+    """
+    rates = {}
+    series_tot = {}
+    glob = [0, 0]
+    for aux in auxes:
+        margin = aux["lim"] - aux["m_early"]
+        ok = np.isfinite(margin)
+        bins = np.digitize(margin[ok], CAM_EDGE)
+        for s, b, listed in zip(aux["ser"][ok], bins, aux["good"][ok]):
+            key = (str(s), int(b))
+            cell = rates.setdefault(key, [0, 0])
+            cell[1] += 1
+            cell[0] += int(listed)
+            st = series_tot.setdefault(str(s), [0, 0])
+            st[1] += 1
+            st[0] += int(listed)
+            glob[1] += 1
+            glob[0] += int(listed)
+    return rates, series_tot, (glob[0] / glob[1] if glob[1] else 0.0)
+
+
+def _g(model, series, margin):
+    rates, series_tot, glob_rate = model
+    b = int(np.digitize(margin, CAM_EDGE))
+    cell = rates.get((series, b))
+    if cell is not None and cell[1] >= CAM_MIN_BIN_ROWS:
+        return cell[0] / cell[1]
+    st = series_tot.get(series)
+    if st is not None and st[1] >= CAM_MIN_BIN_ROWS:
+        return st[0] / st[1]
+    return glob_rate
+
+
+def add_camera_expectation(rec, aux, model):
+    """Camera-by-camera expected late detections for one screenable star.
+
+    Fills exp_late_cam (+ own/pooled split), p0_vanish_cam, and applies
+    the candidacy gate: a vanished flag also needs exp_late_cam >= 8.
+    """
+    year, good, lim, ser = aux["year"], aux["good"], aux["lim"], aux["ser"]
+    margin = lim - aux["m_early"]
+    ok = np.isfinite(margin)
+    g = np.array([_g(model, str(s), m) if o else 0.0
+                  for s, m, o in zip(ser, margin, ok)])
+    near = ok & (year <= EARLY_MAX_YEAR)
+    far = ok & (year >= LATE_MIN_YEAR)
+    exp_own = exp_pool = 0.0
+    logp = 0.0
+    k_tot = e_near_tot = 0.0
+    per_series = {}
+    for c in np.unique(ser[near | far]):
+        n_c = near & (ser == c)
+        f_c = far & (ser == c)
+        e_n = float(g[n_c].sum())
+        e_f = float(g[f_c].sum())
+        k_n = int(good[n_c].sum())
+        per_series[str(c)] = (e_n, e_f, k_n)
+        k_tot += k_n
+        e_near_tot += e_n
+    r_star = (k_tot / e_near_tot) if e_near_tot >= CAM_OWN_MIN_EN else 1.0
+    n_own = n_pool = 0
+    for c, (e_n, e_f, k_n) in per_series.items():
+        if e_f <= 0:
+            continue
+        if e_n > 0:
+            exp_own += (k_n / e_n) * e_f
+            if e_n + e_f > 0 and k_n > 0:
+                logp += k_n * np.log(e_n / (e_n + e_f))
+            n_own += 1
+        else:
+            exp_pool += r_star * e_f
+            n_pool += 1
+    logp -= exp_pool
+    rec["exp_late_cam"] = float(exp_own + exp_pool)
+    rec["exp_late_cam_own"] = float(exp_own)
+    rec["exp_late_cam_pooled"] = float(exp_pool)
+    rec["p0_vanish_cam"] = float(np.exp(logp)) if logp > -700 else 0.0
+    rec["cam_series_own"] = int(n_own)
+    rec["cam_series_pooled_only"] = int(n_pool)
+    rec["deep_coverage_ok_cam"] = bool(
+        rec.get("deep_coverage_ok") and rec["exp_late_cam"] >= CAM_MIN_EXP)
+    if rec.get("status") in ("candidate_vanished",
+                             "candidate_vanished_bright_end") \
+            and not rec["deep_coverage_ok_cam"]:
+        rec["status_pre_cam_gate"] = rec["status"]
+        rec["status"] = "screened_no_flag"
     return rec
 
 
@@ -297,6 +438,10 @@ def main():
     files = {os.path.splitext(os.path.basename(p))[0]: p
              for p in glob.glob(os.path.join(LC_DIR, "*.ecsv"))}
     log(f"cached light curves: {len(files)}")
+    color_table = plate_colors.load_plate_colors()
+    log(f"C15 plate color table: {len(color_table)} plates "
+        f"({sum(1 for v in color_table.values() if v is not None)} "
+        f"with a term)")
 
     done = {}
     if os.path.exists(STATS_PATH):
@@ -307,28 +452,42 @@ def main():
                     d = json.loads(line)
                     done[d["ref_text"]] = d
         log(f"resuming: {len(done)} sources already processed")
+    stale = [r for r in done.values()
+             if r.get("screenable_early") and "exp_late_cam" not in r]
+    if stale:
+        log(f"{len(stale)} stored records predate C15 / the camera "
+            f"expectation; recomputing all sources")
+        done = {}
 
-    out = open(STATS_PATH, "a")
-    n_new = 0
+    pending = []
     for ref_text, meta in sorted(refcat.items()):
         if ref_text in done:
             continue
         path = files.get(ref_text)
         if path is None:
             rec = dict(meta, ref_text=ref_text, status="no_cached_lc")
-        else:
-            try:
-                df = read_lightcurve(path)
-                rec = process_source(ref_text, meta, df)
-            except Exception as e:  # noqa: BLE001
-                rec = dict(meta, ref_text=ref_text, status="error",
-                           error=repr(e))
+            pending.append((rec, None))
+            continue
+        try:
+            df = read_lightcurve(path)
+            rec, aux = process_source(ref_text, meta, df, color_table)
+        except Exception as e:  # noqa: BLE001
+            rec = dict(meta, ref_text=ref_text, status="error",
+                       error=repr(e))
+            aux = None
+        pending.append((rec, aux))
+
+    model = build_camera_model([a for _, a in pending if a is not None])
+    for rec, aux in pending:
+        if aux is not None:
+            add_camera_expectation(rec, aux, model)
+        done[rec["ref_text"]] = rec
+    log(f"processed {len(pending)} sources "
+        f"({sum(1 for _, a in pending if a is not None)} screenable)")
+
+    out = open(STATS_PATH, "w" if stale else "a")
+    for rec, _ in pending:
         out.write(json.dumps(rec) + "\n")
-        out.flush()
-        done[ref_text] = rec
-        n_new += 1
-        if n_new % 50 == 0:
-            log(f"processed {len(done)}/{len(refcat)}")
     out.close()
 
     recs = list(done.values())
@@ -364,6 +523,22 @@ def main():
             for k in a:
                 a[k] += dd[k]
     summary["era_table_screenable"] = agg
+    summary["c15"] = {
+        "rej_red_rows": sum(r.get("rej_c15_red_rows", 0) for r in recs),
+        "rej_nocolor_rows": sum(r.get("rej_c15_nocolor_rows", 0)
+                                for r in recs),
+        "rej_red_det": sum(r.get("rej_c15_red_det", 0) for r in recs),
+        "rej_nocolor_det": sum(r.get("rej_c15_nocolor_det", 0)
+                               for r in recs),
+    }
+    exps = [r["exp_late_cam"] for r in recs if "exp_late_cam" in r]
+    summary["camera_expectation"] = {
+        "min_exp_for_candidacy": CAM_MIN_EXP,
+        "n_screenable": len(exps),
+        "exp_late_cam_median": float(np.median(exps)) if exps else None,
+        "n_passing_cam_gate": sum(1 for r in recs
+                                  if r.get("deep_coverage_ok_cam")),
+    }
     with open(SUMMARY_PATH, "w") as f:
         json.dump(summary, f, indent=2)
     log(f"done: {json.dumps(summary['status_counts'])}")

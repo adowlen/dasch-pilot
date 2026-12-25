@@ -23,7 +23,10 @@ Cuts, in the pilot's order, counted on detections only (the dry-run
 accounting): DASCH standard AFLAGS (bits 7/12/13/14/16, 1-based),
 separation > 15 arcsec, SUSPECTED_DEFECT. The primary detector runs
 on non-meteor-series points (pilot-design cut 3: meteor plates
-manufacture false long-term behavior).
+manufacture false long-term behavior). Row-level rules applied at
+fetch time, before any accounting: C14 (solution number 0 only, no
+blind plates) and C15 (plate color term between -0.6 and 0.6; a plate
+with no known term fails, tallied separately as rej_c15_nocolor).
 
 Outputs per field under runs/2026-12-21-dimming-slice/<field>/:
     stats.jsonl    one JSON record per fetched source
@@ -58,8 +61,10 @@ os.makedirs(RUN_DIR, exist_ok=True)
 import numpy as np  # noqa: E402
 
 sys.path.insert(0, os.path.join(PROJECT, "code"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import run_field_screen as R  # noqa: E402  (cut constants + col helpers)
 import dasch_fetch  # noqa: E402  (API key loading, request counting, backoff)
+import plate_colors  # noqa: E402  (rule C15, in force 2026-12-23)
 
 
 def _load_blind_plates():
@@ -376,7 +381,7 @@ def field_sources(client, ra, dec, grid_n, log):
     return srcs, n_patch_rows
 
 
-def process_source(client, src, blind_plates=None):
+def process_source(client, src, blind_plates=None, color_table=None):
     lc = dasch_fetch.call_with_backoff(
         lambda: _query_lc(client, "apass", src["gsc_bin_index"],
                           src["ref_number"]),
@@ -401,6 +406,21 @@ def process_source(client, src, blind_plates=None):
         rej_blind = int(blind_mask.sum())
         if rej_blind:
             lc = lc[~blind_mask]
+    # C15 (in force 2026-12-23, ruling cl-11): drop rows on plates whose
+    # color term is outside -0.6..0.6, and rows on plates with no known
+    # term (a plate without a color term fails C15, as in the red giant
+    # survey's version 4). The two losses are tallied separately.
+    if color_table is None:
+        raise RuntimeError(
+            "C15 is in force but no plate color table was loaded; "
+            "build one with code/build_plate_colors.py")
+    keep15, is_red, is_nocolor = plate_colors.c15_split(
+        np.asarray(lc["series"]), np.asarray(lc["platenum"], dtype=int),
+        color_table)
+    rej_c15_red = int(is_red.sum())
+    rej_c15_nocolor = int(is_nocolor.sum())
+    if rej_c15_red or rej_c15_nocolor:
+        lc = lc[keep15]
 
     def _f(v):
         try:
@@ -418,9 +438,12 @@ def process_source(client, src, blind_plates=None):
         "ra_deg": src["ra_deg"],
         "dec_deg": src["dec_deg"],
         "n_rows": n_rows_fetched,
-        "n_rows_post_c14": int(len(lc)),
+        "n_rows_post_c14": int(len(lc)) + rej_c15_red + rej_c15_nocolor,
         "rej_solnum_rows": rej_solnum,
         "rej_blindplate_rows": rej_blind,
+        "n_rows_post_c15": int(len(lc)),
+        "rej_c15_red_rows": rej_c15_red,
+        "rej_c15_nocolor_rows": rej_c15_nocolor,
     }
     t_all = np.asarray(lc["time"].decimalyear, dtype=float)
     mag_all = R.col_as_float(lc, "magcal_magdep")
@@ -608,13 +631,19 @@ def run_field(field, workers=1):
     todo = [(i, src) for i, src in enumerate(band)
             if src["ref_text"] not in done]
 
+    color_table = plate_colors.load_plate_colors()
+    log(f"C15 plate color table: {len(color_table)} plates "
+        f"({sum(1 for v in color_table.values() if v is not None)} "
+        f"with a term)")
+
     def _work(item):
         i, src = item
         t0 = time_mod.time()
         try:
             rec, arrays = process_source(
                 get_client() if workers > 1 else client, src,
-                blind_plates=BLIND_PLATES.get(field))
+                blind_plates=BLIND_PLATES.get(field),
+                color_table=color_table)
         except Exception as e:  # noqa: BLE001
             rec = {"ref_text": src["ref_text"], "status": "error",
                    "error": repr(e)}
