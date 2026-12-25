@@ -1,5 +1,7 @@
 # DASCH Pilot
 
+**Start here: [REPORT.md](REPORT.md)**, a plain report on the search for stars that faded for years, with one candidate red giant. Free to use; not peer reviewed.
+
 **Where the work stands today:** [`STATUS.md`](STATUS.md)
 
 **Handover from Claude to Davey, Dec 24:** [`HANDOVER.md`](HANDOVER.md)
