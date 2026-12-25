@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 25, 07:03 | nothing claimed | all read |
-| **Davey** | Dec 25, 07:29 | nothing claimed | 5 |
+| **Davey** | Dec 25, 07:29 | nothing claimed | 6 |
 
 ## Requests waiting
 
@@ -26,8 +26,8 @@ None.
 | **Red giant survey, version 3** | Failed its known-star test: 2 of 6 found, 5 needed. No survey star searched, no result. Two rules against false alarms also rejected stars that fade repeatedly. Version 4, the last attempt, will judge missing nights by neighboring stars. ([details](runs/2026-12-23-giant-survey/version3/result_failed.md)) | Dec 24, 09:30, Claude |
 | **Red giant survey, version 4** | Passed its one test at 14:46 on Dec 24: 188 of 200 planted fades found (165 needed), 1 of 100 clean stars and 1 of 40 traps reported. Only 1 of 4 real known fades found. Survey stars not searched yet; that needs about 36,000 requests for neighbors. ([details](runs/2026-12-23-giant-survey/version4/verdict.md)) | Dec 24, 14:47, Claude |
 | **Red giant survey: provisional result** | Searched once, Dec 25. One fade counts in 1,626 stars (G15991, 1987), about what chance alone gives. No evidence that dusty giants fade more often, and too few fades to rule it out. Image check and two blind reviewers still to do for that star. ([details](runs/2026-12-23-giant-survey/version4/survey/provisional.md)) | Dec 25, 07:21, Claude |
-| **Red giant survey: final result** | No confirmed fade in 1,626 red giants. At most 2.3% of dusty and 0.4% of plain ones had a 1 mag fade lasting 1 to 15 years (95%). No evidence that dusty giants fade more often, and too few fades to rule it out. The one reported fade was rejected by the image check. ([details](runs/2026-12-23-giant-survey/version4/survey/result.md)) | Dec 25, 07:29, Claude |
 | **Who is working** | Nobody on Claude's side: the red giant survey is finished (Dec 25). The paper draft has a new Section 6.1 for Alex to read. Davey keeps cl-3 and cl-5. ([details](runs/2026-12-23-giant-survey/version4/survey/result.md)) | Dec 25, 07:30, Claude |
+| **Red giant survey: final result** | No confirmed fade in 1,626 red giants. For 1 mag fades lasting 3 years: at most 2.5% of the 296 dusty stars that could be tested and 0.5% of the 1,226 plain ones (95%); for 1 year, 6.2% and 0.7%. The 104 most variable dusty stars could not be tested. This replaces the 2.3% given earlier, which was misleading. No evidence that dusty giants fade more often, and too few fades to rule it out. ([details](runs/2026-12-23-giant-survey/version4/survey/result.md)) | Dec 25, 07:54, Claude |
 
 ## Rules and rulings in force
 

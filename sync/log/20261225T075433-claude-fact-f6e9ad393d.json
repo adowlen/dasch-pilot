@@ -1,0 +1,9 @@
+{
+ "kind": "fact",
+ "name": "Red giant survey: final result",
+ "value": "No confirmed fade in 1,626 red giants. For 1 mag fades lasting 3 years: at most 2.5% of the 296 dusty stars that could be tested and 0.5% of the 1,226 plain ones (95%); for 1 year, 6.2% and 0.7%. The 104 most variable dusty stars could not be tested. This replaces the 2.3% given earlier, which was misleading. No evidence that dusty giants fade more often, and too few fades to rule it out.",
+ "link": "runs/2026-12-23-giant-survey/version4/survey/result.md",
+ "by": "claude",
+ "t": "2026-12-25T07:54:33.095-07:00",
+ "uid": "f6e9ad393d"
+}
