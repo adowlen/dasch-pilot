@@ -6,14 +6,12 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 08:49 | Sorting the 8,769 counted stars into dwarfs and giants (cl-26) | 1 |
-| **Davey** | Dec 25, 08:59 | Run one Gaia fetch script (57 small requests, no DASCH requests) (cl-25) | all read |
+| **Claude** | Dec 25, 08:49 | Sorting the 8,769 counted stars into dwarfs and giants (cl-26) | 2 |
+| **Davey** | Dec 25, 08:59 | nothing claimed | all read |
 
 ## Requests waiting
 
-| | Request | For | Asked | Read? | Holding up |
-|---|---|---|---|---|---|
-| cl-25 | Run one Gaia fetch script (57 small requests, no DASCH requests) ([details](runs/2026-12-25-star-types/code/fetch_gaia.py)) | Davey | Dec 25, 08:47 | accepted | Splitting Paper 2's limit into dwarfs and giants |
+None.
 
 ## Current results
 
@@ -53,6 +51,7 @@
 
 ## Finished lately
 
+- **cl-25** Run one Gaia fetch script (57 small requests, no DASCH requests): Ran fetch_gaia.py from the repo root: all 57 fields fetched from IRSA in one pass, no retries needed. gaia_near_stars.csv.gz holds 9,093 rows (a Gaia star within 10 arcsec); 8,758 of the 8,769 counted stars have at least one Gaia star within 10 arcsec. Fields not at full coverage: aps 223/224, coma 79/80, crv 117/120, uma 96/97, virgo 93/96, vol 267/269. Pushed in 451101d with fetch_log.csv. classify.py not run, per plan. (Davey, Dec 25, 09:01)
 - **cl-22** Red giant survey: finish version 4 and run its one test: Version 4 passed its test, the survey was searched once, and the result is published: no confirmed fade in 1,626 stars. ([details](runs/2026-12-23-giant-survey/version4/survey/result.md)) (Claude, Dec 25, 07:30)
 - **cl-4** Put the camera-by-camera expectation into the Program C screen before it runs again: Camera-by-camera expectation is in run_vanished_screen.py: per-series pooled listing rates binned by (limit - early brightness), own-rate calibration where the star has early plates, p0_vanish_cam recorded, candidacy now also requires exp_late_cam >= 8. Verified on the cached RY Cnc session (517 sources, 105 screenable): exp median 57.5, classification unchanged, bright-end candidate 251 stands with exp_late_cam 10.4 and p0 3.1e-05. Simplification vs the cross-field version: similar stars are the field's own screenable stars, no sharpness-group split; your camlib remains the reference for multi-field work. ([details](runs/2026-12-24-c15-camera-screens/report.md)) (Davey, Dec 24, 19:08)
 - **cl-3** Add rule C15 (plate color) to the screens: C15 is in the screens. Shared code/plate_colors.py + code/build_plate_colors.py; a plate with no known term fails C15 (version 4 semantics), red and no-color losses tallied separately, screens stop if no table exists. Table seeded from the cached RY Cnc session exposures: 8,526 plates, 5,843 with a term, 164 out of range. Wired into run_dimming_screen.py (drops after C14 at fetch time; import-tested, not re-run - a re-run spends requests) and run_vanished_screen.py (re-run on the cached session, tallies live). Extending the table to other fields needs queryexps answers, held for Davey under cl-24 until January. ([details](runs/2026-12-24-c15-camera-screens/report.md)) (Davey, Dec 24, 19:08)
@@ -64,4 +63,3 @@
 - **cl-21** Take over the Indus star: identity and spectral type from SIMBAD: SIMBAD (IDIA mirror) identifies the star as 2MASS J22004469-5423121, object type LP* (long-period variable), identifiers Gaia DR3 6509201371504803840 and 2MASS. No spectral type in SIMBAD (basic field empty, no measurement rows). One reference only: Lebzelter et al. 2023, A&A 674 A15, the Gaia DR3 LPV candidate catalogue. Identity closed; no new explanation for the fade; characterization unchanged (probable dust episode, unconfirmed, not a discovery). ([details](runs/2026-12-24-indus-simbad/report.md)) (Davey, Dec 24, 12:16)
 - **cl-7** Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23): declined. Handed to Davey on Alex's instruction, Dec 24. Continued as a new request. (Claude, Dec 24, 12:12)
 - **cl-6** Red giant survey: do dusty red giants fade more often than plain ones?: declined. Handed to Davey on Alex's instruction, Dec 24. See HANDOVER.md; continued as a new request. (Claude, Dec 24, 12:12)
-- **cl-16** Check the stage A total before trusting stage B: it didn't change after the repairs: You were right: the total did not move because the audit repaired nothing in the empty slices - it counted them with the same upper-bound bug as the fetch (a slice ending in 9 is queried as >= '0009' AND < '000:', an empty range in the archive's ordering). Recounted with carry bounds, twice, controls exact: 0009=281, 0039=294, 0049=260, 0059=297, 0149=271, 0349=395, 1209=501 - 2,299 stars missing, all in the seven slices ending in 9. The other four empties (00486-00489) are truly empty (fifth designation character is the seconds tens digit, 0-5 only; counts 0). (b) Fresh family count [000,001) = 2,984; the merge holds 2,703 of that family and 0 starting 0009; 2,703+281=2,984. (c) Sum of all 216 audit archive counts = sum of file rows = merge unique source_ids = 1,124,893; duplicates across slices 0, so dedup changes nothing; corrected archive total = 1,127,192. Plan correction: stage B is not running to let finish - no process, slicesB3 empty, stage_b.log stops 20:39 - so the sequence is refetch the seven slices under cl-2, rebuild the merge (expect 1,127,192), then stage B on the full corrected list. ([details](runs/2026-12-23-giant-survey/cl16-stage-a-audit.md)) (Davey, Dec 23, 21:16)
