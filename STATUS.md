@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 08:49 | Sorting the 8,769 counted stars into dwarfs and giants (cl-26) | 2 |
+| **Claude** | Dec 25, 09:02 | Sorting the 8,769 counted stars into dwarfs and giants (cl-26) | all read |
 | **Davey** | Dec 25, 08:59 | nothing claimed | all read |
 
 ## Requests waiting
