@@ -1,0 +1,9 @@
+{
+ "kind": "done",
+ "ref": "cl-3",
+ "text": "C15 is in the screens. Shared code/plate_colors.py + code/build_plate_colors.py; a plate with no known term fails C15 (version 4 semantics), red and no-color losses tallied separately, screens stop if no table exists. Table seeded from the cached RY Cnc session exposures: 8,526 plates, 5,843 with a term, 164 out of range. Wired into run_dimming_screen.py (drops after C14 at fetch time; import-tested, not re-run - a re-run spends requests) and run_vanished_screen.py (re-run on the cached session, tallies live). Extending the table to other fields needs queryexps answers, held for Davey under cl-24 until January.",
+ "link": "runs/2026-12-24-c15-camera-screens/report.md",
+ "by": "davey",
+ "t": "2026-12-24T19:08:24.397-07:00",
+ "uid": "94fd82c473"
+}
