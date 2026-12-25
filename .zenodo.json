@@ -1,0 +1,33 @@
+{
+  "title": "Searches of DASCH light curves for long fades and vanished stars: rules, rulings, code and results",
+  "description": "<p>Searches of Harvard plate light curves (DASCH Data Release 7) for stars that faded for years, vanished or appeared, with preset rules, simulated-event tests, every ruling, upper limits, one candidate red giant and the searches that failed. Also lists plates that are blind to part of a field and catalog entries that follow the wrong star.</p><p>Most of the analysis code, the plate viewing and the text were produced by AI assistants (Claude, Anthropic; Muse Wonder, Meta) directed by Alex Dowlen, who is responsible for the content. Not peer reviewed. Code is released under the MIT license; results and write-ups under CC BY 4.0. DASCH's own data and plate images are not covered by these licenses.</p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Dowlen, Alex"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "DASCH",
+    "Harvard plates",
+    "light curves",
+    "stellar variability",
+    "red giants",
+    "time-domain astronomy"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/adowlen/dasch-haze",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "arXiv:2501.12977",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Most of the analysis code, the plate viewing and the text were produced by AI assistants (Claude, Anthropic; Muse Wonder, Meta) directed by Alex Dowlen, who is responsible for the content. Not peer reviewed. Code is released under the MIT license; results and write-ups under CC BY 4.0. DASCH's own data and plate images are not covered by these licenses."
+}

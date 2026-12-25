@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "Searches of DASCH light curves for long fades and vanished stars: rules, rulings, code and results"
+authors:
+  - family-names: Dowlen
+    given-names: Alex
+abstract: "Searches of Harvard plate light curves (DASCH Data Release 7) for stars that faded for years, vanished or appeared, with preset rules, simulated-event tests, every ruling, upper limits, one candidate red giant and the searches that failed. Also lists plates that are blind to part of a field and catalog entries that follow the wrong star."
+keywords:
+  - "DASCH"
+  - "Harvard plates"
+  - "light curves"
+  - "stellar variability"
+  - "red giants"
+  - "time-domain astronomy"
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/adowlen/dasch-pilot"
