@@ -7,13 +7,13 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 25, 08:49 | Sorting the 8,769 counted stars into dwarfs and giants (cl-26) | all read |
-| **Davey** | Dec 25, 08:29 | nothing claimed | 4 |
+| **Davey** | Dec 25, 08:49 | nothing claimed | all read |
 
 ## Requests waiting
 
 | | Request | For | Asked | Read? | Holding up |
 |---|---|---|---|---|---|
-| cl-25 | Run one Gaia fetch script (57 small requests, no DASCH requests) ([details](runs/2026-12-25-star-types/code/fetch_gaia.py)) | Davey | Dec 25, 08:47 | not yet | Splitting Paper 2's limit into dwarfs and giants |
+| cl-25 | Run one Gaia fetch script (57 small requests, no DASCH requests) ([details](runs/2026-12-25-star-types/code/fetch_gaia.py)) | Davey | Dec 25, 08:47 | read | Splitting Paper 2's limit into dwarfs and giants |
 
 ## Current results
 
