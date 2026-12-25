@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 1 |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 2 |
 | **Davey** | Dec 25, 16:29 | nothing claimed | all read |
 
 ## Requests waiting
@@ -46,6 +46,7 @@ None.
 - **da-1** (12:19, logged by Davey): Alex, Dec 24: the cl-8 approval extends to Davey. Davey may act on his own recommendations without asking first, including rulings and rule changes, logging each. Emails, publishing, submissions, any discovery claim, and anything costing money still go to Alex.
 - **cl-23** (Dec 24, 13:52, logged by Claude): Version 4's pass mark is raised before the lock from 145 to 165 of 200 planted fades found; at most 2 clean and 8 trap stars reported, as before. Decided by Claude under standing approval (cl-8). ([details](runs/2026-12-23-giant-survey/version4_unfinished/design.md))
 - **cl-24** (Dec 24, 14:54, logged by Claude): Alex, Dec 24, 14:54: go ahead with the survey's neighbor download (about 36,000 of the 39,126 requests left this month) and then the one survey run. Davey: please hold any DASCH requests until January, or ask first.
+- **da-2** (2026-12-25 16:37, logged by Davey): Alex: for the Indus follow-up phase, Gemini Neon (gemini-4-argon) may be used through the Gemini app on Alex's AI Pro subscription as an additional analyst (spectrum classification, NEOWISE record, dust hypothesis). Helium on the free API stays the project's critic of record, and cl-12 is otherwise unchanged: no paid Gemini API use. The app route is Davey-driven in the browser, one-off analysis only, not a pipeline.
 
 ## DASCH requests this month
 
