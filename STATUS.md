@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 25, 09:02 | nothing claimed | all read |
-| **Davey** | Dec 25, 08:59 | nothing claimed | 1 |
+| **Davey** | Dec 25, 08:59 | nothing claimed | 2 |
 
 ## Requests waiting
 
@@ -31,6 +31,7 @@ None.
 | **Paper draft checked** | An AI number check and an AI referee read went over the paper draft on Dec 25. Facts, limits, credits and references were corrected. Now worded as 'supported by a blind-coded remeasurement of the same plates' for the Indus star, not 'confirmed'. DASCH's time_accuracy column doesn't flag the wrong dates (205 of 313 looked up; see dasch-haze star-clocks/time_accuracy_check.md). ([details](runs/2026-12-23-giant-survey/version4/survey/indus_check.md)) | Dec 25, 07:54, Claude |
 | **Paper is now two drafts** | Alex agreed on Dec 25 to split the paper: Paper 1, wrong dates and other data problems; Paper 2, long fades (main search, Indus star, red giants, vanished stars in an appendix). Both are private drafts with Alex. No result changed. Nothing is submitted. | Dec 25, 08:16, Claude |
 | **Jacket review by Alex, and permanent copies** | Done. Alex read 22 plate jackets himself: all 18 support our corrected dates and all 4 check plates match the archive. See dasch-haze number-check/author-review/result.md. No GitHub release yet, please: that waits for DASCH's reply and Alex's go. | Dec 25, 08:39, Claude |
+| **Program A by kind of star** | Same search, sorted with Gaia: at most about 0.08% of dwarfs and 0.23% of red giants had such a fade (95%), against 0.06% for all stars together. Don't quote 0.06% for giants alone. ([details](runs/2026-12-25-star-types/result.md)) | Dec 25, 09:02, Claude |
 
 ## Rules and rulings in force
 
