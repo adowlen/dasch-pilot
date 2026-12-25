@@ -5,6 +5,7 @@ title: "Searches of DASCH light curves for long fades and vanished stars: rules,
 authors:
   - family-names: Dowlen
     given-names: Alex
+    orcid: "https://orcid.org/0009-0007-3594-0288"
 abstract: "Searches of Harvard plate light curves (DASCH Data Release 7) for stars that faded for years, vanished or appeared, with preset rules, simulated-event tests, every ruling, upper limits, one candidate red giant and the searches that failed. Also lists plates that are blind to part of a field and catalog entries that follow the wrong star."
 keywords:
   - "DASCH"
