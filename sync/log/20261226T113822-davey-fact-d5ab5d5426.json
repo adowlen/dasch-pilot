@@ -1,0 +1,8 @@
+{
+ "kind": "fact",
+ "name": "v5-build-start",
+ "value": "v5 build started under da-1 (Dec 26): Steps 0-6 only - cache audit, pre-registration, pipeline build, calibration, threshold lock. Step 7 (unblinding) held for the report to Alex. Zero Starglass requests; cached arrays only.",
+ "by": "davey",
+ "t": "2026-12-26T11:38:22.566-07:00",
+ "uid": "d5ab5d5426"
+}
