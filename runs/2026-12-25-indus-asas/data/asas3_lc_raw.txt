@@ -1,0 +1,8 @@
+<HTML><HEAD>
+</HEAD><BODY>
+Frame: <BR><BR>Cannot access image: /home/users/gp/htdocs/asas/tmp//cut/:220045-5423.2.fits 0<BR>
+Data are being snail-mailed to Warsaw<P>
+<H1>Attention</H2><BR>
+<B>Currently only images from<BR> BEFORE HJD (245)2700 <BR>
+and A FEW (2-4) last nights<BR> ARE available<BR></B>
+</BODY></HTML>

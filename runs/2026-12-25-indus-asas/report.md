@@ -49,15 +49,42 @@ about 0.3 to 0.4 mag in photographic terms (0.24 mag in V times the
 twelve years of modern monitoring. Whatever happened in 1905, it was
 not this star's ordinary behaviour scaled up a little.
 
-## ASAS-3 leg: blocked, not run
+## ASAS-3 leg: retried on Alex's word (2026-12-25 ~19:05 MST), still unreachable
 
-varchive holds the ACVS curve (916 epochs, 852 detections, link grade
-verified) but its HATS collections cannot be read from this machine
-(their data server does not answer the metadata requests LSDB makes;
-two techniques tried). The ASAS site's own catalog CGI timed out at
-120 s on the query POST (the site is famously intermittent), and that
-attempt also hit an unanswered approval prompt, so it has not been
-retried. ASAS-3 (2001 to 2009) would extend the baseline from 12 to
-about 25 years; the row verdict above does not depend on it, but the
-test as specified in plan.md is not complete without it. da-5 stays
-open pending Alex's word on retrying the fetch.
+Correction to the first version of this section: varchive does not
+hold an ASAS-3 curve for this star. Its coverage record lists only
+the ASAS-SN collections (g and V); the ASAS-3 connection is the
+period source (gls_asas3_v) and the VSX cross identification. The
+916 epoch figure belongs to the ASAS-SN side, not an ACVS curve
+varchive serves.
+
+Alex approved the retry. Five routes were tried:
+
+1. varchive HATS files: the data server 404s the standard metadata
+   paths (hats.properties, partition_info.csv); LSDB cannot read
+   the collections from this machine.
+2. The ASAS bulk archive (var18_lc.tgz, the V band variables
+   tarball for RA 18 to 24 h, 105 MB): downloaded twice, byte
+   identical both times, and the gzip stream is corrupt on the
+   server at about 42 percent (4,370 of 10,311 entries readable,
+   stopping at RA 18h57m, well short of 22h00m). The corruption is
+   in the served file, not the connection. Tarballs deleted after
+   the integrity check.
+3. The catalog CGI (asas_cat_input): the first POST died to a local
+   service restart; the second was silently redirected http to
+   https, which dropped the POST body and queried a default star;
+   the third, POSTed directly to https, ran correctly and located
+   the star (220045-5423.2), though the catalog search itself
+   reports the star as not in the photometric catalog.
+4. The variable page's GetData CGI (asas_cgi_get_data): returns
+   HTTP 500 in every variant tried (POST https, GET, POST http).
+   The companion plot CGI (asas_plot_raw_all) also 500s, and the
+   raw query endpoint serves image cutouts only and reports its
+   data "being snail-mailed to Warsaw." The ASAS-3 data backend
+   for this star is down on their side.
+5. The star's ASAS-3 light curve therefore remains unfetched. The
+   row 3 verdict above stands on the ASAS-SN 2014 to 2026 baseline
+   and does not depend on this leg. If the Warsaw backend recovers,
+   the extension to about 25 years can still be run from
+   code/fetch_asas3_catalog.py plus the GetData form on the
+   variable page.

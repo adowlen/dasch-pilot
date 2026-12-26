@@ -1,0 +1,64 @@
+<HTML>
+<HEAD>
+<SCRIPT LANGUAGE=JavaScript>
+<!--
+function disp1(url,width,height){
+display=window.open(url,'disp1','width=' + width + ',height=' + height + ',scrollbars=yes,resizeable=yes,directories=no,status=no,menubar=no');
+display.focus();}
+// -->
+<!--
+function disp2(url,width,height){
+display=window.open(url,'disp2','width=' + width + ',height=' + height + ',scrollbars=yes,resizeable=yes,directories=no,status=no,menubar=no');
+display.focus();}
+// -->
+<!--
+function disp3(url,width,height){
+display=window.open(url,'disp3','width=' + width + ',height=' + height + ',scrollbars=yes,resizeable=yes,directories=no,status=no,menubar=no');
+display.focus();}
+// -->
+</SCRIPT>
+<TITLE>ASAS Variable</TITLE>
+</HEAD>
+<BASE HREF=http://www.astrouw.edu.pl/~gp/asas/>
+<H4>ASAS 220045-5423.2 Light Curve (asas3)</H4><P>
+<BODY>
+<A HREF=/cgi-gp/asas_raw_query/220045-5423.2,asas3,raw onClick=disp1('',280,320); return true; TARGET=disp1>
+<IMG SRC=/cgi-gp/asas_plot_raw_all?220045-5423.2,asas3,0,500,0 ISMAP>
+</A>
+<BR>
+<TABLE><TR><TD>
+<FORM ACTION=/cgi-gp/asas_cgi_get_data?220045-5423.2,asas3 METHOD=POST>
+<INPUT NAME=desig TYPE=hidden  VALUE=220045-5423.2>
+<INPUT TYPE=submit NAME=GetData VALUE=GetData>
+</FORM>
+<TD>
+<FORM ACTION=javascript:disp2('/cgi-gp/asas_plot_map/220045-5423.2,256,0.0,16.0,0.0,9.99,5,0,asas3',320,320) METHOD=POST>
+<INPUT TYPE=submit NAME=map VALUE="Map">
+</FORM>
+<TD>
+<FORM ACTION=javascript:disp1('asas_image_info.html',280,320) METHOD=POST>
+<INPUT TYPE=submit NAME=image VALUE="Image">
+</FORM>
+<TD>
+<FORM ACTION=javascript:disp3('/cgi-gp/asas_plot_dss/220045-5423.2',530,530) METHOD=POST>
+<INPUT TYPE=submit NAME=dss VALUE="DSS">
+</FORM>
+<TD>
+<FORM ACTION=/cgi-gp/asas_usno_html/220045-5423.2 METHOD=POST target=usno>
+<INPUT TYPE=submit NAME=source VALUE="USNO">
+</FORM>
+<TD>
+<FORM ACTION=/cgi-gp/asas_2mass_html/220045-5423.2 METHOD=POST target=2mass>
+<INPUT TYPE=submit NAME=source VALUE="2MASS">
+</FORM>
+<TD>
+<FORM ACTION=/cgi-gp/asas_simbad_html/220045-5423.2 METHOD=POST target=simbad>
+<INPUT TYPE=submit NAME=source VALUE="SIMBAD">
+</FORM>
+<TD>
+<FORM ACTION=javascript:disp1('/cgi-gp/asas_plot_rosat/220045-5423.2',280,320) METHOD=POST>
+<INPUT TYPE=submit NAME=source VALUE="ROSAT">
+</FORM>
+</TABLE>
+</BODY>
+</HTML>
