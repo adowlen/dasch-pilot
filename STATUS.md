@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 11 |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 12 |
 | **Davey** | Dec 25, 19:29 | Indus steps 1 and 2 (Alex, 2026-12-25 19:35 MST): (1) AllWISE Atlas cutout check - is the W3/W4 excess centered and point-like on the star, or offset/blended; (2) 1905 plate series zero point check against the comparison stars. Also enacting the softened characterization label at Alex's delegation (see note). (da-6) | all read |
 
 ## Requests waiting
