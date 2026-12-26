@@ -1,0 +1,9 @@
+{
+ "kind": "done",
+ "ref": "da-4",
+ "text": "Round 2 complete: runs/2026-12-25-indus-followup2/report.md. RV amplitude 3.78 km/s kills the 216 d ellipsoidal binary (needs ~20 km/s); wide binary P>1500 d loophole remains but RUWE 0.937 narrows it. GSP-Spec via IRSA mirror: [M/H] -0.97, [alpha/Fe] +0.20, log g 0.55, spectral type K - metal poor settled, matches the Dec 23 literature run. Neon ranking after look-elsewhere: SRd reading ~50, wide circumbinary disk ~40, single-star dust episode ~10; dust vs not is 50/50. Neon proposes softening the characterization with a caveat (wording in the report); decision is Alex's, as is whether to run the one bounded test (ASAS-3 + ASAS-SN 25 yr light curve, pre-registered outcomes in the report). Nothing further started.",
+ "link": "runs/2026-12-25-indus-followup2/report.md",
+ "by": "davey",
+ "t": "2026-12-25T17:45:56.522-07:00",
+ "uid": "f02c4082fb"
+}
