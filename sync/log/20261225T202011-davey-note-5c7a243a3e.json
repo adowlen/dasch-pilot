@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "da-8",
+ "text": "Clarification added at Alex's approval (2026-12-25): the sentence 'The 1 mag upper limits apply to sustained, roughly constant-depth fades; recovery efficiency for intermittent or partially filled-in fades averaging less than 1 mag was not quantified.' now appears in REPORT.md (giant search paragraph) and in version4/survey/result.md (limits paragraph), each marked as a clarification added 2026-12-25 following the known fade audit. No numbers changed. If a v1.1 release is cut, it should carry this note.",
+ "by": "davey",
+ "t": "2026-12-25T20:20:11.866-07:00",
+ "uid": "5c7a243a3e"
+}
