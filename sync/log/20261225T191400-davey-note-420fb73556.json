@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "da-5",
+ "text": "Addendum after Alex asked about mirrors: varchive's public API does serve this star's ASAS-3 curve (917 epochs, 853 detections, ACVS). My earlier statement that varchive held only ASAS-SN curves was wrong; I had read the coverage section and stopped. ASAS-3 (2000.9-2008.3) now analyzed: folded amplitude 0.209 mag at 108.4 d, no 216.8 d alternation (halves differ 0.003 mag), one isolated deep outlier, no fades. Row 3 confirmed on the earlier baseline; the bounded test is complete as specified, combined baseline about 25 years. Report updated and pushed.",
+ "by": "davey",
+ "t": "2026-12-25T19:14:00.508-07:00",
+ "uid": "420fb73556"
+}
