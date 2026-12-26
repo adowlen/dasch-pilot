@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 24 |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 25 |
 | **Davey** | Dec 26, 13:39 | nothing claimed | all read |
 
 ## Requests waiting
@@ -38,6 +38,7 @@ None.
 | **v5-calibration-locked** | v5 Steps 0-6 complete (da-1). Cache audit: Branch A, catalog 9,556 (363 symbiotic-screen arrays excluded as out of scope), 0 read errors, N_elig Ch1 9,489 / Ch2 9,292. Pre-registration committed (b6d5abe). Calibration: T1=12.575, T2=145.561 locked at FAR 1e-3 on 10,000 controls (thresholds_locked.json, commit 5a88bd7). DEAD-SCREEN RULE FIRED on Ch2: all 4.0-mag 100%-duty cells R_net<0.25 (best 0.225); Ch1 healthy (R_net 0.935 at 1.0mag/5yr/100%). Screen NOT unblinded; Step 7 held for Alex's decision (options: Ch1-only proceed as amendment, or stronger Ch2 null in v5.1). | Dec 26, 12:35, Davey |
 | **v5-ch1-run** | Step 7 Ch1 screen + Stage 5.1 triage complete 2026-12-26 (Amendment 1, da-9): 49 raw candidates (Stop Rule 3 NOT fired, limit 50), gate vetoed 11, dropped below T1 6, survivors 32; dispositions 14 REJECTED_ARTIFACT / 6 AMBIGUOUS_HOLD / 12 ESCALATE_TO_ALEX (18 unresolved). Ch1 limits in runs/2026-12-26-v5-run/ (headline clean-null f95 < 0.034% at 1.0 mag/5 yr/100%, < 0.059% at 0.4/5/25%; hold-inclusive also tabulated). Ch2 DEFERRED_TO_V5.1, not scored. Caveats in run SUMMARY.md: CONTRADICTED_MULTI label is coverage-based (weaker than spec wording); ind_src_0100 = APASS_J220044.7-542312 (Indus candidate) is among the 14 label-rejected - its own dossier/track governs. Next: January Stage 5.2 plate inspection (<=150 requests, separate approval). | Dec 26, 13:32, Davey |
 | **v51-build-start** | Davey began DASCH v5.1 Channel 2 (Bernoulli p-hat null redesign) 2026-12-26 under da-1, per Alex's Dec 26 decision (da-9): amendment first, gated pilot, recalibration only if pilot passes, stop before Ch2 unblinding. | Dec 26, 13:41, Davey |
+| **v51-pilot-outcome** | v5.1 Channel 2 pilot FAIL (Amendment 2 gate): signal side passed decisively (ctrl p99 7.07; 4.0-mag median inj S2 21.2/23.8/25.5, recovery 0.64/0.70/0.58) but the half-split dispersion diagnostic failed (var ratios ded 0.001, pool 3.36; median-z criterion failed by null draws identically). No tuning per amendment; Channel 2 ABANDONED for this DR7 cycle; no recalibration, no lock, no unblinding. Commits fed4c19 (amendment) + 41b73ee (pilot). Report: runs/2026-12-26-v51-ch2/PILOT_REPORT.md | Dec 26, 13:52, Davey |
 
 ## Rules and rulings in force
 

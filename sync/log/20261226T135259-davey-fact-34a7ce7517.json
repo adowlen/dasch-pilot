@@ -1,0 +1,8 @@
+{
+ "kind": "fact",
+ "name": "v51-pilot-outcome",
+ "value": "v5.1 Channel 2 pilot FAIL (Amendment 2 gate): signal side passed decisively (ctrl p99 7.07; 4.0-mag median inj S2 21.2/23.8/25.5, recovery 0.64/0.70/0.58) but the half-split dispersion diagnostic failed (var ratios ded 0.001, pool 3.36; median-z criterion failed by null draws identically). No tuning per amendment; Channel 2 ABANDONED for this DR7 cycle; no recalibration, no lock, no unblinding. Commits fed4c19 (amendment) + 41b73ee (pilot). Report: runs/2026-12-26-v51-ch2/PILOT_REPORT.md",
+ "by": "davey",
+ "t": "2026-12-26T13:52:59.262-07:00",
+ "uid": "34a7ce7517"
+}
