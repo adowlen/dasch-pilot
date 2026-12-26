@@ -56,8 +56,11 @@ def load_meta():
                     continue
                 if "src_index" not in r:
                     continue
+                def _f(x):
+                    return float(x) if x is not None else np.nan
                 meta[(field, f"src_{int(r['src_index']):04d}")] = (
-                    r.get("ra_deg"), r.get("dec_deg"), r.get("color"))
+                    _f(r.get("ra_deg")), _f(r.get("dec_deg")),
+                    _f(r.get("color")))
     return meta
 
 
