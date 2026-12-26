@@ -1,0 +1,8 @@
+{
+ "kind": "fact",
+ "name": "v51-build-start",
+ "value": "Davey began DASCH v5.1 Channel 2 (Bernoulli p-hat null redesign) 2026-12-26 under da-1, per Alex's Dec 26 decision (da-9): amendment first, gated pilot, recalibration only if pilot passes, stop before Ch2 unblinding.",
+ "by": "davey",
+ "t": "2026-12-26T13:41:46.140-07:00",
+ "uid": "306db47d77"
+}
