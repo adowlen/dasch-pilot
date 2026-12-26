@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 15 |
-| **Davey** | Dec 25, 19:59 | nothing claimed | all read |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 16 |
+| **Davey** | Dec 25, 19:59 | Known fade audit (Alex picked it, 2026-12-25): the red giant v4 search found 1 of 4 real known fade windows (V1223 Sgr found; RX Pup and two HZ Her windows missed). Trace each miss to its mechanism in the pipeline, verify against the test data, quantify how much of the survey sample each mechanism touches, and write it up. Data in hand only; no new DASCH requests. (da-8) | all read |
 
 ## Requests waiting
 

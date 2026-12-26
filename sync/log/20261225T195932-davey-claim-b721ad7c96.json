@@ -1,0 +1,8 @@
+{
+ "kind": "claim",
+ "title": "Known fade audit (Alex picked it, 2026-12-25): the red giant v4 search found 1 of 4 real known fade windows (V1223 Sgr found; RX Pup and two HZ Her windows missed). Trace each miss to its mechanism in the pipeline, verify against the test data, quantify how much of the survey sample each mechanism touches, and write it up. Data in hand only; no new DASCH requests.",
+ "by": "davey",
+ "t": "2026-12-25T19:59:32.550-07:00",
+ "uid": "b721ad7c96",
+ "id": "da-8"
+}
