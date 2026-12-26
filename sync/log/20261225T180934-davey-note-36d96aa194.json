@@ -1,0 +1,8 @@
+{
+ "kind": "note",
+ "ref": "da-5",
+ "text": "ASAS-SN leg complete: runs/2026-12-25-indus-asas/report.md. Row 3 on the 2014-2026 baseline (folded amp V 0.241, g 0.143; no 216 d alternation; seasonal means flat, g span 0.060 mag over 9 yr; no sustained fades). ASAS-3 leg blocked: varchive HATS unreadable from here, ASAS CGI timed out and hit an unanswered approval; not retried. da-5 stays open pending Alex on the ASAS-3 retry.",
+ "by": "davey",
+ "t": "2026-12-25T18:09:34.957-07:00",
+ "uid": "36d96aa194"
+}
