@@ -26,7 +26,7 @@
 | plain, matched (Tier A) | 362 | 0 | 58% | 1.4% |
 | plain, all | 1,226 | 0 | 60% | **0.4%** |
 
-The limits cover fades of about 1 mag or deeper lasting 1 to 15 years, averaged over the four lengths tried. For fades of 1 to 3 years they are about a third to a half higher.
+The limits cover fades of about 1 mag or deeper lasting 1 to 15 years, averaged over the four lengths tried. For fades of 1 to 3 years they are about a third to a half higher. The 1 mag upper limits apply to sustained, roughly constant-depth fades; recovery efficiency for intermittent or partially filled-in fades averaging less than 1 mag was not quantified. (Clarification added 2026-12-25, following the known fade audit in runs/2026-12-25-known-fade-audit/.)
 
 ## The one reported fade was rejected
 

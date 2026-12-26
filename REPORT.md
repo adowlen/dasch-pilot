@@ -12,7 +12,7 @@ We found no confirmed fade of 1 magnitude or more that lasted 5 to 20 years and 
 
 One red giant, APASS\_J220044.7-542312, faded by about 1.5 to 1.9 magnitudes in 1905 and 1906, too briefly to count against the limit. A blind-coded remeasurement of the same plates supports the fade; dust is a plausible cause, unconfirmed.
 
-A separate search of 400 dusty and 1,226 plain red giants found no confirmed fade. For 1 magnitude fades lasting 3 years, that means at most 2.5% of the 296 dusty stars we could test and 0.5% of the plain ones (95% confidence); limits on shorter fades are weaker. The 104 most variable dusty stars could not be tested.
+A separate search of 400 dusty and 1,226 plain red giants found no confirmed fade. For 1 magnitude fades lasting 3 years, that means at most 2.5% of the 296 dusty stars we could test and 0.5% of the plain ones (95% confidence); limits on shorter fades are weaker. The 104 most variable dusty stars could not be tested. The 1 mag upper limits apply to sustained, roughly constant-depth fades; recovery efficiency for intermittent or partially filled-in fades averaging less than 1 mag was not quantified. (Clarification added 2026-12-25, following the known fade audit in runs/2026-12-25-known-fade-audit/.)
 
 ## 1. Introduction
 
