@@ -1,0 +1,17 @@
+{
+ "M_controls": 10000,
+ "T1": 12.57547396972873,
+ "T2": 145.56069397571454,
+ "branch": "main",
+ "dead_screen": {
+  "ch1": false,
+  "ch2": true,
+  "stop": true
+ },
+ "far_at_T1": 0.001,
+ "far_at_T2": 0.001,
+ "far_ceiling": 0.001,
+ "git_sha": "5f63420a908ac0ba9fe1a700b790ed6cf1b3bdef",
+ "note": "Thresholds locked from post-gate control scores. Dead-screen rule fired on Channel 2 (all 4.0-mag 100%-duty cells R_net < 0.25); screen NOT unblinded. See calibration_summary.json.",
+ "seed": 20261226
+}

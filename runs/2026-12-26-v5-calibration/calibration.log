@@ -1,0 +1,75 @@
+[19:04:37] catalog paths: 9556; meta entries: 10346
+[19:06:05] loaded 2000/9556
+[19:07:34] loaded 4000/9556
+[19:09:01] loaded 6000/9556
+[19:11:03] loaded 8000/9556
+[19:12:12] loaded 9556 stars; eligible 9489 (458s)
+[19:12:12] controls: 10000 stratified {np.str_('high'): np.int64(9199), np.str_('low'): np.int64(93), np.str_('mid'): np.int64(197)}
+[19:14:05] controls 2000/10000 (571s)
+[19:15:55] controls 4000/10000 (681s)
+[19:17:48] controls 6000/10000 (793s)
+[19:19:35] controls 8000/10000 (901s)
+[19:21:21] controls 10000/10000 (1007s)
+[19:21:21] locked T1=12.575 (FAR 1.00e-03); T2=145.561 (FAR 1.00e-03)
+[19:21:34] ch1 cell depth=0.4 dur=2 duty=0.25: R_net=52/200 (1019s)
+[19:21:46] ch1 cell depth=0.4 dur=2 duty=0.5: R_net=128/200 (1032s)
+[19:21:59] ch1 cell depth=0.4 dur=2 duty=1.0: R_net=163/200 (1045s)
+[19:22:12] ch1 cell depth=0.4 dur=5 duty=0.25: R_net=107/200 (1057s)
+[19:22:24] ch1 cell depth=0.4 dur=5 duty=0.5: R_net=141/200 (1069s)
+[19:22:36] ch1 cell depth=0.4 dur=5 duty=1.0: R_net=144/200 (1082s)
+[19:22:48] ch1 cell depth=0.4 dur=10 duty=0.25: R_net=117/200 (1094s)
+[19:23:01] ch1 cell depth=0.4 dur=10 duty=0.5: R_net=135/200 (1107s)
+[19:23:14] ch1 cell depth=0.4 dur=10 duty=1.0: R_net=103/200 (1120s)
+[19:23:27] ch1 cell depth=0.7 dur=2 duty=0.25: R_net=84/200 (1132s)
+[19:23:39] ch1 cell depth=0.7 dur=2 duty=0.5: R_net=151/200 (1144s)
+[19:23:52] ch1 cell depth=0.7 dur=2 duty=1.0: R_net=189/200 (1157s)
+[19:24:05] ch1 cell depth=0.7 dur=5 duty=0.25: R_net=136/200 (1171s)
+[19:24:17] ch1 cell depth=0.7 dur=5 duty=0.5: R_net=175/200 (1183s)
+[19:24:30] ch1 cell depth=0.7 dur=5 duty=1.0: R_net=185/200 (1195s)
+[19:24:43] ch1 cell depth=0.7 dur=10 duty=0.25: R_net=140/200 (1208s)
+[19:24:55] ch1 cell depth=0.7 dur=10 duty=0.5: R_net=181/200 (1221s)
+[19:25:08] ch1 cell depth=0.7 dur=10 duty=1.0: R_net=139/200 (1234s)
+[19:25:21] ch1 cell depth=1.0 dur=2 duty=0.25: R_net=77/200 (1246s)
+[19:25:33] ch1 cell depth=1.0 dur=2 duty=0.5: R_net=119/200 (1259s)
+[19:25:46] ch1 cell depth=1.0 dur=2 duty=1.0: R_net=177/200 (1271s)
+[19:25:59] ch1 cell depth=1.0 dur=5 duty=0.25: R_net=110/200 (1284s)
+[19:26:12] ch1 cell depth=1.0 dur=5 duty=0.5: R_net=167/200 (1297s)
+[19:26:25] ch1 cell depth=1.0 dur=5 duty=1.0: R_net=187/200 (1311s)
+[19:26:38] ch1 cell depth=1.0 dur=10 duty=0.25: R_net=130/200 (1323s)
+[19:26:52] ch1 cell depth=1.0 dur=10 duty=0.5: R_net=165/200 (1338s)
+[19:27:05] ch1 cell depth=1.0 dur=10 duty=1.0: R_net=142/200 (1351s)
+[19:27:21] ch1 cell depth=1.5 dur=2 duty=0.25: R_net=33/200 (1366s)
+[19:27:40] ch1 cell depth=1.5 dur=2 duty=0.5: R_net=88/200 (1385s)
+[19:27:54] ch1 cell depth=1.5 dur=2 duty=1.0: R_net=118/200 (1399s)
+[19:28:07] ch1 cell depth=1.5 dur=5 duty=0.25: R_net=77/200 (1412s)
+[19:28:19] ch1 cell depth=1.5 dur=5 duty=0.5: R_net=117/200 (1424s)
+[19:28:32] ch1 cell depth=1.5 dur=5 duty=1.0: R_net=146/200 (1438s)
+[19:28:44] ch1 cell depth=1.5 dur=10 duty=0.25: R_net=86/200 (1450s)
+[19:28:56] ch1 cell depth=1.5 dur=10 duty=0.5: R_net=113/200 (1462s)
+[19:29:09] ch1 cell depth=1.5 dur=10 duty=1.0: R_net=139/200 (1475s)
+[19:29:25] ch2 cell depth=2.5 dur=2 duty=0.25: R_net=0/200 (1491s)
+[19:29:41] ch2 cell depth=2.5 dur=2 duty=0.5: R_net=0/200 (1506s)
+[19:29:57] ch2 cell depth=2.5 dur=2 duty=1.0: R_net=0/200 (1523s)
+[19:30:14] ch2 cell depth=2.5 dur=5 duty=0.25: R_net=0/200 (1539s)
+[19:30:28] ch2 cell depth=2.5 dur=5 duty=0.5: R_net=0/200 (1554s)
+[19:30:43] ch2 cell depth=2.5 dur=5 duty=1.0: R_net=0/200 (1569s)
+[19:30:57] ch2 cell depth=2.5 dur=10 duty=0.25: R_net=0/200 (1583s)
+[19:31:11] ch2 cell depth=2.5 dur=10 duty=0.5: R_net=1/200 (1597s)
+[19:31:26] ch2 cell depth=2.5 dur=10 duty=1.0: R_net=0/200 (1611s)
+[19:31:43] ch2 cell depth=4.0 dur=2 duty=0.25: R_net=0/200 (1629s)
+[19:32:05] ch2 cell depth=4.0 dur=2 duty=0.5: R_net=1/200 (1650s)
+[19:32:24] ch2 cell depth=4.0 dur=2 duty=1.0: R_net=20/200 (1669s)
+[19:32:44] ch2 cell depth=4.0 dur=5 duty=0.25: R_net=6/200 (1689s)
+[19:33:01] ch2 cell depth=4.0 dur=5 duty=0.5: R_net=12/200 (1707s)
+[19:33:19] ch2 cell depth=4.0 dur=5 duty=1.0: R_net=26/200 (1724s)
+[19:33:38] ch2 cell depth=4.0 dur=10 duty=0.25: R_net=4/200 (1744s)
+[19:33:56] ch2 cell depth=4.0 dur=10 duty=0.5: R_net=17/200 (1762s)
+[19:34:14] ch2 cell depth=4.0 dur=10 duty=1.0: R_net=45/200 (1779s)
+[19:34:14] dead-screen: ch1_dead=False ch2_dead=True -> STOP
+[19:34:14] summary written; wall 1779s
+{
+ "ch1_1.0mag_5yr_100": 0.935,
+ "ch1_0.4mag_5yr_25": 0.535,
+ "ch2_4.0mag_5yr_100": 0.13,
+ "ch2_2.5mag_5yr_50": 0.0
+}

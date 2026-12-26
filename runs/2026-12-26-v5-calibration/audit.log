@@ -1,0 +1,14 @@
+{
+ "branch": "A",
+ "catalog_size": 9556,
+ "read_errors": 0,
+ "arrays_with_ndet_arrays": 4845,
+ "n_elig_ch1": 9489,
+ "n_elig_ch2": 9292,
+ "cadence_tier_counts_eligible": {
+  "high": 9199,
+  "mid": 197,
+  "low": 93
+ }
+}
+fields: 57
