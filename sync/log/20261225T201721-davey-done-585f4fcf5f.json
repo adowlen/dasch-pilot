@@ -1,0 +1,8 @@
+{
+ "kind": "done",
+ "ref": "da-8",
+ "text": "Known fade audit complete. Verdicts: V1223 Sgr found on missing nights, not depth; RX Pup untestable by design (0 neighbors; 9 of 1,626 survey stars share the corner); HZ Her diluted by window averaging, a real validation gap (0 of 200 planted fades below 1.0 mag). Published limits stand; one clarifying sentence recommended as a version note, Alex's call. Version 5 ranking: rebuild validation around shallow structured fades, add a faint night fraction statistic, hand inspect the 9 neighborless stars, skip the plate limit fallback. Analysis by Neon under da-2, verified against the record. Report: runs/2026-12-25-known-fade-audit/report.md.",
+ "by": "davey",
+ "t": "2026-12-25T20:17:21.824-07:00",
+ "uid": "585f4fcf5f"
+}
