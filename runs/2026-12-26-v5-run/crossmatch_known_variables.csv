@@ -1,0 +1,19 @@
+source_id,ref_id,disposition,ra_deg,dec_deg,vsx,gcvs,simbad,verdict
+aqr_src_0129,APASS_J205936.7-053438,ESCALATE_TO_ALEX,314.90283,-5.57717,no match (searched to 30 arcsec),no match (searched to 30 arcsec),UCAC2  29932713; otype *; sep 0.01 arcsec,NO_MATCH
+aqr_src_0147,APASS_J205957.5-043533,ESCALATE_TO_ALEX,314.98972,-4.59239,no match (searched to 30 arcsec),no match (searched to 30 arcsec),BD-05  5431; otype **; sep 0.18 arcsec,NO_MATCH
+aqr_src_0183,APASS_J210045.1-050442,ESCALATE_TO_ALEX,315.18782,-5.07826,no match (searched to 30 arcsec),no match (searched to 30 arcsec),BD-05  5435; otype *; sep 0.01 arcsec,NO_MATCH
+lib_src_0133,APASS_J152159.6-150456,ESCALATE_TO_ALEX,230.49824,-15.08225,no match (searched to 30 arcsec),no match (searched to 30 arcsec),BD-14  4185; otype *; sep 0.01 arcsec,NO_MATCH
+um3_src_0139,APASS_J132552.9+644518,ESCALATE_TO_ALEX,201.4706,64.75511,no match (searched to 30 arcsec),no match (searched to 30 arcsec),TYC 4167-760-1; otype *; sep 0.01 arcsec,NO_MATCH
+crt_src_0065,APASS_J111942.1-150210,ESCALATE_TO_ALEX,169.92523,-15.03622,no match (searched to 30 arcsec),no match (searched to 30 arcsec),BD-14  3303; otype *; sep 0.02 arcsec,NO_MATCH
+crt_src_0142,APASS_J112151.4-145221,ESCALATE_TO_ALEX,170.46433,-14.87252,no match (searched to 30 arcsec),no match (searched to 30 arcsec),BD-14  3309; otype *; sep 0.01 arcsec,NO_MATCH
+lep_src_0072,APASS_J052651.6-192425,ESCALATE_TO_ALEX,81.7148,-19.40708,no match (searched to 30 arcsec),no match (searched to 30 arcsec),TYC 5923-81-1; otype *; sep 0.00 arcsec,NO_MATCH
+tel_src_0028,APASS_J200644.8-544918,ESCALATE_TO_ALEX,301.68686,-54.82173,"ASASSN-V J200644.86-544918.3; type L; sep 0.16 arcsec; max 11.91 V, min 12.56 V",no match (searched to 30 arcsec),2MASS J20064486-5449183; otype LP*; sep 0.01 arcsec,KNOWN_VARIABLE (VSX type L; SIMBAD otype LP*)
+tel_src_0189,APASS_J201215.0-545913,ESCALATE_TO_ALEX,303.0624,-54.98702,no match (searched to 30 arcsec),no match (searched to 30 arcsec),CD-55  8421; otype *; sep 0.02 arcsec,NO_MATCH
+aps_src_0106,APASS_J170240.1-812004,ESCALATE_TO_ALEX,255.66716,-81.33444,no match (searched to 30 arcsec),no match (searched to 30 arcsec),CD-81   641; otype *; sep 0.01 arcsec,NO_MATCH
+ser_src_0132,N131302060,ESCALATE_TO_ALEX,228.47508,19.68182,no match (searched to 30 arcsec),no match (searched to 30 arcsec),"no object within 10 arcsec; nearest is TYC 1489-1161-1 at 18.37 arcsec (different star, not a match)",NO_MATCH
+lib_src_0118,APASS_J152121.3-153249,AMBIGUOUS_HOLD,230.33873,-15.54697,no match (searched to 30 arcsec),no match (searched to 30 arcsec),BD-15  4086; otype *; sep 0.03 arcsec,NO_MATCH
+vi2_src_0077,APASS_J134138.2+073621,AMBIGUOUS_HOLD,205.40915,7.60594,no match (searched to 30 arcsec),no match (searched to 30 arcsec),HD 119181; otype *; sep 0.05 arcsec,NO_MATCH
+gru_src_0018,APASS_J223706.0-492519,AMBIGUOUS_HOLD,339.2751,-49.42197,no match (searched to 30 arcsec),no match (searched to 30 arcsec),TYC 8449-959-1; otype *; sep 0.02 arcsec,NO_MATCH
+hyi_src_0159,T885016561,AMBIGUOUS_HOLD,23.48225,-60.01053,no match (searched to 30 arcsec),no match (searched to 30 arcsec),HD   9758; otype *; sep 0.03 arcsec,NO_MATCH
+ind_src_0028,APASS_J215654.0-544643,AMBIGUOUS_HOLD,329.22517,-54.7787,no match (searched to 30 arcsec),no match (searched to 30 arcsec),no SIMBAD object within 30 arcsec,NO_MATCH
+ind_src_0162,S3111211100,AMBIGUOUS_HOLD,330.57558,-54.97614,no match (searched to 30 arcsec),no match (searched to 30 arcsec),UCAC4 176-221671; otype *; sep 0.02 arcsec,NO_MATCH

@@ -49,3 +49,7 @@
 gate PASS, CONFIRMED_MULTI, no positive triage flag (NOT_RUN checks noted; January plate inspection is the next gate).
 
 No discovery or confirmed-fade claim is made by this dossier. Plate-image inspection (Stage 5.2, January, <= 150 Starglass requests, separate approval) and independent Davey + Neon critique (Stage 5.3) come first; any claim requires Alex's explicit call.
+
+## Cross-match note (2026-12-26, Davey)
+
+Known-variable cross-match (VSX / GCVS / SIMBAD cone search on the dossier position; full table in runs/2026-12-26-v5-run/crossmatch_known_variables.md): this star is a catalogued variable. VSX lists ASASSN-V J200644.86-544918.3 at 0.16 arcsec, type L (slow irregular variable), range 11.91 (max) to 12.56 (min) mag in V, no period given. SIMBAD lists the same object as 2MASS J20064486-5449183 with object type LP* (long-period variable) at 0.01 arcsec. GCVS has no entry. Verdict: KNOWN_VARIABLE. This annotation does not change the disposition above; it is recorded for the January Stage 5.2/5.3 review.
