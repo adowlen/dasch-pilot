@@ -1,0 +1,8 @@
+{
+ "kind": "fact",
+ "name": "v5-ch1-run",
+ "value": "Step 7 Ch1 screen + Stage 5.1 triage complete 2026-12-26 (Amendment 1, da-9): 49 raw candidates (Stop Rule 3 NOT fired, limit 50), gate vetoed 11, dropped below T1 6, survivors 32; dispositions 14 REJECTED_ARTIFACT / 6 AMBIGUOUS_HOLD / 12 ESCALATE_TO_ALEX (18 unresolved). Ch1 limits in runs/2026-12-26-v5-run/ (headline clean-null f95 < 0.034% at 1.0 mag/5 yr/100%, < 0.059% at 0.4/5/25%; hold-inclusive also tabulated). Ch2 DEFERRED_TO_V5.1, not scored. Caveats in run SUMMARY.md: CONTRADICTED_MULTI label is coverage-based (weaker than spec wording); ind_src_0100 = APASS_J220044.7-542312 (Indus candidate) is among the 14 label-rejected - its own dossier/track governs. Next: January Stage 5.2 plate inspection (<=150 requests, separate approval).",
+ "by": "davey",
+ "t": "2026-12-26T13:32:21.974-07:00",
+ "uid": "4721d3a6af"
+}
