@@ -1,0 +1,2 @@
+rv_nb_transits,rv_nb_deblended_transits,rv_visibility_periods_used,rv_expected_sig_to_noise,rv_renormalised_gof,rv_chisq_pvalue,rv_time_duration,rv_amplitude_robust,rv_template_teff,rv_template_logg,rv_template_fe_h,rv_atm_param_origin
+20,4,13,91.8852,3.9372,0.000014,919.492,3.78,4250.0,0.5,-0.50,111
