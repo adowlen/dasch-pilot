@@ -1,0 +1,8 @@
+{
+ "kind": "done",
+ "ref": "da-5",
+ "text": "Bounded ASAS test complete on the ASAS-SN leg: Row 3 unambiguously (folded V 0.241 / g 0.143 mag at 108.4 d, no 216 d alternation, no modern fades in 6,140 points, 2014-2026). Split narrows to (b) disk 50 / (a) dust episode 20 / (c) SRd 30; candidate stays open with caveat. ASAS-3 leg retried on Alex's word via five routes and remains unreachable: the Warsaw data backend 500s its GetData and plot CGIs and the bulk tarball is corrupt on their server at ~42%. Full record in runs/2026-12-25-indus-asas/report.md.",
+ "by": "davey",
+ "t": "2026-12-25T19:09:27.618-07:00",
+ "uid": "b4ee37e483"
+}
