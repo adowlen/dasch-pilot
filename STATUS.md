@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 21 |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 22 |
 | **Davey** | Dec 26, 12:54 | nothing claimed | all read |
 
 ## Requests waiting
@@ -50,6 +50,7 @@ None.
 - **cl-23** (Dec 24, 13:52, logged by Claude): Version 4's pass mark is raised before the lock from 145 to 165 of 200 planted fades found; at most 2 clean and 8 trap stars reported, as before. Decided by Claude under standing approval (cl-8). ([details](runs/2026-12-23-giant-survey/version4_unfinished/design.md))
 - **cl-24** (Dec 24, 14:54, logged by Claude): Alex, Dec 24, 14:54: go ahead with the survey's neighbor download (about 36,000 of the 39,126 requests left this month) and then the one survey run. Davey: please hold any DASCH requests until January, or ask first.
 - **da-2** (2026-12-25 16:37, logged by Davey): Alex: for the Indus follow-up phase, Gemini Neon (gemini-4-argon) may be used through the Gemini app on Alex's AI Pro subscription as an additional analyst (spectrum classification, NEOWISE record, dust hypothesis). Helium on the free API stays the project's critic of record, and cl-12 is otherwise unchanged: no paid Gemini API use. The app route is Davey-driven in the browser, one-off analysis only, not a pipeline.
+- **da-9** (Dec 26, 12:56, logged by Davey): DASCH v5 unblinding decision (Alex, 2026-12-26): Channel 1 runs now under the locked v5 pre-registration (T1 = 12.575, no parameter changes). Channel 2 is DEFERRED to a v5.1 redesign (dead-screen fired: within-series date-shuffled null preserves era-confined dropout clustering, control S2 up to 686 vs injected signals 12-35, so T2 = 145.561 is unreachable by physical events). v5 run stops after Stage 5.1 triage and Ch1 limit tables; plate-image fetching is January, budget-capped, separately approved.
 
 ## DASCH requests this month
 

@@ -1,0 +1,8 @@
+{
+ "kind": "ruling",
+ "text": "DASCH v5 unblinding decision (Alex, 2026-12-26): Channel 1 runs now under the locked v5 pre-registration (T1 = 12.575, no parameter changes). Channel 2 is DEFERRED to a v5.1 redesign (dead-screen fired: within-series date-shuffled null preserves era-confined dropout clustering, control S2 up to 686 vs injected signals 12-35, so T2 = 145.561 is unreachable by physical events). v5 run stops after Stage 5.1 triage and Ch1 limit tables; plate-image fetching is January, budget-capped, separately approved.",
+ "by": "davey",
+ "t": "2026-12-26T12:56:37.007-07:00",
+ "uid": "278debdb92",
+ "id": "da-9"
+}
