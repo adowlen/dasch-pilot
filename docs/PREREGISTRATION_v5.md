@@ -156,3 +156,39 @@ pre-registration, committed. 3. Pipeline + unit tests. 4. Calibration
 (controls + injections through the full pipeline). 5. Threshold lock,
 committed. 6. **Stop and report.** Step 7 (unblinded screen) and
 Step 8 (vetting) require the report to Alex first.
+
+## Amendment 1 (2026-12-26, after calibration report to Alex)
+
+Appended under the amendment rule in the Governance note above; the
+locked text above is unchanged.
+
+**Decision (Alex Dowlen, 2026-12-26; sync ruling da-9).** Channel 1
+proceeds to the unblinded screen (Step 7) now, exactly as locked.
+Channel 2 does not run in v5.
+
+**Channel 2 diagnosis (from calibration, Step 4-5).** The
+dead-screen rule fired on Channel 2: all 4.0-mag 100%-duty cells have
+R_net < 0.25 (0.10 / 0.13 / 0.225 across durations), and 2.5-mag cells
+recover at ~0. Root cause is the null design, not the signal path:
+within-series date shuffling cannot break dropout clustering when a
+deep plate series' epochs are themselves era-confined, so shuffled
+controls retain era-scale dropout clusters while their out-of-window
+q0 sits at the 0.002 floor. Control S2 reaches 686 (p99.9 = 144),
+while genuine injected disappearances score only ~12-35; the locked
+T2 = 145.561 is therefore unreachable by any physical event. This was
+verified on injected copies; it is not a code bug.
+
+**Channel 2 status: DEFERRED_TO_V5.1.** A v5.1 pre-registration will
+redesign the Channel 2 null (candidate approaches named in the
+calibration report: block shuffling or cross-series epoch exchange).
+No Channel 2 scores on real stars are computed in v5, and no
+Channel 2 occurrence limit is claimed from v5.
+
+**Channel 1 proceeds exactly as locked.** T1 = 12.575 (FAR 1.0e-3 on
+10,000 post-gate controls), candidacy S1* >= T1 with f1* >= 0.20,
+gate, cross-series labels, and Stop Rule 3 (raw candidates > 50
+before gating = halt) all as specified above. No parameter changes.
+The v5 run stops after Stage 5.1 automated triage and the Channel 1
+limit tables (Section 6 method, Channel 1 cells only). Plate-image
+inspection (Stage 5.2) is January work, budget-capped at <= 150
+Starglass requests, and requires separate approval.
