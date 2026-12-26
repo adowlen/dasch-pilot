@@ -1,0 +1,26 @@
+{
+ "T1": 12.57547396972873,
+ "T1_source": "runs/2026-12-26-v5-calibration/thresholds_locked.json",
+ "authority": "Alex decision 2026-12-26 (sync ruling da-9); PREREGISTRATION_v5.md Amendment 1",
+ "catalog_size": 9556,
+ "channel2": "DEFERRED_TO_V5.1 (not scored)",
+ "date": "2026-12-26",
+ "dispositions": {
+  "AMBIGUOUS_HOLD": 6,
+  "ESCALATE_TO_ALEX": 12,
+  "REJECTED_ARTIFACT": 14
+ },
+ "git_sha_at_run": "ce50dace17584c68198b3e751762b3c11577c70c",
+ "n_elig_ch1": 9489,
+ "n_gate_dropped_below_T1": 6,
+ "n_gate_vetoed": 11,
+ "n_raw_candidates": 49,
+ "n_raw_ge_T1_any_f": 91,
+ "n_survivors": 32,
+ "n_unresolved_holds": 18,
+ "network_calls": 0,
+ "run": "v5 Step 7 Channel 1 unblinded screen + Stage 5.1 triage",
+ "stop_rule_3_fired": false,
+ "stop_rule_3_limit": 50,
+ "wall_time_s": 475.82765102386475
+}
