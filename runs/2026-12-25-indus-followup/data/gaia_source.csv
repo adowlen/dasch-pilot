@@ -1,0 +1,2 @@
+source_id,ra,dec,parallax,parallax_error,pmra,pmdec,ruwe,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,bp_rp,has_xp_continuous,has_xp_sampled,has_rvs,radial_velocity,radial_velocity_error,teff_gspphot,logg_gspphot,mh_gspphot,ag_gspphot,ebpminrp_gspphot,distance_gspphot
+6509201371504803840,330.18632727500,-54.38676070448,0.2346,0.0132,9.908,-11.914,0.937,11.032475,11.824314,10.164105,1.660209,1,1,0,74.02,0.29,4282.3,1.2848,-0.0565,0.3962,0.2053,6554.2041
