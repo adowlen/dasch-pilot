@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 20 |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 21 |
 | **Davey** | Dec 26, 12:29 | nothing claimed | all read |
 
 ## Requests waiting
@@ -35,6 +35,7 @@ None.
 | **Releases published and DASCH email sent by Alex** | On Dec 25 Alex published the v1.0.0 releases in both repos himself, which creates the Zenodo copies, and sent the email to the DASCH team himself. This completes the step Claude recorded at 09:24; nothing about the releases or the email is waiting on DASCH's reply anymore. | Dec 25, 10:24, Davey |
 | **v5-upper-limit-gate** | PRESERVED (checked 2026-12-26, Davey/da-1): Program A npz arrays carry lim_t/lim_v pooled limiting_mag_local (9,556/9,919, projects copy); Dec-23+ arrays add dedicated nondet arrays n_t/n_lim/n_series/n_platenum (4,845). Deep channel runs on cache, 0 new requests. Caveat: arrays only for sources with >=20 post-cut detections; giant v4 raw cache not in repo. | Dec 26, 11:05, Davey |
 | **v5-build-start** | v5 build started under da-1 (Dec 26): Steps 0-6 only - cache audit, pre-registration, pipeline build, calibration, threshold lock. Step 7 (unblinding) held for the report to Alex. Zero Starglass requests; cached arrays only. | Dec 26, 11:38, Davey |
+| **v5-calibration-locked** | v5 Steps 0-6 complete (da-1). Cache audit: Branch A, catalog 9,556 (363 symbiotic-screen arrays excluded as out of scope), 0 read errors, N_elig Ch1 9,489 / Ch2 9,292. Pre-registration committed (b6d5abe). Calibration: T1=12.575, T2=145.561 locked at FAR 1e-3 on 10,000 controls (thresholds_locked.json, commit 5a88bd7). DEAD-SCREEN RULE FIRED on Ch2: all 4.0-mag 100%-duty cells R_net<0.25 (best 0.225); Ch1 healthy (R_net 0.935 at 1.0mag/5yr/100%). Screen NOT unblinded; Step 7 held for Alex's decision (options: Ch1-only proceed as amendment, or stronger Ch2 null in v5.1). | Dec 26, 12:35, Davey |
 
 ## Rules and rulings in force
 
