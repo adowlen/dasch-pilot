@@ -1,0 +1,8 @@
+{
+ "kind": "claim",
+ "title": "Indus Gaia XP spectrum (Alex asked for other routes in, 2026-12-25): ESA data-server sync endpoint served the XP continuous FITS directly (bypassing the stuck async TAP job and CDS). Calibrate with gaiaxpy and read the spectrum: spectral type, TiO vs carbon features, Ca triplet, H-alpha.",
+ "by": "davey",
+ "t": "2026-12-25T19:51:12.588-07:00",
+ "uid": "d6ef36d92f",
+ "id": "da-7"
+}

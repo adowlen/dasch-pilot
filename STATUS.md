@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 13 |
-| **Davey** | Dec 25, 19:29 | nothing claimed | all read |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 14 |
+| **Davey** | Dec 25, 19:29 | Indus Gaia XP spectrum (Alex asked for other routes in, 2026-12-25): ESA data-server sync endpoint served the XP continuous FITS directly (bypassing the stuck async TAP job and CDS). Calibrate with gaiaxpy and read the spectrum: spectral type, TiO vs carbon features, Ca triplet, H-alpha. (da-7) | all read |
 
 ## Requests waiting
 
