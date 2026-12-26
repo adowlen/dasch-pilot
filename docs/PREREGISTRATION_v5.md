@@ -192,3 +192,117 @@ The v5 run stops after Stage 5.1 automated triage and the Channel 1
 limit tables (Section 6 method, Channel 1 cells only). Plate-image
 inspection (Stage 5.2) is January work, budget-capped at <= 150
 Starglass requests, and requires separate approval.
+
+## Amendment 2 (2026-12-26): Channel 2 v5.1 - Bernoulli p-hat null
+
+Appended under the amendment rule in the Governance note above; the
+locked text above and Amendment 1 are unchanged. This amendment is
+committed **before** any v5.1 code runs against data.
+
+**Decision (Alex Dowlen, 2026-12-26; sync ruling da-9).** Channel 1
+ran as locked (Amendment 1). Channel 2 is redesigned as v5.1 under
+this amendment (Davey + Neon design, converged 2026-12-26). Davey
+implements and calibrates under da-1. No Channel 2 score on a real
+star is computed until the pilot gate below passes and the v5.1
+threshold is locked and committed; the v5.1 work stops before
+unblinding and reports.
+
+**Why v5 Channel 2 died (calibration, restated from Amendment 1).**
+The dead-screen rule fired: every 4.0-mag 100%-duty cell had
+R_net < 0.25. The null was the flaw. Within-series date shuffling
+cannot break dropout clustering when a deep plate series' epochs are
+era-confined, so shuffled controls kept era-scale dropout clusters
+while their out-of-window q0 sat at the 0.002 clip floor. Controls
+reached S2 = 686 (p99.9 = 144) while genuine injected disappearances
+scored ~12-35; the locked T2 = 145.561 was unreachable by any
+physical event.
+
+**What v5.1 replaces.** The v5 Channel 2 null (within-series date
+shuffling + out-of-window binomial q0) and the v5 Channel 2 statistic
+are replaced wholesale by the design below. The FAR ceiling (1e-3)
+and the dead-screen rule (every 100%-duty 4.0-mag cell R_net >= 0.25
+at the locked threshold) are unchanged.
+
+1. **Shared-plate veto (pre-filter, applied before fitting and
+   scoring).** Group epochs by plate key: same field, same series,
+   delta JD <= 0.5 d (the pipeline night key). For any key with
+   >= 10 catalog stars observed, compute the catalog-wide dropout
+   fraction f_e over informative epochs at that key. Mask (remove
+   from every star's epoch table) any key with
+   f_e > max(0.15, 5 * p-bar), where p-bar is the catalog mean
+   dropout rate on informative plates, computed pre-mask. A plate on
+   which everything deep vanished together is a plate artifact, not
+   astrophysics, and no star may score from it.
+
+2. **Eligibility (INELIGIBLE_CH2_LOW_DEPTH).** An epoch is
+   **informative** iff its plate limit beats the star's within-series
+   baseline by >= 2.5 mag (Delta m_i = m_lim,i - m_base >= 2.5, as
+   v5). A star is Channel 2-eligible iff some window
+   W in {2, 5, 10} yr contains n_W >= 4 informative epochs (within
+   one scored series group; dedicated stars score per named series,
+   pooled-stratum stars on their pooled pseudo-series). All other
+   stars are INELIGIBLE_CH2_LOW_DEPTH: excluded from scoring and
+   from the FAR denominator.
+
+3. **Dropout-probability surface p-hat.** Fit separately for the two
+   cache strata: dedicated per-series arrays (4,845 stars) and
+   pooled pseudo-series stars. Cells are (decade bin x Delta m bin),
+   Delta m bins [2.5, 3.0), [3.0, 3.5), [3.5, 4.5), >= 4.5. In each
+   cell, take every fitting star's dropout rate in the cell
+   (dropouts / informative epochs), then the 5% trimmed mean across
+   stars, Laplace-smoothed, clipped to [0.005, 0.50]. **Excluded
+   from the fit:** any star flagged by Channel 1 at S1 >= T1
+   (12.575) in the 2026-12-26 run (raw S1, recomputed with the
+   locked v5 code; the run's own count was 91 such stars). Empty
+   cells fall back to the stratum's marginal rates (Delta m bin
+   across decades, then decade across Delta m bins, then the
+   stratum global rate), documented in the run manifest.
+
+4. **Null.** Freeze every informative epoch's time, series and
+   Delta m_i. Draw y_i^null ~ Bernoulli(p-hat_i) independently.
+   No shuffling of anything.
+
+5. **Statistic.** For each window with n_W >= 4:
+   S2 contribution = max(0, -ln P(PB({p-hat_i}) >= k_W)), where PB is
+   the Poisson-binomial over the window's informative epochs and
+   k_W the observed (or drawn) dropout count. Scanning may use the
+   Poisson approximation (lambda = mu_W = sum p-hat_i); the star's
+   top window is then re-evaluated with the exact Poisson-binomial
+   tail, and that exact value is the star's S2.
+
+6. **Pilot gate (runs before any full recalibration).** 500 control
+   star-trials (one null realization each, stratified 50/50
+   dedicated vs pooled) and 50 injections in each of 4 key cells
+   (4.0 mag at 2, 5, 10 yr, 100% duty; 2.5 mag at 5 yr, 100% duty),
+   injections through the same veto / p-hat / S2 pipeline. Plus the
+   half-split bulk diagnostic: fit p-hat on a random 50% of stars,
+   score the held-out 50%; with z_W = (k_W - mu_W) / mu_W over
+   windows with n_W >= 4, require the data/null variance ratio of
+   z_W (5th-95th percentile trimmed) within [0.85, 1.25] in each
+   stratum, and |median z_W| <= 0.15 in every decade x stratum cell.
+   **Pilot passes iff all of:** median(S2_inj) > p99(S2_ctrl) for
+   every 4.0-mag 100%-duty cell; recovery >= 0.35 at the pilot p99
+   threshold for every 4.0-mag 100%-duty cell; the dispersion
+   diagnostic passes in both strata. **Pilot fails: stop.** No
+   tuning of bins, thresholds, or veto parameters. Channel 2 is
+   logged as abandoned for this DR7 cycle, and that is the report.
+
+7. **Full recalibration (pilot pass only).** >= 50 full-catalog
+   null realizations (>= 1e5 eligible star-trials). Lock T2 at the
+   lowest threshold with pooled FAR <= 1e-3; verify empirical
+   FAR <= 1e-3 in both strata separately. Run the full v5 injection
+   grid (2.5 / 4.0 mag x 2 / 5 / 10 yr x 25 / 50 / 100% duty,
+   200 per cell) end-to-end through the v5.1 pipeline; the
+   dead-screen gate (every 100%-duty 4.0-mag cell R_net >= 0.25)
+   applies as in v5. Commit `thresholds_locked_v51.json`
+   {T2, far, M, seed, git_sha} and push. **Stop before unblinding.**
+
+Declared interpretations (Davey, at commit time): pooled-stratum
+stars are scored on the pooled pseudo-series only (their named
+series carry detections only and cannot contain a dropout); the
+shared-plate veto is keyed (field, series, night) with pooled epochs
+keyed under the pseudo-series label, and is computed over all
+catalog stars before eligibility; R_net in v5.1 is end-to-end
+through the v5.1 pipeline (veto + p-hat null + S2), not through the
+v5 neighbor gate, whose artifact-rejection role the shared-plate
+veto and the p-hat null replace.
