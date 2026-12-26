@@ -1,0 +1,25 @@
+{
+ "T1": 12.57547396972873,
+ "catalog_size": 9556,
+ "ch1_flagged": 91,
+ "elig_by_stratum": {
+  "ded": 4638,
+  "pool": 4458
+ },
+ "informative_epochs_post_mask": 1682848,
+ "informative_epochs_pre_mask": 1755585,
+ "masked_informative_epochs": 72737,
+ "n_elig_v51": 9096,
+ "n_masked_keys": 8835,
+ "n_plate_keys": 106034,
+ "p_bar": 0.06602300657615552,
+ "read_errors": 0,
+ "seed": 20261226,
+ "stars_losing_informative_epochs": 6989,
+ "stratum_counts": {
+  "ded": 4845,
+  "pool": 4711
+ },
+ "veto_threshold": 0.3301150328807776,
+ "wall_time_s": 399.4582099914551
+}

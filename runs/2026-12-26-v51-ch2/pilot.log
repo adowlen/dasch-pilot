@@ -1,0 +1,128 @@
+[20:50:26] p-hat fit on 9465 stars (5s)
+[20:50:26]   stratum pool: global=0.0688, cells fit=20/20
+[20:50:26]   stratum ded: global=0.0050, cells fit=20/20
+[20:50:26] eligible: 9096 (ded 4638, pool 4458)
+[20:50:27] controls ded: n=250 p99=7.176 (5s)
+[20:50:27] controls pool: n=250 p99=6.781 (6s)
+[20:50:27] pooled control p99 = 7.066
+[20:50:31] cell 4.0 mag / 2.0 yr: median S2=21.19, recovery=32/50 (10s)
+[20:50:36] cell 4.0 mag / 5.0 yr: median S2=23.84, recovery=35/50 (14s)
+[20:50:40] cell 4.0 mag / 10.0 yr: median S2=25.52, recovery=29/50 (18s)
+[20:50:43] cell 2.5 mag / 5.0 yr: median S2=1.47, recovery=3/50 (22s)
+[20:50:45] half-split: fit on 4662, held-out 4710 (24s)
+[20:51:41] dispersion ded: var ratio=0.001023365502451806, n=1616938
+[20:51:41] dispersion pool: var ratio=3.3590849615398457, n=639001
+[20:51:41] dispersion medians: {'ded|dec0': {'median_z_data': -1.0, 'n_windows': 86648, 'median_z_null': -1.0}, 'pool|dec0': {'median_z_data': -1.0, 'n_windows': 64156, 'median_z_null': -1.0}, 'ded|dec1': {'median_z_data': -1.0, 'n_windows': 57301, 'median_z_null': -1.0}, 'pool|dec1': {'median_z_data': -1.0, 'n_windows': 65317, 'median_z_null': -1.0}, 'ded|dec2': {'median_z_data': -1.0, 'n_windows': 234935, 'median_z_null': -1.0}, 'pool|dec2': {'median_z_data': -0.5266570854581365, 'n_windows': 98689, 'median_z_null': -0.3813408113092565}, 'ded|dec3': {'median_z_data': -1.0, 'n_windows': 658464, 'median_z_null': -1.0}, 'pool|dec3': {'median_z_data': -0.38957873694821465, 'n_windows': 212616, 'median_z_null': -0.13612683012568305}, 'ded|dec4': {'median_z_data': -1.0, 'n_windows': 579590, 'median_z_null': -1.0}, 'pool|dec4': {'median_z_data': -0.3423213077072071, 'n_windows': 198223, 'median_z_null': -0.19515151752328885}}
+[20:51:41] PILOT VERDICT: FAIL (wall 80s)
+{
+ "cell_gate_pass": true,
+ "cells": {
+  "2.5|5|100": {
+   "median_S2": 1.4657738987592936,
+   "n": 50,
+   "n_recovered": 3,
+   "recovery_at_p99": 0.06
+  },
+  "4.0|10|100": {
+   "median_S2": 25.519333143375732,
+   "n": 50,
+   "n_recovered": 29,
+   "recovery_at_p99": 0.58
+  },
+  "4.0|2|100": {
+   "median_S2": 21.19326947648098,
+   "n": 50,
+   "n_recovered": 32,
+   "recovery_at_p99": 0.64
+  },
+  "4.0|5|100": {
+   "median_S2": 23.842429799516296,
+   "n": 50,
+   "n_recovered": 35,
+   "recovery_at_p99": 0.7
+  }
+ },
+ "ctrl_quantiles": {
+  "ded": {
+   "0.5": 0.7999063857442861,
+   "0.9": 3.91952611473465,
+   "0.99": 7.176490278499229,
+   "1.0": 7.568792810475613
+  },
+  "pool": {
+   "0.5": 2.3885962001107868,
+   "0.9": 4.855096900176488,
+   "0.99": 6.7809522951738606,
+   "1.0": 7.860342806743482
+  }
+ },
+ "dispersion": {
+  "ded": {
+   "n_windows_data": 1616938,
+   "n_windows_null": 1616938,
+   "var_ratio_trimmed": 0.001023365502451806
+  },
+  "pool": {
+   "n_windows_data": 639001,
+   "n_windows_null": 639001,
+   "var_ratio_trimmed": 3.3590849615398457
+  }
+ },
+ "dispersion_medians": {
+  "ded|dec0": {
+   "median_z_data": -1.0,
+   "median_z_null": -1.0,
+   "n_windows": 86648
+  },
+  "ded|dec1": {
+   "median_z_data": -1.0,
+   "median_z_null": -1.0,
+   "n_windows": 57301
+  },
+  "ded|dec2": {
+   "median_z_data": -1.0,
+   "median_z_null": -1.0,
+   "n_windows": 234935
+  },
+  "ded|dec3": {
+   "median_z_data": -1.0,
+   "median_z_null": -1.0,
+   "n_windows": 658464
+  },
+  "ded|dec4": {
+   "median_z_data": -1.0,
+   "median_z_null": -1.0,
+   "n_windows": 579590
+  },
+  "pool|dec0": {
+   "median_z_data": -1.0,
+   "median_z_null": -1.0,
+   "n_windows": 64156
+  },
+  "pool|dec1": {
+   "median_z_data": -1.0,
+   "median_z_null": -1.0,
+   "n_windows": 65317
+  },
+  "pool|dec2": {
+   "median_z_data": -0.5266570854581365,
+   "median_z_null": -0.3813408113092565,
+   "n_windows": 98689
+  },
+  "pool|dec3": {
+   "median_z_data": -0.38957873694821465,
+   "median_z_null": -0.13612683012568305,
+   "n_windows": 212616
+  },
+  "pool|dec4": {
+   "median_z_data": -0.3423213077072071,
+   "median_z_null": -0.19515151752328885,
+   "n_windows": 198223
+  }
+ },
+ "dispersion_pass": false,
+ "p99_ctrl": 7.066334808560264,
+ "pilot_verdict": "FAIL",
+ "seed": 20261226,
+ "wall_time_s": 79.99406099319458
+}
