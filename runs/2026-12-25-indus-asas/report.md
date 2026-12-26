@@ -49,42 +49,54 @@ about 0.3 to 0.4 mag in photographic terms (0.24 mag in V times the
 twelve years of modern monitoring. Whatever happened in 1905, it was
 not this star's ordinary behaviour scaled up a little.
 
-## ASAS-3 leg: retried on Alex's word (2026-12-25 ~19:05 MST), still unreachable
+## ASAS-3 leg: completed via the varchive API (2026-12-25 ~19:15 MST)
 
-Correction to the first version of this section: varchive does not
-hold an ASAS-3 curve for this star. Its coverage record lists only
-the ASAS-SN collections (g and V); the ASAS-3 connection is the
-period source (gls_asas3_v) and the VSX cross identification. The
-916 epoch figure belongs to the ASAS-SN side, not an ACVS curve
-varchive serves.
+First, a correction that matters: varchive DOES hold this star's
+ASAS-3 curve. The star record says so outright
+(has_lightcurve_asas3 true, 917 epochs, 853 detections, native ID
+220045-5423.2, link grade verified, release acvs). The earlier
+claim in this report that varchive held only the ASAS-SN curves
+came from reading the coverage section of the record and stopping;
+the versions section lists the ACVS curve. Alex asked whether a
+mirror had the data, and the mirror was the archive already in
+hand, read properly.
 
-Alex approved the retry. Five routes were tried:
+The curve came from varchive's public API
+(api.varchive.app/star/10000000104791/lightcurve?survey=asas3;
+code/fetch_asas3_varchive_api.py, data/asas3_varchive_lc.json):
+853 detections, V band, BJD 2451870.5 to 2454574.9
+(2000.9 to 2008.3), median V 11.522, median error 0.033 mag,
+grades A 748 / B 102 / C 3.
 
-1. varchive HATS files: the data server 404s the standard metadata
-   paths (hats.properties, partition_info.csv); LSDB cannot read
-   the collections from this machine.
-2. The ASAS bulk archive (var18_lc.tgz, the V band variables
-   tarball for RA 18 to 24 h, 105 MB): downloaded twice, byte
-   identical both times, and the gzip stream is corrupt on the
-   server at about 42 percent (4,370 of 10,311 entries readable,
-   stopping at RA 18h57m, well short of 22h00m). The corruption is
-   in the served file, not the connection. Tarballs deleted after
-   the integrity check.
-3. The catalog CGI (asas_cat_input): the first POST died to a local
-   service restart; the second was silently redirected http to
-   https, which dropped the POST body and queried a default star;
-   the third, POSTed directly to https, ran correctly and located
-   the star (220045-5423.2), though the catalog search itself
-   reports the star as not in the photometric catalog.
-4. The variable page's GetData CGI (asas_cgi_get_data): returns
-   HTTP 500 in every variant tried (POST https, GET, POST http).
-   The companion plot CGI (asas_plot_raw_all) also 500s, and the
-   raw query endpoint serves image cutouts only and reports its
-   data "being snail-mailed to Warsaw." The ASAS-3 data backend
-   for this star is down on their side.
-5. The star's ASAS-3 light curve therefore remains unfetched. The
-   row 3 verdict above stands on the ASAS-SN 2014 to 2026 baseline
-   and does not depend on this leg. If the Warsaw backend recovers,
-   the extension to about 25 years can still be run from
-   code/fetch_asas3_catalog.py plus the GetData form on the
-   variable page.
+Analysis (code/analyze_asas3.py), same methods as the ASAS-SN leg:
+
+- Folded at 108.4 d: peak to peak 0.209 mag, against ASAS-SN V
+  0.241 and the VSX catalog amplitude 0.25. Same pulsation, same
+  amplitude, a decade earlier.
+- Folded at 216.8 d: alternate cycle halves differ by 0.003 mag.
+  No alternation, again.
+- Seasonal (200 d) medians: 11.48 to 11.56 for twelve of thirteen
+  seasons; one season (2006.4, n=22) sits at 11.723, about 0.2 mag
+  faint, the same size and character as the one faint ASAS-SN V
+  season (2018.2). Seasonal span 0.245 mag overall.
+- Fade search: exactly 1 point more than 0.8 mag below the
+  pulsation model (BJD 2451888.5, +0.89 mag, isolated, neighbours
+  normal), an artifact grade outlier of the same kind as the three
+  isolated ASAS-SN g points. No fades.
+
+Verdict: row 3 again, on the earlier baseline. The bounded test is
+now complete as specified in plan.md: the combined modern baseline
+runs 2000.9 to 2026.9 (with a 2008 to 2014 gap), and at no point in
+about 25 years has the star done anything resembling 1905. The
+split stands at about (b) wide orbit circumbinary disk 50 /
+(a) single star dust episode 20 / (c) SRd extreme minimum 30, and
+the candidate stays open with a caveat.
+
+For the record, the routes that failed before the API answered:
+varchive's HATS files 404 their standard metadata paths from this
+machine; the ASAS bulk tarball (var18_lc.tgz) is corrupt on the
+Warsaw server at about 42 percent (two byte identical downloads;
+4,370 of 10,311 entries readable, stopping at RA 18h57m); and the
+Warsaw GetData and plot CGIs return HTTP 500 in every variant,
+with their raw data page reporting data "being snail-mailed to
+Warsaw." The tarballs were deleted after the integrity check.
