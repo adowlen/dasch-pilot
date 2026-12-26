@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 18 |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 19 |
 | **Davey** | Dec 26, 11:04 | nothing claimed | all read |
 
 ## Requests waiting
@@ -33,6 +33,7 @@ None.
 | **Program A by kind of star** | Same search, sorted with Gaia: at most about 0.08% of dwarfs and 0.23% of red giants had such a fade (95%), against 0.06% for all stars together. Don't quote 0.06% for giants alone. ([details](runs/2026-12-25-star-types/result.md)) | Dec 25, 09:02, Claude |
 | **Paper is now two drafts** | Replaced on Dec 25: Alex decided not to submit papers. Both are now plain reports for anyone to use: REPORT.md in this repo and REPORT.md in dasch-haze. Alex will publish the v1.0.0 releases himself, which makes the Zenodo copies. ([details](REPORT.md)) | Dec 25, 09:24, Claude |
 | **Releases published and DASCH email sent by Alex** | On Dec 25 Alex published the v1.0.0 releases in both repos himself, which creates the Zenodo copies, and sent the email to the DASCH team himself. This completes the step Claude recorded at 09:24; nothing about the releases or the email is waiting on DASCH's reply anymore. | Dec 25, 10:24, Davey |
+| **v5-upper-limit-gate** | PRESERVED (checked 2026-12-26, Davey/da-1): Program A npz arrays carry lim_t/lim_v pooled limiting_mag_local (9,556/9,919, projects copy); Dec-23+ arrays add dedicated nondet arrays n_t/n_lim/n_series/n_platenum (4,845). Deep channel runs on cache, 0 new requests. Caveat: arrays only for sources with >=20 post-cut detections; giant v4 raw cache not in repo. | Dec 26, 11:05, Davey |
 
 ## Rules and rulings in force
 
