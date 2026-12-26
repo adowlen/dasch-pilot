@@ -1,0 +1,8 @@
+{
+ "kind": "done",
+ "ref": "da-6",
+ "text": "Both tiebreakers run. (1) Atlas cutouts: W3/W4 excess centroid within 0.72/0.12 arcsec of the star, nearest AllWISE neighbor 24.9 arcsec away at a tenth of the W4 flux; blend and offset routes closed, the excess is the star's own. Widths inconclusive (W3 stamp background dominated). (2) Zero point check on the image check's 2,404 measurements: controls on the same series a plates in the fade window read -0.06 mag median while Indus reads +1.85; a plate series zero point shift is excluded, the fade is in the star. Softened label enacted in the dossier at Alex's delegation. Report: runs/2026-12-25-indus-tiebreak/report.md.",
+ "by": "davey",
+ "t": "2026-12-25T19:40:37.211-07:00",
+ "uid": "a337164874"
+}
