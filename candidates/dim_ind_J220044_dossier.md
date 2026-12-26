@@ -1,6 +1,6 @@
 # Dossier: a deep fade in 1905 to 1906, APASS_J220044.7-542312
 
-By Claude, 2026-12-23. From the missing-plate search on batch 9. **Status, ruled by Alex 2026-12-23 12:29: open candidate, probable dust episode, unconfirmed.** Follow-up approved 11:33. Nothing here is a discovery claim.
+By Claude, 2026-12-23. From the missing-plate search on batch 9. **Status, ruled by Alex 2026-12-23 12:29: open candidate, probable dust episode, unconfirmed. Softened 2026-12-25 at Alex's delegation to Davey's judgment (da-6): open candidate; possible dust-obscuration event (wide-orbit circumbinary disk favored over single-star ejection) vs. extreme halo-SRd blue-band minimum; unconfirmed.** Follow-up approved 11:33. Nothing here is a discovery claim.
 
 RA 330.18625, Dec -54.38671. Catalog magnitude 13.09, color 1.53 (red). Known variable: VSX lists it as ASAS J220045-5423.2, type ED, V 11.43, amplitude 0.25 mag, period 216 days.
 
@@ -70,7 +70,7 @@ This is not the kind of event Program A counts: at least 1 mag for at least 5 ye
 - **Published fades:** none found. No spectral type found either. SIMBAD is still down.
 - **Closest known case:** L2 Puppis, an oxygen-rich giant that faded about 2 mag for years because of dust while its pulsation carried on. In 2002 its authors knew of no similar star of that kind.
 - **The three K giants of Tang et al. 2010 are only a loose match:** fainter stars with single, longer changes.
-- **Status is unchanged:** open candidate, probable dust episode, unconfirmed.
+- **Status (softened 2026-12-25, da-6):** open candidate; possible dust-obscuration event (wide-orbit circumbinary disk favored over single-star ejection) vs. extreme halo-SRd blue-band minimum; unconfirmed.
 
 ## Added 2026-12-23 14:35: plate color (`dim_ind_J220044_plate_color.csv`)
 
