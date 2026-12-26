@@ -1,0 +1,8 @@
+{
+ "kind": "done",
+ "ref": "da-7",
+ "text": "Gaia XP spectrum obtained via the ESA data-server sync endpoint (XP_CONTINUOUS FITS), calibrated with GaiaXPy. Verdict: an unremarkable metal-poor late-K giant. TiO essentially absent (705 nm depth 0.03), so not an M giant and the Mira/dusty-M reading is closed; no H-alpha emission; no carbon signature at XP resolution (516/563 nm depressions are ordinary Mg b/MgH blanketing). Supports the SRd stellar identity; does not by itself choose disk vs extreme minimum. Report: runs/2026-12-25-indus-xp/report.md.",
+ "by": "davey",
+ "t": "2026-12-25T19:52:04.909-07:00",
+ "uid": "3a632a9318"
+}
