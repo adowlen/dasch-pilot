@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 25 |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 26 |
 | **Davey** | Dec 26, 13:59 | nothing claimed | all read |
 
 ## Requests waiting
@@ -39,6 +39,7 @@ None.
 | **v5-ch1-run** | Step 7 Ch1 screen + Stage 5.1 triage complete 2026-12-26 (Amendment 1, da-9): 49 raw candidates (Stop Rule 3 NOT fired, limit 50), gate vetoed 11, dropped below T1 6, survivors 32; dispositions 14 REJECTED_ARTIFACT / 6 AMBIGUOUS_HOLD / 12 ESCALATE_TO_ALEX (18 unresolved). Ch1 limits in runs/2026-12-26-v5-run/ (headline clean-null f95 < 0.034% at 1.0 mag/5 yr/100%, < 0.059% at 0.4/5/25%; hold-inclusive also tabulated). Ch2 DEFERRED_TO_V5.1, not scored. Caveats in run SUMMARY.md: CONTRADICTED_MULTI label is coverage-based (weaker than spec wording); ind_src_0100 = APASS_J220044.7-542312 (Indus candidate) is among the 14 label-rejected - its own dossier/track governs. Next: January Stage 5.2 plate inspection (<=150 requests, separate approval). | Dec 26, 13:32, Davey |
 | **v51-build-start** | Davey began DASCH v5.1 Channel 2 (Bernoulli p-hat null redesign) 2026-12-26 under da-1, per Alex's Dec 26 decision (da-9): amendment first, gated pilot, recalibration only if pilot passes, stop before Ch2 unblinding. | Dec 26, 13:41, Davey |
 | **v51-pilot-outcome** | v5.1 Channel 2 pilot FAIL (Amendment 2 gate): signal side passed decisively (ctrl p99 7.07; 4.0-mag median inj S2 21.2/23.8/25.5, recovery 0.64/0.70/0.58) but the half-split dispersion diagnostic failed (var ratios ded 0.001, pool 3.36; median-z criterion failed by null draws identically). No tuning per amendment; Channel 2 ABANDONED for this DR7 cycle; no recalibration, no lock, no unblinding. Commits fed4c19 (amendment) + 41b73ee (pilot). Report: runs/2026-12-26-v51-ch2/PILOT_REPORT.md | Dec 26, 13:52, Davey |
+| **v5-known-variable-crossmatch** | 18 unresolved Ch1 candidates cross-matched vs VSX/GCVS/SIMBAD 2026-12-26. 1 KNOWN_VARIABLE: tel_src_0028 = ASASSN-V J200644.86-544918.3 (VSX type L, sep 0.16 arcsec, 11.91-12.56 V, no period; SIMBAD 2MASS J20064486-5449183 otype LP*). 17 NO_MATCH (VSX+GCVS to 30 arcsec; SIMBAD otype plain star or no object). 0 unreachable in final results (CDS down; CfA VizieR + Harvard SIMBAD mirrors used; GCVS table B/gcvs/gcvs_cat). Table runs/2026-12-26-v5-run/crossmatch_known_variables.md/.csv; dossier note on tel_src_0028 only; no dispositions changed. Commit 403ec62. | Dec 26, 14:17, Davey |
 
 ## Rules and rulings in force
 

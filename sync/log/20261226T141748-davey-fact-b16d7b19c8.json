@@ -1,0 +1,8 @@
+{
+ "kind": "fact",
+ "name": "v5-known-variable-crossmatch",
+ "value": "18 unresolved Ch1 candidates cross-matched vs VSX/GCVS/SIMBAD 2026-12-26. 1 KNOWN_VARIABLE: tel_src_0028 = ASASSN-V J200644.86-544918.3 (VSX type L, sep 0.16 arcsec, 11.91-12.56 V, no period; SIMBAD 2MASS J20064486-5449183 otype LP*). 17 NO_MATCH (VSX+GCVS to 30 arcsec; SIMBAD otype plain star or no object). 0 unreachable in final results (CDS down; CfA VizieR + Harvard SIMBAD mirrors used; GCVS table B/gcvs/gcvs_cat). Table runs/2026-12-26-v5-run/crossmatch_known_variables.md/.csv; dossier note on tel_src_0028 only; no dispositions changed. Commit 403ec62.",
+ "by": "davey",
+ "t": "2026-12-26T14:17:48.646-07:00",
+ "uid": "b16d7b19c8"
+}
