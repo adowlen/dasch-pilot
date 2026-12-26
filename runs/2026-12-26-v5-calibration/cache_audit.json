@@ -1,0 +1,366 @@
+{
+ "arrays_with_ndet_arrays": 4845,
+ "branch": "A",
+ "branch_basis": "per-plate limiting magnitudes preserved in the cache (lim_t/lim_v on every array; dedicated n_t/n_lim/n_series non-detection arrays on 4845 of 9556 arrays)",
+ "cadence_tier_counts_eligible": {
+  "high": 9199,
+  "low": 93,
+  "mid": 197
+ },
+ "catalog_size": 9556,
+ "data_root": "/home/hatch/workspace/projects/dasch-pilot",
+ "era_window": [
+  1900.0,
+  1951.0
+ ],
+ "excluded_note": "symbiotic-screen arrays: a different program (targeted symbiotic stars) with a different schema (no is_meteor key); not part of the 57-field dimming catalog",
+ "excluded_out_of_scope": 363,
+ "n_elig_ch1": 9489,
+ "n_elig_ch2": 9292,
+ "per_field": {
+  "and": {
+   "arrays": 158,
+   "elig1": 158,
+   "elig2": 149,
+   "with_ndet_arrays": 158
+  },
+  "aps": {
+   "arrays": 252,
+   "elig1": 249,
+   "elig2": 247,
+   "with_ndet_arrays": 252
+  },
+  "aqr": {
+   "arrays": 271,
+   "elig1": 270,
+   "elig2": 270,
+   "with_ndet_arrays": 0
+  },
+  "ari": {
+   "arrays": 95,
+   "elig1": 95,
+   "elig2": 95,
+   "with_ndet_arrays": 0
+  },
+  "boo": {
+   "arrays": 97,
+   "elig1": 93,
+   "elig2": 41,
+   "with_ndet_arrays": 0
+  },
+  "cae": {
+   "arrays": 186,
+   "elig1": 186,
+   "elig2": 184,
+   "with_ndet_arrays": 186
+  },
+  "cam": {
+   "arrays": 155,
+   "elig1": 154,
+   "elig2": 146,
+   "with_ndet_arrays": 155
+  },
+  "cap": {
+   "arrays": 286,
+   "elig1": 285,
+   "elig2": 282,
+   "with_ndet_arrays": 0
+  },
+  "cet": {
+   "arrays": 86,
+   "elig1": 86,
+   "elig2": 86,
+   "with_ndet_arrays": 0
+  },
+  "cha": {
+   "arrays": 189,
+   "elig1": 188,
+   "elig2": 187,
+   "with_ndet_arrays": 189
+  },
+  "cnc": {
+   "arrays": 260,
+   "elig1": 260,
+   "elig2": 260,
+   "with_ndet_arrays": 0
+  },
+  "coma": {
+   "arrays": 102,
+   "elig1": 89,
+   "elig2": 81,
+   "with_ndet_arrays": 0
+  },
+  "crb": {
+   "arrays": 103,
+   "elig1": 103,
+   "elig2": 92,
+   "with_ndet_arrays": 103
+  },
+  "crt": {
+   "arrays": 178,
+   "elig1": 178,
+   "elig2": 177,
+   "with_ndet_arrays": 0
+  },
+  "crv": {
+   "arrays": 131,
+   "elig1": 130,
+   "elig2": 128,
+   "with_ndet_arrays": 131
+  },
+  "cvn": {
+   "arrays": 103,
+   "elig1": 103,
+   "elig2": 103,
+   "with_ndet_arrays": 0
+  },
+  "dor": {
+   "arrays": 142,
+   "elig1": 142,
+   "elig2": 140,
+   "with_ndet_arrays": 142
+  },
+  "dra": {
+   "arrays": 206,
+   "elig1": 204,
+   "elig2": 194,
+   "with_ndet_arrays": 0
+  },
+  "equ": {
+   "arrays": 294,
+   "elig1": 292,
+   "elig2": 292,
+   "with_ndet_arrays": 294
+  },
+  "eri": {
+   "arrays": 148,
+   "elig1": 146,
+   "elig2": 146,
+   "with_ndet_arrays": 0
+  },
+  "eri2": {
+   "arrays": 116,
+   "elig1": 116,
+   "elig2": 114,
+   "with_ndet_arrays": 116
+  },
+  "for": {
+   "arrays": 108,
+   "elig1": 108,
+   "elig2": 108,
+   "with_ndet_arrays": 0
+  },
+  "gru": {
+   "arrays": 155,
+   "elig1": 155,
+   "elig2": 154,
+   "with_ndet_arrays": 155
+  },
+  "her": {
+   "arrays": 206,
+   "elig1": 204,
+   "elig2": 200,
+   "with_ndet_arrays": 0
+  },
+  "hor": {
+   "arrays": 144,
+   "elig1": 143,
+   "elig2": 142,
+   "with_ndet_arrays": 144
+  },
+  "hya": {
+   "arrays": 197,
+   "elig1": 193,
+   "elig2": 193,
+   "with_ndet_arrays": 0
+  },
+  "hya2": {
+   "arrays": 177,
+   "elig1": 176,
+   "elig2": 175,
+   "with_ndet_arrays": 177
+  },
+  "hyi": {
+   "arrays": 145,
+   "elig1": 145,
+   "elig2": 144,
+   "with_ndet_arrays": 145
+  },
+  "ind": {
+   "arrays": 189,
+   "elig1": 187,
+   "elig2": 185,
+   "with_ndet_arrays": 189
+  },
+  "leo": {
+   "arrays": 119,
+   "elig1": 109,
+   "elig2": 102,
+   "with_ndet_arrays": 0
+  },
+  "lep": {
+   "arrays": 248,
+   "elig1": 247,
+   "elig2": 247,
+   "with_ndet_arrays": 0
+  },
+  "lib": {
+   "arrays": 158,
+   "elig1": 158,
+   "elig2": 158,
+   "with_ndet_arrays": 0
+  },
+  "lmi": {
+   "arrays": 128,
+   "elig1": 126,
+   "elig2": 122,
+   "with_ndet_arrays": 128
+  },
+  "lyn": {
+   "arrays": 174,
+   "elig1": 174,
+   "elig2": 172,
+   "with_ndet_arrays": 0
+  },
+  "men": {
+   "arrays": 210,
+   "elig1": 209,
+   "elig2": 203,
+   "with_ndet_arrays": 210
+  },
+  "mic": {
+   "arrays": 204,
+   "elig1": 203,
+   "elig2": 203,
+   "with_ndet_arrays": 204
+  },
+  "oct": {
+   "arrays": 182,
+   "elig1": 182,
+   "elig2": 182,
+   "with_ndet_arrays": 182
+  },
+  "pav": {
+   "arrays": 210,
+   "elig1": 210,
+   "elig2": 189,
+   "with_ndet_arrays": 210
+  },
+  "peg": {
+   "arrays": 360,
+   "elig1": 356,
+   "elig2": 356,
+   "with_ndet_arrays": 0
+  },
+  "phe": {
+   "arrays": 111,
+   "elig1": 111,
+   "elig2": 111,
+   "with_ndet_arrays": 0
+  },
+  "pic": {
+   "arrays": 263,
+   "elig1": 263,
+   "elig2": 262,
+   "with_ndet_arrays": 263
+  },
+  "psa": {
+   "arrays": 129,
+   "elig1": 129,
+   "elig2": 129,
+   "with_ndet_arrays": 129
+  },
+  "psc": {
+   "arrays": 114,
+   "elig1": 114,
+   "elig2": 114,
+   "with_ndet_arrays": 0
+  },
+  "rycnc": {
+   "arrays": 45,
+   "elig1": 45,
+   "elig2": 45,
+   "with_ndet_arrays": 0
+  },
+  "ser": {
+   "arrays": 128,
+   "elig1": 128,
+   "elig2": 107,
+   "with_ndet_arrays": 128
+  },
+  "sex": {
+   "arrays": 121,
+   "elig1": 121,
+   "elig2": 120,
+   "with_ndet_arrays": 0
+  },
+  "sgp": {
+   "arrays": 91,
+   "elig1": 91,
+   "elig2": 91,
+   "with_ndet_arrays": 0
+  },
+  "tau": {
+   "arrays": 154,
+   "elig1": 154,
+   "elig2": 154,
+   "with_ndet_arrays": 154
+  },
+  "tel": {
+   "arrays": 296,
+   "elig1": 294,
+   "elig2": 291,
+   "with_ndet_arrays": 296
+  },
+  "tri": {
+   "arrays": 226,
+   "elig1": 225,
+   "elig2": 224,
+   "with_ndet_arrays": 0
+  },
+  "tuc": {
+   "arrays": 120,
+   "elig1": 119,
+   "elig2": 118,
+   "with_ndet_arrays": 120
+  },
+  "um2": {
+   "arrays": 145,
+   "elig1": 145,
+   "elig2": 145,
+   "with_ndet_arrays": 0
+  },
+  "um3": {
+   "arrays": 143,
+   "elig1": 143,
+   "elig2": 143,
+   "with_ndet_arrays": 0
+  },
+  "uma": {
+   "arrays": 101,
+   "elig1": 100,
+   "elig2": 100,
+   "with_ndet_arrays": 0
+  },
+  "vi2": {
+   "arrays": 103,
+   "elig1": 103,
+   "elig2": 98,
+   "with_ndet_arrays": 0
+  },
+  "virgo": {
+   "arrays": 109,
+   "elig1": 108,
+   "elig2": 108,
+   "with_ndet_arrays": 0
+  },
+  "vol": {
+   "arrays": 285,
+   "elig1": 284,
+   "elig2": 283,
+   "with_ndet_arrays": 285
+  }
+ },
+ "read_error_detail": [],
+ "read_errors": 0
+}
