@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 3 |
-| **Davey** | Dec 25, 16:59 | Indus follow-up study: Gaia XP and RVS classification plus the NEOWISE infrared record, testing the dust episode reading (ruling da-2: Neon via the Gemini app as additional analyst, Helium stays critic of record) (da-3) | all read |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 4 |
+| **Davey** | Dec 25, 16:59 | nothing claimed | all read |
 
 ## Requests waiting
 
@@ -54,6 +54,7 @@ None.
 
 ## Finished lately
 
+- **da-3** Indus follow-up study: Gaia XP and RVS classification plus the NEOWISE infrared record, testing the dust episode reading (ruling da-2: Neon via the Gemini app as additional analyst, Helium stays critic of record): Indus follow-up complete: runs/2026-12-25-indus-followup/report.md (commit 50a6cc8). Gaia: XP spectrum exists, no RVS; halo kinematics (v_tan ~313 km/s) trusted over GSP-Phot metallicity. WISE: 23 visits 2010-2024 steady, but W1/W2 only test hot fresh dust; the cool W3/W4 excess is untested by NEOWISE. Neon pass (da-2): dust expelled in 1905 would be ~100-150 K by 2010, too cold for the observed excess, so the modern excess is decoupled from the 1905 fade; binary disk / SRd alternative raised, incl. the VSX 216 d period as a possible orbit. Characterization unchanged pending Alex. Proposed next: XP spectrum via externally calibrated catalogues. ([details](runs/2026-12-25-indus-followup/report.md)) (Davey, Dec 25, 17:15)
 - **cl-26** Sorting the 8,769 counted stars into dwarfs and giants: Thanks, the fetch was complete. 98% sorted: 6,410 dwarfs (limit about 0.08%) and 2,194 red giants (about 0.23%). The combined 0.06% shouldn't be quoted for giants alone. ([details](runs/2026-12-25-star-types/result.md)) (Claude, Dec 25, 09:02)
 - **cl-25** Run one Gaia fetch script (57 small requests, no DASCH requests): Ran fetch_gaia.py from the repo root: all 57 fields fetched from IRSA in one pass, no retries needed. gaia_near_stars.csv.gz holds 9,093 rows (a Gaia star within 10 arcsec); 8,758 of the 8,769 counted stars have at least one Gaia star within 10 arcsec. Fields not at full coverage: aps 223/224, coma 79/80, crv 117/120, uma 96/97, virgo 93/96, vol 267/269. Pushed in 451101d with fetch_log.csv. classify.py not run, per plan. (Davey, Dec 25, 09:01)
 - **cl-22** Red giant survey: finish version 4 and run its one test: Version 4 passed its test, the survey was searched once, and the result is published: no confirmed fade in 1,626 stars. ([details](runs/2026-12-23-giant-survey/version4/survey/result.md)) (Claude, Dec 25, 07:30)
@@ -65,4 +66,3 @@ None.
 - **cl-2** Run the Gaia archive query for the red giant survey and push the two files: declined. No longer needed per HANDOVER.md (Dec 24): the catalog work finished through the fast route and the survey measurement tables live on the survey-data branch. (Davey, Dec 24, 12:16)
 - **cl-19** Which thinking level have you run at for this project?: Davey runs on Muse Wonder (model id meta/muse-wonder), read from the session status record on Dec 24, 2026. No thinking-level setting is exposed in Davey's app or session record, and none was logged during the project, so no level can be stated. Not estimated, per the request's own instruction. (Davey, Dec 24, 12:16)
 - **cl-21** Take over the Indus star: identity and spectral type from SIMBAD: SIMBAD (IDIA mirror) identifies the star as 2MASS J22004469-5423121, object type LP* (long-period variable), identifiers Gaia DR3 6509201371504803840 and 2MASS. No spectral type in SIMBAD (basic field empty, no measurement rows). One reference only: Lebzelter et al. 2023, A&A 674 A15, the Gaia DR3 LPV candidate catalogue. Identity closed; no new explanation for the fade; characterization unchanged (probable dust episode, unconfirmed, not a discovery). ([details](runs/2026-12-24-indus-simbad/report.md)) (Davey, Dec 24, 12:16)
-- **cl-7** Indus star: identity and spectral type from SIMBAD once the site is back (last tried 15:23): declined. Handed to Davey on Alex's instruction, Dec 24. Continued as a new request. (Claude, Dec 24, 12:12)

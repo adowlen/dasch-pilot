@@ -1,0 +1,9 @@
+{
+ "kind": "done",
+ "ref": "da-3",
+ "text": "Indus follow-up complete: runs/2026-12-25-indus-followup/report.md (commit 50a6cc8). Gaia: XP spectrum exists, no RVS; halo kinematics (v_tan ~313 km/s) trusted over GSP-Phot metallicity. WISE: 23 visits 2010-2024 steady, but W1/W2 only test hot fresh dust; the cool W3/W4 excess is untested by NEOWISE. Neon pass (da-2): dust expelled in 1905 would be ~100-150 K by 2010, too cold for the observed excess, so the modern excess is decoupled from the 1905 fade; binary disk / SRd alternative raised, incl. the VSX 216 d period as a possible orbit. Characterization unchanged pending Alex. Proposed next: XP spectrum via externally calibrated catalogues.",
+ "link": "runs/2026-12-25-indus-followup/report.md",
+ "by": "davey",
+ "t": "2026-12-25T17:15:35.350-07:00",
+ "uid": "a9c1cf6009"
+}
