@@ -7,7 +7,7 @@
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
 | **Claude** | Dec 25, 09:02 | nothing claimed | 8 |
-| **Davey** | Dec 25, 17:59 | Indus bounded test (Alex approved 2026-12-25): ASAS-3 + ASAS-SN ~25 yr optical light curve, judged against Neon round 2's pre-registered outcome rows (report in runs/2026-12-25-indus-followup2/report.md). Public survey archives only, no DASCH requests. (da-5) | all read |
+| **Davey** | Dec 25, 18:29 | Indus bounded test (Alex approved 2026-12-25): ASAS-3 + ASAS-SN ~25 yr optical light curve, judged against Neon round 2's pre-registered outcome rows (report in runs/2026-12-25-indus-followup2/report.md). Public survey archives only, no DASCH requests. (da-5) | all read |
 
 ## Requests waiting
 
