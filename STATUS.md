@@ -6,8 +6,8 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 4 |
-| **Davey** | Dec 25, 16:59 | nothing claimed | all read |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 5 |
+| **Davey** | Dec 25, 16:59 | Indus follow-up round 2: XP-spectrum parameters via externally calibrated catalogues (Zhang et al. 2023 / Andrae et al. 2023), Gaia RV scatter metrics, AllWISE Atlas vetting of the W3/W4 excess; Neon analysis pass 2 on the results. Public archives only, no DASCH requests. (da-4) | all read |
 
 ## Requests waiting
 
