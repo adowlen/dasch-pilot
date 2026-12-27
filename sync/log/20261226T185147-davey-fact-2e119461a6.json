@@ -1,0 +1,8 @@
+{
+ "kind": "fact",
+ "name": "v5-record-corrections",
+ "value": "Appended dated correction notes per the Helium audit (9d50396), commit 00ea84f: (1) Indus counting - v5 limits used k=18 excluding the open Indus candidate (ind_src_0100, rejected only by the weak CONTRADICTED_MULTI label); corrected hold-inclusive bounds at k=19, mu_95(19)=27.879: 1.0/5/100 f95<0.314%, Gamma<6.983e-05; 0.4/5/25 f95<0.549%, Gamma<1.220e-04. R_net measured through scoring+gate only (v5_calibrate gated_scores); f>=0.20 candidacy cut and Stage 5.1 triage were NOT in the injection loop - now stated as a limitation in SUMMARY.md and limits_ch1.md (csv untouched, note is its companion). (2) 91 vs 49 clarified in PILOT_REPORT.md and next to Amendment 2 in PREREGISTRATION_v5.md: 91 = raw S1>=T1 any f (the p-hat exclusion set); 49 = subset with f>=0.20 (raw candidates, Stop Rule 3). Controls FAR for T1 used gated S1 alone, no f cut. (3) Half-split pool defined in PILOT_REPORT.md: universe = 9,420 records with >=1 informative epoch (verified against prep cache), split 4710/4710, 48 Ch1-flagged removed from fit half only -> 4662; 9,372 was post-exclusion fit + held-out, not the pool. All notes appended; no original text or tables rewritten (123 insertions, 0 deletions).",
+ "by": "davey",
+ "t": "2026-12-26T18:51:47.358-07:00",
+ "uid": "2e119461a6"
+}
