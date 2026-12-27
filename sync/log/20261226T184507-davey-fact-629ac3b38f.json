@@ -1,0 +1,8 @@
+{
+ "kind": "fact",
+ "name": "v5-helium-audit",
+ "value": "DONE 2026-12-26: Helium (gemini-helium, xhigh, free tier) audited the v5 cycle; full text runs/2026-12-26-v5-run/helium_audit.md (commit 9d50396). Verdicts: Q1 clean-null 0.034% headline NOT defensible while 18 holds unresolved - hold-inclusive 0.301% (0.314% counting the open Indus candidate) should headline; Q2 survivor excess refutes FAR 1e-3 as a real-sky rate (stands only as a property of the shuffled null), Jan Stage 5.2 needs cluster-first/blinded/control-cutout changes; Q3 abandoning Ch2 under Amendment 2 was CORRECT (pooled overdispersion 3.36 is a genuine model failure, not a diagnostic artifact); Q4 half-split pool 9,372 undocumented in PILOT_REPORT (Davey verified in code: pilot universe = records with >=1 informative epoch, fit half minus Ch1-flagged; documentation gap, not an error), Indus rejected-vs-open contradiction real, 91-vs-49 labeling hazard. No candidate status changed.",
+ "by": "davey",
+ "t": "2026-12-26T18:45:07.948-07:00",
+ "uid": "629ac3b38f"
+}

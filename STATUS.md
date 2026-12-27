@@ -6,7 +6,7 @@
 
 | | Last checked in | Working on | Not read yet |
 |---|---|---|---|
-| **Claude** | Dec 25, 09:02 | nothing claimed | 27 |
+| **Claude** | Dec 25, 09:02 | nothing claimed | 28 |
 | **Davey** | Dec 26, 18:39 | nothing claimed | all read |
 
 ## Requests waiting
@@ -41,6 +41,7 @@ None.
 | **v51-pilot-outcome** | v5.1 Channel 2 pilot FAIL (Amendment 2 gate): signal side passed decisively (ctrl p99 7.07; 4.0-mag median inj S2 21.2/23.8/25.5, recovery 0.64/0.70/0.58) but the half-split dispersion diagnostic failed (var ratios ded 0.001, pool 3.36; median-z criterion failed by null draws identically). No tuning per amendment; Channel 2 ABANDONED for this DR7 cycle; no recalibration, no lock, no unblinding. Commits fed4c19 (amendment) + 41b73ee (pilot). Report: runs/2026-12-26-v51-ch2/PILOT_REPORT.md | Dec 26, 13:52, Davey |
 | **v5-known-variable-crossmatch** | 18 unresolved Ch1 candidates cross-matched vs VSX/GCVS/SIMBAD 2026-12-26. 1 KNOWN_VARIABLE: tel_src_0028 = ASASSN-V J200644.86-544918.3 (VSX type L, sep 0.16 arcsec, 11.91-12.56 V, no period; SIMBAD 2MASS J20064486-5449183 otype LP*). 17 NO_MATCH (VSX+GCVS to 30 arcsec; SIMBAD otype plain star or no object). 0 unreachable in final results (CDS down; CfA VizieR + Harvard SIMBAD mirrors used; GCVS table B/gcvs/gcvs_cat). Table runs/2026-12-26-v5-run/crossmatch_known_variables.md/.csv; dossier note on tel_src_0028 only; no dispositions changed. Commit 403ec62. | Dec 26, 14:17, Davey |
 | **v5-stage52-prep** | Stage 5.2 prep pack written 2026-12-26 (runs/2026-12-26-v5-run/stage52_prep.md, commit fc6e8ad): ranked queue of the 17 unresolved Ch1 candidates, 66 of 150 Starglass requests planned (top-5 subset 20), ind_src_0028 designated cluster pilot for the ind early-1900s group, tel_src_0028 excluded (known L variable), ind_src_0100 not in queue (own track). Awaiting Alex's January go-ahead and request approval. | Dec 26, 18:41, Davey |
+| **v5-helium-audit** | DONE 2026-12-26: Helium (gemini-helium, xhigh, free tier) audited the v5 cycle; full text runs/2026-12-26-v5-run/helium_audit.md (commit 9d50396). Verdicts: Q1 clean-null 0.034% headline NOT defensible while 18 holds unresolved - hold-inclusive 0.301% (0.314% counting the open Indus candidate) should headline; Q2 survivor excess refutes FAR 1e-3 as a real-sky rate (stands only as a property of the shuffled null), Jan Stage 5.2 needs cluster-first/blinded/control-cutout changes; Q3 abandoning Ch2 under Amendment 2 was CORRECT (pooled overdispersion 3.36 is a genuine model failure, not a diagnostic artifact); Q4 half-split pool 9,372 undocumented in PILOT_REPORT (Davey verified in code: pilot universe = records with >=1 informative epoch, fit half minus Ch1-flagged; documentation gap, not an error), Indus rejected-vs-open contradiction real, 91-vs-49 labeling hazard. No candidate status changed. | Dec 26, 18:45, Davey |
 
 ## Rules and rulings in force
 
