@@ -258,6 +258,18 @@ at the locked threshold) are unchanged.
    across decades, then decade across Delta m bins, then the
    stratum global rate), documented in the run manifest.
 
+   **Clarification (2026-12-26, Davey under da-1, per the
+   Helium audit Q4).** The "91 such stars" in section 3 above
+   is the count of stars with raw S1 >= T1 regardless of faint
+   fraction; the run's raw-candidate count of 49 is the subset
+   also passing f >= 0.20 (Stop Rule 3 ran on the 49). The
+   p-hat exclusion set is the 91. Separately: the FAR that
+   locked T1 in the v5 calibration was computed on the
+   controls' gated S1 alone, without the f >= 0.20 candidacy
+   cut (src/v5_calibrate.py; see the correction note in
+   runs/2026-12-26-v51-ch2/PILOT_REPORT.md). The locked text
+   of this amendment is unchanged.
+
 4. **Null.** Freeze every informative epoch's time, series and
    Delta m_i. Draw y_i^null ~ Bernoulli(p-hat_i) independently.
    No shuffling of anything.

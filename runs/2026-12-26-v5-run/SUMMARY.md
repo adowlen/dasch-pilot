@@ -80,3 +80,38 @@ No discovery or confirmed-fade claim is made. Next step is January Stage 5.2 pla
   is reference-catalog (APASS) based, not a full Gaia neighborhood
   query. ESCALATE_TO_ALEX means "passed every automated check that
   ran, with no positive flag"; it is not a confirmation.
+
+## Correction note (2026-12-26, Davey under da-1, per the Helium audit of this run: helium_audit.md Q1/Q4)
+
+- **Indus counting (k = 18 vs 19).** The limits in limits_ch1.md
+  use a hold-inclusive count of k = 18 unresolved. That count
+  excludes ind_src_0100 (APASS_J220044.7-542312), the standing
+  Indus candidate, because this screen's CONTRADICTED_MULTI label
+  marked it REJECTED_ARTIFACT above - the weak label noted in the
+  caveats, which does not check brightness on the anomalous nights
+  themselves. Its standing dossier governs it as an open candidate
+  on its own track, so the run documents and the dossier disagree.
+  Consistent accounting: this screen's own unresolved set is 18;
+  counting the still-open Indus candidate as an unresolved hold
+  gives k = 19. Corrected hold-inclusive bounds (Garwood
+  mu_95(19) = 27.879; full statement in the correction note in
+  limits_ch1.md): 1.0 mag / 5 yr / 100% duty: f_95 < 0.314%,
+  Gamma_95 < 6.983e-05 star^-1 yr^-1 (vs 0.301% / 6.685e-05 at
+  k = 18). 0.4 mag / 5 yr / 25% duty: f_95 < 0.549%,
+  Gamma_95 < 1.220e-04 (vs 0.526% / 1.168e-04). The clean-null
+  (k = 0) figures are unchanged, and no disposition in this
+  summary changes: ind_src_0100's status remains governed by its
+  own dossier and Alex's call.
+- **R_net scope (limitation).** R_net was measured through
+  preprocessing, Channel 1 scoring, and the neighbor gate only
+  (src/v5_calibrate.py `gated_scores`: gate veto zeroes the
+  score; gate-dropped plate-affected nights trigger a rescore;
+  recovery = gated S1 >= T1 with best-window overlap). Two later
+  stages were NOT in the injection loop: the f >= 0.20 candidacy
+  cut (recovery never consulted the candidate flag) and this
+  run's Stage 5.1 automated triage (cross-series labels,
+  RUWE/blend flags, dispositions), which ran only on real stars.
+  Both the clean-null and hold-inclusive bounds therefore assume
+  those stages reject zero true fades; a false negative in either
+  weakens the bounds proportionally. This was not stated in the
+  original run documents.

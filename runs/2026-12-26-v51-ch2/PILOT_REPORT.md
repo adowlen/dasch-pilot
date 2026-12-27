@@ -95,3 +95,41 @@ pilot.log in this directory; code src/v51_ch2.py, src/v51_prep.py,
 src/v51_pilot.py. prep_cache.pkl (218 MB) is a local working cache
 and is not committed. Runtime: prep 399 s, pilot 80 s. Zero
 Starglass requests.
+
+## Correction and clarification notes (2026-12-26, Davey under da-1, per the Helium audit: runs/2026-12-26-v5-run/helium_audit.md Q4)
+
+**91 vs 49.** The Prep section above says the Ch1-flag set was
+"91 stars, exactly the Dec 26 run's own count", and Amendment 2
+section 3 of the pre-registration uses the same phrase. That
+invites a misreading: the run's headline raw-candidate count is
+49. The two numbers count different sets (src/v5_run.py):
+**91** = stars whose raw S1 >= T1 (12.575) regardless of faint
+fraction; **49** = the subset also passing f >= 0.20, i.e. the
+raw candidates on which Stop Rule 3 ran. The p-hat exclusion set
+in this pilot is the 91: any star at or above threshold is
+excluded from the null fit, candidate or not. Related, from
+src/v5_calibrate.py: the FAR that locked T1 was computed on the
+10,000 shuffled controls' gated S1 values alone (lock_T takes
+the fraction with gated S1 >= T); **the f >= 0.20 candidacy cut
+was not applied to the controls**. The S1-only FAR is the
+conservative direction for threshold-setting (applying the cut
+could only reduce control exceedances), but strictly, T1's
+FAR = 1e-3 is an S1 exceedance rate; the injection recovery
+behind R_net used the same S1-only convention (gated S1 >= T1
+plus window overlap, no candidate flag).
+
+**The half-split pool (the "9,372").** The diagnostic above
+quotes "fit on 4,662 stars, held out 4,710" without defining the
+pool; the two numbers sum to 9,372, which is not the pool size.
+Verified against src/v51_pilot.py and the prep cache: the pool
+(the code's "universe") is every catalog record with at least
+one informative epoch (lim - m0 >= 2.5 in any scored group, in
+the post-veto groups as cached) - **9,420 records**, a superset
+of the 9,096 v5.1-eligible stars. A random permutation split it
+4,710 / 4,710 by star. The Amendment 2 section 3 exclusion then
+removed Ch1-flagged stars from the fit half only: all 91 flagged
+stars are in the pool, 48 of them had landed in the fit half,
+leaving 4,662. The held-out half was not filtered and kept its
+4,710. So 9,372 = post-exclusion fit half + held-out half, and
+the 48-star asymmetry between the halves is exactly the
+one-sided exclusion, by design.
