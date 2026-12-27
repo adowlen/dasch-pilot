@@ -54,3 +54,14 @@
 unresolved after automated triage (see flags/labels).
 
 No discovery or confirmed-fade claim is made by this dossier. Plate-image inspection (Stage 5.2, January, <= 150 Starglass requests, separate approval) and independent Davey + Neon critique (Stage 5.3) come first; any claim requires Alex's explicit call.
+
+## Stage 5.2 plate inspection (2026-12-26) - REJECTED_ARTIFACT (star normal on faint plates)
+
+Cutouts (series b): faint 65222 (1940.274, shared with lib_src_0133),
+65836 (1940.658), 73476 (1948.270); bracket 64107 (1939.235). Two
+independent reductions give a faint-vs-bracket differential of
+~0.0 mag on every faint night, and the faint-plate images match the
+bracket image in size, darkness and shape. The shared plate 65222
+shows BOTH lib stars at normal brightness (no field-wide dip). Star
+at normal brightness on 3 of 3 faint nights. Disposition
+REJECTED_ARTIFACT. Full record: runs/2026-12-26-stage52-top5/REPORT.md.

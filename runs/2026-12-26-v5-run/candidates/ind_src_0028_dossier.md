@@ -62,3 +62,17 @@ No defect on the star, no field-wide dip (color-matched neighbor
 medians -0.04 to +0.01), no resolved blend. No kill rule fires;
 escalation is not earned (needs >= 3 faint nights at dossier depth).
 Disposition unchanged: AMBIGUOUS_HOLD.
+
+## Stage 5.2 plate inspection (2026-12-26) - AMBIGUOUS_HOLD (unchanged; cluster pilot inconclusive)
+
+Cutouts (series b): faint 36406 (1905.527), 40557 (1909.497, shared
+with ind_src_0162), 28516 (1901.696); bracket 27537 (1901.409). The
+star is genuinely weak on the 1905 and 1909 plates but the measured
+differential is +0.22 to +0.42 mag, about half the dossier depth,
+against witness scatter of 0.18-0.49 mag; the 1901.696 image is a
+diffuse defect-suspect patch. Neither the death rules nor the
+escalation bar (>= 3 nights at dossier depth, clean plates) is met.
+Disposition stays AMBIGUOUS_HOLD. As the ind cluster pilot it neither
+convicts nor clears the early-1900s era, so ind_src_0162 is neither
+promoted nor demoted. Full record:
+runs/2026-12-26-stage52-top5/REPORT.md.

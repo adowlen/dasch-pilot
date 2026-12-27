@@ -1,0 +1,24 @@
+{
+  "faint_1944.467_correct": {
+    "stem": "gru_src_0018",
+    "platenum": 23844,
+    "year": 1944.467427617486,
+    "lc_mag": 13.064408302307129,
+    "cutout": "cutouts/03872_am23844m0s0.fits"
+  },
+  "faint_1938.643_retry": {
+    "stem": "lib_src_0133",
+    "platenum": 63581,
+    "year": 1938.643061767123,
+    "lc_mag": 11.597698211669922,
+    "cutout": null
+  },
+  "tel_bracket_better": {
+    "stem": "tel_src_0189",
+    "platenum": 37704,
+    "year": 1907.4989774356163,
+    "lc_mag": 10.426837921142578,
+    "b_baseline": 10.426837921142578,
+    "cutout": "cutouts/00801_b37704m0s0.fits"
+  }
+}

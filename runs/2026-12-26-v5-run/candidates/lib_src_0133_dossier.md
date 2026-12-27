@@ -54,3 +54,16 @@
 gate PASS, CONFIRMED_MULTI, no positive triage flag (NOT_RUN checks noted; January plate inspection is the next gate).
 
 No discovery or confirmed-fade claim is made by this dossier. Plate-image inspection (Stage 5.2, January, <= 150 Starglass requests, separate approval) and independent Davey + Neon critique (Stage 5.3) come first; any claim requires Alex's explicit call.
+
+## Stage 5.2 plate inspection (2026-12-26) - REJECTED_ARTIFACT (star normal on faint plates)
+
+Cutouts (series b): faint 65793 (1940.641, shared with lib_src_0118),
+66356 (1941.255), 65222 (1940.274, shared; substituted for 63581 /
+1938.643, whose cutout the service does not return); bracket 58487
+(1934.364). Measured faint-vs-bracket differential +0.15 mag against
+dossier depths of 0.72-1.11 mag; by eye the target is a large
+saturated image on all three faint plates, as on the bracket. Star
+at normal brightness on 3 of 3 faint nights; on the shared plate
+65793 the image is trailed but at full brightness, so the shared
+night is not a plate-level dip. Disposition REJECTED_ARTIFACT.
+Full record: runs/2026-12-26-stage52-top5/REPORT.md.

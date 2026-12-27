@@ -61,3 +61,14 @@ inspected. Caution from the pilot: aperture depths ran at roughly
 half the pipeline depths, so this candidate's 0.36-0.52 mag signal
 may measure ~0.2 mag, near the visual floor. Disposition unchanged
 until its own plates are read: AMBIGUOUS_HOLD, promoted in queue.
+
+## Stage 5.2 cluster-pilot consequence (2026-12-26) - AMBIGUOUS_HOLD (unchanged)
+
+This candidate was not itself inspected. Its cluster pilot,
+ind_src_0028 (rank 5), came back inconclusive: star weak but below
+dossier depth on its two deep faint plates, one defect-suspect
+plate. Per the prep pack's pilot design, that neither promotes this
+candidate nor demotes it to a single shared-plate check. The shared
+plate b 40557 (1909.497) was inspected at ind_src_0028's position
+only. Disposition stays AMBIGUOUS_HOLD. Full record:
+runs/2026-12-26-stage52-top5/REPORT.md.

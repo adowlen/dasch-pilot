@@ -69,3 +69,18 @@
 unresolved after automated triage (see flags/labels).
 
 No discovery or confirmed-fade claim is made by this dossier. Plate-image inspection (Stage 5.2, January, <= 150 Starglass requests, separate approval) and independent Davey + Neon critique (Stage 5.3) come first; any claim requires Alex's explicit call.
+
+## Stage 5.2 plate inspection (2026-12-26) - REJECTED_ARTIFACT (blend)
+
+Cutouts (series am): faint 21721 (1941.425), 23844 (1944.467), 26404
+(1947.602); brackets 21061 (1940.745), 28065 (1950.761). The image at
+the catalog position is a merged pair on every usable plate: this
+star (stdmag 12.7) and a stdmag 12.8 neighbour ~36 arcsec north,
+images touching on the coarse am patrol plates; target axis ratio
+~2.0-2.4 vs witness median 1.1-1.5. Aperture flux at the position
+reads +0.4 to +1.0 mag fainter on faint plates vs brackets, i.e. the
+merged pair's combined-light photometry moving on the one series
+where the pair merges; series b (45 window nights, 0 faint) and ax
+(26, 0 faint) show no fade, contradicting a star-level event.
+Escalation bar (no blend) fails; disposition REJECTED_ARTIFACT.
+Full record: runs/2026-12-26-stage52-top5/REPORT.md.
