@@ -117,3 +117,19 @@ be read with that calibration in hand.
 
 Requests used by this pilot: 4 cutouts of the ~5 budgeted
 (7 DASCH API operations including session setup).
+
+## Addendum (2026-12-26, later the same evening)
+
+A parallel Stage 5.2 top-5 run (runs/2026-12-26-stage52-top5/
+REPORT.md) independently pulled the same faint plates for this
+star and measured a faint-vs-bracket differential of +0.22 to
++0.42 mag, convergent with this pilot's +0.33 / +0.47, and likewise
+kept AMBIGUOUS_HOLD. It read the pilot as inconclusive for the
+cluster and left ind_src_0162 unchanged. This pilot's ruling
+differs on that one point, on its own evidence: the plates carry
+no defect at the star, no field-wide dip, and a clean bracket, so
+under the cluster rule as charged to this pilot (dirty plates demote
+0162 to one shared-plate check; clean plates promote it) the
+promotion stands. ind_src_0162 itself remains uninspected either
+way, and both readings agree it stays AMBIGUOUS_HOLD until its own
+plates are read.
