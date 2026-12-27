@@ -1,0 +1,8 @@
+{
+ "kind": "fact",
+ "name": "v5-stage52-prep",
+ "value": "Stage 5.2 prep pack written 2026-12-26 (runs/2026-12-26-v5-run/stage52_prep.md, commit fc6e8ad): ranked queue of the 17 unresolved Ch1 candidates, 66 of 150 Starglass requests planned (top-5 subset 20), ind_src_0028 designated cluster pilot for the ind early-1900s group, tel_src_0028 excluded (known L variable), ind_src_0100 not in queue (own track). Awaiting Alex's January go-ahead and request approval.",
+ "by": "davey",
+ "t": "2026-12-26T18:41:42.978-07:00",
+ "uid": "6a55deb1f7"
+}
