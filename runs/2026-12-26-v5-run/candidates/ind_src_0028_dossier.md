@@ -48,3 +48,17 @@
 unresolved after automated triage (see flags/labels).
 
 No discovery or confirmed-fade claim is made by this dossier. Plate-image inspection (Stage 5.2, January, <= 150 Starglass requests, separate approval) and independent Davey + Neon critique (Stage 5.3) come first; any claim requires Alex's explicit call.
+
+## Stage 5.2 pilot note (2026-12-26, Davey)
+
+Plate pilot run under Alex's "Indus cluster first" choice; full record
+in runs/2026-12-26-stage52-indus-pilot/report.md. Four cutouts
+(b 28516, b 36406, b 40557 faint; b 29777 bracket). Aperture
+photometry vs magnitude-matched neighbors: bracket measures -0.00
+(catalog -0.00); faint nights measure +0.33 (1905.527) and +0.47
+(1909.497), roughly half the pipeline depths; 1901.696 (b 28516) is
+undecidable (bloated images plate-wide, neighbor scatter ~0.97 mag).
+No defect on the star, no field-wide dip (color-matched neighbor
+medians -0.04 to +0.01), no resolved blend. No kill rule fires;
+escalation is not earned (needs >= 3 faint nights at dossier depth).
+Disposition unchanged: AMBIGUOUS_HOLD.

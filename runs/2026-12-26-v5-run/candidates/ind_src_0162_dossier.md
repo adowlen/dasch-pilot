@@ -46,3 +46,18 @@
 unresolved after automated triage (see flags/labels).
 
 No discovery or confirmed-fade claim is made by this dossier. Plate-image inspection (Stage 5.2, January, <= 150 Starglass requests, separate approval) and independent Davey + Neon critique (Stage 5.3) come first; any claim requires Alex's explicit call.
+
+## Stage 5.2 pilot consequence (2026-12-26, Davey)
+
+The ind_src_0028 cluster pilot (runs/2026-12-26-stage52-indus-pilot/
+report.md) found the early-1900s series-b plates clean of the era
+systematics it was testing for: bracket plate clean, neighbors steady
+on every faint plate, no defect on the pilot star, and the shared
+1909.497 plate (b 40557) is sound and shows a genuine, shallower
+deficit. Per the prep pack's cluster rule this candidate is PROMOTED:
+it earns its full prep-pack set (1902.522, 1905.762, 1909.497 at its
+own position; 3 cutouts) in the next Stage 5.2 batch. Not yet
+inspected. Caution from the pilot: aperture depths ran at roughly
+half the pipeline depths, so this candidate's 0.36-0.52 mag signal
+may measure ~0.2 mag, near the visual floor. Disposition unchanged
+until its own plates are read: AMBIGUOUS_HOLD, promoted in queue.
