@@ -1,0 +1,299 @@
+=== crt_src_0065 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/crt_src_0065`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 11:19:42.1 -15:02:10
+- Querying API ...
+- Retrieved 315 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 7944 relevant exposures in 13 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 2615 rows in 5 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/crt_src_0065/lightcurves/APASS_J111942.1-150210.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/crt_src_0065/cutouts/04792_b65280m1s0.fits`
+  faint_1940.333 b 65280 1940.333 lc_resid +1.10 img_resid 1.425605755185991
+- Querying API ...
+- Fetched 1399680 bytes in 7 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/crt_src_0065/cutouts/05877_b70777m1s0.fits`
+  faint_1945.492 b 70777 1945.492 lc_resid +0.98 img_resid 1.6546592179901314
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/crt_src_0065/cutouts/04046_b60512m1s0.fits`
+  faint_1936.057 b 60512 1936.057 lc_resid +0.73 img_resid 1.3926060966400815
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/crt_src_0065/cutouts/04014_b59864m1s0.fits`
+  bracket_nearest b 59864 1935.432 lc_resid +0.13 img_resid 1.3800109582598896
+=== aqr_src_0183 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0183`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 21:00:45.1 -5:04:42
+- Querying API ...
+- Retrieved 809 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 12359 relevant exposures in 20 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 3725 rows in 6 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0183/lightcurves/APASS_J210045.1-050442.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0183/cutouts/09699_b72876m0s0.fits`
+  faint_1947.46 b 72876 1947.460 lc_resid +1.10 img_resid 1.9987765695604995
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0183/cutouts/07731_b67061m0s0.fits`
+  faint_1941.657 b 67061 1941.657 lc_resid +0.86 img_resid 1.5732567694458535
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0183/cutouts/08308_b68115m0s0.fits`
+  faint_1942.83 b 68115 1942.830 lc_resid +0.73 img_resid 1.702246543105412
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0183/cutouts/09831_b73060m0s0.fits`
+  bracket_nearest b 73060 1947.621 lc_resid +0.60 img_resid 1.6923354800961796
+=== aqr_src_0147 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0147`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 20:59:57.5 -4:35:33
+- Querying API ...
+- Retrieved 922 sources from reference catalog "apass" in 5 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 12522 relevant exposures in 21 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 3970 rows in 7 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0147/lightcurves/APASS_J205957.5-043533.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0147/cutouts/10316_b74715m0s0.fits`
+  faint_1949.337 b 74715 1949.337 lc_resid +1.61 img_resid 1.9888554159019183
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0147/cutouts/10212_b73998m0s0.fits`
+  faint_1948.652 b 73998 1948.652 lc_resid +0.92 img_resid 1.7363528731619589
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0147/cutouts/08446_b68115m0s0.fits`
+  faint_1942.83 b 68115 1942.830 lc_resid +0.80 img_resid 2.027475663819187
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0147/cutouts/08160_b67670m0s0.fits`
+  bracket_nearest b 67670 1942.483 lc_resid +0.50 img_resid 1.681959829228182
+=== aps_src_0106 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aps_src_0106`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 17:02:40.1 -81:20:04
+- Querying API ...
+- Retrieved 1282 sources from reference catalog "apass" in 5 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 9338 relevant exposures in 18 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 5514 rows in 8 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aps_src_0106/lightcurves/APASS_J170240.1-812004.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 9 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aps_src_0106/cutouts/03633_mf22142m0s0.fits`
+  faint_1936.606 mf 22142 1936.606 lc_resid +0.69 img_resid 2.246833969736402
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aps_src_0106/cutouts/03857_mf23554m1s0.fits`
+  faint_1937.577 mf 23554 1937.577 lc_resid +0.52 img_resid 2.202820449966625
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aps_src_0106/cutouts/04048_mf24556m0s0.fits`
+  faint_1938.263 mf 24556 1938.263 lc_resid +0.58 img_resid 2.1584865095240886
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aps_src_0106/cutouts/03599_mf21892m0s0.fits`
+  bracket_nearest mf 21892 1936.467 lc_resid -0.29 img_resid 2.2595432827453337
+=== vi2_src_0077 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/vi2_src_0077`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 13:41:38.2 +7:36:21
+- Querying API ...
+- Retrieved 251 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 11326 relevant exposures in 18 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 3699 rows in 6 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/vi2_src_0077/lightcurves/APASS_J134138.2+073621.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/vi2_src_0077/cutouts/05537_rh04139m1s0.fits`
+  faint_1932.328 rh 4139 1932.328 lc_resid +0.83 img_resid 0.1563437614920833
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/vi2_src_0077/cutouts/05422_rh03784m1s0.fits`
+  faint_1931.99 rh 3784 1931.990 lc_resid +0.66 img_resid -3.1641983335458743
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/vi2_src_0077/cutouts/04782_rh00115m1s0.fits`
+  faint_1928.173 rh 115 1928.173 lc_resid +0.61 img_resid -0.2126842294540232
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/vi2_src_0077/cutouts/05684_rh04894m1s0.fits`
+  bracket_nearest rh 4894 1933.135 lc_resid -0.26 img_resid 0.7267644380688107
+=== aqr_src_0129 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0129`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 20:59:36.7 -5:34:38
+- Querying API ...
+- Retrieved 875 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 12125 relevant exposures in 20 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 3398 rows in 6 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0129/lightcurves/APASS_J205936.7-053438.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0129/cutouts/01706_b40537m0s0.fits`
+  faint_1909.494 b 40537 1909.494 lc_resid +0.43 img_resid -0.3847436336973935
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0129/cutouts/01942_b41788m0s0.fits`
+  faint_1910.62 b 41788 1910.620 lc_resid +0.40 img_resid -0.13647680798286643
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0129/cutouts/01461_b38038m0s0.fits`
+  faint_1907.65 b 38038 1907.650 lc_resid +0.40 img_resid -0.3831983153171219
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/aqr_src_0129/cutouts/01411_b37508m0s0.fits`
+  bracket_nearest b 37508 1907.409 lc_resid +0.09 img_resid -0.8014044884859839
+=== crt_src_0142 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/crt_src_0142`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 11:21:51.4 -14:52:21
+- Querying API ...
+- Retrieved 349 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 7960 relevant exposures in 13 seconds and saved as `exposures.ecsv`
+- Querying API ...
+warning: cannot get a cutout for exposure md01672m0s1: it does not have an imaging solution
+- Fetched 2677 rows in 5 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/crt_src_0142/lightcurves/APASS_J112151.4-145221.ecsv`
+  faint_1949.331 rb 16252 1949.331 lc_resid +0.74 img_resid None
+warning: cannot get a cutout for exposure md01672m0s1: it does not have an imaging solution
+  faint_1947.386 rb 15095 1947.386 lc_resid +0.64 img_resid None
+warning: cannot get a cutout for exposure md01672m0s1: it does not have an imaging solution
+  faint_1950.509 rb 16689 1950.509 lc_resid +0.61 img_resid None
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/crt_src_0142/cutouts/05751_rb13468m1s0.fits`
+  bracket_nearest rb 13468 1945.102 lc_resid +0.14 img_resid 2.34682181635951
+=== um3_src_0139 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/um3_src_0139`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 13:25:52.9 +64:45:18
+- Querying API ...
+- Retrieved 233 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 21005 relevant exposures in 33 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 3024 rows in 6 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/um3_src_0139/lightcurves/APASS_J132552.9+644518.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/um3_src_0139/cutouts/09336_rh01142m1s0.fits`
+  faint_1929.338 rh 1142 1929.338 lc_resid +0.63 img_resid 0.026102757295230816
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/um3_src_0139/cutouts/09728_rh02181m0s0.fits`
+  faint_1930.42 rh 2181 1930.420 lc_resid +0.54 img_resid 0.26337830103229365
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/um3_src_0139/cutouts/09998_rh02977m1s0.fits`
+  faint_1931.212 rh 2977 1931.212 lc_resid +0.43 img_resid -0.07789667619244156
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/um3_src_0139/cutouts/09305_rh01084m0s0.fits`
+  bracket_nearest rh 1084 1929.239 lc_resid -0.03 img_resid -0.5494693534331496
+=== hyi_src_0159 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/hyi_src_0159`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 1:33:55.7 -60:00:38
+- Querying API ...
+- Retrieved 304 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 4960 relevant exposures in 10 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 3032 rows in 5 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/hyi_src_0159/lightcurves/T885016561.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/hyi_src_0159/cutouts/02053_ax03451m0s0.fits`
+  faint_1935.567 ax 3451 1935.567 lc_resid +0.77 img_resid -13.469475431463065
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/hyi_src_0159/cutouts/01956_ax03095m0s0.fits`
+  faint_1933.493 ax 3095 1933.493 lc_resid +0.52 img_resid -1.7535006847773076
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/hyi_src_0159/cutouts/01960_ax03119m0s0.fits`
+  faint_1933.647 ax 3119 1933.647 lc_resid +0.36 img_resid -1.9868672058866341
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/hyi_src_0159/cutouts/02159_ax03536m0s0.fits`
+  bracket_nearest ax 3536 1936.541 lc_resid +0.47 img_resid -2.7824209522281995
+=== lep_src_0072 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/lep_src_0072`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 5:26:51.6 -19:24:25
+- Querying API ...
+- Retrieved 575 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 7986 relevant exposures in 13 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 1879 rows in 4 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/lep_src_0072/lightcurves/APASS_J052651.6-192425.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/lep_src_0072/cutouts/06201_am26008m0s0.fits`
+  faint_1946.978 am 26008 1946.978 lc_resid +0.70 img_resid -1.6200528206569018
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/lep_src_0072/cutouts/06342_am26529m0s0.fits`
+  faint_1947.767 am 26529 1947.767 lc_resid +0.43 img_resid -0.1403092563786661
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/lep_src_0072/cutouts/07224_am28026m0s0.fits`
+  faint_1950.644 am 28026 1950.644 lc_resid +0.44 img_resid -2.6011379468991453
+- Querying API ...
+- Fetched 1399680 bytes in 6 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/lep_src_0072/cutouts/06028_am25371m0s0.fits`
+  bracket_nearest am 25371 1946.246 lc_resid -0.07 img_resid -2.2000498875020327
+=== ser_src_0132 ===
+Created new DASCH session at disk location `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/ser_src_0132`
+- Query target not yet defined - run something like `sess.select_target(name='HD 209458')`
+- Refcat not yet fetched - after setting target, run something like `sess.select_refcat('apass')`
+- Querying API ...
+- Saved `query.json` resolved to: 15:13:54.0 +19:40:55
+- Querying API ...
+- Retrieved 326 sources from reference catalog "apass" in 4 seconds and saved as `refcat.ecsv`
+- Querying API ...
+- Retrieved 13888 relevant exposures in 23 seconds and saved as `exposures.ecsv`
+- Querying API ...
+- Fetched 2858 rows in 5 seconds and saved as `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/ser_src_0132/lightcurves/N131302060.ecsv`
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/ser_src_0132/cutouts/06294_rh01068m1s0.fits`
+  faint_1929.215 rh 1068 1929.215 lc_resid +0.60 img_resid -1.0272127222016731
+- Querying API ...
+warning: failed to fetch cutout for rh00299m1s0: cutout API query for rh00299/0 @ <SkyCoord (ICRS): (ra, dec) in deg
+    (228.47508, 19.68182)> appears to have failed: {'message': 'Endpoint request timed out'}
+  faint_1928.399 rh 299 1928.399 lc_resid +0.56 img_resid None
+- Querying API ...
+- Fetched 1399680 bytes in 5 seconds
+- Saved `/home/hatch/workspace/projects/dasch-pilot/runs/2026-12-27-stage52-remaining12/sessions/ser_src_0132/cutouts/06454_rh01815m1s0.fits`
+  bracket_nearest rh 1815 1930.012 lc_resid -0.17 img_resid -0.5406941819558817
+COUNTS {'querycat': 22, 'lightcurve': 11, 'cutout': 43, 'cutout_delivered': 39}
